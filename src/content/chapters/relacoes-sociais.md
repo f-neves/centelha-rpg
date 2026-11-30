@@ -124,13 +124,13 @@ E repare no lado de baixo: **nenhuma linha da tabela de atos para em −1**, por
 
 ## Esfriar com o tempo
 
-Relação sem cuidado esfria. Sem contato, favores ou atos por uma **estação**, a régua **escorrega um passo** de volta em direção ao **repouso natural** daquela relação, e para lá. Para duas pessoas comuns, esse repouso é o Neutro. Para alguns povos, não é (a seguir).
+Relação sem cuidado esfria. Sem contato, favores ou atos por uma **estação**, a régua **escorrega um passo** rumo ao **Neutro**, e para lá, venha a relação de cima ou de baixo: o carinho esmaece, e a mágoa também. O Neutro é o repouso de toda relação abandonada, com qualquer povo.
 
 ## Onde cada relação começa: os povos
 
-Com um total desconhecido, a régua começa no **Neutro**, a menos que haja uma velha história entre os povos. Essa história é o **ponto de partida** e também o **repouso** para onde a relação volta quando abandonada. O ponto de partida de cada povo com os outros está descrito na página de [Raças](/regras/racas), junto da descrição de cada um.
+Com um total desconhecido, a régua começa no **Neutro**, a menos que haja uma velha história entre os povos. Essa história é o **ponto de partida**, e só vale para o primeiro encontro. O ponto de partida de cada povo com os outros está descrito na página de [Raças](/regras/racas), junto da descrição de cada um.
 
-Um ato forte fura a baseline (um elfo que salva a vida de um anão vira, sim, um amigo dele), mas se a relação for abandonada ela escorrega de volta àquela velha desconfiança, não ao Neutro. O ódio herdado é o repouso, não uma sentença.
+Um ato forte fura o ponto de partida (um elfo que salva a vida de um anão vira, sim, um amigo dele), e se a relação for abandonada ela escorrega rumo ao Neutro, não de volta àquela velha desconfiança: sem cuidado, até o ódio herdado se apaga com o tempo. Ele pesa no primeiro encontro, e não é sentença.
 
 <div class="callout exemplo"><span class="lbl">Exemplo</span>O cortesão Lírio quer que a Dama Vesna, uma desconhecida, o apresente ao Duque (favor de nível <strong>+2</strong>). Ela está no Neutro. O presente pensado que ele manda é <strong>gesto</strong>, e sozinho não move nada. Lírio então lhe presta um serviço de verdade (+2), um ato: são dois dos <strong>três passos</strong> que rompem o Neutro, e ele fica a um passo. O último sai de duas formas, e nenhuma delas é conversar: outro ato, ou o <strong>cortejo com calma</strong>, empilhando gestos até o passo cair. Rompido para <strong>+1 Simpatia</strong>, o pedido ainda está um nível acima: dá para esticá-lo na conversa, com <strong>6 de folga</strong> na jogada, ou seguir cortejando até <strong>+2 Apreço</strong>, e aí a apresentação sai sem rolagem nenhuma. Os atos abriram a porta; o tempo, ou a sorte de uma cena, terminam o serviço.</div>
 
@@ -323,7 +323,7 @@ O cortejo não concede pedido: o que ele faz é **andar a régua**, um passo por
 ## Folha de referência
 
 - **Régua** −6 a +6, meio Neutro largo. O nível diz o que a pessoa faz por (ou contra) você. Pedido dentro do nível: de graça; acima: mova a régua até lá, ou compre **alcance** na cena.
-- **Move por:** atos (saltos fixos: +2 e +3 a seu favor, de −2 a −5 contra você) e gestos (só no cortejo, um por intervalo; a Firula Infeliz pode derrubar um passo). Cobrar favor grande desce 1 passo. Sair do Neutro = 3 passos; **teto de vidro ±2** para tudo o que acumula, e só ato atravessa. Esfria 1 passo por estação.
+- **Move por:** atos (saltos fixos: +2 e +3 a seu favor, de −2 a −5 contra você) e gestos (só no cortejo, um por intervalo; a Firula Infeliz pode derrubar um passo). Cobrar favor grande desce 1 passo. Sair do Neutro = 3 passos; **teto de vidro ±2** para tudo o que acumula, e só ato atravessa. Esfria 1 passo por estação, rumo ao Neutro.
 - **Cena com dado NÃO move a régua**, nem conversa nem duelo: rende **alcance do pedido**, +1 nível por 6 de folga, só naquela cena. Para baixo, só vencer feio (Ameaça e Chantagem) desce 1 passo; no cortejo, a Firula Infeliz também pode.
 - **A história pesa:** remar contra o que o alvo já sente soma o nível à Defesa Social dele; remar a favor subtrai. ×1, sem teto (o próprio ±6 já é o limite). Zera no Neutro.
 - **Combate Social:** Ataque = [(Influência+Habilidade)/2]d6 (+2 ímpar) + Acerto da Abordagem + 2 × mín(Centelha, Habilidade), contra a Defesa Social (o número da ficha, mais o termo da história somado na hora, acima); quando a aparência importa, some o modificador da Aparência; **Margem** = [(atk−def)/6]. Iniciativa = 1d6 + Perspicácia + Sociabilidade, sem Centelha.

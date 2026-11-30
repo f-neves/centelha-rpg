@@ -1655,6 +1655,20 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: prompt 113-regras; decisão 5 do 056-imagens.
 - Estado: aplicada no ramo `bestiario-sem-legenda` (`bestiario.astro`, `galeria-criatura.ts`, `test-galeria-bestiario.mjs`); no ar com o merge dele. Nenhuma pendência citava a legenda visível.
 
+### D-401 · T31 (C1): a Tradição é como a Arte é ensinada ou se manifesta, sem número por ora; o papel dela será revisto [tags: tradicao, feiticaria, artes, c1, t31, adiado]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 15:42), entre confirmar o livro, Habilidade de conjuração por Tradição, ou foco de Especialidade: "Coloque que a tradição é como a Arte é ensinada ou se manifesta. Mas que vamos revisar isso no futuro".
+- Contexto: hoje a Tradição não muda número; ela é como a Arte é ensinada ou como se manifesta. O texto do /arcano ganha o "ensinada"; o "não vai haver" do mapa Arte × Tradição deixa de ser definitivo; o item "conjuração por Tradição" de "Em revisão" (/artes/regras) passa a dizer que o papel da Tradição será revisto. A revisão fica ADIADA pela frase do autor (C1 vira ADIADO; C3 segue ADIADO desde a rodada 96). `Trilhas_Feiticaria.md` (proposta de 28/07) não é marcado como substituído: fica como material para a revisão. Nada no Grid.
+- Origem: T31 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; C1 em `docs/pendencias/C-trilhas-feiticaria.md`; prompt 114-decisoes.
+- Estado: aplicada no ramo `decisoes-t31-t32` (`arcano.astro`, `artes/regras.astro`, `regras.json` `aRevisar` da concentração, `Trilhas_Feiticaria.md`); C1 ADIADO.
+
+### D-402 · T32 (E3): a relação abandonada esfria sempre rumo ao Neutro, e não ao repouso do par [tags: relacoes, regua, decaimento, povos, neutro, e3, t32]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 15:45), entre o repouso do par, sempre o Neutro, ou o repouso do par mudando com a história vivida: "Opção 2" (a relação abandonada esfria sempre rumo ao Neutro, não ao repouso do par).
+- Contexto: sem contato, favores ou atos por uma estação, a relação escorrega um passo rumo ao Neutro (o centro), dos dois lados, e para lá. O ponto de partida entre povos (página de Raças) continua valendo para o primeiro encontro, mas deixa de ser repouso: a velha desconfiança também se apaga com o tempo. Ficam os três passos do Neutro e a posição guardada (T5, D-378). Antes: `relacoes-sociais.md` dizia "de volta em direção ao repouso natural daquela relação" e "O ódio herdado é o repouso, não uma sentença". Substitui essa parte do texto; os documentos de trabalho `Regua_Relacao.md` e `Relacoes.md` ainda trazem o modelo antigo e não são o livro.
+- Origem: T32 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; E3 em `docs/pendencias/E-social-mental-antecedentes.md`; prompt 115-decisoes.
+- Estado: aplicada no ramo `decisoes-t31-t32` (`relacoes-sociais.md`, `regras.json` `social.regua.esfriaNota`); E3 fechada. Muda regra no livro: o merge depende do OK do coordenador das Decisões.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

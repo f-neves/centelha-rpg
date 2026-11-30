@@ -21,9 +21,7 @@
   (`FichaResumo`) ainda não mostra Antecedentes.
 - [ ] **E2 · [FAZER] Portar `Ataques_Mentais.md` ao site.** A Defesa Mental já está no motor e no
   bestiário; o capítulo (as três camadas, a duração dos efeitos, a inimizade ao despertar) não.
-- [ ] **E3 · [AUTOR-REGRA] Banda neutra da Régua de Relação: 5 ou 3?** Hoje é 5 (rompe o Neutro em 3
-  passos). A de 3 faz a régua andar mais rápido. Junto vai a alternativa do decaimento: rumo à
-  baseline do par, como está, ou rumo ao neutro mais próximo.
+- [x] **~~E3 · [AUTOR-REGRA] Banda neutra da Régua de Relação: 5 ou 3?~~ TRÊS PASSOS (T5, D-378) e o decaimento rumo ao NEUTRO (T32, D-402), em 2026-11-30.** O Neutro é uma trilha de três passos com a posição guardada (T5). A relação abandonada esfria sempre rumo ao Neutro, não ao repouso do par (autor, 30/11/2026, 15:45: "Opção 2"); o ponto de partida entre povos vale só para o primeiro encontro.
 - [ ] **E4 · [FAZER] A jornada "Neutro → +2 Apreço" do ritmo da régua não se reconstrói pela
   fórmula.** Achado pela Executora na rodada 85, aplicando a fórmula do item 1 aos números que a
   própria especificação traz (`docs/simulacao/caixa/ritmo-da-regua.md`, seção 4, "As jornadas").
