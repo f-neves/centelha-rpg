@@ -97,11 +97,12 @@ try {
       const m = document.getElementById('gal-minis').getBoundingClientRect();
       const minis = [...document.querySelectorAll('#gal-minis .gal-mini')];
       return { src: document.getElementById('gal-img').getAttribute('src'), alt: document.getElementById('gal-img').alt, nome: document.getElementById('gal-nome').textContent,
-        proporcao: q.width / q.height, minis: minis.length, atual: minis.findIndex((b) => b.classList.contains('atual')), leg: document.getElementById('gal-leg').textContent, cont: document.getElementById('gal-cont').textContent,
+        proporcao: q.width / q.height, minis: minis.length, atual: minis.findIndex((b) => b.classList.contains('atual')), legEl: !!document.getElementById('gal-leg'), visivel: document.getElementById('galeria').innerText, cont: document.getElementById('gal-cont').textContent,
         minisAoLado: m.left >= q.right - 1, minisEmbaixo: m.top >= q.bottom - 1, rolagemLateral: document.getElementById('gal-minis').scrollWidth > document.getElementById('gal-minis').clientWidth,
         todasVisivel: !document.getElementById('gal-todas').hidden, overflowBody: document.body.style.overflow };
     });
-    check(/aasimar_01\.webp$/.test(abre.src) && abre.alt === 'Aasimar, mulher' && abre.leg === 'Aasimar, mulher' && abre.nome === 'Aasimar', 'abre na primeira imagem, com o alt e a legenda do índice');
+    check(/aasimar_01\.webp$/.test(abre.src) && abre.alt === 'Aasimar, mulher' && abre.nome === 'Aasimar', 'abre na primeira imagem, com o alt (a legenda do índice, não vazio)');
+    check(!abre.legEl && !abre.visivel.includes('Aasimar, mulher'), 'a legenda não aparece escrita no carrossel (D-400): sem o elemento e sem o texto visível');
     check(Math.abs(abre.proporcao - 1.5) < 0.03, `o quadro é 3:2 (${abre.proporcao.toFixed(3)})`);
     check(abre.minis === 3 && abre.atual === 0 && abre.cont === '1 de 3', 'três miniaturas, a atual destacada, contador "1 de 3"');
     check(celular ? abre.minisEmbaixo : abre.minisAoLado, celular ? 'no celular as miniaturas ficam embaixo do quadro' : 'no computador as miniaturas ficam ao lado do quadro');
@@ -112,8 +113,8 @@ try {
 
     // navegar: seta da tela, teclado, miniatura
     await p.click('#gal-prox'); await esperar(150);
-    let st = await p.evaluate(() => ({ src: document.getElementById('gal-img').getAttribute('src'), cont: document.getElementById('gal-cont').textContent, leg: document.getElementById('gal-leg').textContent }));
-    check(/aasimar_02\.webp$/.test(st.src) && st.cont === '2 de 3' && st.leg === 'Aasimar, homem', 'a seta "próxima" vai para a 2 (legenda e contador mudam)');
+    let st = await p.evaluate(() => ({ src: document.getElementById('gal-img').getAttribute('src'), cont: document.getElementById('gal-cont').textContent, alt: document.getElementById('gal-img').alt, visivel: document.getElementById('galeria').innerText }));
+    check(/aasimar_02\.webp$/.test(st.src) && st.cont === '2 de 3' && st.alt === 'Aasimar, homem' && !st.visivel.includes('Aasimar, homem'), 'a seta "próxima" vai para a 2 (o alt e o contador mudam; a legenda segue sem aparecer escrita)');
     check(pedidos.includes('aasimar_02.webp') && !pedidos.includes('aasimar_03.webp'), 'a 2 só foi pedida agora; a 3 ainda não');
     await p.keyboard.press('ArrowRight'); await esperar(150);
     st = await p.evaluate(() => document.getElementById('gal-img').getAttribute('src'));
@@ -142,15 +143,15 @@ try {
       s2 = await troca(120); check(/aasimar_02\.webp$/.test(s2), 'arrastar para a direita volta (3 para 2)');
     }
 
-    // a tela cheia aberta pela LISTA (criatura com uma só imagem no índice) também usa a legenda do índice (data-legenda)
-    const capLista = await p.evaluate(() => { document.querySelector('#alce .arte img').click(); const c = document.getElementById('lb-cap').textContent; document.querySelector('.lb-fechar').click(); return c; });
-    check(capLista === 'Alce, imagem única de teste', 'a tela cheia aberta pela lista usa a legenda do índice (' + capLista + ')');
+    // a tela cheia aberta pela LISTA (criatura com uma só imagem no índice): a legenda do índice (data-legenda) é só o alt, não aparece escrita
+    const capLista = await p.evaluate(() => { document.querySelector('#alce .arte img').click(); const c = { cap: document.getElementById('lb-cap').textContent, alt: document.getElementById('lb-img').alt }; document.querySelector('.lb-fechar').click(); return c; });
+    check(capLista.alt === 'Alce, imagem única de teste' && !capLista.cap.includes('imagem única'), 'a tela cheia aberta pela lista tem a legenda do índice no alt e não a escreve (legenda escrita: "' + capLista.cap + '")');
     // tela cheia pelo clique na imagem grande (o #lightbox que já existia), e o Esc
     await esperar(500); // passada a janela em que o clique logo após um arrasto é ignorado
     await p.click('#gal-img'); await esperar(200);
-    const tc = await p.evaluate(() => ({ lb: !document.getElementById('lightbox').hidden, src: document.getElementById('lb-img').getAttribute('src'), cap: document.getElementById('lb-cap').textContent }));
+    const tc = await p.evaluate(() => ({ lb: !document.getElementById('lightbox').hidden, src: document.getElementById('lb-img').getAttribute('src'), cap: document.getElementById('lb-cap').textContent, alt: document.getElementById('lb-img').alt }));
     check(tc.lb && /aasimar_02\.webp$/.test(tc.src), 'clicar na imagem grande abre a tela cheia (#lightbox) com a imagem atual');
-    check(tc.cap === 'Aasimar, homem', 'a tela cheia usa a legenda do índice, a mesma do carrossel (' + tc.cap + ')');
+    check(tc.alt === 'Aasimar, homem' && !tc.cap.includes('homem'), 'a tela cheia tem a legenda do índice no alt, a mesma do carrossel, e não a escreve (legenda escrita: "' + tc.cap + '")');
     await p.keyboard.press('Escape'); await esperar(150);
     const aposEsc = await p.evaluate(() => ({ lb: !document.getElementById('lightbox').hidden, gal: !document.getElementById('galeria').hidden, ov: document.body.style.overflow }));
     check(!aposEsc.lb && aposEsc.gal && aposEsc.ov === 'hidden', 'o primeiro Esc fecha só a tela cheia: o carrossel continua aberto e a página, travada');
@@ -175,6 +176,8 @@ try {
     await p.click('#gal-todas'); await esperar(300);
     const grade = await p.evaluate(() => ({ celulas: document.querySelectorAll('#gal-grade .gal-celula').length, gradeVisivel: !document.getElementById('gal-grade').hidden, carrosselOculto: document.getElementById('gal-corpo').hidden, voltar: !document.getElementById('gal-voltar').hidden }));
     check(grade.celulas === 10 && grade.gradeVisivel && grade.carrosselOculto && grade.voltar, 'a galeria mostra as 10 miniaturas em grade, com "Voltar ao carrossel"');
+    const textoGrade = await p.evaluate(() => document.getElementById('gal-grade').innerText.trim());
+    check(textoGrade === '', 'a grade "Ver todas" não escreve legenda nenhuma (texto visível vazio)');
     await p.screenshot({ path: path.join(SHOTS, `galeria-${rotulo}-grade.png`) });
     await p.click('#gal-grade .gal-celula:nth-child(10)'); await esperar(200);
     const g10 = await p.evaluate(() => ({ lb: !document.getElementById('lightbox').hidden, src: document.getElementById('lb-img').getAttribute('src') }));

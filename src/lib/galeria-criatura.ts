@@ -3,7 +3,7 @@
 // A lista do bestiário continua mostrando só a imagem principal. Quando a criatura tem duas
 // ou mais no índice, o card leva `data-galeria` (JSON compacto, ver BestaCard.astro) e o
 // clique na arte ou na lupa abre esta caixa: o quadro 3:2 com setas, a fileira de
-// miniaturas (ao lado no computador, embaixo e rolando para o lado no celular), a legenda e,
+// miniaturas (ao lado no computador, embaixo e rolando para o lado no celular) e,
 // se passar de MAX_CARROSSEL, o botão "Ver todas as N imagens", que troca o carrossel por
 // uma grade. Clicar na imagem grande chama `telaCheia`, que é o #lightbox que já existia.
 //
@@ -15,7 +15,7 @@
 
 export const MAX_NO_CARROSSEL = 8;
 
-/** [arquivo, mini, legenda, sexo], como o card grava em `data-galeria`. */
+/** [arquivo, mini, legenda, sexo], como o card grava em `data-galeria`. A legenda é só o `alt` (D-400): nunca aparece escrita. */
 type ItemCard = [string, string, string, string | null];
 export interface DadosGaleria { base: string; total: number; itens: ItemCard[]; }
 
@@ -42,7 +42,6 @@ export function criarGaleria(deps: DepsGaleria) {
   const nomeEl = el<HTMLElement>('gal-nome');
   const quadro = el<HTMLElement>('gal-quadro');
   const img = el<HTMLImageElement>('gal-img');
-  const legenda = el<HTMLElement>('gal-leg');
   const contagem = el<HTMLElement>('gal-cont');
   const minis = el<HTMLElement>('gal-minis');
   const todasBtn = el<HTMLButtonElement>('gal-todas');
@@ -68,8 +67,6 @@ export function criarGaleria(deps: DepsGaleria) {
     idx = ((i % n) + n) % n;
     img.src = src(idx);
     img.alt = altDe(idx);
-    legenda.textContent = dados.itens[idx][2] || '';
-    legenda.hidden = !dados.itens[idx][2];
     contagem.textContent = `${idx + 1} de ${n}`;
     minis.querySelectorAll<HTMLElement>('.gal-mini').forEach((b, k) => {
       const atual = k === idx;
