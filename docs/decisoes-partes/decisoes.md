@@ -1648,6 +1648,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T29 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; A26 em `docs/pendencias/A-arcano-artes.md`; prompt 111-decisoes.
 - Estado: registrada; sem mudança de texto. A26 fechada; a diferença do Grid ficou como a N37 (`docs/pendencias/N-grid-pendencias.md`).
 
+### D-400 · Carrossel do bestiário: a legenda não aparece escrita, fica só como texto alternativo [tags: bestiario, carrossel, imagens, legenda, alt, 056-imagens]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 15:30): "Não sei se gostei muito da legenda." Levadas três opções (tirar da tela e manter só o alt; mostrar só na tela cheia; manter e escrever as 178 que faltam), escolheu a recomendada (15:32): tirar a legenda da tela e manter só o texto alternativo.
+- Contexto: substitui, nessa parte, a decisão 5 do prompt 056-imagens ("A legenda vira o alt da imagem e aparece pequena embaixo do quadro"). A legenda continua no índice `src/data/bestiario-imagens.json` e continua sendo o `alt` de cada imagem (grande e tela cheia), mas não aparece escrita em lugar nenhum: nem embaixo do quadro, nem na tela cheia (que mostra só o nome da criatura), nem na galeria "Ver todas". O elemento foi removido, e não escondido por CSS, para o leitor de tela não ler duas vezes. O índice, as imagens e o `sync-bestiario-imagens.mjs` não mudam.
+- Origem: prompt 113-regras; decisão 5 do 056-imagens.
+- Estado: aplicada no ramo `bestiario-sem-legenda` (`bestiario.astro`, `galeria-criatura.ts`, `test-galeria-bestiario.mjs`); no ar com o merge dele. Nenhuma pendência citava a legenda visível.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
