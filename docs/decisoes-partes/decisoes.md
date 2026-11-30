@@ -1633,6 +1633,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T27 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; E8 em `docs/pendencias/E-social-mental-antecedentes.md`; prompt 107-decisoes.
 - Estado: aplicada no ramo `decisoes-t26-t28` (`relacoes-sociais.md`, `regras.json` `modoDevagar.nota`); E8 fechada. A fórmula do custo de Força de Vontade para segurar ("gestos" em `1 + [máx(0, Ataque parado + gestos − Defesa parada) ÷ 6]`) NÃO foi tocada: ler "gestos" como soma do passo ou como o gesto do intervalo muda o número, e fica para o autor.
 
+### D-398 · T28 (A5): o Clarão Cegante fica sem teste, com a Penalidade nas ações de visão; o Cego pede recalibragem [tags: artes, clarao, cego, condicoes, a5, t28]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 11:49): "pelo visto o que temos que recalibrar é o "Cego" que dá apenas -1d6. No momento vamos com a opção 1" (opção 1: o Clarão continua sem teste, e o texto passa a dizer em que jogadas a Penalidade vale).
+- Contexto: o Clarão (`efeitos.json`, `clarao`) estava sem Dificuldade. Com Arte 4 ou mais, a Penalidade −(nível da Arte), sem teste, atrapalha mais que a condição Cego (−1d6); o Grid aplica Ofuscado (−2). O texto do Efeito passa a dizer que a Penalidade vale nas ações que dependem da visão, o ataque incluído. O bloco `grid` não se toca (T21).
+- Origem: T28 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; A5 em `docs/pendencias/A-arcano-artes.md`; prompt 108-decisoes.
+- Estado: aplicada no ramo `decisoes-t26-t28` (`efeitos.json`); A5 fechada. Abertas a A37 (recalibrar o Cego, regra do autor) e a N36 (o Grid aplica Ofuscado −2, para a passada do Grid).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

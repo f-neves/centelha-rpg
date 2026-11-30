@@ -47,7 +47,7 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 37 | 21 | 0 | 16 | 9 | 6 | 6 | 0 | 0 | 0 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 21 | 0 | 17 | 9 | 6 | 6 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 36 | 21 | 0 | 15 | 4 | 12 | 3 | 0 | 0 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 1 | 0 | 0 | 1 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 11 | 0 | 10 | 1 | 0 | 5 | 0 | 0 | 5 |
@@ -59,8 +59,8 @@ está na seção 3.
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 39 | 19 | 1 | 19 | 9 | 5 | 5 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 49 | 0 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 34 | 29 | 0 | 5 | 2 | 26 | 0 | 1 | 0 | 0 |
-| | **Total** | | **424** | **234** | **3** | **187** | **32** | **104** | **48** | **2** | **30** | **21** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 35 | 30 | 0 | 5 | 2 | 26 | 0 | 2 | 0 | 0 |
+| | **Total** | | **426** | **235** | **3** | **188** | **32** | **104** | **48** | **3** | **30** | **21** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -279,7 +279,7 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A2 | aberto | DECIDIR | Focos das Artes não elementais. |
 | A36 | aberto | DECIDIR | A ficha não tem a opção de fonte do elemento no cálculo do Mana. |
 | A4 | aberto | DECIDIR | Rituais. |
-| A5 | aberto | AUTOR-REGRA | Clarão Cegante. |
+| A37 | aberto | AUTOR-REGRA | Recalibrar a condição Cego (hoje −1d6 no ataque e nas ações de visão, `condicoes.json`). |
 | A6 | aberto | AUTOR-REGRA | O campo `escalonavel`. |
 | A7 | aberto | AUTOR | Treze Efeitos elementais ainda sem número |
 | A8 | aberto | FAZER | Revisar em mesa a primeira leva |
@@ -297,7 +297,7 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
 
-Fechados (16): A3, A9, A11, A12, A17, A18, A22, A23, A27, A21, A22, A20, A28, A29, A32, A35.
+Fechados (17): A3, A5, A9, A11, A12, A17, A18, A22, A23, A27, A21, A22, A20, A28, A29, A32, A35.
 
 ### B · Bestiário
 
@@ -596,6 +596,7 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N33 | aberto | DECIDIR | O livro diz Área grau 3 = 2 m e o Grid desenha ao menos 28 Efeitos de zona e aura pela régua do molde no … |
 | N34 | aberto | DECIDIR | Os sete Efeitos de forma fora da tabela: trocar ou tirar a Área muda o que a caixa do Grid lê (RT-069, T21 do … |
 | N35 | aberto | CONSERTAR | O card do bestiário na mesa ainda usa a curva velha de Aparência (achado 090, 26/11/2026). |
+| N36 | aberto | CONSERTAR | O Grid aplica Ofuscado (−2) no Clarão Cegante; o livro diz Penalidade −(nível da Arte) nas ações de visão … |
 
 Fechados (5): N9, N11, N12, N15, N26.
 
