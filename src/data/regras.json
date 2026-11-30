@@ -2821,7 +2821,8 @@
       "passosParaRomperNeutro": 3,
       "tetoDeVidro": 2,
       "tetoDeVidroNota": "Vale para tudo o que ACUMULA (gesto e cortejo). Só ato atravessa para +3 e acima, ou para -3 e abaixo.",
-      "esfriaPassosPorEstacao": 1
+      "esfriaPassosPorEstacao": 1,
+      "esfriaNota": "A relação sem cuidado esfria 1 passo por estação rumo ao Neutro, dos dois lados, e para lá (T32, D-402). O ponto de partida entre povos só vale para o primeiro encontro."
     },
     "modoRapido": {
       "alcancePorMargem": 1,
