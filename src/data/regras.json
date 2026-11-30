@@ -2834,7 +2834,7 @@
       }
     },
     "modoDevagar": {
-      "nota": "Sem dado. Ataque parado = Influência + Habilidade. Defesa parada = (Compostura + Sociabilidade) × multDefesa + 2×menor(Centelha,Sociabilidade) + termo da régua (decisão 1 do autor e Adendo 1 da correção da Reforma da Centelha, 02/10/2026; o `centelhaMult` abaixo ficou parado em 1 e não é lido por nenhum código, ver nota em derivados.defesaSocial). Tempo do passo, em intervalos = máx(pisoTempoDoPasso, defesa parada − ataque parado − soma dos gestos). O termo da régua é o mesmo de derivados.defesaSocial.reguaNota.",
+      "nota": "Sem dado. Ataque parado = Influência + Habilidade. Defesa parada = (Compostura + Sociabilidade) × multDefesa + 2×menor(Centelha,Sociabilidade) + termo da régua (decisão 1 do autor e Adendo 1 da correção da Reforma da Centelha, 02/10/2026; o `centelhaMult` abaixo ficou parado em 1 e não é lido por nenhum código, ver nota em derivados.defesaSocial). Tempo do passo, em intervalos (T27, D-397: cada intervalo rende 1 + o gesto daquele intervalo, um gesto por intervalo) = máx(pisoTempoDoPasso, teto((defesa parada − ataque parado) ÷ (1 + gesto))), com o mesmo gesto em todo intervalo. Firula Infeliz que deixa o saldo do passo abaixo de zero derruba um passo na régua e o passo de baixo recomeça em zero (no máximo um passo por gesto; vale o teto de vidro). O termo da régua é o mesmo de derivados.defesaSocial.reguaNota.",
       "multDefesa": 1,
       "multDefesaNota": "1 e não 2 porque não há dado: o ×2 de derivados.defesaSocial casa com a média de um punhado de dados rolados, e ataque parado vale a própria soma. Mesma calibragem, não outro número.",
       "centelhaMult": 1,

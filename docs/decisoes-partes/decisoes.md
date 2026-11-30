@@ -1626,6 +1626,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T26 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 106-decisoes.
 - Estado: aplicada no ramo `decisoes-t26-t28` (`regras.json` bloco `condicaoEspecial`, `/artes/regras#fonte`, a Firula em `habilidades.md`); A3 fechada. A ficha não tem seletor de fonte: virou a A36.
 
+### D-397 · T27 (E8): no cortejo cada intervalo rende 1 + o gesto; a Firula Infeliz pode derrubar um passo [tags: social, cortejo, gesto, firula, e8, t27]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 11:42): "Recomendado" (cada intervalo rende 1 ponto mais o gesto daquele intervalo; o passo fecha quando o saldo alcança o que falta; intervalos = (Defesa parada − Ataque parado) ÷ (1 + gesto), arredondado para cima; continua um gesto por intervalo; some a conta ao contrário). (11:44): "Opção 3" (a Firula Infeliz pode deixar o saldo do passo abaixo de zero e derrubar um degrau na régua). (11:45): "Recomendado" (na queda, o passo de baixo recomeça do zero e o excesso se perde; um gesto derruba no máximo um passo).
+- Contexto: a trava de um gesto por intervalo dava 3 intervalos para um passo de 15 pontos e 6 para um de 14, com gestos de +4. A conta nova é monotônica; com gestos de +1 o resultado é igual ao antigo (81 e 42 do Nêmesis ficam); o 25 (gestos de +4) passa a 19 (passos de 16, 15, 14, 13, 12 e 11 pontos: 4, 3, 3, 3, 3 e 3 intervalos). Valem o teto de vidro ±2 (a queda não passa de −2) e a posição guardada do Neutro. Nada no Grid.
+- Origem: T27 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; E8 em `docs/pendencias/E-social-mental-antecedentes.md`; prompt 107-decisoes.
+- Estado: aplicada no ramo `decisoes-t26-t28` (`relacoes-sociais.md`, `regras.json` `modoDevagar.nota`); E8 fechada. A fórmula do custo de Força de Vontade para segurar ("gestos" em `1 + [máx(0, Ataque parado + gestos − Defesa parada) ÷ 6]`) NÃO foi tocada: ler "gestos" como soma do passo ou como o gesto do intervalo muda o número, e fica para o autor.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
