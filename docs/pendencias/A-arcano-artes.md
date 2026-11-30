@@ -18,15 +18,16 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
 - [ ] **A2 · [DECIDIR] [MESTRE: frase proposta em varredura-26-11/mestre.md] Focos das Artes não elementais.** As sete rascunhadas estão no site. Falta
   dizer quais outras Artes ganham foco e, principalmente, **como se mede a abundância** de um foco
   que não é elemento (um baralho de tarô não tem volume como um rio tem).
-- [ ] **A3 · [AUTOR-REGRA] O desconto da fonte pode passar de +1?** Hoje é fixo. Fica registrado que
-  lugar sagrado do elemento, estação do ano ou um pacto poderiam aumentá-lo.
+- [x] **~~A3 · [AUTOR-REGRA] O desconto da fonte pode passar de +1?~~ SIM, até +2 com condição especial (T26, D-396), em 2026-11-30.** Com a fonte comum presente, uma condição especial
+  (crivo do Mestre: lugar sagrado, pacto, fonte muito abundante, lugar que toca o plano do elemento) soma +1, teto +2; sem fonte comum não vale. A estação do ano só entra por Firula, no lugar do bônus de jogada, e essa Firula não devolve reserva. Dado: `regras.json` `arcano.fonteElemental.condicaoEspecial`; página: `/artes/regras#fonte`.
+- [ ] **A36 · [DECIDIR] A ficha não tem a opção de fonte do elemento no cálculo do Mana.** O Mana da ficha é `Centelha×2 + Vontade` (`ficha-engine.ts`, linha da "Mana"), sem fonte nem condição especial; o desconto da fonte (+1, +2 com condição especial, T26/D-396) só vale na mesa, por conta do Mestre. Decidir se a ficha ganha um seletor de fonte (e, nesse caso, quem lê `fonteElemental.desconto` no Grid, T21) ou se segue assim.
 - [ ] **A4 · [DECIDIR] [MESTRE: frase proposta em varredura-26-11/mestre.md] Rituais.** Ritual já é o modo lento de conjurar (troca Mana por tempo e
   Vontade). Falta: a regra antiga de "metade do Mana no Ritual" **morre de vez**? Existe **algum
   Efeito que só funciona no modo lento** (o círculo de invocação, por exemplo)?
   - **Sugestão do Comerciante, não aprovada (registrada na rodada 114, texto dele sem alteração)**, a parte de Mana em ação Longa (a primeira frase do bloco 1d):
     > Serviço mágico = tabela de serviços pelo perfil do conjurador × tempo, mais Mana e material quando houver regra.
-- [ ] **A5 · [AUTOR-REGRA] Clarão Cegante.** Ficou **sem Dificuldade** por ora: quem está na área e
-  olhando sofre a Penalidade, sem rolagem. Confirmar assim ou dar uma resistência.
+- [x] **~~A5 · [AUTOR-REGRA] Clarão Cegante.~~ SEM TESTE, nas ações de visão (T28, D-398), em 2026-11-30.** O Clarão continua sem Dificuldade: quem está na área e olhando sofre a Penalidade −(nível da Arte), em pontos, nas ações que dependem da visão, o ataque incluído. Texto em `efeitos.json` (`clarao`, campo `efeito`). Abriram-se a A37 (recalibrar o Cego) e a N36 (o Grid aplica Ofuscado −2).
+- [ ] **A37 · [AUTOR-REGRA] Recalibrar a condição Cego (hoje −1d6 no ataque e nas ações de visão, `condicoes.json`).** O autor a considera fraca: com Arte 4 ou mais, o Clarão Cegante (−nível da Arte, sem teste) já atrapalha mais que ficar Cego (T28, D-398). Decisão do autor pela conversa Decisões do Centelha. O −1d6 do Cego aparece em: `src/content/chapters/condicoes.md` (linhas 92 e 94), `src/data/condicoes.json` (nota do Cego), os quatro verbetes de criatura que repetem a frase "Cego aplica −1d6 nas ações de visão" (`bestiario/marid.json`, `ninfa.json`, `rastejador-sombrio.json`, `capa-sombria.json`, e as cópias geradas em `monsters.json`), e indiretamente em todo Efeito ou poder que aplica a condição `cego` (`efeitos.json`: Aurora, Dia, Noite e Devorar a Luz). O capítulo Combate e `regras.json` só dão as Defesas do Cego (−4/−8), sem o −1d6. Em `tecnicas.json` não há texto que dependa do −1d6.
 - [ ] **A6 · [AUTOR-REGRA] O campo `escalonavel`.** Órfão desde que os níveis dos Efeitos viraram
   fixos. Ou vira `sucede` (comprar a Fenda por cima do Terremoto pagando a diferença), ou some do
   schema.

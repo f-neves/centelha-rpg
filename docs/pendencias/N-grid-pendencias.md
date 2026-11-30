@@ -285,3 +285,6 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
 - [ ] **N35 · [CONSERTAR] [GRID-CÓDIGO] O card do bestiário na mesa ainda usa a curva velha de Aparência (achado 090, 26/11/2026).**
   - O livro diz: o modificador social da Aparência é `regras.json` `aparencia.curva` (0 dá −6, 6 dá 0, 12 dá +6, um ponto por nível, sem platô).
   - A mesa faz (`src/lib/mesa-bestiario.ts` linhas 100 e 101, `AP_CURVA` e `apMod`): a curva velha com platô (1 dá −4, 4 a 6 dão 0, 10 dá +4, extrapola fora de 1 a 10), então Aparência 4 aparece "(+0)" e vale −2. O card da página `/bestiario` (`BestaCard.astro`) já lê `aparenciaMod` do motor; 190 das 324 criaturas mostravam outro número. Conserto de duas linhas, igual ao do `BestaCard.astro`: trocar `apMod` por `aparenciaMod` do motor. Não mexido agora (T21, a mesa não se toca).
+- [ ] **N36 · [CONSERTAR] [GRID-CÓDIGO] O Grid aplica Ofuscado (−2) no Clarão Cegante; o livro diz Penalidade −(nível da Arte) nas ações de visão (T28, 30/11/2026).**
+  - O livro diz: o Clarão Cegante não tem teste, e a Penalidade vale −(nível da Arte), em pontos, nas ações que dependem da visão, o ataque incluído (`efeitos.json`, `clarao`).
+  - O Grid faz: aplica a condição Ofuscado (−2). Acertar quando o Grid for refeito (T21, T28). Não mexido agora (o bloco `grid` do `efeitos.json` e `src/pages/mesa/` não se tocam).
