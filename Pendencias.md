@@ -47,7 +47,7 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 36 | 21 | 0 | 15 | 8 | 6 | 7 | 0 | 0 | 0 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 37 | 21 | 0 | 16 | 9 | 6 | 6 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 36 | 21 | 0 | 15 | 4 | 12 | 3 | 0 | 0 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 1 | 0 | 0 | 1 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 11 | 0 | 10 | 1 | 0 | 5 | 0 | 0 | 5 |
@@ -60,7 +60,7 @@ está na seção 3.
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 39 | 19 | 1 | 19 | 9 | 5 | 5 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 49 | 0 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 34 | 29 | 0 | 5 | 2 | 26 | 0 | 1 | 0 | 0 |
-| | **Total** | | **423** | **235** | **3** | **185** | **31** | **104** | **50** | **2** | **30** | **21** |
+| | **Total** | | **424** | **235** | **3** | **186** | **32** | **104** | **49** | **2** | **30** | **21** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -277,7 +277,7 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 |---|---|---|---|
 | A1 | aberto | AUTOR-REGRA | Guardar um feitiço: os limites. |
 | A2 | aberto | DECIDIR | Focos das Artes não elementais. |
-| A3 | aberto | AUTOR-REGRA | O desconto da fonte pode passar de +1? |
+| A36 | aberto | DECIDIR | A ficha não tem a opção de fonte do elemento no cálculo do Mana. |
 | A4 | aberto | DECIDIR | Rituais. |
 | A5 | aberto | AUTOR-REGRA | Clarão Cegante. |
 | A6 | aberto | AUTOR-REGRA | O campo `escalonavel`. |
@@ -297,7 +297,7 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
 
-Fechados (15): A9, A11, A12, A17, A18, A22, A23, A27, A21, A22, A20, A28, A29, A32, A35.
+Fechados (16): A3, A9, A11, A12, A17, A18, A22, A23, A27, A21, A22, A20, A28, A29, A32, A35.
 
 ### B · Bestiário
 

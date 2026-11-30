@@ -18,8 +18,9 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
 - [ ] **A2 · [DECIDIR] [MESTRE: frase proposta em varredura-26-11/mestre.md] Focos das Artes não elementais.** As sete rascunhadas estão no site. Falta
   dizer quais outras Artes ganham foco e, principalmente, **como se mede a abundância** de um foco
   que não é elemento (um baralho de tarô não tem volume como um rio tem).
-- [ ] **A3 · [AUTOR-REGRA] O desconto da fonte pode passar de +1?** Hoje é fixo. Fica registrado que
-  lugar sagrado do elemento, estação do ano ou um pacto poderiam aumentá-lo.
+- [x] **~~A3 · [AUTOR-REGRA] O desconto da fonte pode passar de +1?~~ SIM, até +2 com condição especial (T26, D-396), em 2026-11-30.** Com a fonte comum presente, uma condição especial
+  (crivo do Mestre: lugar sagrado, pacto, fonte muito abundante, lugar que toca o plano do elemento) soma +1, teto +2; sem fonte comum não vale. A estação do ano só entra por Firula, no lugar do bônus de jogada, e essa Firula não devolve reserva. Dado: `regras.json` `arcano.fonteElemental.condicaoEspecial`; página: `/artes/regras#fonte`.
+- [ ] **A36 · [DECIDIR] A ficha não tem a opção de fonte do elemento no cálculo do Mana.** O Mana da ficha é `Centelha×2 + Vontade` (`ficha-engine.ts`, linha da "Mana"), sem fonte nem condição especial; o desconto da fonte (+1, +2 com condição especial, T26/D-396) só vale na mesa, por conta do Mestre. Decidir se a ficha ganha um seletor de fonte (e, nesse caso, quem lê `fonteElemental.desconto` no Grid, T21) ou se segue assim.
 - [ ] **A4 · [DECIDIR] [MESTRE: frase proposta em varredura-26-11/mestre.md] Rituais.** Ritual já é o modo lento de conjurar (troca Mana por tempo e
   Vontade). Falta: a regra antiga de "metade do Mana no Ritual" **morre de vez**? Existe **algum
   Efeito que só funciona no modo lento** (o círculo de invocação, por exemplo)?

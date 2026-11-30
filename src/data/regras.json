@@ -2234,7 +2234,16 @@
     "fonteElemental": {
       "nome": "A fonte do elemento",
       "desconto": 1,
-      "resumo": "Quem conjura com o elemento ao alcance da mão não tira o efeito do nada: molda o que já está ali. Isso vale +1 de desconto, somado ao da Centelha, e muda a natureza do feitiço, que passa a ser manipulação.",
+      "resumo": "Quem conjura com o elemento ao alcance da mão não tira o efeito do nada: molda o que já está ali. Isso vale +1 de desconto, somado ao da Centelha (+2 com uma condição especial, mais abaixo), e muda a natureza do feitiço, que passa a ser manipulação.",
+      "condicaoEspecial": {
+        "nome": "Condição especial",
+        "descontoExtra": 1,
+        "tetoTotal": 2,
+        "texto": "Com a fonte comum presente, uma condição especial dá +1 a mais de desconto, para um total de +2 somado à Centelha. Várias condições juntas não passam de +2, e sem a fonte comum a condição especial não vale.",
+        "crivo": "Quem decide se a condição existe é o Mestre. Os casos comuns são lugar sagrado do elemento, pacto, fonte muito abundante do elemento e lugar que toca um plano do elemento.",
+        "casos": ["lugar sagrado do elemento", "pacto", "fonte muito abundante do elemento", "lugar que toca um plano do elemento"],
+        "estacao": "A estação do ano só conta por Firula: o jogador descreve a conjuração usando a estação e, se o Mestre aceitar como Firula, ela vale o +1 da condição especial no lugar do bônus de jogada. Vale em conjuração rolada ou não. Essa Firula não devolve Mana, nem outra reserva."
+      },
       "requisito": "A fonte precisa ser farta o bastante para bancar o MAIOR parâmetro investido, não o nível do Efeito. Um Muro com Comprimento 4 exige terra de abundância 4, mesmo que os outros parâmetros fiquem no 1.",
       "consumo": "O desconto cobra a fonte, e o consumo é proporcional ao nível usado: um efeito de nível 1 tirado de um barril leva só parte da água, e o barril ainda serve depois. Gastar a fonte não é opcional; é o que impede repetir o mesmo truque no mesmo lugar a noite inteira.",
       "permanencia": {
@@ -2243,10 +2252,10 @@
         "semMateria": "Elementos sem corpo (fogo, raio, luz, sombra) simplesmente somem no fim da duração, como qualquer conjuração."
       },
       "ritual": {
-        "texto": "O +1 entra antes da multiplicação do Ritual, então um ritual longo à beira do rio rende bem mais do que o mesmo ritual num quarto seco.",
+        "texto": "O desconto da fonte (+1, ou +2 com condição especial) entra antes da multiplicação do Ritual, então um ritual longo à beira do rio rende bem mais do que o mesmo ritual num quarto seco.",
         "contrapartida": "Em troca, o Ritual devora a fonte muito além do normal, e sugar tudo o que um lugar tem de um elemento raramente passa despercebido: o poço seca, o bosque murcha, a fogueira sagrada apaga. Efeitos colaterais indesejados são a regra, não a exceção."
       },
-      "zeraCusto": "O desconto da fonte pode zerar o custo e deixar o efeito grátis e ilimitado. Não há nada de errado nisso: o mesmo efeito que fica grátis com Centelha 3 mais a fonte já ficaria grátis com Centelha 4 sem fonte nenhuma.",
+      "zeraCusto": "O desconto da fonte pode zerar o custo e deixar o efeito grátis e ilimitado. Não há nada de errado nisso: o mesmo efeito que fica grátis com Centelha 3 mais a fonte já ficaria grátis com Centelha 4 sem fonte nenhuma (com a condição especial, a fonte vale até dois níveis de Centelha).",
       "penalidade": "A falta do elemento não penaliza. Perder o desconto já é o preço de lutar longe da sua fonte, e só um motivo específico da cena (fogo debaixo d’água, por exemplo) justifica cobrar mais.",
       "notaAr": "O ar é o elemento mais abundante que existe, então o Vento tem desconto em quase todo lugar até o nível 3. Do 4 em diante é preciso vento de verdade: campo aberto com rajada constante, alto de uma torre, ventania, tempestade. A vantagem geral do Vento é proposital, porque é o elemento que menos mata e o que causa menos dano.",
       "abundancia": [
@@ -2373,8 +2382,7 @@
         ]
       },
       "pendencias": [
-        "Fechar os focos das Artes não elementais: quais Artes entram além das sete rascunhadas, e como se mede a abundância de um foco que não é elemento.",
-        "Se o desconto pode um dia passar de +1 sob alguma condição especial (lugar sagrado do elemento, estação do ano, um pacto)."
+        "Fechar os focos das Artes não elementais: quais Artes entram além das sete rascunhadas, e como se mede a abundância de um foco que não é elemento."
       ]
     },
     "cura": {

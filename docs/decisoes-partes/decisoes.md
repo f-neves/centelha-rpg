@@ -1619,6 +1619,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: `itens-G1.md` e `mestre.md` da varredura de 26/11/2026 (a frase proposta, linha de G34).
 - Estado: registrada em 26/11/2026; a frase vai ao livro num lote próprio, depois da conferência do coordenador.
 
+### D-396 · T26 (A3): a fonte do elemento soma +1 com uma condição especial, teto +2; a estação entra por Firula [tags: artes, fonte, elemento, mana, firula, a3, t26]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 11:31): "Vamos com opção 2" (a condição especial soma +1 além da fonte comum, teto +2). (11:34): "sempre é um critério a crivo do mestre, mas que o comum é lugar sagrado, pacto, fonte muito abundante do elemento ou algum lugar que toca um plano do elemento. A estação vai entrar com alguma Firula específica e com a aprovação do Mestre." (11:35): "Recomendado" (a Firula que usa a estação, aceita pelo Mestre, vale o +1 da condição especial em vez do bônus de jogada, em conjuração rolada ou não, e não devolve Mana).
+- Contexto: `regras.json` (`arcano.fonteElemental.pendencias`) guardava a pergunta "Se o desconto pode um dia passar de +1 sob alguma condição especial". Com fonte comum presente, a condição especial dá +1 a mais (total +2 sobre a Centelha); várias condições não passam de +2; sem fonte comum não vale. O +2 entra antes da multiplicação do Ritual, como o +1. `desconto` segue 1 (o da fonte comum; o Grid pode ler o campo, T21). Nada no Grid.
+- Origem: T26 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 106-decisoes.
+- Estado: aplicada no ramo `decisoes-t26-t28` (`regras.json` bloco `condicaoEspecial`, `/artes/regras#fonte`, a Firula em `habilidades.md`); A3 fechada. A ficha não tem seletor de fonte: virou a A36.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
