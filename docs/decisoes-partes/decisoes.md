@@ -1640,6 +1640,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T28 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; A5 em `docs/pendencias/A-arcano-artes.md`; prompt 108-decisoes.
 - Estado: aplicada no ramo `decisoes-t26-t28` (`efeitos.json`); A5 fechada. Abertas a A37 (recalibrar o Cego, regra do autor) e a N36 (o Grid aplica Ofuscado −2, para a passada do Grid).
 
+### D-399 · T29 (A26): o improviso nasce no corpo; fica a trava "área nunca colocada" [tags: artes, improviso, area, grid, a26, t29]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 15:28), entre manter a trava, deixar o improviso nascer num ponto até o Alcance, ou nascer num ponto pagando como parâmetro a mais: "Recomendado" (a opção recomendada: fica a trava do livro, "Área nunca é posta num ponto escolhido do mapa. Ou ela nasce no corpo do conjurador, ou ela viaja em linha reta a partir dele. Escolher um ponto a X metros e pôr uma área lá é Efeito Especial."; o afrouxamento `ondeNasce`, que só o Grid lê, sai quando o Grid for refeito).
+- Contexto: `arcano.improviso.combinacoes.areaNuncaColocada` contra o afrouxamento provisório `arcano.improviso.manifestacao.numeros.ondeNasce` ("Por ora o arco pode começar em QUALQUER LUGAR ..."). Nada muda no livro nem nos dados; até o Grid ser refeito não se mexe em `ondeNasce` nem em `src/lib/artes-grid.ts` (T21). A "Bola de Fogo" da pergunta antiga é só o nome do nível 4 da Arte do Fogo; o exemplo de Efeito que põe área à distância é a Chuva de Fogo.
+- Origem: T29 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; A26 em `docs/pendencias/A-arcano-artes.md`; prompt 111-decisoes.
+- Estado: registrada; sem mudança de texto. A26 fechada; a diferença do Grid ficou como a N37 (`docs/pendencias/N-grid-pendencias.md`).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

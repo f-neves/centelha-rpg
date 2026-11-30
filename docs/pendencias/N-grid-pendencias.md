@@ -288,3 +288,6 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
 - [ ] **N36 · [CONSERTAR] [GRID-CÓDIGO] O Grid aplica Ofuscado (−2) no Clarão Cegante; o livro diz Penalidade −(nível da Arte) nas ações de visão (T28, 30/11/2026).**
   - O livro diz: o Clarão Cegante não tem teste, e a Penalidade vale −(nível da Arte), em pontos, nas ações que dependem da visão, o ataque incluído (`efeitos.json`, `clarao`).
   - O Grid faz: aplica a condição Ofuscado (−2). Acertar quando o Grid for refeito (T21, T28). Não mexido agora (o bloco `grid` do `efeitos.json` e `src/pages/mesa/` não se tocam).
+- [ ] **N37 · [CONSERTAR] [GRID-CÓDIGO] O Grid deixa o improviso nascer em qualquer lugar (T29, 30/11/2026).**
+  - O livro diz: a área nasce no corpo do conjurador ou viaja em linha reta a partir dele (trava `areaNuncaColocada`, `arcano.improviso.combinacoes`); pôr uma área num ponto escolhido é Efeito Especial.
+  - O Grid faz: deixa o improviso nascer em qualquer lugar (`arcano.improviso.manifestacao.numeros.ondeNasce`, afrouxamento provisório). Ao refazer o Grid, tirar o afrouxamento (T29). Não mexido agora (T21: nem `ondeNasce` nem `src/lib/artes-grid.ts` se tocam).

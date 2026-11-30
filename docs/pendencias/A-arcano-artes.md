@@ -194,12 +194,7 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   e o volume), então virou botão na caixa de conjuração, a cada conjuração. Junto entrou a obrigação
   de **escrever a altura da base**: vista de cima, no grau 6 em 180°, as duas desenham a mesma
   meia-lua, e só o número diz que uma tem 6 m de altura com 2 m de raio e a outra o contrário.
-- [ ] **A26 · [DECIDIR] [LIVRO-NO-GRID] O improviso pode começar em qualquer lugar?** Aberta em 2026-08-19. A §5.4 diz
-  que a manifestação nasce no feiticeiro e **nunca é colocada**, e era assim que o tabuleiro fazia. A
-  mesa pediu para experimentar o contrário, e por ora o arco começa onde se clicar, com o Alcance
-  comprado sendo conferido. É **afrouxamento provisório**: se ficar, a fronteira que separa improviso
-  de Efeito Especial muda de lugar, porque "pôr num ponto escolhido" era justamente o que se comprava
-  com XP. Decidir depois de jogar.
+- [x] **~~A26 · [DECIDIR] [LIVRO-NO-GRID] O improviso pode começar em qualquer lugar?~~ NÃO: fica a trava do livro (T29, D-399), em 2026-11-30.** A §5.4 e `areaNuncaColocada` valem sem mudar texto: a área nasce no corpo do conjurador ou viaja em linha reta a partir dele; pôr uma área num ponto escolhido é Efeito Especial. O afrouxamento `arcano.improviso.manifestacao.numeros.ondeNasce`, que só o Grid lê, sai quando o Grid for refeito (N37).
 - [ ] **A19 · [DECIDIR] [MESTRE: frase proposta em varredura-26-11/mestre.md] O que a matéria dentro da fatia faz em número.** Aberta pela A18. A
   manifestação diz **quanto** elemento aparece e **onde**, e não diz o que ele faz além do parâmetro
   de Dano: o que 62 m³ de chama fazem a quem está dentro, o que a espessura de uma fatia de Terra
