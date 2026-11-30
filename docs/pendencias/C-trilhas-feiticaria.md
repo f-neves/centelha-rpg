@@ -2,12 +2,8 @@
 
 Detalhe em `Trilhas_Feiticaria.md` §6. As seis Tradições já estão descritas no site.
 
-- [ ] **C1 · [AUTOR-REGRA] [DECIDIR, BLOQUEADO pela camada de Tradição] Jogadas das Artes, casos de fronteira.**
-  Não é pendência esquecida, é bloqueada: parada porque depende de a Tradição (`trilhas-feiticaria.md`,
-  proposta de 28/07, nunca fechada) existir primeiro. O esquema **Mirado** (Acerto Arcano + Percepção
-  ou Destreza, esse já em vigor desde 17/08) contra **Moldado** (perícia da Tradição, essa ainda só
-  proposta) está proposto e não batido. Falta o martelo nos híbridos (recomendo uma rolagem só).
-  **Trava a metade Tradição do A11.**
+- [ ] **C1 · [ADIADO] [DECIDIR] Jogadas das Artes, casos de fronteira (o papel da Tradição).**
+  **Adiado pelo autor (30/11/2026, T31, D-401):** "Coloque que a tradição é como a Arte é ensinada ou se manifesta. Mas que vamos revisar isso no futuro". Hoje a Tradição não muda número: é como a Arte é ensinada ou como se manifesta. O papel dela será revisto no futuro; até lá o esquema **Mirado** (Acerto Arcano + Percepção ou Destreza, em vigor desde 17/08) contra **Moldado** (Habilidade da Tradição, só proposta em `Trilhas_Feiticaria.md`, de 28/07, que fica como material para a revisão) segue sem Habilidade por Tradição. Falta, quando a revisão vier, o martelo nos híbridos (recomendo uma rolagem só). **Trava a metade Tradição do A11.**
 - [x] **C2 · [DECIDIR, BLOQUEADO pela camada de Tradição] A perícia de conjuração de cada Tradição.**
   Mesmo bloqueio do C1: sem a Tradição fechada, não há tabela para avaliar de verdade. A tabela está
   proposta e precisa de aval. A **Iniciação** provavelmente pede um traço de **Fé/Devoção** que não

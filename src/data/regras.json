@@ -1519,7 +1519,7 @@
           "posicao": "o conjurador não sai do lugar",
           "defesa": "defender-se é permitido, porque proibir defesa faria de sustentar um suicídio",
           "aoSofrerDano": "teste de Compostura + Concentração contra Dificuldade 10 para segurar (a Força de Vontade entra só como +1d6 antes da jogada, 1 ponto por ação); falhando, o efeito cai",
-          "aRevisar": "a dificuldade do teste (fixa ou crescendo com o tamanho do golpe), e a Habilidade definitiva quando a conjuração por Tradição fechar"
+          "aRevisar": "a dificuldade do teste (fixa ou crescendo com o tamanho do golpe), e a Habilidade definitiva da concentração, a rever junto com o papel da Tradição (T31)"
         },
         "consequencias": [
           "O improviso não tem bola de fogo: pôr uma explosão num ponto escolhido só sai com Efeito Especial comprado.",

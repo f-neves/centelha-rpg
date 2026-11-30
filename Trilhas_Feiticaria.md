@@ -1,5 +1,7 @@
 # Trilhas de Feitiçaria · documento de trabalho
 
+> **Nota de 30/11/2026 (T31, D-401):** este documento NÃO foi substituído. Hoje a Tradição não muda número: é como a Arte é ensinada ou como se manifesta (autor: "Coloque que a tradição é como a Arte é ensinada ou se manifesta. Mas que vamos revisar isso no futuro"). Fica como material para a revisão futura do papel da Tradição.
+
 > Doc de design. Convenção de tags como na lore: **[TRAVADO]** = decidido pelo autor ·
 > **[PROPOSTA]** = sugestão minha, aguardando validação · **[EM ABERTO]** = decisão pendente.
 > Nada de mecânica pendente está no site ainda; ao travar, porta para a página do Arcano (e um `trilhas.json`).
