@@ -177,7 +177,7 @@ const opcoesEditor = {
             <button class="gal-seta gal-ant" id="gal-ant" type="button" aria-label="Imagem anterior">‹</button>
             <button class="gal-seta gal-prox" id="gal-prox" type="button" aria-label="Próxima imagem">›</button>
           </figure>
-          <p class="gal-meta"><span class="gal-leg" id="gal-leg"></span><span class="gal-cont" id="gal-cont"></span></p>
+          <p class="gal-meta"><span class="gal-cont" id="gal-cont"></span></p>
         </div>
         <div class="gal-minis" id="gal-minis"></div>
       </div>
@@ -500,14 +500,14 @@ const opcoesEditor = {
   .gal-fechar, .gal-voltar { border: 1px solid var(--panel-border); background: var(--bg); color: var(--ink); border-radius: var(--r-sm); cursor: pointer; padding: .3rem .7rem; }
   .gal-fechar { width: 2.2rem; height: 2.2rem; padding: 0; border-radius: 50%; }
   .gal-corpo { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem; gap: .8rem; align-items: start; }
-  .gal-corpo[hidden], .gal-grade[hidden], .gal-voltar[hidden], .gal-todas[hidden], .gal-leg[hidden] { display: none; }
+  .gal-corpo[hidden], .gal-grade[hidden], .gal-voltar[hidden], .gal-todas[hidden] { display: none; }
   .gal-quadro { position: relative; margin: 0; aspect-ratio: 3 / 2; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: var(--r-md);
     background: radial-gradient(120% 90% at 50% 15%, #fbf6e7 0%, #efe4c9 62%, #e4d5b2 100%); }
   .gal-quadro img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; cursor: zoom-in; }
   .gal-seta { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 2.4rem; height: 2.4rem; border: none; border-radius: 50%; cursor: pointer; font-size: 1.5rem; line-height: 1; color: #f3e8cf; background: color-mix(in srgb, #1a120a 55%, transparent); }
   .gal-seta:hover { background: color-mix(in srgb, #1a120a 75%, transparent); }
   .gal-ant { left: .5rem; } .gal-prox { right: .5rem; }
-  .gal-meta { display: flex; justify-content: space-between; gap: 1rem; margin: .4rem 0 0; font-size: var(--fs-aux); color: var(--ink-soft); }
+  .gal-meta { display: flex; justify-content: flex-end; gap: 1rem; margin: .4rem 0 0; font-size: var(--fs-aux); color: var(--ink-soft); }
   .gal-minis { display: flex; flex-direction: column; gap: .4rem; max-height: 30rem; overflow-y: auto; padding: 2px; }
   .gal-mini { flex: 0 0 auto; padding: 0; aspect-ratio: 3 / 2; overflow: hidden; cursor: pointer; border: 2px solid transparent; border-radius: var(--r-sm); background: #efe4c9; }
   .gal-mini img { display: block; width: 100%; height: 100%; object-fit: contain; }
@@ -754,7 +754,7 @@ const opcoesEditor = {
   const lb = document.getElementById('lightbox') as HTMLElement;
   const lbImg = document.getElementById('lb-img') as HTMLImageElement;
   const lbCap = document.getElementById('lb-cap') as HTMLElement;
-  function abrir(src: string, nome: string, legenda?: string) { lbImg.src = src; lbImg.alt = `Ilustração de ${nome}`; lbCap.textContent = legenda || nome; lb.hidden = false; document.body.style.overflow = 'hidden'; }
+  function abrir(src: string, nome: string, legenda?: string) { lbImg.src = src; lbImg.alt = legenda || `Ilustração de ${nome}`; lbCap.textContent = nome; lb.hidden = false; document.body.style.overflow = 'hidden'; }
   function fechar() { lb.hidden = true; lbImg.src = ''; document.body.style.overflow = galeria.aberta() ? 'hidden' : ''; }
   // Delegado na lista, e não um addEventListener por imagem: as fichas além das
   // 40 iniciais nascem dentro de <template> e só entram no DOM aos poucos
