@@ -255,7 +255,7 @@ Dito de outro jeito: um Antecedente **encurta o caminho até a relação**, não
 | **5** | Uma linhagem lendária: descender de quem você descende é, por si só, um fato que move o mundo. |
 | **6** | Sangue mítico: descendência de heróis fundadores ou de um ser divino; o seu sangue é história do mundo. |
 
-**Amarra com:** as baselines de povo da Régua de Relação (o seu sangue muda onde as relações começam); ganchos de lore, dívidas e ódios herdados. Linhagem é tão gancho quanto benefício: vem com obrigações e inimigos de brinde.
+**Amarra com:** os pontos de partida de povo da Régua de Relação (o seu sangue muda onde as relações começam); ganchos de lore, dívidas e ódios herdados. Linhagem é tão gancho quanto benefício: vem com obrigações e inimigos de brinde.
 
 ### Dívida
 
