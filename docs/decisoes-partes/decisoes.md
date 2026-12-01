@@ -1739,6 +1739,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T43 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; G2 em `docs/pendencias/G-acoes-sistema.md`; prompt 131-decisoes.
 - Estado: registrada; G2 ADIADA. Só documentos.
 
+### D-413 · T44 (G41): as três bestas ficam com o preço de catálogo (300, 550 e 950 pc), marcadas como provisórias [tags: bestas, precos, catalogo, g41, t44]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:36), entre manter o preço de catálogo com aviso, três linhas de fabricação, ou preço único (~310): "Recomendado".
+- Contexto: Besta Pequena 300, Média 550 e Grande 950 pc (`armas.json`; capítulo `custo-qualidade-e-equipamento.md`), como preço de catálogo. As bestas ficaram fora da conta da A-034 ("custo = tempo da tabela de fabricação × salário do produtor; preço = 1,2 × custo base"): a tabela de fabricação (`acoes-oficio-e-mundo.md`) tem uma linha só, "Arco longo, besta". O aviso "Provisório" do capítulo diz que o preço das bestas é de catálogo, sem conta de fabricação, e que a Grande é peça de arsenal. Nenhum preço muda. A G41 fecha como decidida e volta junto da reconciliação de preços (G25, G36 a G39).
+- Origem: T44 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; G41 em `docs/pendencias/G-acoes-sistema.md`; prompt 132-decisoes.
+- Estado: aplicada no ramo `decisoes-t41` (`custo-qualidade-e-equipamento.md`); G41 fechada.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
