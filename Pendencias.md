@@ -57,10 +57,10 @@ está na seção 3.
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 11 | 2 | 2 | 4 | 8 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 40 | 18 | 1 | 21 | 9 | 5 | 4 | 0 | 0 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 40 | 17 | 1 | 22 | 9 | 5 | 3 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 49 | 0 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 37 | 32 | 0 | 5 | 2 | 26 | 0 | 4 | 0 | 0 |
-| | **Total** | | **429** | **234** | **3** | **192** | **31** | **104** | **45** | **5** | **30** | **22** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 38 | 33 | 0 | 5 | 2 | 26 | 0 | 5 | 0 | 0 |
+| | **Total** | | **430** | **234** | **3** | **193** | **31** | **104** | **44** | **6** | **30** | **22** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -484,7 +484,6 @@ Fechados (5): J1, J11, J10, J4, J5.
 |---|---|---|---|
 | K11 | aberto | DECIDIR | Alabarda, Maça e o Impacto de uma mão. |
 | K8 | aberto | DECIDIR | Cinco das nove bordas. |
-| K39 | aberto | AUTOR-REGRA | Ataque despercebido (nome a definir). |
 | K20 | aberto | DECIDIR | O que se pode fazer no Preparo e na Recuperação. |
 | K17 | aberto | DECIDIR | O arqueiro ficou forte demais. |
 | K19 | aberto | FAZER | A cadeia foi medida só na arma leve. |
@@ -502,7 +501,7 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K37 | aberto | DECIDIR | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
 
-Fechados (21): K29, K1, K2, K3, K10, K7, K4, K9, K6, K15, K16, K18, K22, K23, K26, K25, K12, K13, K14, K34, K36.
+Fechados (22): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K22, K23, K26, K25, K12, K13, K14, K34, K36.
 
 ### L · Simulação em massa e as oito regras novas do Simultâneo
 
@@ -596,6 +595,7 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N36 | aberto | CONSERTAR | O Grid aplica Ofuscado (−2) no Clarão Cegante; o livro diz Penalidade −(nível da Arte) nas ações de visão … |
 | N37 | aberto | CONSERTAR | O Grid deixa o improviso nascer em qualquer lugar (T29, 30/11/2026). |
 | N38 | aberto | CONSERTAR | Mirar novo (T33): +2 por Tick de Preparo a mais, teto 3; o Grid ainda aplica o Mirar antigo (30/11/2026). |
+| N39 | aberto | CONSERTAR | Golpe Velado (T37) não existe no Grid (01/12/2026). |
 
 Fechados (5): N9, N11, N12, N15, N26.
 
