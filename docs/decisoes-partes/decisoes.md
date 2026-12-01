@@ -1669,6 +1669,20 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T32 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; E3 em `docs/pendencias/E-social-mental-antecedentes.md`; prompt 115-decisoes.
 - Estado: aplicada no ramo `decisoes-t31-t32` (`relacoes-sociais.md`, `regras.json` `social.regua.esfriaNota`); E3 fechada. Muda regra no livro: o merge depende do OK do coordenador das Decisões.
 
+### D-403 · T33 (K9): Mirar é aumentar o Preparo, +2 de Acerto por Tick a mais até 3 Ticks; a Mira Firme chega ao máximo um Tick antes [tags: combate, mirar, preparo, acerto, mira-firme, k9, t33]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026): (21:54) "é possível 'gastar mais tempo' para melhorar um ataque. Isso se chama "Mirar" o ataque. Aumenta o tempo de Preparação para ganhar mais Acerto." (22:03), entre +2 por Tick até 3, +1 por Tick até 3, ou +2 por Tick sem teto: "recomendada" (+2 de Acerto por Tick de Preparo a mais, até 3 Ticks, +6). (22:06), sobre a Técnica Mira Firme: "reduz em 1 tick para ganhar o bônus máximo. então fica: 1 tick = +2 / 2 ticks = +6".
+- Contexto: o livro dizia "Mirar (gasta uma ação preparando o golpe) | −2" na tabela de vantagem tática (`combate.md`); a bancada mediu cerca de +2 por Tick de Preparo comprado. Agora: Mirar = aumentar o Preparo; 1 Tick +2, 2 Ticks +4, 3 Ticks +6 (teto), só no primeiro golpe de uma Rajada. Mira Firme (ataque à distância): 1 Tick +2, 2 Ticks +6, sem o +3 separado; o campo `efeito` passou de "bonus" para "estado" para a página das Técnicas não mostrar o selo "+3" do nível 1 (nem a ficha nem o Grid leem esse campo). `regras.json` (`combateTatico.modificadores`, "Mirar" −2) e `condicoes.json` ("mirando", ataque 2) NÃO foram tocados, porque a mesa e o Grid os leem (T21/D-054): a diferença é a pendência N38. Fica para pergunta própria se o Mirar vale para as Artes miradas.
+- Origem: T33 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; K9 em `docs/pendencias/K-combate-linha-do-tempo.md`; prompt 118-decisoes.
+- Estado: aplicada no ramo `decisoes-t33` (`combate.md`, `tecnicas.json`); K9 fechada; Grid pendente (N38). Muda regra no livro: o merge depende do OK do coordenador das Decisões.
+
+### D-404 · T34: o Mirar vale para as Artes miradas e não soma com o esticar [tags: combate, mirar, artes, esticar, acerto-arcano, t34]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 22:09), entre valer igual sem somar com o esticar, não valer, ou valer somando com o esticar: "Recomendada" (vale igual, e não soma com o esticar).
+- Contexto: pergunta aberta pela T33 (D-403). Nas Artes miradas (as que rolam Percepção + Acerto Arcano), cada Tick de Preparo a mais dá +2 de Acerto, até 3 Ticks (+6), como o Mirar das armas. Na mesma conjuração não se mira e se estica: o tempo a mais paga uma coisa (Acerto) ou a outra (desconto de Mana do esticar). A Mira Firme continua só para ataque à distância de arma. O Grid fica para depois (T21): a N38 passou a citar a Arte mirada.
+- Origem: T34 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 119-decisoes.
+- Estado: aplicada no ramo `decisoes-t33` (`artes/regras.astro`, `combate.md`); sem dado novo (nenhum JSON guarda a rolagem do efeito mirado como número do Mirar). Muda regra: o merge depende do OK do coordenador das Decisões, junto com o da T33.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

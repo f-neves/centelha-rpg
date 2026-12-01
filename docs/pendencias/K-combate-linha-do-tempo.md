@@ -80,10 +80,7 @@ revistos por ela.
   entre 45 e 100 metros. A 100 m, P=0 dá 68,6% ao arqueiro e P=2 dá 42,6%. Duas leituras
   defensáveis: caro demais (então P=1), ou o freio que faltava (então P=2). Escolha sua.
   Fechado em 26/11/2026 (varredura): D-082 "Arco Curto 4/1/1 · 6 ... Arco Longo 4/1/2 · 7 ... Arremesso leve 2/1/1 · 4, médio 3/1/1 · 5, pesado 3/1/2 · 6" e D-075 (arcos e bestas: classes e preço); a escolha P=1 ou P=2 foi superada. A medição de equilíbrio do arqueiro fica no K17
-- [ ] **K9 · [AUTOR-REGRA] A carga voluntária.** Medido: **1 Tick de Preparo comprado vale +2 na
-  rolagem**, subindo devagar (+2,2 no primeiro, ~+2,7 no terceiro) e mais barato para arma pesada.
-  Cai daí que o **Mirar de hoje está caro demais**: cobra uma ação inteira e entrega o preço de um
-  Tick. Falta travar o teto (proposta: 3 Ticks).
+- [x] **~~K9 · [AUTOR-REGRA] A carga voluntária.~~ MIRAR: +2 de Acerto por Tick de Preparo a mais, teto 3 Ticks (T33, D-403), em 2026-11-30.** Medido: **1 Tick de Preparo comprado vale +2 na rolagem**. Decidido: Mirar é aumentar o Preparo; 1 Tick +2, 2 Ticks +4, 3 Ticks +6 (teto), só no primeiro golpe de uma Rajada. A Técnica Mira Firme chega ao máximo um Tick antes (1 Tick +2, 2 Ticks +6) e deixa de dar +3 separado. O Grid segue com o Mirar antigo até ser refeito (N38).
 - [ ] **K6 · [AUTOR-REGRA] A leitura do sinal.** Desenhada na §8: Percepção + Prontidão para o golpe
   físico (o Ocultismo da §5.5 segue para a Arte), leitura grátis para quem tem a mesma arma e
   perícia, e a **finta** comprando 1 Tick de Preparo para mentir sobre o alvo, que dá à arma leve o
