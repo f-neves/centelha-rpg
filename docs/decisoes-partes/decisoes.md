@@ -1690,6 +1690,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T35 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; K6 em `docs/pendencias/K-combate-linha-do-tempo.md`; prompt 121-decisoes.
 - Estado: aplicada no ramo `decisoes-t35` (`combate.md`, nota na §8 do `Combate_Tempo.md`); K6 fechada; K39 aberta.
 
+### D-407 · T38 (D21): a ficha não calcula Técnica de Proeza por ora; vai calcular no site em Rust [tags: ficha, tecnicas, proezas, rust, d21, t38, adiado]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:14), entre ficar como texto, calcular só a Investida, ou as duas: "Recomendado, mas anotado que vamos colocar a ficha para calcular automaticamente no futuro, quando finalizarmos o site em Rust".
+- Contexto: hoje a ficha não lê Técnica nenhuma (`ficha-pgr.ts`, `ficha-engine.ts`); o Frenesi e a Investida Devastadora valem como texto, como todas as Técnicas. Fica assim. ADIADO pelo autor: a ficha vai calcular as Técnicas automaticamente quando o site em Rust estiver finalizado. Nada no livro, nos dados nem no código.
+- Origem: T38 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; D21 em `docs/pendencias/D-proezas-tecnicas.md`; prompt 125-decisoes.
+- Estado: registrada; D21 passou a ADIADO. Só documentos.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
