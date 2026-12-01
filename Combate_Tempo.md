@@ -462,6 +462,8 @@ a **direção e o tamanho** do efeito, não a terceira casa.
 
 ## 8. Ler o sinal (DESENHADO, não decidido)
 
+> **Nota de 30/11/2026 (T35, D-405):** a leitura do sinal desenhada nesta seção (Percepção + Prontidão para o golpe físico) e a finta mecânica (comprar 1 Tick de Preparo para mentir sobre o alvo) NÃO foram adotadas. O autor decidiu que o golpe é telegrafado e perceber o Preparo não pede jogada; a Finta dificulta a defesa e não esconde o ataque. A §5.5 (leitura do Arcano) não é afetada. O texto abaixo fica como histórico.
+
 A §5.5 já tem a leitura, para Artes: **Inteligência + Ocultismo** contra uma Dificuldade que cai a
 cada Tick, um teste por efeito, o jogador escolhe **em que Tick testa** (cedo é difícil e rende
 tempo, tarde é fácil e não rende nada), e passar dá +2 na fuga da área, ou +4 com Margem.

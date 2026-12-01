@@ -81,10 +81,8 @@ revistos por ela.
   defensáveis: caro demais (então P=1), ou o freio que faltava (então P=2). Escolha sua.
   Fechado em 26/11/2026 (varredura): D-082 "Arco Curto 4/1/1 · 6 ... Arco Longo 4/1/2 · 7 ... Arremesso leve 2/1/1 · 4, médio 3/1/1 · 5, pesado 3/1/2 · 6" e D-075 (arcos e bestas: classes e preço); a escolha P=1 ou P=2 foi superada. A medição de equilíbrio do arqueiro fica no K17
 - [x] **~~K9 · [AUTOR-REGRA] A carga voluntária.~~ MIRAR: +2 de Acerto por Tick de Preparo a mais, teto 3 Ticks (T33, D-403), em 2026-11-30.** Medido: **1 Tick de Preparo comprado vale +2 na rolagem**. Decidido: Mirar é aumentar o Preparo; 1 Tick +2, 2 Ticks +4, 3 Ticks +6 (teto), só no primeiro golpe de uma Rajada. A Técnica Mira Firme chega ao máximo um Tick antes (1 Tick +2, 2 Ticks +6) e deixa de dar +3 separado. O Grid segue com o Mirar antigo até ser refeito (N38).
-- [ ] **K6 · [AUTOR-REGRA] A leitura do sinal.** Desenhada na §8: Percepção + Prontidão para o golpe
-  físico (o Ocultismo da §5.5 segue para a Arte), leitura grátis para quem tem a mesma arma e
-  perícia, e a **finta** comprando 1 Tick de Preparo para mentir sobre o alvo, que dá à arma leve o
-  primeiro motivo para comprar Preparo. Fica por último.
+- [x] **~~K6 · [AUTOR-REGRA] A leitura do sinal.~~ SEM JOGADA; Finta e surpresa não escondem o ataque (T35, D-405), em 2026-11-30.** O golpe é telegrafado: perceber o Preparo não pede jogada, e a leitura da §8 e a finta mecânica não foram adotadas. A Finta dificulta a defesa, não esconde o ataque; o ataque surpresa pega o alvo desprevenido, mas do Tick do Golpe em diante todos, o alvo inclusive, notam o ataque. Texto em `combate.md` ("O sinal do golpe não pede jogada"). A regra do ataque que ninguém nota é a K39.
+- [ ] **K39 · [AUTOR-REGRA] Ataque despercebido (nome a definir).** Regra para que ninguém (às vezes nem o alvo) note que um ataque foi feito, mesmo no meio do combate, e por isso não se role iniciativa. Diretrizes do autor (T35, 30/11/2026): tamanho da arma (leve, média, pesada, haste, arremesso, arco), atenção de quem está em volta, talvez bônus para o alvo, penalidade de acerto e dano em menos Xd6. Em desenho na conversa Decisões do Centelha.
 - [x] **K15 · A régua P/G/R, decidida (19/08) e recalibrada (20/08).** A ação tem três fases, com
   `P + G + R` igual à Velocidade de hoje e **G sempre 1**: leve 0/1/4 · média 1/1/4 · **haste
   2/1/3** · pesada 2/1/4 · arco (Vel−1)/1/0 · arremesso (Vel−2)/1/1 · Arte (2+nível)/1/0. A guarda
