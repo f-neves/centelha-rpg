@@ -1690,6 +1690,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T35 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; K6 em `docs/pendencias/K-combate-linha-do-tempo.md`; prompt 121-decisoes.
 - Estado: aplicada no ramo `decisoes-t35` (`combate.md`, nota na §8 do `Combate_Tempo.md`); K6 fechada; K39 aberta.
 
+### D-408 · T39 (V-1e-D12): "um nível de penalidade de ferimento" é um degrau da tabela de Vida [tags: tecnicas, ferimento, degrau, vida, v-1e-d12, t39]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:15), entre um degrau da tabela de Vida, um ponto ou um dado: "Recomendado".
+- Contexto: a unidade é o degrau da tabela de Limiares de Ferimento (`vida-ferimentos-cura.md`): Crítico vira Grave, Grave vira Machucado, Machucado vira Saudável, nas ações físicas e na Defesa Física. O texto das Técnicas troca "um nível", "um ferimento" e "em 1" por "um degrau": Ignorar Ferimentos, Fúria Redobrada, Ignorar a Dor, Teimosia, Pele de Pedra e Pele Adamantina (que cita a redução da Pele de Pedra). Não mudam: Cerrar os Dentes (ignora a penalidade inteira), Aguentar Firme e Aguentar o Tranco (já falam do estado Machucado), Vontade de Viver, Segurar o Baque, e os poderes de criatura (daeodon, javali e zumbi-humano já dizem "em um degrau"; o Frenesi de racas.json ignora as penalidades até Incapacitado). Nenhum número novo; nada na ficha nem no Grid. O item V-1e-D12 era da varredura de 26/11 e não tinha linha em `docs/pendencias/`.
+- Origem: T39 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 126-decisoes.
+- Estado: aplicada no ramo `decisoes-t39` (`tecnicas.json`, `vida-ferimentos-cura.md`).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
