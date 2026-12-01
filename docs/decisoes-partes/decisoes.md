@@ -1555,6 +1555,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Forma 2 (o pacote da Veterana inteiro: 11 serviços, 5 aulas, 1 recompensa, até −20%) fica como passo seguinte possível, sem data. O TETO em Livre (Aldeia 12, Vila 22, Cidade 35, da Veterana) NÃO se aplica: é mudança de efeito (com 100 de teto bruto a Aldeia limita até o oficial; com 12 em Livre ele rende inteiro), pendência.
 - Origem: `../tmp/arquiteto/economia/proposta.md` e `conta-media3.md`; `../tmp/ponte/para-arquiteto/lidas/087-regras.md`.
 - Estado: aplicada no ramo `economia-longa3` (7ed7c327); no ar com o merge dele.
+- Nota (01/12/2026): confirmada pelo autor (T45, D-414).
 
 ### D-387 · G72: o Atributo de cada Habilidade secundária sai da descrição da ação, sem campo no dado [tags: habilidades-secundarias, atributo, g72, varredura]
 - Data: 2026-11-26
@@ -1717,6 +1718,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Contexto: o bônus das duas Técnicas vale em Prontidão, Investigação e na Percepção Passiva; não vale no ataque com arco ou besta nem nas outras Habilidades de Percepção. O texto passa a nomear as Habilidades. Sentidos Apurados: "+3 em Prontidão, Investigação e na Percepção Passiva (as jogadas de notar; não no ataque com arco ou besta); nunca é pego totalmente de surpresa." Percepção Aguçada: o "+4 em Percepção" nomeia as mesmas jogadas, com o resto do texto e a frase de substituição. A soma de +7 citada na varredura não vale mais: a Percepção Aguçada substitui a Sentidos Apurados (os +4 não somam com o +3). O campo `efeito` ("bonus") não muda: o selo "+3" e o "+4" de /tecnicas seguem valendo. Nenhum código da ficha, da mesa ou do Grid lê as duas Técnicas. A águia gigante (`bestiario/aguia-gigante.json`) traz "Sentidos Apurados (Técnica): +3 na Percepção", que não foi mudado (fica para consulta). Aberto em seguida: se o bônus pesa na Dificuldade do Golpe Velado (T37). O item V-1e-D31 era da varredura de 26/11 e não tinha linha em `docs/pendencias/`.
 - Origem: T40 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 127-decisoes.
 - Estado: aplicada no ramo `decisoes-t39` (`tecnicas.json`).
+
+### D-414 · T45 (G80): o teto de renda do lugar fica no ganho bruto, com a Forma 1 [tags: economia, renda, teto, servicos, forma-1, g80, t45]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:40), entre manter o teto em bruto e a Forma 1 com uma linha de efeito, teto em Livre, ou Forma 2 inteira: "Recomendado".
+- Contexto: o teto continua em bruto (Aldeia 100, Vila 300, Cidade 1.000, Capital sem teto) e vale a Forma 1 (D-386, confirmada pelo autor); o teto em Livre da Veterana (12 / 22 / 35) e a Forma 2 não se aplicam. Entra no capítulo `acoes-oficio-e-mundo.md` uma linha de efeito, escrita à mão fora do bloco gerado: na aldeia o teto limita até o oficial (o ganho bruto de 130 pc cai para 100 pc). Os Serviços seguem congelados. A conferência da tabela `custo_qualidade` do lore contra `armas.json` e `armaduras.json` continua pendente e não depende do autor.
+- Origem: T45 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; G80 em `docs/pendencias/G-acoes-sistema.md`; prompt 133-decisoes.
+- Estado: aplicada no ramo `decisoes-t45` (`acoes-oficio-e-mundo.md`); G80 passa a parcial (resta a conferência do `custo_qualidade`).
 
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04

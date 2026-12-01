@@ -278,7 +278,7 @@ A média é a da Longa, a mesma da fabricação. Cada faixa paga um valor por po
 
 **O bônus.** A Habilidade mais alta que cobre o trabalho entra no pool; a mais alta entre as **restantes** soma como bônus fixo, e só uma. A **Firula não conta**: a renda é Longa, sem jogada, e a Firula é bônus de jogada.
 
-**O teto limita o ganho, e não a venda.** O teto do lugar é o quanto o trabalho pode render por semana ali (o valor do trabalho, já sem o material), e não o quanto se vende em bruto. É o que faz o mestre armeiro se mudar para a cidade.
+**O teto limita o ganho, e não a venda.** O teto do lugar é o quanto o trabalho pode render por semana ali (o valor do trabalho, já sem o material), e não o quanto se vende em bruto. É o que faz o mestre armeiro se mudar para a cidade. Na aldeia, o teto limita até o oficial: o ganho bruto dele, de 130 pc por semana, cai para 100 pc.
 
 **A semana de trabalho** tem 6 jornadas em 8 dias: 7 ou 8 na guerra e na colheita, e pode cair a 5 fora de estação. A renda é proporcional aos dias trabalhados na semana, e o que acontece com ela enquanto se aventura está em [Recursos durante a aventura](/regras/custo-de-servico-e-itens#recursos-durante-a-aventura).
 
