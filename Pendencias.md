@@ -58,9 +58,9 @@ está na seção 3.
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 11 | 2 | 2 | 4 | 8 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 19 | 1 | 23 | 9 | 7 | 3 | 0 | 0 | 1 |
-| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 49 | 0 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 38 | 33 | 0 | 5 | 2 | 26 | 0 | 5 | 0 | 0 |
-| | **Total** | | **433** | **234** | **4** | **195** | **31** | **106** | **41** | **6** | **30** | **24** |
+| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 39 | 34 | 0 | 5 | 2 | 27 | 0 | 5 | 0 | 0 |
+| | **Total** | | **434** | **234** | **5** | **195** | **31** | **107** | **41** | **6** | **30** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -508,7 +508,7 @@ Fechados (23): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K2
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
-| L1 | aberto | FAZER | As oito regras novas do Simultâneo (N1 a N8), na mesa. |
+| L1 | parcial | FAZER | As oito regras novas do Simultâneo (N1 a N8), na mesa. |
 | L10 | aberto | ANTES DE LER O RESULTADO | Duas coisas que não bloqueiam o começo e bloqueiam a leitura. |
 | L25 | aberto | DÍVIDA DE PRODUTO, NÃO DE INSTRUMENTO | O item 1.0 da Etapa 1 foi dado como feito e não está feito. |
 | L30 | aberto | FAZER | OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE |
@@ -597,6 +597,7 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N37 | aberto | CONSERTAR | O Grid deixa o improviso nascer em qualquer lugar (T29, 30/11/2026). |
 | N38 | aberto | CONSERTAR | Mirar novo (T33): +2 por Tick de Preparo a mais, teto 3; o Grid ainda aplica o Mirar antigo (30/11/2026). |
 | N39 | aberto | CONSERTAR | Golpe Velado (T37) não existe no Grid (01/12/2026). |
+| N40 | aberto | FAZER | A ordem de declaração do Simultâneo (T48; N4 e N5 de `02-projeto-harness.md` §0.46) não está no Grid … |
 
 Fechados (5): N9, N11, N12, N15, N26.
 

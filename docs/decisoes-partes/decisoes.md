@@ -1762,6 +1762,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T47 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; K21 em `docs/pendencias/K-combate-linha-do-tempo.md`; prompt 135-decisoes.
 - Estado: aplicada no ramo `decisoes-t47` (`armas-e-armaduras.md`); K21 fechada. Muda regra no livro: o merge depende do OK do coordenador das Decisões.
 
+### D-417 · T48 (L1): ordem de declaração do Simultâneo, fica a régua de 02/09, escrita no livro [tags: combate, simultaneo, declaracao, iniciativa, l1, t48]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:58), entre deixar para o Grid, a régua de 02/09 no livro agora, ou a frase de 10/09 (Velocidade da ação anterior): "Opção 2".
+- Contexto: vale a régua de 02/09 (`docs/simulacao/02-projeto-harness.md` §0.46, N4 e N5): nos Ticks de entrada declara primeiro a menor iniciativa rolada; depois, Raciocínio + Prontidão crescente (desempate: Raciocínio, Destreza, iniciativa, sorteio); a regra da entrada vale só na primeira declaração de cada peça; a resolução é na ordem inversa da declaração e só decide o que se narra primeiro. Entra em `combate.md`, na descrição da variante Simultâneo, em duas frases. A frase do autor de 10/09, "quem é mais devagar declara primeiro", fica registrada como SUBSTITUÍDA por esta decisão. A mesa presencial continua como está ("todos que agem no mesmo Tick rolam juntos; a ordem de resolução serve só para anotar"). O Grid implementa depois (T21): N40.
+- Origem: T48 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; L1 em `docs/pendencias/L-simulacao-simultaneo.md`; prompt 136-decisoes.
+- Estado: aplicada no ramo `decisoes-t47` (`combate.md`); L1 passa a parcial (a discordância da ordem está decidida; ficam a implementação e as outras duas discordâncias). Escreve regra no livro: o merge depende do OK do coordenador das Decisões.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
