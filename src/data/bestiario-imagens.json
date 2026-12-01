@@ -1431,6 +1431,278 @@
    "original": "dretch_criatura_v2.png"
   }
  ],
+ "driade": [
+  {
+   "n": 1,
+   "arquivo": "driade_01.webp",
+   "mini": "driade_01_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 1",
+   "estilo": "padrao",
+   "original": "driade_criatura_01.png"
+  },
+  {
+   "n": 2,
+   "arquivo": "driade_02.webp",
+   "mini": "driade_02_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 2",
+   "estilo": "padrao",
+   "original": "driade_criatura_02.png"
+  },
+  {
+   "n": 3,
+   "arquivo": "driade_03.webp",
+   "mini": "driade_03_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 3",
+   "estilo": "padrao",
+   "original": "driade_criatura_03.png"
+  },
+  {
+   "n": 4,
+   "arquivo": "driade_04.webp",
+   "mini": "driade_04_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 4",
+   "estilo": "padrao",
+   "original": "driade_criatura_04.png"
+  },
+  {
+   "n": 5,
+   "arquivo": "driade_05.webp",
+   "mini": "driade_05_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 5",
+   "estilo": "padrao",
+   "original": "driade_criatura_05.png"
+  },
+  {
+   "n": 6,
+   "arquivo": "driade_06.webp",
+   "mini": "driade_06_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 6",
+   "estilo": "padrao",
+   "original": "driade_criatura_06.png"
+  },
+  {
+   "n": 7,
+   "arquivo": "driade_07.webp",
+   "mini": "driade_07_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 7",
+   "estilo": "padrao",
+   "original": "driade_criatura_07.png"
+  },
+  {
+   "n": 8,
+   "arquivo": "driade_08.webp",
+   "mini": "driade_08_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 8",
+   "estilo": "padrao",
+   "original": "driade_criatura_08.png"
+  },
+  {
+   "n": 9,
+   "arquivo": "driade_09.webp",
+   "mini": "driade_09_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 9",
+   "estilo": "padrao",
+   "original": "driade_criatura_09.png"
+  },
+  {
+   "n": 10,
+   "arquivo": "driade_10.webp",
+   "mini": "driade_10_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 10",
+   "estilo": "padrao",
+   "original": "driade_criatura_10.png"
+  },
+  {
+   "n": 11,
+   "arquivo": "driade_11.webp",
+   "mini": "driade_11_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 11",
+   "estilo": "padrao",
+   "original": "driade_criatura_11.png"
+  },
+  {
+   "n": 12,
+   "arquivo": "driade_12.webp",
+   "mini": "driade_12_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 12",
+   "estilo": "padrao",
+   "original": "driade_criatura_12.png"
+  },
+  {
+   "n": 13,
+   "arquivo": "driade_13.webp",
+   "mini": "driade_13_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 13",
+   "estilo": "padrao",
+   "original": "driade_criatura_13.png"
+  },
+  {
+   "n": 14,
+   "arquivo": "driade_14.webp",
+   "mini": "driade_14_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 14",
+   "estilo": "padrao",
+   "original": "driade_criatura_14.png"
+  },
+  {
+   "n": 15,
+   "arquivo": "driade_15.webp",
+   "mini": "driade_15_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 15",
+   "estilo": "padrao",
+   "original": "driade_criatura_15.png"
+  },
+  {
+   "n": 16,
+   "arquivo": "driade_16.webp",
+   "mini": "driade_16_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 16",
+   "estilo": "padrao",
+   "original": "driade_criatura_16.png"
+  },
+  {
+   "n": 17,
+   "arquivo": "driade_17.webp",
+   "mini": "driade_17_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 17",
+   "estilo": "padrao",
+   "original": "driade_criatura_17.png"
+  },
+  {
+   "n": 18,
+   "arquivo": "driade_18.webp",
+   "mini": "driade_18_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 18",
+   "estilo": "padrao",
+   "original": "driade_criatura_18.png"
+  },
+  {
+   "n": 19,
+   "arquivo": "driade_19.webp",
+   "mini": "driade_19_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 19",
+   "estilo": "padrao",
+   "original": "driade_criatura_19.png"
+  },
+  {
+   "n": 20,
+   "arquivo": "driade_20.webp",
+   "mini": "driade_20_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 20",
+   "estilo": "padrao",
+   "original": "driade_criatura_20.png"
+  },
+  {
+   "n": 21,
+   "arquivo": "driade_21.webp",
+   "mini": "driade_21_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 21",
+   "estilo": "padrao",
+   "original": "driade_criatura_21.png"
+  },
+  {
+   "n": 22,
+   "arquivo": "driade_22.webp",
+   "mini": "driade_22_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 22",
+   "estilo": "padrao",
+   "original": "driade_criatura_22.png"
+  },
+  {
+   "n": 23,
+   "arquivo": "driade_23.webp",
+   "mini": "driade_23_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 23",
+   "estilo": "padrao",
+   "original": "driade_criatura_23.png"
+  },
+  {
+   "n": 24,
+   "arquivo": "driade_24.webp",
+   "mini": "driade_24_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 24",
+   "estilo": "padrao",
+   "original": "driade_criatura_24.png"
+  },
+  {
+   "n": 25,
+   "arquivo": "driade_25.webp",
+   "mini": "driade_25_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 25",
+   "estilo": "padrao",
+   "original": "driade_criatura_25.png"
+  },
+  {
+   "n": 26,
+   "arquivo": "driade_26.webp",
+   "mini": "driade_26_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 26",
+   "estilo": "padrao",
+   "original": "driade_criatura_26.png"
+  },
+  {
+   "n": 27,
+   "arquivo": "driade_27.webp",
+   "mini": "driade_27_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 27",
+   "estilo": "padrao",
+   "original": "driade_criatura_27.png"
+  },
+  {
+   "n": 28,
+   "arquivo": "driade_28.webp",
+   "mini": "driade_28_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 28",
+   "estilo": "padrao",
+   "original": "driade_criatura_28.png"
+  },
+  {
+   "n": 29,
+   "arquivo": "driade_29.webp",
+   "mini": "driade_29_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 29",
+   "estilo": "padrao",
+   "original": "driade_criatura_29.png"
+  },
+  {
+   "n": 30,
+   "arquivo": "driade_30.webp",
+   "mini": "driade_30_mini.webp",
+   "sexo": null,
+   "legenda": "Dríade, imagem 30",
+   "estilo": "padrao",
+   "original": "driade_criatura_30.png"
+  }
+ ],
  "drider": [
   {
    "n": 1,
@@ -2520,9 +2792,81 @@
    "arquivo": "harpia_01.webp",
    "mini": "harpia_01_mini.webp",
    "sexo": null,
-   "legenda": "Harpia num rochedo à beira-mar, diante de um naufrágio",
+   "legenda": "Harpia, imagem 1",
    "estilo": "padrao",
-   "original": "harpia_criatura.png"
+   "original": "harpia_criatura_01.png"
+  },
+  {
+   "n": 2,
+   "arquivo": "harpia_02.webp",
+   "mini": "harpia_02_mini.webp",
+   "sexo": null,
+   "legenda": "Harpia, imagem 2",
+   "estilo": "padrao",
+   "original": "harpia_criatura_02.png"
+  },
+  {
+   "n": 3,
+   "arquivo": "harpia_03.webp",
+   "mini": "harpia_03_mini.webp",
+   "sexo": null,
+   "legenda": "Harpia, imagem 3",
+   "estilo": "padrao",
+   "original": "harpia_criatura_03.png"
+  },
+  {
+   "n": 4,
+   "arquivo": "harpia_04.webp",
+   "mini": "harpia_04_mini.webp",
+   "sexo": null,
+   "legenda": "Harpia, imagem 4",
+   "estilo": "padrao",
+   "original": "harpia_criatura_04.png"
+  },
+  {
+   "n": 5,
+   "arquivo": "harpia_05.webp",
+   "mini": "harpia_05_mini.webp",
+   "sexo": null,
+   "legenda": "Harpia, imagem 5",
+   "estilo": "padrao",
+   "original": "harpia_criatura_05.png"
+  },
+  {
+   "n": 6,
+   "arquivo": "harpia_06.webp",
+   "mini": "harpia_06_mini.webp",
+   "sexo": null,
+   "legenda": "Harpia, imagem 6",
+   "estilo": "padrao",
+   "original": "harpia_criatura_06.png"
+  },
+  {
+   "n": 7,
+   "arquivo": "harpia_07.webp",
+   "mini": "harpia_07_mini.webp",
+   "sexo": null,
+   "legenda": "Harpia, imagem 7",
+   "estilo": "padrao",
+   "original": "harpia_criatura_07.png"
+  },
+  {
+   "n": 8,
+   "arquivo": "harpia_08.webp",
+   "mini": "harpia_08_mini.webp",
+   "sexo": null,
+   "legenda": "Harpia, imagem 8",
+   "estilo": "padrao",
+   "original": "harpia_criatura_08.png"
+  },
+  {
+   "n": 9,
+   "arquivo": "harpia_09.webp",
+   "mini": "harpia_09_mini.webp",
+   "sexo": null,
+   "legenda": "Harpia, imagem 9",
+   "estilo": "padrao",
+   "original": "harpia_criatura_09.png"
   }
  ],
  "hezrou": [
@@ -2795,17 +3139,6 @@
    "legenda": "Lagartos elétricos na margem de um pântano",
    "estilo": "padrao",
    "original": "lagarto-eletrico_criatura_v2.png"
-  }
- ],
- "lamia": [
-  {
-   "n": 1,
-   "arquivo": "lamia_01.webp",
-   "mini": "lamia_01_mini.webp",
-   "sexo": null,
-   "legenda": "Lâmia num palácio em ruínas no deserto",
-   "estilo": "padrao",
-   "original": "lamia_criatura_v3.png"
   }
  ],
  "leao-das-cavernas-tardio": [
@@ -3437,6 +3770,161 @@
    "original": "neothelid_criatura.png"
   }
  ],
+ "ninfa": [
+  {
+   "n": 1,
+   "arquivo": "ninfa_01.webp",
+   "mini": "ninfa_01_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 1",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_01.png"
+  },
+  {
+   "n": 2,
+   "arquivo": "ninfa_02.webp",
+   "mini": "ninfa_02_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 2",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_02.png"
+  },
+  {
+   "n": 3,
+   "arquivo": "ninfa_03.webp",
+   "mini": "ninfa_03_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 3",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_03.png"
+  },
+  {
+   "n": 4,
+   "arquivo": "ninfa_04.webp",
+   "mini": "ninfa_04_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 4",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_04.png"
+  },
+  {
+   "n": 5,
+   "arquivo": "ninfa_05.webp",
+   "mini": "ninfa_05_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 5",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_05.png"
+  },
+  {
+   "n": 6,
+   "arquivo": "ninfa_06.webp",
+   "mini": "ninfa_06_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 6",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_06.png"
+  },
+  {
+   "n": 7,
+   "arquivo": "ninfa_07.webp",
+   "mini": "ninfa_07_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 7",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_07.png"
+  },
+  {
+   "n": 8,
+   "arquivo": "ninfa_08.webp",
+   "mini": "ninfa_08_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 8",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_08.png"
+  },
+  {
+   "n": 9,
+   "arquivo": "ninfa_09.webp",
+   "mini": "ninfa_09_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 9",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_09.png"
+  },
+  {
+   "n": 10,
+   "arquivo": "ninfa_10.webp",
+   "mini": "ninfa_10_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 10",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_10.png"
+  },
+  {
+   "n": 11,
+   "arquivo": "ninfa_11.webp",
+   "mini": "ninfa_11_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 11",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_11.png"
+  },
+  {
+   "n": 12,
+   "arquivo": "ninfa_12.webp",
+   "mini": "ninfa_12_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 12",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_12.png"
+  },
+  {
+   "n": 13,
+   "arquivo": "ninfa_13.webp",
+   "mini": "ninfa_13_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 13",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_13.png"
+  },
+  {
+   "n": 14,
+   "arquivo": "ninfa_14.webp",
+   "mini": "ninfa_14_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 14",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_14.png"
+  },
+  {
+   "n": 15,
+   "arquivo": "ninfa_15.webp",
+   "mini": "ninfa_15_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 15",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_15.png"
+  },
+  {
+   "n": 16,
+   "arquivo": "ninfa_16.webp",
+   "mini": "ninfa_16_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 16",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_16.png"
+  },
+  {
+   "n": 17,
+   "arquivo": "ninfa_17.webp",
+   "mini": "ninfa_17_mini.webp",
+   "sexo": null,
+   "legenda": "Ninfa, imagem 17",
+   "estilo": "padrao",
+   "original": "ninfa_criatura_17.png"
+  }
+ ],
  "nobre-drow": [
   {
    "n": 1,
@@ -3802,19 +4290,10 @@
    "n": 1,
    "arquivo": "rakshasa_01.webp",
    "mini": "rakshasa_01_mini.webp",
-   "sexo": "mulher",
-   "legenda": "Rakshasa, mulher, no pátio de um palácio",
-   "estilo": "padrao",
-   "original": "rakshasa_criatura_mulher_v19.png"
-  },
-  {
-   "n": 2,
-   "arquivo": "rakshasa_02.webp",
-   "mini": "rakshasa_02_mini.webp",
    "sexo": "homem",
    "legenda": "Rakshasa, homem, no pátio de um palácio",
    "estilo": "padrao",
-   "original": "rakshasa_criatura_homem_v18.png"
+   "original": "rakshasa_criatura_homem_v10.png"
   }
  ],
  "rastejador-sombrio": [
@@ -4100,6 +4579,251 @@
    "original": "stirge_criatura.png"
   }
  ],
+ "sucubo": [
+  {
+   "n": 1,
+   "arquivo": "sucubo_01.webp",
+   "mini": "sucubo_01_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 1",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_01.png"
+  },
+  {
+   "n": 2,
+   "arquivo": "sucubo_02.webp",
+   "mini": "sucubo_02_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 2",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_02.png"
+  },
+  {
+   "n": 3,
+   "arquivo": "sucubo_03.webp",
+   "mini": "sucubo_03_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 3",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_03.png"
+  },
+  {
+   "n": 4,
+   "arquivo": "sucubo_04.webp",
+   "mini": "sucubo_04_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 4",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_04.png"
+  },
+  {
+   "n": 5,
+   "arquivo": "sucubo_05.webp",
+   "mini": "sucubo_05_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 5",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_05.png"
+  },
+  {
+   "n": 6,
+   "arquivo": "sucubo_06.webp",
+   "mini": "sucubo_06_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 6",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_06.png"
+  },
+  {
+   "n": 7,
+   "arquivo": "sucubo_07.webp",
+   "mini": "sucubo_07_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 7",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_07.png"
+  },
+  {
+   "n": 8,
+   "arquivo": "sucubo_08.webp",
+   "mini": "sucubo_08_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 8",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_08.png"
+  },
+  {
+   "n": 9,
+   "arquivo": "sucubo_09.webp",
+   "mini": "sucubo_09_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 9",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_09.png"
+  },
+  {
+   "n": 10,
+   "arquivo": "sucubo_10.webp",
+   "mini": "sucubo_10_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 10",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_10.png"
+  },
+  {
+   "n": 11,
+   "arquivo": "sucubo_11.webp",
+   "mini": "sucubo_11_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 11",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_11.png"
+  },
+  {
+   "n": 12,
+   "arquivo": "sucubo_12.webp",
+   "mini": "sucubo_12_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 12",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_12.png"
+  },
+  {
+   "n": 13,
+   "arquivo": "sucubo_13.webp",
+   "mini": "sucubo_13_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 13",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_13.png"
+  },
+  {
+   "n": 14,
+   "arquivo": "sucubo_14.webp",
+   "mini": "sucubo_14_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 14",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_14.png"
+  },
+  {
+   "n": 15,
+   "arquivo": "sucubo_15.webp",
+   "mini": "sucubo_15_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 15",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_15.png"
+  },
+  {
+   "n": 16,
+   "arquivo": "sucubo_16.webp",
+   "mini": "sucubo_16_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 16",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_16.png"
+  },
+  {
+   "n": 17,
+   "arquivo": "sucubo_17.webp",
+   "mini": "sucubo_17_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 17",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_17.png"
+  },
+  {
+   "n": 18,
+   "arquivo": "sucubo_18.webp",
+   "mini": "sucubo_18_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 18",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_18.png"
+  },
+  {
+   "n": 19,
+   "arquivo": "sucubo_19.webp",
+   "mini": "sucubo_19_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 19",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_19.png"
+  },
+  {
+   "n": 20,
+   "arquivo": "sucubo_20.webp",
+   "mini": "sucubo_20_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 20",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_20.png"
+  },
+  {
+   "n": 21,
+   "arquivo": "sucubo_21.webp",
+   "mini": "sucubo_21_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 21",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_21.png"
+  },
+  {
+   "n": 22,
+   "arquivo": "sucubo_22.webp",
+   "mini": "sucubo_22_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 22",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_22.png"
+  },
+  {
+   "n": 23,
+   "arquivo": "sucubo_23.webp",
+   "mini": "sucubo_23_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 23",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_23.png"
+  },
+  {
+   "n": 24,
+   "arquivo": "sucubo_24.webp",
+   "mini": "sucubo_24_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 24",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_24.png"
+  },
+  {
+   "n": 25,
+   "arquivo": "sucubo_25.webp",
+   "mini": "sucubo_25_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 25",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_25.png"
+  },
+  {
+   "n": 26,
+   "arquivo": "sucubo_26.webp",
+   "mini": "sucubo_26_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 26",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_26.png"
+  },
+  {
+   "n": 27,
+   "arquivo": "sucubo_27.webp",
+   "mini": "sucubo_27_mini.webp",
+   "sexo": null,
+   "legenda": "Súcubo, imagem 27",
+   "estilo": "padrao",
+   "original": "sucubo_criatura_27.png"
+  }
+ ],
  "svirfneblin": [
   {
    "n": 1,
@@ -4224,15 +4948,6 @@
    "legenda": "Treant numa clareira, diante de um riacho",
    "estilo": "padrao",
    "original": "treant_criatura.png"
-  },
-  {
-   "n": 2,
-   "arquivo": "treant_02.webp",
-   "mini": "treant_02_mini.webp",
-   "sexo": "mulher",
-   "legenda": "Treant, mulher, à beira de um bosque de bétulas, com uma borboleta",
-   "estilo": "padrao",
-   "original": "treant_criatura_mulher_v2.png"
   }
  ],
  "trepadeira-de-almiscar-amarelo": [
