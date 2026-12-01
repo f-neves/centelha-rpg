@@ -1697,6 +1697,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T39 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 126-decisoes.
 - Estado: aplicada no ramo `decisoes-t39` (`tecnicas.json`, `vida-ferimentos-cura.md`).
 
+### D-409 · T40 (V-1e-D31): Sentidos Apurados e Percepção Aguçada valem nas jogadas de notar, não no tiro [tags: tecnicas, percepcao, prontidao, investigacao, v-1e-d31, t40]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:17), entre as jogadas de notar, toda jogada de Percepção (tiro incluído), ou notar mais Empatia e Sobrevivência: "Recomendado".
+- Contexto: o bônus das duas Técnicas vale em Prontidão, Investigação e na Percepção Passiva; não vale no ataque com arco ou besta nem nas outras Habilidades de Percepção. O texto passa a nomear as Habilidades. Sentidos Apurados: "+3 em Prontidão, Investigação e na Percepção Passiva (as jogadas de notar; não no ataque com arco ou besta); nunca é pego totalmente de surpresa." Percepção Aguçada: o "+4 em Percepção" nomeia as mesmas jogadas, com o resto do texto e a frase de substituição. A soma de +7 citada na varredura não vale mais: a Percepção Aguçada substitui a Sentidos Apurados (os +4 não somam com o +3). O campo `efeito` ("bonus") não muda: o selo "+3" e o "+4" de /tecnicas seguem valendo. Nenhum código da ficha, da mesa ou do Grid lê as duas Técnicas. A águia gigante (`bestiario/aguia-gigante.json`) traz "Sentidos Apurados (Técnica): +3 na Percepção", que não foi mudado (fica para consulta). Aberto em seguida: se o bônus pesa na Dificuldade do Golpe Velado (T37). O item V-1e-D31 era da varredura de 26/11 e não tinha linha em `docs/pendencias/`.
+- Origem: T40 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 127-decisoes.
+- Estado: aplicada no ramo `decisoes-t39` (`tecnicas.json`).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
