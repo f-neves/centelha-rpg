@@ -1732,6 +1732,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T42 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; observações da Revisora na consulta 046; prompt 130-decisoes.
 - Estado: aplicada no ramo `decisoes-t41` (`combate.md`, tabela do Golpe Velado).
 
+### D-412 · T43 (G2): o custo da Especialidade vai para a revisão dos custos de XP; ela continua com o que representa [tags: especialidade, xp, custos, g2, t43, adiado]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:35): "O custo de Especialidade vai ser recalculado junto com os outros custos, mas continua com o que ele representa".
+- Contexto: o preço da Especialidade é recalculado na revisão dos custos de XP (T25, antes do orçamento de XP, D19 e M-43; o custo de Habilidades é o D14); até lá, nenhum número muda. O que a Especialidade é (treino concentrado num escopo nomeado de uma Habilidade) não muda. A G2 passa a ADIADA, com o desequilíbrio medido como dado para a revisão: secundária 4 custa 18 XP e dá +4 fixo; Especialidade de 2 níveis custa 28 XP e dá cerca de +2,4. Nada no livro, nos dados nem na ficha.
+- Origem: T43 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; G2 em `docs/pendencias/G-acoes-sistema.md`; prompt 131-decisoes.
+- Estado: registrada; G2 ADIADA. Só documentos.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
