@@ -4822,6 +4822,96 @@
    "legenda": "Súcubo, imagem 27",
    "estilo": "padrao",
    "original": "sucubo_criatura_27.png"
+  },
+  {
+   "n": 28,
+   "arquivo": "sucubo_28.webp",
+   "mini": "sucubo_28_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 28",
+   "estilo": "padrao",
+   "original": "incubo_criatura_01.png"
+  },
+  {
+   "n": 29,
+   "arquivo": "sucubo_29.webp",
+   "mini": "sucubo_29_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 29",
+   "estilo": "padrao",
+   "original": "incubo_criatura_02.png"
+  },
+  {
+   "n": 30,
+   "arquivo": "sucubo_30.webp",
+   "mini": "sucubo_30_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 30",
+   "estilo": "padrao",
+   "original": "incubo_criatura_03.png"
+  },
+  {
+   "n": 31,
+   "arquivo": "sucubo_31.webp",
+   "mini": "sucubo_31_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 31",
+   "estilo": "padrao",
+   "original": "incubo_criatura_04.png"
+  },
+  {
+   "n": 32,
+   "arquivo": "sucubo_32.webp",
+   "mini": "sucubo_32_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 32",
+   "estilo": "padrao",
+   "original": "incubo_criatura_05.png"
+  },
+  {
+   "n": 33,
+   "arquivo": "sucubo_33.webp",
+   "mini": "sucubo_33_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 33",
+   "estilo": "padrao",
+   "original": "incubo_criatura_06.png"
+  },
+  {
+   "n": 34,
+   "arquivo": "sucubo_34.webp",
+   "mini": "sucubo_34_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 34",
+   "estilo": "padrao",
+   "original": "incubo_criatura_07.png"
+  },
+  {
+   "n": 35,
+   "arquivo": "sucubo_35.webp",
+   "mini": "sucubo_35_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 35",
+   "estilo": "padrao",
+   "original": "incubo_criatura_08.png"
+  },
+  {
+   "n": 36,
+   "arquivo": "sucubo_36.webp",
+   "mini": "sucubo_36_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 36",
+   "estilo": "padrao",
+   "original": "incubo_criatura_09.png"
+  },
+  {
+   "n": 37,
+   "arquivo": "sucubo_37.webp",
+   "mini": "sucubo_37_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 37",
+   "estilo": "padrao",
+   "original": "incubo_criatura_10.png"
   }
  ],
  "svirfneblin": [
