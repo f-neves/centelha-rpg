@@ -1768,6 +1768,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T50 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; A1 em `docs/pendencias/A-arcano-artes.md`; prompt 138-decisoes.
 - Estado: aplicada no ramo `decisoes-t50` (`artes/regras.astro`, `regras.json`); A1 fechada.
 
+### D-419 · T49: o livro manda e o Grid só representa; o P/G/R é a regra básica do combate e o Normal vira a versão simplificada [tags: combate, tempo, pgr, normal, grid, k5, t49]
+- Data: 2026-12-01
+- Decisão (autor): (01/12/2026, 11:03) "O Grid é uma representação do combate do jogo. O RPG não precisa do Grid para ser jogado, ele apenas facilita para o Mestre controlar os ticks. A regra básica é com o P/G/R e temos uma regra alternativa simplificada, que conta cada ação apenas com a Velocidade (a soma de P + G + R)." (11:07), entre trocar os papéis sem mudar número, trocar e simplificar a alternativa, ou deixar só o P/G/R com a alternativa numa caixa: "Recomendado" (trocar os papéis).
+- Contexto: as regras de tempo do combate se decidem agora e se escrevem no livro; o Grid refeito implementa o que o livro disser (o código do Grid fica para o fim, T21). Em `combate.md` a seção passa a se chamar "Dois sistemas de tempo: o P/G/R e a versão simplificada": o P/G/R é a regra básica (a jogada rola no Golpe, há tempo de voo, a dupla de Velocidades diferentes dá 7) e o antigo Normal, como estava escrito (a ação custa a Velocidade inteira e rola ao declarar, com as marcas de Defesa de sempre, a dupla em 6, sem tempo de voo), é a versão simplificada. Nenhum número muda: a reescrita troca os papéis e reordena as explicações e os exemplos (o do Bram passa a P/G/R). A frase da mesa presencial ("todos que agem no mesmo Tick rolam juntos") fica; o Simultâneo segue como a variante do tabuleiro digital. Fora do capítulo: `condicoes.md` (duas frases) e `artes/regras.astro` (uma). `regras.json`, `condicoes.json` e o código (`combate-tempo.ts`, `mesa-tempo-ui.ts`, `ficha-engine.ts`) ficam intactos (T21). A D-096 ganhou a nota.
+- Origem: T49 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompts 137 e 139-decisoes; plano em `tmp/executora/plano-t49.md`.
+- Estado: aplicada no ramo `decisoes-t49` (`combate.md`, `condicoes.md`, `artes/regras.astro`); a K5 passa a parcial (fase 4 fechada; resta o código do Grid).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
@@ -2012,6 +2019,7 @@ Golpe, o preço da Plumbata, "Sem equilíbrio" × Caído e o Princípio do Mestr
 - Decisão (autor, 10/10/2026): tudo em P/G/R; o sistema Normal fica de lado por enquanto, em todo o trabalho.
 - Origem: mensagem do autor ao Arquiteto, 10/10/2026.
 - Estado: vale para a B20. Não revoga a D-082 nem o Normal no livro; diz só em que sistema as fichas novas se constroem e se medem.
+- Nota (01/12/2026): o P/G/R virou a regra básica do livro (T49, D-419); o Normal é a alternativa simplificada.
 
 ### D-097 · Um ataque por ação, também para as criaturas [tags: bestiario, ataque, acao, d-068, b20]
 - Data: 2026-10-10
