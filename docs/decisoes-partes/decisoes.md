@@ -1718,6 +1718,34 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T40 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 127-decisoes.
 - Estado: aplicada no ramo `decisoes-t39` (`tecnicas.json`).
 
+### D-410 · T41: Sentidos Apurados e Percepção Aguçada somam uma vez na Dificuldade do Golpe Velado [tags: combate, golpe-velado, tecnicas, percepcao, t41, d-406]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:23), entre somar uma vez, somar uma vez e meia, ou não somar: "Recomendado".
+- Contexto: completa a D-406 e a D-409. Quem tem Sentidos Apurados (+3) ou Percepção Aguçada (+4) soma esse bônus uma vez na própria Dificuldade do Golpe Velado (3 × (Percepção + Prontidão) + 2 × mín(Centelha, Prontidão)), como bônus fixo, além de já somar na Percepção Passiva (T40). Uma frase no parágrafo da Dificuldade de `combate.md`, com remissão às duas Técnicas; nenhum número da regra muda.
+- Origem: T41 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 129-decisoes.
+- Estado: aplicada no ramo `decisoes-t41` (`combate.md`).
+
+### D-411 · T42: Golpe Velado, Foice Grande −8, Besta Grande −10, Funda −8 [tags: combate, golpe-velado, armas, t42, d-406]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:24), entre Foice Grande −8/Besta Grande −10/Funda −8, Foice Grande −6 como exceção/Besta Grande −10/Funda −6, ou Foice Grande −8 com Besta Grande e Funda proibidas: "Recomendado".
+- Contexto: completa a D-406, que deixou Besta Grande, Funda e Azagaia com atlatl sem linha. A Foice Grande segue a classe dela (Haste de Guerra, −8) e entra como exemplo na linha das hastes; a Besta Grande fica em −10, com o Arco Longo e Composto e a Besta Média; a Funda fica em −8. Nenhuma outra linha da tabela muda. A Azagaia com atlatl continua sem linha (não foi decidida). Nada que o capítulo diga da Funda ou da Besta Grande em outra tabela (as classes de Preparo) contradiz as novas linhas.
+- Origem: T42 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; observações da Revisora na consulta 046; prompt 130-decisoes.
+- Estado: aplicada no ramo `decisoes-t41` (`combate.md`, tabela do Golpe Velado).
+
+### D-412 · T43 (G2): o custo da Especialidade vai para a revisão dos custos de XP; ela continua com o que representa [tags: especialidade, xp, custos, g2, t43, adiado]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:35): "O custo de Especialidade vai ser recalculado junto com os outros custos, mas continua com o que ele representa".
+- Contexto: o preço da Especialidade é recalculado na revisão dos custos de XP (T25, antes do orçamento de XP, D19 e M-43; o custo de Habilidades é o D14); até lá, nenhum número muda. O que a Especialidade é (treino concentrado num escopo nomeado de uma Habilidade) não muda. A G2 passa a ADIADA, com o desequilíbrio medido como dado para a revisão: secundária 4 custa 18 XP e dá +4 fixo; Especialidade de 2 níveis custa 28 XP e dá cerca de +2,4. Nada no livro, nos dados nem na ficha.
+- Origem: T43 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; G2 em `docs/pendencias/G-acoes-sistema.md`; prompt 131-decisoes.
+- Estado: registrada; G2 ADIADA. Só documentos.
+
+### D-413 · T44 (G41): as três bestas ficam com o preço de catálogo (300, 550 e 950 pc), marcadas como provisórias [tags: bestas, precos, catalogo, g41, t44]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:36), entre manter o preço de catálogo com aviso, três linhas de fabricação, ou preço único (~310): "Recomendado".
+- Contexto: Besta Pequena 300, Média 550 e Grande 950 pc (`armas.json`; capítulo `custo-qualidade-e-equipamento.md`), como preço de catálogo. As bestas ficaram fora da conta da A-034 ("custo = tempo da tabela de fabricação × salário do produtor; preço = 1,2 × custo base"): a tabela de fabricação (`acoes-oficio-e-mundo.md`) tem uma linha só, "Arco longo, besta". O aviso "Provisório" do capítulo diz que o preço das bestas é de catálogo, sem conta de fabricação, e que a Grande é peça de arsenal. Nenhum preço muda. A G41 fecha como decidida e volta junto da reconciliação de preços (G25, G36 a G39).
+- Origem: T44 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; G41 em `docs/pendencias/G-acoes-sistema.md`; prompt 132-decisoes.
+- Estado: aplicada no ramo `decisoes-t41` (`custo-qualidade-e-equipamento.md`); G41 fechada.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

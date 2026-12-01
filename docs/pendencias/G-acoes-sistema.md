@@ -23,7 +23,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   campos em ordem fixa, o princípio de que a ficha só escreve o que **desvia** do padrão da §3, a
   régua de calibragem da §5.3 (Dificuldade de Acumulada e Longa a 70% da de Direta) e a regra
   §5.5 de primária + secundária. O caso sem modo está previsto, com Arremesso (§6.6) de exemplo.
-- [ ] **G2 · [AUTOR-REGRA] Reequilibrar a Especialidade.** Efeito colateral assumido da regra de
+- [ ] **G2 · [ADIADO] [DECIDIR] Reequilibrar a Especialidade.** **Adiado pelo autor (01/12/2026, T43, D-412):** "O custo de Especialidade vai ser recalculado junto com os outros custos, mas continua com o que ele representa". O preço da Especialidade vai para a revisão dos custos de XP (a mesma do orçamento de XP, D19, e do custo de Habilidades, D14; T25); até lá nenhum número muda, e o que a Especialidade é (treino concentrado num escopo nomeado de uma Habilidade) não muda. Dado medido, para essa revisão: secundária 4 = 18 XP e +4 fixo; Especialidade de 2 níveis = 28 XP e cerca de +2,4. Efeito colateral assumido da regra de
   primária + secundária (`Acoes_Sistema.md` §5.5): a maior entra no pool e a **menor inteira**
   vira bônus fixo, o que torna a secundária cerca de duas vezes e meia mais eficiente por XP do
   que a Especialidade (secundária 4 custa 18 XP e dá +4; dois níveis de Especialidade custam 28 e
@@ -336,7 +336,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   (`custo-de-servico-e-itens.md:169-171`, `:174`).
   - **Nota de 10/10/2026 (D-085):** os Dardos saem do catálogo (D-076) e a Plumbata fica em 35 pc, definitivo.
     Funda, Bumerangue (agora dois, D-076) e Rede seguem com preço provisório.
-- [ ] **G41 · [AUTOR-REGRA] As três bestas sem base de custo.** Levantado em 24/09/2026, na revisão
+- [x] **~~G41 · [AUTOR-REGRA] As três bestas sem base de custo.~~ DECIDIDA (T44, D-413), em 2026-12-01: ficam 300, 550 e 950 pc como preço de catálogo, e o aviso "Provisório" do capítulo diz isso; volta junto da reconciliação de preços (G25, G36 a G39).** Levantado em 24/09/2026, na revisão
   econômica, proposta de preços das Fases 1 a 3. Besta Pequena 3 po, Média 55 pp, Grande 95 pp
   (`custo-de-servico-e-itens.md:164-166`) ficaram como estavam, sem conta de fabricação por trás:
   dependem da G25 (peça de mais de um ofício).
