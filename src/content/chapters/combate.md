@@ -518,6 +518,38 @@ Cego sem saber do ataque vale como surpreso. A penumbra fica sem regra, a crité
 
 **Golpe na brecha.** Pegar alguém surpreso ou cercado já é vantagem para todos, na Defesa dele. Dano a mais é coisa de especialista: só quem tem a Proeza ou o poder escrito na ficha soma **+1d6 de dano** no primeiro golpe que fere um alvo Surpreso ou Flanqueado, uma vez por ação.
 
+### Golpe Velado
+
+O **Golpe Velado** é o ataque feito de modo que ninguém em volta perceba, às vezes nem o alvo. A surpresa comum esconde o ataque só do alvo; o Golpe Velado o esconde de todos. É coisa de especialista contra gente menos atenta, não contra iguais.
+
+**A jogada** é Compostura + Furtividade; a descrição da ação pode trocar a Habilidade, como em qualquer jogada do livro (normalmente Prestidigitação). A arma cobra uma **penalidade** nessa jogada:
+
+| Arma | Penalidade |
+|---|:---:|
+| Desarmado (Punhos), e armas que o Mestre julgar feitas para matar sem ser vistas (agulha, lâmina oculta) | **0** |
+| Classe Leve (adaga, espada curta, florete) | **−2** |
+| Classe Média (espada longa, martelo) e Besta Pequena | **−4** |
+| Arremesso leve | **−4** |
+| Classe Pesada (montante, martelo de guerra, machado pesado) | **−6** |
+| Arremesso médio | **−6** |
+| Hastes (média e de Guerra) e Arco Curto | **−8** |
+| Arremesso pesado | **−8** |
+| Arco Longo e Composto, e Besta Média | **−10** |
+
+**A Dificuldade.** Cada pessoa com ângulo para ver o golpe, o alvo incluído, tem uma Dificuldade = 3 × (Percepção + Prontidão) + 2 × o menor entre a Centelha e a Prontidão. Até 5 pessoas, vale a maior; de 6 em diante, vale a média de quem está em volta, arredondada para cima. **A atenção** da cena soma em tudo o que se compara, na Dificuldade e na Percepção Passiva: ambiente tranquilo, +0; até +6 em situações de muita atenção (território muito perigoso).
+
+**O preço no ataque.** O Golpe Velado custa **−2 no Acerto** e **−1d6 no Dano**. Antes de rolar, quem ataca pode aceitar **−1d6 a mais** no Dano: cada −1d6 a mais tira 2 da penalidade da arma, até 0. (Com a espada, −4: aceitando −2d6 a mais a penalidade zera, e o golpe sai com −3d6 no Dano.)
+
+**Mirar.** Dá para mirar o Golpe Velado ([Mirar](#mirar-mais-preparo-mais-acerto)), mas cada Tick de Preparo a mais soma **+2 na Dificuldade**: o gesto fica mais tempo à vista.
+
+**O resultado**, pelo total da jogada:
+
+- **Superou a Dificuldade:** o ataque é surpresa e não gera iniciativa de imediato.
+- **Abaixo da Dificuldade, mas acima da Percepção Passiva do alvo:** ainda é surpresa, mas o ataque gera iniciativa assim que for resolvido.
+- **Abaixo da Percepção Passiva do alvo (ou do grupo):** rolam iniciativa todos que notaram a Preparação do ataque.
+
+<div class="callout exemplo"><span class="lbl">Exemplo</span>Uma assassina competente (Compostura 3, Furtividade 3, Centelha 2) apunhala um mercador numa feira tranquila (atenção +0). Ele e dois guardas estão de frente para ela, e o maior é um guarda com Percepção 2, Prontidão 2 e sem Centelha: Dificuldade 3 × 4 = <strong>12</strong>. Compostura + Furtividade dá 6, ou <strong>3d6</strong>; a Centelha soma 2 × mín(2, 3) = <strong>+4</strong>; a adaga cobra <strong>−2</strong>. Ela rola 3d6 + 4 − 2, média 12,5: supera a Dificuldade por pouco. Se passar, é surpresa e ninguém rola iniciativa, e a adaga fere com −1d6 no Dano.</div>
+
 ### Restrição de corpo e de lugar
 
 Para o Mestre. O corpo preso ou o lugar apertado tiram da Esquiva e do Bloqueio, e **só a parte presa conta**: quem tem uma perna presa perde Esquiva e conserva o Bloqueio dos braços.
