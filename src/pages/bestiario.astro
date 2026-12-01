@@ -158,7 +158,12 @@ const opcoesEditor = {
         une a imagem à moldura (as artes de hoje são recortes RGBA transparentes, e as
         aquarelas novas do carrossel, com fundo de papel creme, também assentam nele).
         Por isso o gradiente fica aqui e não na img. */}
-    <figure><span class="lb-moldura"><img id="lb-img" src="" alt="" /></span><figcaption id="lb-cap" class="cinzel"></figcaption></figure>
+    <figure><span class="lb-moldura"><img id="lb-img" src="" alt="" /></span><figcaption id="lb-cap" class="cinzel"></figcaption>
+    <nav class="crt-nav" aria-label="Trocar de criatura">
+      <button type="button" class="crt-btn crt-ant" id="lb-crt-ant" aria-keyshortcuts="Shift+ArrowLeft"><span class="crt-rot">‹ Criatura anterior</span><span class="crt-nome"></span></button>
+      <button type="button" class="crt-btn crt-prox" id="lb-crt-prox" aria-keyshortcuts="Shift+ArrowRight"><span class="crt-rot">Próxima criatura ›</span><span class="crt-nome"></span></button>
+    </nav>
+    </figure>
   </div>
 
   {/* O carrossel das imagens da criatura (prompt 056-imagens). Vazio até alguém abrir: o script de
@@ -170,6 +175,10 @@ const opcoesEditor = {
         <button class="gal-voltar" id="gal-voltar" type="button" hidden>← Voltar ao carrossel</button>
         <button class="gal-fechar" id="gal-fechar" type="button" aria-label="Fechar">✕</button>
       </header>
+      <nav class="crt-nav" aria-label="Trocar de criatura">
+      <button type="button" class="crt-btn crt-ant" id="gal-crt-ant" aria-keyshortcuts="Shift+ArrowLeft"><span class="crt-rot">‹ Criatura anterior</span><span class="crt-nome"></span></button>
+      <button type="button" class="crt-btn crt-prox" id="gal-crt-prox" aria-keyshortcuts="Shift+ArrowRight"><span class="crt-rot">Próxima criatura ›</span><span class="crt-nome"></span></button>
+    </nav>
       <div class="gal-corpo" id="gal-corpo">
         <div class="gal-palco">
           <figure class="gal-quadro" id="gal-quadro">
@@ -496,6 +505,18 @@ const opcoesEditor = {
   .galeria[hidden] { display: none; }
   .gal-caixa { width: min(980px, 100%); max-height: calc(100vh - 2rem); overflow: auto; background: var(--panel); border: 1px solid var(--panel-border); border-radius: var(--r-lg); padding: .8rem 1rem 1rem; box-shadow: 0 18px 50px rgba(0,0,0,.5); }
   .gal-topo { display: flex; align-items: center; gap: .8rem; margin-bottom: .6rem; }
+  /* Trocar de criatura dentro do visor (carrossel e tela cheia): dois botões lado a lado, alvo de toque de 2,75 rem. */
+  .crt-nav { display: flex; gap: .5rem; width: 100%; margin: 0 0 .6rem; }
+  .crt-btn { flex: 1 1 0; min-width: 0; min-height: 2.75rem; display: flex; flex-direction: column; justify-content: center; gap: .05rem; padding: .25rem .7rem; border: 1px solid var(--panel-border); background: var(--bg); color: var(--ink); border-radius: var(--r-sm); cursor: pointer; font: inherit; }
+  .crt-ant { align-items: flex-start; text-align: left; } .crt-prox { align-items: flex-end; text-align: right; }
+  .crt-rot { font-family: 'Cinzel'; font-size: var(--fs-aux); white-space: nowrap; }
+  .crt-nome { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-micro); color: var(--ink-soft); }
+  .crt-nome:empty { display: none; }
+  .crt-btn:disabled { opacity: .4; cursor: default; }
+  .crt-btn:not(:disabled):hover { border-color: var(--accent); }
+  .lightbox .crt-nav { margin: .2rem 0 0; }
+  .lightbox .crt-btn { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.22); color: #f3e8cf; }
+  .lightbox .crt-nome { color: #d8c9a8; }
   .gal-topo h2 { margin: 0; flex: 1 1 auto; font-size: var(--fs-h3); }
   .gal-fechar, .gal-voltar { border: 1px solid var(--panel-border); background: var(--bg); color: var(--ink); border-radius: var(--r-sm); cursor: pointer; padding: .3rem .7rem; }
   .gal-fechar { width: 2.2rem; height: 2.2rem; padding: 0; border-radius: 50%; }
@@ -755,7 +776,7 @@ const opcoesEditor = {
   const lbImg = document.getElementById('lb-img') as HTMLImageElement;
   const lbCap = document.getElementById('lb-cap') as HTMLElement;
   function abrir(src: string, nome: string, legenda?: string) { lbImg.src = src; lbImg.alt = legenda || `Ilustração de ${nome}`; lbCap.textContent = nome; lb.hidden = false; document.body.style.overflow = 'hidden'; }
-  function fechar() { lb.hidden = true; lbImg.src = ''; document.body.style.overflow = galeria.aberta() ? 'hidden' : ''; }
+  function fechar(semFoco = false) { lb.hidden = true; lbImg.src = ''; document.body.style.overflow = galeria.aberta() ? 'hidden' : ''; if (!semFoco) devolverFoco(); }
   // Delegado na lista, e não um addEventListener por imagem: as fichas além das
   // 40 iniciais nascem dentro de <template> e só entram no DOM aos poucos
   // (montarAosPoucos, depois deste bloco rodar), então ligar o clique uma vez só
@@ -974,9 +995,9 @@ const opcoesEditor = {
     const img = alvo.closest('.arte')?.querySelector<HTMLImageElement>('img[data-full]');
     if (!img) return;
     // Criatura com duas ou mais imagens no índice: abre o carrossel (a troca por clique é só das que não estão no índice).
-    if (img.dataset.galeria) { galeria.abrir(img.dataset.galeria, img.dataset.nome || '', alvo); return; }
-    if (alvo.classList.contains('arte-lupa') || !img.dataset.imagens) { abrir(img.dataset.full!, img.dataset.nome || '', img.dataset.legenda || undefined); return; }
     const card = img.closest<HTMLElement>('.besta')!;
+    if (img.dataset.galeria) { abrirCard(card, alvo); return; }
+    if (alvo.classList.contains('arte-lupa') || !img.dataset.imagens) { abrirCard(card, alvo); return; }
     alternarImagem({ id: card.id, imagens: JSON.parse(img.dataset.imagens!) });
     mostrarEscolha(img);
   }
@@ -990,6 +1011,87 @@ const opcoesEditor = {
       img.src = imagens[n - 1] || imagens[0]; img.dataset.full = img.src;
       const selo = card.querySelector('.arte-selo'); if (selo) selo.textContent = `${n}/2`;
     }));
+
+  // NAVEGAR ENTRE CRIATURAS DENTRO DO VISOR (pedido do autor, 01/12/2026). Os dois controles (os botões "Criatura anterior" e
+  // "Próxima criatura", e o atalho Shift + seta esquerda ou direita) existem no carrossel e na tela cheia e andam pela lista
+  // que a página mostra agora: na ordem em que as fichas aparecem, só as que passam no filtro e na busca, sem dar a volta
+  // (na primeira o "anterior" fica desabilitado, e na última o "próxima"). As setas ‹ › do carrossel seguem sendo as da
+  // imagem. Troca de criatura pelo mesmo caminho do clique na arte (`abrirCard`), então a ficha com carrossel abre o
+  // carrossel e a de imagem única abre a tela cheia.
+  let cardDoVisor: HTMLElement | null = null;
+  const NAV = {
+    gal: { ant: document.getElementById('gal-crt-ant') as HTMLButtonElement, prox: document.getElementById('gal-crt-prox') as HTMLButtonElement },
+    lb: { ant: document.getElementById('lb-crt-ant') as HTMLButtonElement, prox: document.getElementById('lb-crt-prox') as HTMLButtonElement },
+  };
+  const temArte = (c: HTMLElement) => !!c.querySelector('.arte img[data-full]');
+  const visiveis = () => Array.from(list.querySelectorAll<HTMLElement>('.besta')).filter((c) => c.style.display !== 'none' && temArte(c));
+  const restamAdiadas = () => !!list.querySelector('template.besta-adiada');
+  // A vizinha na lista de agora. `montar`: se ainda há fichas adiadas no <template>, monta todas antes de olhar
+  // (só quando alguém de fato pede para andar; abrir o visor não paga isso).
+  function vizinha(dir: -1 | 1, montar = false): HTMLElement | null {
+    if (!cardDoVisor) return null;
+    if (montar && restamAdiadas()) montarTodas();
+    const v = visiveis();
+    const k = v.indexOf(cardDoVisor);
+    return k < 0 ? null : (v[k + dir] || null);
+  }
+  function pintarBotao(b: HTMLButtonElement, viz: HTMLElement | null, ativo: boolean, rotulo: string, atalho: string) {
+    b.disabled = !ativo;
+    const nome = ativo ? (viz?.dataset.nome || '') : '';
+    const span = b.querySelector('.crt-nome');
+    if (span) span.textContent = nome;
+    b.setAttribute('aria-label', nome ? `${rotulo}: ${nome}` : rotulo);
+    b.title = `${rotulo} (${atalho})`;
+  }
+  function atualizarNav() {
+    const ant = vizinha(-1), prox = vizinha(1);
+    // Com fichas ainda no <template>, o fim da lista de agora não é o fim: o "próxima" fica aceso e a conta fecha ao clicar.
+    const proxAceso = !!prox || (!!cardDoVisor && restamAdiadas());
+    for (const par of [NAV.gal, NAV.lb]) {
+      pintarBotao(par.ant, ant, !!ant, 'Criatura anterior', 'Shift + ←');
+      pintarBotao(par.prox, prox, proxAceso, 'Próxima criatura', 'Shift + →');
+    }
+  }
+  function abrirCard(card: HTMLElement, quem?: HTMLElement | null, trocando = false) {
+    const img = card.querySelector<HTMLImageElement>('.arte img[data-full]');
+    if (!img) return;
+    cardDoVisor = card;
+    const nome = img.dataset.nome || '';
+    const abridor = quem || card.querySelector<HTMLElement>('.arte-lupa') || img;
+    if (img.dataset.galeria) { galeria.abrir(img.dataset.galeria, nome, abridor); }
+    else { if (trocando && galeria.aberta()) galeria.fechar(true); abrir(img.dataset.full!, nome, img.dataset.legenda || undefined); }
+    atualizarNav();
+  }
+  function navegar(dir: -1 | 1) {
+    const alvo = vizinha(dir, true);
+    if (!alvo) { atualizarNav(); return; }
+    if (!lb.hidden) fechar(true);
+    abrirCard(alvo, null, true);
+    // O foco fica dentro do visor novo: no botão que o leitor estava usando, se ele ainda anda; senão, no fechar.
+    const noCarrossel = galeria.aberta();
+    const par = noCarrossel ? NAV.gal : NAV.lb;
+    const b = dir > 0 ? par.prox : par.ant;
+    const fecharBtn = noCarrossel ? document.getElementById('gal-fechar') : lb.querySelector<HTMLElement>('.lb-fechar');
+    (b.disabled ? fecharBtn : b)?.focus();
+  }
+  // Fechou o visor sem estar trocando de criatura: o foco volta ao cartão da criatura em que se fechou (a lupa dela, se
+  // tem; senão a ficha só rola até aparecer).
+  function devolverFoco() {
+    const c = cardDoVisor;
+    if (!c || galeria.aberta()) return;
+    const lupa = c.querySelector<HTMLElement>('.arte-lupa');
+    if (lupa) lupa.focus(); else c.scrollIntoView({ block: 'nearest' });
+  }
+  NAV.gal.ant.addEventListener('click', () => navegar(-1));
+  NAV.gal.prox.addEventListener('click', () => navegar(1));
+  NAV.lb.ant.addEventListener('click', () => navegar(-1));
+  NAV.lb.prox.addEventListener('click', () => navegar(1));
+  document.addEventListener('keydown', (e) => {
+    if (!galeria.aberta() && lb.hidden) return;
+    if (!e.shiftKey || e.ctrlKey || e.altKey || e.metaKey) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); navegar(-1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); navegar(1); }
+  });
   import { escolhaDe, alternarImagem } from '../lib/imagem-escolhida';
   import { criarGaleria } from '../lib/galeria-criatura';
 </script>
