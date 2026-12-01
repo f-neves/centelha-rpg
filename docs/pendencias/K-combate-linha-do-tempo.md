@@ -395,7 +395,7 @@ revistos por ela.
   motor não souber escolher entre Esquiva e Bloqueio, **nenhum ajuste de catálogo (K11) deve ser
   feito com base nele**.
   Duplicado de K35 (varredura de 26/11/2026): mesmo assunto do K35 (o motor `lib-tempo.mjs`: `scripts\lib-tempo.mjs` "LIMITE CONHECIDO ... UMA Defesa e ignora a `defesaArma`"). Fica o K35. A bancada viva (`scripts\sim\`) usa a Defesa da mesa
-- [ ] **K5 · [FAZER] [GRID-CÓDIGO] A implementação: os DOIS sistemas.** Decidido em 20/08: o jogo tem o
+- [~] **K5 · [FAZER] [GRID-CÓDIGO] A implementação: os DOIS sistemas.** **Fase 4 fechada em 01/12/2026 (T49, D-419): o capítulo de Combate tem o P/G/R como regra básica e o antigo Normal como versão simplificada; resta o código do Grid (T21).** Decidido em 20/08: o jogo tem o
   sistema normal (o de hoje) e o P/G/R como opção **por mesa**, com **um só conjunto de regras**
   escrito em moeda comum, e a dupla de média é a única regra com calibragem diferente por sistema
   (mesma Velocidade no normal, ciclo +1 no P/G/R). O plano em seis fases está na **§15 do
@@ -411,7 +411,7 @@ revistos por ela.
     com a view escondendo arma e alvo do jogador), o painel **⏱** do mestre nas duas telas, o selo
     de fase e a fita no rastreador, a manobra no diálogo de ação, e o anel de Golpe mais a fita
     miúda no Grid. Na ficha, a linha "No tempo" mostra o P/G/R da arma.
-  - **4 capítulo IX**: a única que falta, e espera **K12** (teste de Virtude) e **K17**
+  - **4 capítulo IX**: FEITA em 01/12/2026 (T49, D-419); esperava **K12** (teste de Virtude) e **K17**
     (arqueiro).
 
   **O abortar entrou em 21/08.** Botão **✋** que só acende para quem está em Preparo (no card, no

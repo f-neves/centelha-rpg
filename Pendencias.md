@@ -57,10 +57,10 @@ está na seção 3.
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 11 | 2 | 2 | 4 | 8 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 19 | 0 | 24 | 9 | 7 | 2 | 0 | 0 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 9 | 7 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 39 | 34 | 0 | 5 | 2 | 27 | 0 | 5 | 0 | 0 |
-| | **Total** | | **434** | **233** | **4** | **197** | **31** | **107** | **39** | **6** | **30** | **24** |
+| | **Total** | | **434** | **232** | **5** | **197** | **31** | **107** | **39** | **6** | **30** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -491,7 +491,7 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K40 | aberto | FAZER | Armas versáteis nos dados e no site em Rust (T47, 01/12/2026). |
 | K41 | aberto | AUTOR-REGRA | O custo da forma de duas mãos das armas versáteis (T47). |
 | K42 | aberto | FAZER | A espada longa: o livro diz duas mãos, a ficha e o catálogo dizem uma (T47). |
-| K5 | aberto | FAZER | A implementação: os DOIS sistemas. |
+| K5 | parcial | FAZER | A implementação: os DOIS sistemas. |
 | K31 | aberto | FAZER | O Grid anda a Corrida só na primeira fase: a regra publicada tem duas, e o código aplica metade. |
 | K32 | aberto | FAZER | Tags de arma sem definição. |
 | K33 | aberto | AUTOR-REGRA | Redução de raspão quando armaduras são vestidas juntas. |
