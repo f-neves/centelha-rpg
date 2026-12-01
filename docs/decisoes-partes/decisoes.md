@@ -1693,7 +1693,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 ### D-407 · T38 (D21): a ficha não calcula Técnica de Proeza por ora; vai calcular no site em Rust [tags: ficha, tecnicas, proezas, rust, d21, t38, adiado]
 - Data: 2026-12-01
 - Decisão (autor, 01/12/2026, 10:14), entre ficar como texto, calcular só a Investida, ou as duas: "Recomendado, mas anotado que vamos colocar a ficha para calcular automaticamente no futuro, quando finalizarmos o site em Rust".
-- Contexto: hoje a ficha não lê Técnica nenhuma (`ficha-pgr.ts`, `ficha-engine.ts`); o Frenesi e a Investida Devastadora valem como texto, como todas as Técnicas. Fica assim. ADIADO pelo autor: a ficha vai calcular as Técnicas automaticamente quando o site em Rust estiver finalizado. Nada no livro, nos dados nem no código.
+- Contexto: hoje a ficha só escolhe, cobra e mostra as Técnicas; não calcula o efeito de nenhuma (a Rajada e a Investida em `ficha-pgr.ts` e `ficha-engine.ts` não aplicam Técnica); o Frenesi e a Investida Devastadora valem como texto, como todas as Técnicas. Fica assim. ADIADO pelo autor: a ficha vai calcular as Técnicas automaticamente quando o site em Rust estiver finalizado. Nada no livro, nos dados nem no código.
 - Origem: T38 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; D21 em `docs/pendencias/D-proezas-tecnicas.md`; prompt 125-decisoes.
 - Estado: registrada; D21 passou a ADIADO. Só documentos.
 
