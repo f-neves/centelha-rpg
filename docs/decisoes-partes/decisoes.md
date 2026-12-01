@@ -1683,6 +1683,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T34 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 119-decisoes.
 - Estado: aplicada no ramo `decisoes-t33` (`artes/regras.astro`, `combate.md`); sem dado novo (nenhum JSON guarda a rolagem do efeito mirado como número do Mirar). Muda regra: o merge depende do OK do coordenador das Decisões, junto com o da T33.
 
+### D-405 · T35 (K6): o sinal do golpe não pede jogada; a Finta e o ataque surpresa não escondem o ataque; o ataque despercebido é regra nova pedida [tags: combate, preparo, sinal, finta, surpresa, k6, k39, t35]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 23:48): "No geral o golpe é telegrafado (não precisa de fazer jogada para notar), especialmente no meio do combate. Não é preciso fazer teste para entender que é uma Preparação de ataque. A Finta é para dificultar a defesa de um golpe, mas não serve para evitar que o ataque seja percebido. O ataque surpresa faz com que o ataque pegue o alvo desprevenido, mas não evita que as pessoas (nem o alvo) notem que um ataque foi feito no tick do Golpe em diante. É diferente de um ataque que ninguém notou que foi feito (às vezes nem o alvo)."
+- Contexto: sem jogada de leitura do golpe (nem a §8 de `Combate_Tempo.md`, nem finta mecânica nova); a Técnica Finta não muda. Mesma mensagem do autor, item novo: uma regra para o ataque que ninguém nota (tamanho da arma, atenção de quem está em volta, talvez bônus para o alvo, penalidade de acerto e dano em menos Xd6; a adaga na multidão passa, a marreta e o arco não), que evita que as pessoas percebam e rolem iniciativa. É diretriz de julgamento, a regra se desenha em perguntas próprias: item K39.
+- Origem: T35 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; K6 em `docs/pendencias/K-combate-linha-do-tempo.md`; prompt 121-decisoes.
+- Estado: aplicada no ramo `decisoes-t35` (`combate.md`, nota na §8 do `Combate_Tempo.md`); K6 fechada; K39 aberta.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

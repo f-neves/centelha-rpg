@@ -514,6 +514,8 @@ Sempre que o personagem **não souber do ataque** ou **não tiver como se defend
 
 Cego sem saber do ataque vale como surpreso. A penumbra fica sem regra, a critério do Mestre. **Saber que vai ser atacado** se decide numa jogada: o atacante rola **Furtividade** contra a **Percepção Passiva** do defendido ([Furtividade e engano](/regras/acoes-sentidos-e-engano#furtividade-e-engano)), e o atacante invisível usa o mesmo teste.
 
+**O sinal do golpe não pede jogada.** Todo ataque tem Preparo, e perceber que alguém prepara um, no meio do combate sobretudo, não exige teste: é o que a cena mostra. A Finta dificulta a defesa de um golpe, mas não esconde que o ataque existe. O ataque surpresa pega o alvo desprevenido, mas do Tick do Golpe em diante todos, o alvo inclusive, notam que houve um ataque.
+
 **Golpe na brecha.** Pegar alguém surpreso ou cercado já é vantagem para todos, na Defesa dele. Dano a mais é coisa de especialista: só quem tem a Proeza ou o poder escrito na ficha soma **+1d6 de dano** no primeiro golpe que fere um alvo Surpreso ou Flanqueado, uma vez por ação.
 
 ### Restrição de corpo e de lugar
