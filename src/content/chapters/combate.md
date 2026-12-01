@@ -531,11 +531,11 @@ O **Golpe Velado** é o ataque feito de modo que ninguém em volta perceba, às 
 | Desarmado (Punhos), e armas que o Mestre julgar feitas para matar sem ser vistas (agulha, lâmina oculta) | **0** |
 | Classe Leve (adaga, espada curta, florete) | **−2** |
 | Classe Média (espada longa, martelo) e Besta Pequena | **−4** |
-| Arremesso leve | **−4** |
+| Arremesso leve (Shuriken, Mini-faca, Kunai) | **−4** |
 | Classe Pesada (montante, martelo de guerra, machado pesado) | **−6** |
-| Arremesso médio | **−6** |
+| Arremesso médio (Adaga de Arremesso, Plumbata) | **−6** |
 | Hastes (média e de Guerra, como a Foice Grande), Arco Curto e Funda | **−8** |
-| Arremesso pesado | **−8** |
+| Arremesso pesado (Machado de Arremesso, Azagaia, Pilum) | **−8** |
 | Arco Longo e Composto, Besta Média e Besta Grande | **−10** |
 
 **A Dificuldade.** Cada pessoa com ângulo para ver o golpe, o alvo incluído, tem uma Dificuldade = 3 × (Percepção + Prontidão) + 2 × o menor entre a Centelha e a Prontidão. Até 5 pessoas, vale a maior; de 6 em diante, vale a média de quem está em volta, arredondada para cima. **A atenção** da cena soma em tudo o que se compara, na Dificuldade e na Percepção Passiva: ambiente tranquilo, +0; até +6 em situações de muita atenção (território muito perigoso). Quem tem a Técnica [Sentidos Apurados](/caminhos/olho-agucado#sentidos-apurados) (+3) ou a [Percepção Aguçada](/caminhos/olho-agucado#percepcao-agucada) (+4) soma esse bônus uma vez na própria Dificuldade, como bônus fixo, além de já somá-lo na Percepção Passiva.

@@ -336,7 +336,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   (`custo-de-servico-e-itens.md:169-171`, `:174`).
   - **Nota de 10/10/2026 (D-085):** os Dardos saem do catálogo (D-076) e a Plumbata fica em 35 pc, definitivo.
     Funda, Bumerangue (agora dois, D-076) e Rede seguem com preço provisório.
-- [x] **~~G41 · [AUTOR-REGRA] As três bestas sem base de custo.~~ DECIDIDA (T44, D-413), em 2026-12-01: ficam 300, 550 e 950 pc como preço de catálogo, e o aviso "Provisório" do capítulo diz isso; volta junto da reconciliação de preços (G25, G36 a G39).** Levantado em 24/09/2026, na revisão
+- [x] **~~G41 · [AUTOR-REGRA] As três bestas sem base de custo.~~ DECIDIDA (T44, D-413), em 2026-12-01: ficam 300, 550 e 950 pc como preço de catálogo, e o aviso "Provisório" do capítulo diz isso; volta junto da reconciliação de preços (G25, G36 a G39 e G40, os preços provisórios de baixa confiança, sem linha de fabricação).** Levantado em 24/09/2026, na revisão
   econômica, proposta de preços das Fases 1 a 3. Besta Pequena 3 po, Média 55 pp, Grande 95 pp
   (`custo-de-servico-e-itens.md:164-166`) ficaram como estavam, sem conta de fabricação por trás:
   dependem da G25 (peça de mais de um ofício).
