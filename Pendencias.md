@@ -57,10 +57,10 @@ está na seção 3.
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 11 | 2 | 2 | 4 | 8 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 40 | 16 | 1 | 23 | 9 | 5 | 2 | 0 | 0 | 1 |
-| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 49 | 0 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 38 | 33 | 0 | 5 | 2 | 26 | 0 | 5 | 0 | 0 |
-| | **Total** | | **430** | **230** | **4** | **196** | **31** | **104** | **39** | **6** | **30** | **24** |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 9 | 7 | 2 | 0 | 0 | 1 |
+| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 39 | 34 | 0 | 5 | 2 | 27 | 0 | 5 | 0 | 0 |
+| | **Total** | | **434** | **232** | **5** | **197** | **31** | **107** | **39** | **6** | **30** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -485,10 +485,12 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K20 | aberto | DECIDIR | O que se pode fazer no Preparo e na Recuperação. |
 | K17 | aberto | DECIDIR | O arqueiro ficou forte demais. |
 | K19 | aberto | FAZER | A cadeia foi medida só na arma leve. |
-| K21 | aberto | AUTOR-REGRA | As armas versáteis: a regra, a lista e o preço da forma de duas mãos. |
 | K24 | aberto | DECIDIR | O montante e o martelo pagam duas vezes, e o dano não conserta. |
 | K27 | aberto | DECIDIR | O Golpe sai depois, e a mesa ainda resolve na declaração. |
 | K30 | aberto | FAZER | A CAIXA QUE ABRE NO TICK EM QUE A ARTE SAI |
+| K40 | aberto | FAZER | Armas versáteis nos dados e no site em Rust (T47, 01/12/2026). |
+| K41 | aberto | AUTOR-REGRA | O custo da forma de duas mãos das armas versáteis (T47). |
+| K42 | aberto | FAZER | A espada longa: o livro diz duas mãos, a ficha e o catálogo dizem uma (T47). |
 | K5 | parcial | FAZER | A implementação: os DOIS sistemas. |
 | K31 | aberto | FAZER | O Grid anda a Corrida só na primeira fase: a regra publicada tem duas, e o código aplica metade. |
 | K32 | aberto | FAZER | Tags de arma sem definição. |
@@ -498,13 +500,13 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K37 | aberto | DECIDIR | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
 
-Fechados (23): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K22, K23, K26, K28, K25, K12, K13, K14, K34, K36.
+Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K22, K23, K26, K28, K25, K12, K13, K14, K34, K36.
 
 ### L · Simulação em massa e as oito regras novas do Simultâneo
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
-| L1 | aberto | FAZER | As oito regras novas do Simultâneo (N1 a N8), na mesa. |
+| L1 | parcial | FAZER | As oito regras novas do Simultâneo (N1 a N8), na mesa. |
 | L10 | aberto | ANTES DE LER O RESULTADO | Duas coisas que não bloqueiam o começo e bloqueiam a leitura. |
 | L25 | aberto | DÍVIDA DE PRODUTO, NÃO DE INSTRUMENTO | O item 1.0 da Etapa 1 foi dado como feito e não está feito. |
 | L30 | aberto | FAZER | OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE |
@@ -593,6 +595,7 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N37 | aberto | CONSERTAR | O Grid deixa o improviso nascer em qualquer lugar (T29, 30/11/2026). |
 | N38 | aberto | CONSERTAR | Mirar novo (T33): +2 por Tick de Preparo a mais, teto 3; o Grid ainda aplica o Mirar antigo (30/11/2026). |
 | N39 | aberto | CONSERTAR | Golpe Velado (T37) não existe no Grid (01/12/2026). |
+| N40 | aberto | FAZER | A ordem de declaração do Simultâneo (T48; N4 e N5 de `02-projeto-harness.md` §0.46) não está no Grid … |
 
 Fechados (5): N9, N11, N12, N15, N26.
 
