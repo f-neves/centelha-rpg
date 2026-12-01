@@ -325,8 +325,8 @@ revistos por ela.
   anotado no código (`conjurar`, em `artes-grid-mesa.ts`). Não é regressão, é a metade que faltava
   desde 21/08.
 
-- [~] **K28 · [AUTOR-REGRA] Deslocamento: sete decisões tomadas em 21/08, a oitava (código) já saiu; falta só a
-  ausência.** A varredura (§11 do `Golpe_Tardio.md`) achou **seis regras de andar** espalhadas por
+- [x] **~~K28 · [AUTOR-REGRA] Deslocamento: sete decisões tomadas em 21/08, a oitava (código) já saiu; falta só a
+  ausência.~~ A AUSÊNCIA É DESENHO (T46, D-415), em 2026-12-01.** O Centelha não tem ataque de oportunidade nem zona de controle, de propósito: sair do alcance já custa Ticks e deixa o atacante com o golpe no ar. Texto em `combate.md` (Movimento: Deslocamento, Corrida e Salto). A varredura (§11 do `Golpe_Tardio.md`) achou **seis regras de andar** espalhadas por
   quatro lugares, mais dois modificadores esquecidos (a armadura tira metade da Penalidade em
   metros; baixa estatura) e uma ausência que segue **sem decisão registrada em lugar nenhum**:
   **não há zona de controle nem ataque de oportunidade**. Continua `[~]` por causa só dela; não é

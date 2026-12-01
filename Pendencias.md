@@ -57,10 +57,10 @@ está na seção 3.
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 11 | 2 | 2 | 4 | 8 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 40 | 17 | 1 | 22 | 9 | 5 | 3 | 0 | 0 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 40 | 17 | 0 | 23 | 9 | 5 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 49 | 0 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 38 | 33 | 0 | 5 | 2 | 26 | 0 | 5 | 0 | 0 |
-| | **Total** | | **430** | **232** | **4** | **194** | **31** | **104** | **41** | **6** | **30** | **24** |
+| | **Total** | | **430** | **232** | **3** | **195** | **31** | **104** | **40** | **6** | **30** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -490,7 +490,6 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K24 | aberto | DECIDIR | O montante e o martelo pagam duas vezes, e o dano não conserta. |
 | K27 | aberto | DECIDIR | O Golpe sai depois, e a mesa ainda resolve na declaração. |
 | K30 | aberto | FAZER | A CAIXA QUE ABRE NO TICK EM QUE A ARTE SAI |
-| K28 | parcial | AUTOR-REGRA | Deslocamento: sete decisões tomadas em 21/08, a oitava (código) já saiu; falta só a ausência. |
 | K5 | aberto | FAZER | A implementação: os DOIS sistemas. |
 | K31 | aberto | FAZER | O Grid anda a Corrida só na primeira fase: a regra publicada tem duas, e o código aplica metade. |
 | K32 | aberto | FAZER | Tags de arma sem definição. |
@@ -500,7 +499,7 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K37 | aberto | DECIDIR | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
 
-Fechados (22): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K22, K23, K26, K25, K12, K13, K14, K34, K36.
+Fechados (23): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K22, K23, K26, K28, K25, K12, K13, K14, K34, K36.
 
 ### L · Simulação em massa e as oito regras novas do Simultâneo
 
