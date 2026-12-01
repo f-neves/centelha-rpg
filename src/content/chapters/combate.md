@@ -107,7 +107,7 @@ Cada fase custa Defesa, pela mesma moeda: estar comprometido com um gesto abre a
 
 ### Mirar: mais Preparo, mais Acerto
 
-Quem quer acertar melhor pode gastar mais tempo no golpe: **Mirar é aumentar o Preparo do ataque.** Cada Tick de Preparo a mais dá **+2 de Acerto**: 1 Tick, +2; 2 Ticks, +4; 3 Ticks, +6, que é o teto. A Velocidade sobe os mesmos Ticks, pela conta de cima. Vale só para o primeiro golpe de uma Rajada, o único que tem Preparo, e o Preparo mais longo se vê e se interrompe como qualquer outro.
+Quem quer acertar melhor pode gastar mais tempo no golpe: **Mirar é aumentar o Preparo do ataque.** Cada Tick de Preparo a mais dá **+2 de Acerto**: 1 Tick, +2; 2 Ticks, +4; 3 Ticks, +6, que é o teto. A Velocidade sobe os mesmos Ticks, pela conta de cima. Vale só para o primeiro golpe de uma Rajada, o único que tem Preparo, e o Preparo mais longo se vê e se interrompe como qualquer outro. O Mirar vale também para a **Arte mirada** (a que rola Percepção + Acerto Arcano, em [Regras das Artes](/artes/regras)), e na mesma conjuração não se mira e se estica: o tempo a mais paga o Acerto ou o desconto de Mana, não os dois.
 
 <div class="callout exemplo"><span class="lbl">Exemplo</span>Uma espada de classe Média tem Preparo 2 e Velocidade 6. Quem mira por 2 Ticks leva o Preparo a 4, a Velocidade a 8 e o Acerto a <strong>+4</strong>; mirando os 3 Ticks, Preparo 5, Velocidade 9 e <strong>+6</strong>.</div>
 

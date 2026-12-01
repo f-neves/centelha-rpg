@@ -1676,6 +1676,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T33 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; K9 em `docs/pendencias/K-combate-linha-do-tempo.md`; prompt 118-decisoes.
 - Estado: aplicada no ramo `decisoes-t33` (`combate.md`, `tecnicas.json`); K9 fechada; Grid pendente (N38). Muda regra no livro: o merge depende do OK do coordenador das Decisões.
 
+### D-404 · T34: o Mirar vale para as Artes miradas e não soma com o esticar [tags: combate, mirar, artes, esticar, acerto-arcano, t34]
+- Data: 2026-11-30
+- Decisão (autor, 30/11/2026, 22:09), entre valer igual sem somar com o esticar, não valer, ou valer somando com o esticar: "Recomendada" (vale igual, e não soma com o esticar).
+- Contexto: pergunta aberta pela T33 (D-403). Nas Artes miradas (as que rolam Percepção + Acerto Arcano), cada Tick de Preparo a mais dá +2 de Acerto, até 3 Ticks (+6), como o Mirar das armas. Na mesma conjuração não se mira e se estica: o tempo a mais paga uma coisa (Acerto) ou a outra (desconto de Mana do esticar). A Mira Firme continua só para ataque à distância de arma. O Grid fica para depois (T21): a N38 passou a citar a Arte mirada.
+- Origem: T34 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 119-decisoes.
+- Estado: aplicada no ramo `decisoes-t33` (`artes/regras.astro`, `combate.md`); sem dado novo (nenhum JSON guarda a rolagem do efeito mirado como número do Mirar). Muda regra: o merge depende do OK do coordenador das Decisões, junto com o da T33.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
