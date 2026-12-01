@@ -1761,6 +1761,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T46 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; K28 em `docs/pendencias/K-combate-linha-do-tempo.md`; prompt 134-decisoes.
 - Estado: aplicada no ramo `decisoes-t46` (`combate.md`); K28 fechada.
 
+### D-418 · T50 (A1): guardar um feitiço, o Passivo acumula, o Ativo fica fixo, o teto é Raciocínio − 1 e não vence [tags: artes, guardar, raciocinio, a1, t50]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 11:10), entre acumular no Passivo com teto natural, teto fixo sem acumular, ou acumular nos dois com vencimento no fim da cena: "Recomendado".
+- Contexto: cada feitiço guardado tira mais um nível de Raciocínio no Passivo (Iniciativa, Defesa Mental e afins); o −1d6 do Ativo (rolagens que usam Raciocínio) é um só, quantos forem os feitiços; o Raciocínio não cai abaixo de 1, então o máximo é (Raciocínio − 1) feitiços guardados (com Raciocínio 3, até 2; com os dois guardados o Raciocínio conta como 1 no Passivo e o Ativo continua −1d6); o feitiço guardado não vence com o tempo (o Mana já foi pago, e a atenção presa é o preço). Antes: "Passivo: o Raciocínio conta como um nível mais baixo ... Ativo: −1d6", e em revisão "se a penalidade acumula por feitiço guardado, e se há teto". Escrito em `/artes/regras` e em `regras.json` `arcano.guardar` (saiu o `aRevisar`; entraram `teto` e `vencimento`). Nenhum código lê `arcano.guardar`. A condição "Feitiço guardado" de `condicoes.json` (lida pela mesa) diz "Raciocínio conta um nível abaixo" e não acumula: fica como está até o Grid ser refeito (T21); a ficha e o Grid não calculam isso hoje.
+- Origem: T50 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; A1 em `docs/pendencias/A-arcano-artes.md`; prompt 138-decisoes.
+- Estado: aplicada no ramo `decisoes-t50` (`artes/regras.astro`, `regras.json`); A1 fechada.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
