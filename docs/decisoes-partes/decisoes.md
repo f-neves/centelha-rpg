@@ -1746,6 +1746,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T44 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; G41 em `docs/pendencias/G-acoes-sistema.md`; prompt 132-decisoes.
 - Estado: aplicada no ramo `decisoes-t41` (`custo-qualidade-e-equipamento.md`); G41 fechada.
 
+### D-415 · T46 (K28): não há ataque de oportunidade nem zona de controle, por desenho [tags: combate, deslocamento, oportunidade, zona-de-controle, k28, t46]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:52), entre registrar a ausência como desenho, ataque de oportunidade só para haste, ou zona de controle de 1 m: "Recomendado".
+- Contexto: o Centelha não tem ataque de oportunidade nem zona de controle, de propósito: sair do alcance já custa Ticks e deixa o atacante com o golpe no ar. Nenhum dos dois existia no livro, nos dados nem no registro; o papel é feito pelo tempo (o desvio de emergência, a 1 Tick por metro, e a saída do alcance, decisões de 21/08). Uma frase no capítulo de Combate, na seção do Deslocamento, e esta entrada. Nada contradiz o capítulo: o passo de graça do primeiro Tick, o desvio de emergência e a Rajada sem alvo ao alcance (os golpes se perdem e a Recuperação começa) já dizem a mesma coisa. Nada no Grid.
+- Origem: T46 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; K28 em `docs/pendencias/K-combate-linha-do-tempo.md`; prompt 134-decisoes.
+- Estado: aplicada no ramo `decisoes-t46` (`combate.md`); K28 fechada.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
