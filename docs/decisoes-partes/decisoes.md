@@ -1718,6 +1718,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T40 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 127-decisoes.
 - Estado: aplicada no ramo `decisoes-t39` (`tecnicas.json`).
 
+### D-410 · T41: Sentidos Apurados e Percepção Aguçada somam uma vez na Dificuldade do Golpe Velado [tags: combate, golpe-velado, tecnicas, percepcao, t41, d-406]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:23), entre somar uma vez, somar uma vez e meia, ou não somar: "Recomendado".
+- Contexto: completa a D-406 e a D-409. Quem tem Sentidos Apurados (+3) ou Percepção Aguçada (+4) soma esse bônus uma vez na própria Dificuldade do Golpe Velado (3 × (Percepção + Prontidão) + 2 × mín(Centelha, Prontidão)), como bônus fixo, além de já somar na Percepção Passiva (T40). Uma frase no parágrafo da Dificuldade de `combate.md`, com remissão às duas Técnicas; nenhum número da regra muda.
+- Origem: T41 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 129-decisoes.
+- Estado: aplicada no ramo `decisoes-t41` (`combate.md`).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

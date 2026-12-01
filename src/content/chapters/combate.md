@@ -536,7 +536,7 @@ O **Golpe Velado** é o ataque feito de modo que ninguém em volta perceba, às 
 | Arremesso pesado | **−8** |
 | Arco Longo e Composto, e Besta Média | **−10** |
 
-**A Dificuldade.** Cada pessoa com ângulo para ver o golpe, o alvo incluído, tem uma Dificuldade = 3 × (Percepção + Prontidão) + 2 × o menor entre a Centelha e a Prontidão. Até 5 pessoas, vale a maior; de 6 em diante, vale a média de quem está em volta, arredondada para cima. **A atenção** da cena soma em tudo o que se compara, na Dificuldade e na Percepção Passiva: ambiente tranquilo, +0; até +6 em situações de muita atenção (território muito perigoso).
+**A Dificuldade.** Cada pessoa com ângulo para ver o golpe, o alvo incluído, tem uma Dificuldade = 3 × (Percepção + Prontidão) + 2 × o menor entre a Centelha e a Prontidão. Até 5 pessoas, vale a maior; de 6 em diante, vale a média de quem está em volta, arredondada para cima. **A atenção** da cena soma em tudo o que se compara, na Dificuldade e na Percepção Passiva: ambiente tranquilo, +0; até +6 em situações de muita atenção (território muito perigoso). Quem tem a Técnica [Sentidos Apurados](/caminhos/olho-agucado#sentidos-apurados) (+3) ou a [Percepção Aguçada](/caminhos/olho-agucado#percepcao-agucada) (+4) soma esse bônus uma vez na própria Dificuldade, como bônus fixo, além de já somá-lo na Percepção Passiva.
 
 **O preço no ataque.** O Golpe Velado custa **−2 no Acerto** e **−1d6 no Dano**. Antes de rolar, quem ataca pode aceitar **−1d6 a mais** no Dano: cada −1d6 a mais tira 2 da penalidade da arma, até 0. (Com a espada, −4: aceitando −2d6 a mais a penalidade zera, e o golpe sai com −3d6 no Dano.)
 
