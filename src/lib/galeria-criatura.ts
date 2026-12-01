@@ -38,7 +38,7 @@ export function lerDadosGaleria(texto: string | undefined): DadosGaleria | null 
 
 export function criarGaleria(deps: DepsGaleria) {
   const caixa = el<HTMLElement>('galeria');
-  if (!caixa) return { abrir() {}, aberta: () => false, fechar() {} };
+  if (!caixa) return { abrir() {}, aberta: () => false, fechar(_semFoco?: boolean) {} };
   const nomeEl = el<HTMLElement>('gal-nome');
   const quadro = el<HTMLElement>('gal-quadro');
   const img = el<HTMLImageElement>('gal-img');
@@ -138,7 +138,8 @@ export function criarGaleria(deps: DepsGaleria) {
     el<HTMLButtonElement>('gal-fechar').focus();
   }
 
-  function fechar() {
+  /** `semFoco`: quem troca de criatura por dentro do visor fecha sem devolver o foco ao cartão (o foco fica no visor novo). */
+  function fechar(semFoco = false) {
     if (!aberta) return;
     caixa.hidden = true;
     aberta = false;
@@ -146,13 +147,13 @@ export function criarGaleria(deps: DepsGaleria) {
     minis.textContent = '';
     grade.textContent = '';
     if (!deps.telaCheiaAberta()) document.body.style.overflow = '';
-    abridor?.focus?.();
+    if (!semFoco) abridor?.focus?.();
   }
 
   // Setas da tela e das miniaturas
   el<HTMLButtonElement>('gal-ant').addEventListener('click', () => mostrar(idx - 1));
   el<HTMLButtonElement>('gal-prox').addEventListener('click', () => mostrar(idx + 1));
-  el<HTMLButtonElement>('gal-fechar').addEventListener('click', fechar);
+  el<HTMLButtonElement>('gal-fechar').addEventListener('click', () => fechar());
   todasBtn.addEventListener('click', () => modo(true));
   voltar.addEventListener('click', () => modo(false));
   caixa.addEventListener('click', (e) => { if (e.target === caixa) fechar(); });
@@ -161,7 +162,7 @@ export function criarGaleria(deps: DepsGaleria) {
   document.addEventListener('keydown', (e) => {
     if (!aberta || deps.telaCheiaAberta()) return;
     if (e.key === 'Escape') { fechar(); return; }
-    if (modoGrade) return;
+    if (modoGrade || e.shiftKey) return; // Shift + seta é da criatura vizinha (bestiario.astro), não da imagem
     if (e.key === 'ArrowLeft') { e.preventDefault(); mostrar(idx - 1); }
     else if (e.key === 'ArrowRight') { e.preventDefault(); mostrar(idx + 1); }
   });
@@ -179,5 +180,5 @@ export function criarGaleria(deps: DepsGaleria) {
   // Clique na imagem grande: tela cheia.
   img.addEventListener('click', () => { if (Date.now() - arrastouEm < 400) return; if (dados) deps.telaCheia(src(idx), nome, dados.itens[idx][2] || undefined); });
 
-  return { abrir, aberta: () => aberta, fechar };
+  return { abrir, aberta: () => aberta, fechar: (semFoco?: boolean) => fechar(!!semFoco) };
 }

@@ -187,6 +187,103 @@ try {
     const volta = await p.evaluate(() => ({ corpo: !document.getElementById('gal-corpo').hidden, grade: document.getElementById('gal-grade').hidden }));
     check(volta.corpo && volta.grade, '"Voltar ao carrossel" volta ao carrossel');
     await p.close();
+
+    // ---- navegar entre criaturas dentro do visor (pedido do autor, 01/12/2026): Criatura anterior / Próxima criatura
+    // Os passos rodam dentro da página (os cliques são síncronos), contra a lista que a página mostra naquele momento.
+    const pn = await br.newPage();
+    await pn.setViewport({ width: largura, height: altura, isMobile: celular, hasTouch: celular });
+    pn.on('pageerror', (e) => { console.log('  ! erro na página (navegar): ' + e.message); fail.push('erro de página ao navegar: ' + e.message); });
+    await pn.goto(dev.url + '/bestiario', { waitUntil: 'domcontentloaded', timeout: 90000 });
+    await pn.waitForSelector('.besta .arte img[data-full]', { timeout: 30000 });
+    const PRELUDIO = () => {
+      window.__vis = () => [...document.querySelectorAll('.besta')].filter((c) => c.style.display !== 'none' && c.querySelector('.arte img[data-full]'));
+      window.__tit = () => {
+        if (!document.getElementById('galeria').hidden) return { t: document.getElementById('gal-nome').textContent, d: 'gal' };
+        if (!document.getElementById('lightbox').hidden) return { t: document.getElementById('lb-cap').textContent, d: 'lb' };
+        return { t: null, d: null };
+      };
+      window.__btn = (n) => document.getElementById((window.__tit().d === 'gal' ? 'gal' : 'lb') + '-crt-' + n);
+      window.__abrirPrimeira = () => { const c = window.__vis()[0]; (c.querySelector('.arte-lupa') || c.querySelector('.arte img[data-full]')).click(); };
+      window.__andar = () => {
+        window.__abrirPrimeira();
+        const vistos = new Set(); const seq = []; let t = window.__tit();
+        seq.push(t.t); vistos.add(t.d);
+        const antDesabNaPrimeira = window.__btn('ant').disabled;
+        let ida = 0;
+        while (!window.__btn('prox').disabled && ida < 2000) { window.__btn('prox').click(); ida++; t = window.__tit(); seq.push(t.t); vistos.add(t.d); }
+        const proxDesabNaUltima = window.__btn('prox').disabled;
+        const esperado = window.__vis().map((c) => c.dataset.nome);
+        const ultimaTitulo = window.__tit().t;
+        let volta = 0; const seqVolta = [t.t];
+        while (!window.__btn('ant').disabled && volta < 2000) { window.__btn('ant').click(); volta++; seqVolta.push(window.__tit().t); }
+        return { total: esperado.length, ida, volta, antDesabNaPrimeira, proxDesabNaUltima, vistos: [...vistos].sort(), seq, seqVolta, esperado, ultimaTitulo, tituloFinal: window.__tit().t };
+      };
+    };
+    await pn.evaluate(PRELUDIO);
+
+    // 1) a lista toda, sem filtro, abrindo a primeira ficha logo na carga (a maior parte ainda está no <template>)
+    const todas = await pn.evaluate(() => window.__andar());
+    check(todas.total > 100, `a lista sem filtro tem ${todas.total} fichas com imagem`);
+    check(todas.ida === todas.total - 1, `da primeira à última: ${todas.ida} passos, o número de fichas visíveis menos 1 (${todas.total - 1})`);
+    check(JSON.stringify(todas.seq) === JSON.stringify(todas.esperado), 'o título do visor, a cada passo, é o nome da ficha na ordem da lista');
+    check(todas.antDesabNaPrimeira && todas.proxDesabNaUltima, 'na primeira o "Criatura anterior" está desabilitado, e na última o "Próxima criatura"');
+    check(todas.volta === todas.total - 1 && JSON.stringify(todas.seqVolta) === JSON.stringify([...todas.esperado].reverse()), `de volta até a primeira: ${todas.volta} passos, na ordem inversa`);
+    check(todas.vistos.join() === 'gal,lb', 'a navegação passou pelos dois visores: o carrossel (várias imagens) e a tela cheia (imagem única ou arte antiga)');
+
+    // 2) o botão certo em cada visor: rótulo acessível, alvo de toque, dentro da janela
+    await pn.evaluate(() => { window.scrollTo(0, 0); window.__abrirPrimeira(); });
+    const nav1 = await pn.evaluate(() => {
+      const t = window.__tit();
+      const r = (id) => { const b = document.getElementById(id); const q = b.getBoundingClientRect(); return { w: q.width, h: q.height, dentro: q.left >= 0 && q.right <= window.innerWidth && q.top >= 0 && q.bottom <= window.innerHeight, rot: b.getAttribute('aria-label'), dis: b.disabled, atalho: b.getAttribute('aria-keyshortcuts') }; };
+      const pref = t.d === 'gal' ? 'gal' : 'lb';
+      return { d: t.d, ant: r(pref + '-crt-ant'), prox: r(pref + '-crt-prox'), titulo: t.t };
+    });
+    check(nav1.ant.dis && !nav1.prox.dis, 'aberta a primeira ficha: "anterior" desabilitado e "próxima" aceso');
+    check(/^Próxima criatura: .+/.test(nav1.prox.rot) && nav1.ant.rot === 'Criatura anterior', `rótulos acessíveis em português ("${nav1.prox.rot}")`);
+    check(nav1.prox.h >= 43.5 && nav1.ant.h >= 43.5 && nav1.prox.dentro && nav1.ant.dentro, `os dois botões cabem na janela e têm alvo de toque de 44 px (${Math.round(nav1.prox.h)} px)`);
+    await pn.screenshot({ path: path.join(SHOTS, `navegar-${rotulo}-primeira.png`) });
+
+    // 3) o atalho: Shift + seta troca de criatura; a seta sozinha continua sendo da imagem
+    const t0 = nav1.titulo;
+    await pn.keyboard.down('Shift'); await pn.keyboard.press('ArrowRight'); await pn.keyboard.up('Shift'); await esperar(150);
+    const t1 = await pn.evaluate(() => window.__tit().t);
+    await pn.keyboard.down('Shift'); await pn.keyboard.press('ArrowLeft'); await pn.keyboard.up('Shift'); await esperar(150);
+    const t2 = await pn.evaluate(() => window.__tit().t);
+    check(t1 && t1 !== t0 && t2 === t0, 'Shift + seta direita vai à próxima criatura e Shift + seta esquerda volta');
+
+    // 4) Esc fecha e o foco volta ao cartão da criatura em que se fechou
+    await pn.keyboard.press('Escape'); await esperar(200);
+    const fechado = await pn.evaluate(() => ({ gal: document.getElementById('galeria').hidden, lb: document.getElementById('lightbox').hidden, ov: document.body.style.overflow }));
+    check(fechado.gal && fechado.lb && fechado.ov === '', 'Esc fecha o visor e destrava a página');
+
+    // 5) criatura com carrossel: ao chegar nela o visor mostra a primeira imagem com o contador; a de imagem única mostra a tela cheia simples
+    const ida5 = await pn.evaluate(() => {
+      window.__abrirPrimeira();
+      let ach = {};
+      let n = 0;
+      while (!window.__btn('prox').disabled && n++ < 2000) {
+        window.__btn('prox').click();
+        const t = window.__tit();
+        if (t.d === 'gal' && !ach.gal) ach.gal = { nome: t.t, cont: document.getElementById('gal-cont').textContent, minis: document.querySelectorAll('#gal-minis .gal-mini').length, src: document.getElementById('gal-img').getAttribute('src'), lbOculta: document.getElementById('lightbox').hidden };
+        if (t.d === 'lb' && !ach.lb) ach.lb = { nome: t.t, galOculta: document.getElementById('galeria').hidden, temSrc: !!document.getElementById('lb-img').getAttribute('src') };
+        if (ach.gal && ach.lb) break;
+      }
+      return ach;
+    });
+    check(ida5.gal && /^1 de \d+$/.test(ida5.gal.cont) && ida5.gal.minis >= 2 && /_01\.webp$/.test(ida5.gal.src || ''), `a ficha com carrossel abre na primeira imagem (${ida5.gal?.nome}: ${ida5.gal?.cont}, ${ida5.gal?.minis} miniaturas)`);
+    check(ida5.lb && ida5.lb.galOculta && ida5.lb.temSrc, `a ficha de imagem única abre a tela cheia simples, sem o carrossel (${ida5.lb?.nome})`);
+    await pn.keyboard.press('Escape'); await esperar(150);
+
+    // 6) com um filtro ativo: a ordem é a da lista filtrada, e a ficha escondida pelo filtro não entra
+    await pn.evaluate(() => { const q = document.querySelector('[data-bf="q"]'); q.value = 'drag'; q.dispatchEvent(new Event('input', { bubbles: true })); });
+    await esperar(150);
+    const filtrada = await pn.evaluate(() => window.__andar());
+    check(filtrada.total >= 3 && filtrada.total < todas.total, `com a busca "drag" a lista tem ${filtrada.total} fichas`);
+    check(filtrada.ida === filtrada.total - 1 && JSON.stringify(filtrada.seq) === JSON.stringify(filtrada.esperado), 'com o filtro ativo, a navegação anda só pelas fichas que a lista mostra, na ordem dela');
+    check(filtrada.antDesabNaPrimeira && filtrada.proxDesabNaUltima && filtrada.volta === filtrada.total - 1, 'com o filtro, o primeiro e o último da lista filtrada travam os botões, e dá para voltar');
+    await pn.screenshot({ path: path.join(SHOTS, `navegar-${rotulo}-filtrada.png`) });
+    await pn.keyboard.press('Escape'); await esperar(150);
+    await pn.close();
   }
 } catch (e) {
   console.error('✘ ' + (e?.stack || e));
