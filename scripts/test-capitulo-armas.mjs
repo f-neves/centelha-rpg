@@ -259,7 +259,7 @@ function conferir(cap, armas, regras, comb = COMB, acoes = ACOES) {
     const DEF = regras?.combate?.distancia?.efetiva;
     if (DEF?.penPorIncremento !== -3 || !comb.includes('−3 × n')) f.push('Combate: a penalidade de −3 × n (regras.json distancia.efetiva.penPorIncremento) não está no texto');
     if (DEF?.ticksDeVooPorIncremento !== 1 || !comb.includes('soma 1 Tick')) f.push('Combate: "soma 1 Tick" por incremento (ticksDeVooPorIncremento) não está no texto');
-    if (!comb.includes('O sistema Normal não tem tempo de voo')) f.push('Combate: falta a frase de que o Normal não tem tempo de voo');
+    if (!comb.includes('A versão simplificada não tem tempo de voo')) f.push('Combate: falta a frase de que a versão simplificada (o antigo Normal) não tem tempo de voo');
     if (!comb.includes('A Plumbata é a exceção')) f.push('Combate: falta a exceção da Plumbata (Bloqueável) na lista de projétil rápido');
     // o JSON da Recarga vence o capítulo: tem de dizer o mesmo (Tick do Golpe, doze Ticks), sem o "catorze" velho
     const rec = regras?.combate?.movimento?.recarga;
@@ -722,7 +722,7 @@ function conferirArte(comb, R, astro) {
   const la = astro.split('\n');
   if (!la.some((l) => /^\s*<div class="callout regra"><span class="lbl">A Arte sai no Tick do Golpe<\/span>$/.test(l))) f.push('regras.astro: o rótulo do callout devia ser "A Arte sai no Tick do Golpe" (linha inteira)');
   const modos = la.find((l) => l.includes('<span class="lbl">Os dois modos</span>'));
-  if (!modos || !modos.includes('e a Arte sai no <a href="#tempo"><strong>Tick do Golpe, o penúltimo</strong></a>, ao contrário da ação comum, que no sistema Normal resolve no primeiro Tick.')) f.push('regras.astro, Os dois modos: a Arte devia sair no Tick do Golpe, o penúltimo');
+  if (!modos || !modos.includes('e a Arte sai no <a href="#tempo"><strong>Tick do Golpe, o penúltimo</strong></a>, ao contrário da ação comum, que na versão simplificada resolve no primeiro Tick.')) f.push('regras.astro, Os dois modos: a Arte devia sair no Tick do Golpe, o penúltimo');
   const dec = la.find((l) => /^\s*Não é preciso anunciar de saída até onde vai\./.test(l));
   if (!dec) f.push('regras.astro: falta o callout "Você decide no fim"');
   else for (const frase of ['No <strong>Tick do Golpe de cada ciclo</strong> você escolhe', 'O Golpe do ciclo n cai no Tick <strong>n × V − 1</strong>', 'numa ação de Velocidade 5, você decide no Tick 4; se esticar, decide de novo no 9, e outra vez no 14.', 'Só o ciclo final leva Recuperação, e o sinal esticado dura T − 1 Ticks']) {
@@ -1145,7 +1145,7 @@ function conferirOitoBis(T) {
   // 3
   comeca(C, 'A **Arte** tem a mesma forma', ['(5, 6 ou 7); ao esticar, a Velocidade que se multiplica é a do conjuro antes de esticar, pelo maior grau investido até o nível de Arte de quem conjura.'], 'Combate, parágrafo da Arte (3)');
   // 4
-  comeca(C, '<div class="callout exemplo"><span class="lbl">Exemplo</span>Duas adagas (Preparo 1)', ['golpeiam no <strong>Tick 4</strong> (a conta é a do P/G/R, em que o golpe sai no Tick do Golpe). As duas golpeiam nesse instante', 'no sistema Normal ela rolaria no 2'], 'Combate, Golpes no mesmo instante (4)');
+  comeca(C, '<div class="callout exemplo"><span class="lbl">Exemplo</span>Duas adagas (Preparo 1)', ['golpeiam no <strong>Tick 4</strong> (a conta é a do P/G/R, em que o golpe sai no Tick do Golpe). As duas golpeiam nesse instante', 'Na versão simplificada ela rolaria no 2'], 'Combate, Golpes no mesmo instante (4)');
   // 5
   comeca(C, '* **Igual:**', ['quem desistir entrega o controle ao outro.', 'Aqui o empate não segue o "empate erra" do acerto: é a regra própria da Manobra.'], 'Manobras, Igual (5)');
   comeca(K, '- **Escapar de rede, de boleadeira, de Arte que prende e de agarrão.**', ['Quem está **Agarrado** não rola: quando quem o controla erra, os papéis se invertem e ele passa a controlar, podendo continuar ou soltar'], 'Corpo e Movimento, agarrão (5)', ['só se solta quando quem o controla erra']);
@@ -1172,7 +1172,7 @@ function conferirOitoBis(T) {
   // 12
   comeca(A, '<p class="muted">A <strong>Máxima</strong> é outra conta', ['Passada a Máxima, o projétil cai antes de chegar e não há jogada, no arco e na besta como no Arremesso.</p>'], 'Armas & Armaduras, Máxima (12)');
   // 13
-  comeca(C, '- **Normal** (**o padrão desta mesa**, e o sistema deste capítulo)', ['em −4. A Velocidade é a soma do Preparo, do Golpe e da Recuperação', 'num custo total de **2 × Velocidade + 2** (em pontos de Defesa somados nos Ticks da ação), seja qual for'], 'Combate, custo do Normal (13)');
+  comeca(C, '- **Versão simplificada** (o antigo Normal)', ['em −4. A Velocidade é a soma do Preparo, do Golpe e da Recuperação', 'num custo total de **2 × Velocidade + 2** (em pontos de Defesa somados nos Ticks da ação), seja qual for'], 'Combate, custo da versão simplificada (13)');
   // 14
   comeca(A, '- **Placa × Impacto**', ['= **4** de Absorção, a menor das três (empatada com a Perfuração, também 4).'], 'Armas & Armaduras, Placa × Impacto (14)');
   return f;

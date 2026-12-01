@@ -95,7 +95,7 @@ Toda arma tem **ao menos 1 Tick de Preparo**, e a conta é **Preparo = Velocidad
 | Arte, maior grau 4 | 6 | 4 | 1 | 1 |
 | Arte, maior grau 5 ou 6 | 7 | 5 | 1 | 1 |
 
-A **Haste** se divide em duas: a **média** (Lança, Bordão, Cajado, Tridente, Arpão) e a **de Guerra** (Foice Grande, Lança Longa, Alabarda, Glaive, Guisarme, Poleaxe), maior e mais lenta. No corpo a corpo o Golpe cai no Tick logo depois do Preparo, e sobram três Ticks de Recuperação. Nas armas de **tiro** (os arcos, as bestas, a Funda e o Arremesso) o Golpe cai no Tick **imediatamente antes da Recuperação**, que **toda arma de tiro tem**: quase toda a Velocidade é Preparo, e é por isso que a Besta Grande (Velocidade 15) passa **doze Ticks** armando, com a guarda aberta, um Tick de Golpe e dois de Recuperação. No sistema Normal, o padrão deste capítulo, o tiro já foi rolado na declaração (ver *Dois sistemas de tempo*); esses Ticks marcam quanto tempo a guarda fica aberta. Até o Arremesso leve tem um Tick de Recuperação depois do Golpe, o de voltar à postura.
+A **Haste** se divide em duas: a **média** (Lança, Bordão, Cajado, Tridente, Arpão) e a **de Guerra** (Foice Grande, Lança Longa, Alabarda, Glaive, Guisarme, Poleaxe), maior e mais lenta. No corpo a corpo o Golpe cai no Tick logo depois do Preparo, e sobram três Ticks de Recuperação. Nas armas de **tiro** (os arcos, as bestas, a Funda e o Arremesso) o Golpe cai no Tick **imediatamente antes da Recuperação**, que **toda arma de tiro tem**: quase toda a Velocidade é Preparo, e é por isso que a Besta Grande (Velocidade 15) passa **doze Ticks** armando, com a guarda aberta, um Tick de Golpe e dois de Recuperação. Na versão simplificada (ver *Dois sistemas de tempo*), o tiro já foi rolado na declaração, e esses Ticks marcam quanto tempo a guarda fica aberta. Até o Arremesso leve tem um Tick de Recuperação depois do Golpe, o de voltar à postura.
 
 A **Arte** tem a mesma forma, com 1 Tick de Recuperação, e a Velocidade vem do maior grau investido na conjuração (5, 6 ou 7); ao esticar, a Velocidade que se multiplica é a do conjuro antes de esticar, pelo maior grau investido até o nível de Arte de quem conjura. Ela sai no **Tick do Golpe, o penúltimo da Velocidade** (a Velocidade menos um), e não no último: na Velocidade 5 o Preparo ocupa os Ticks 1 a 3, o Golpe é o Tick 4 e a Recuperação é o 5; na Velocidade 7, o Golpe é o Tick 6. Quem vê a Arte se juntar tem o Preparo mais o Golpe de aviso, de **4 a 6 Ticks**. A Recuperação da Arte cobra −2, como a de qualquer ataque. Esticar a conjuração, que se decide a cada Tick de Golpe, está em *Passar do seu limite*, em As Artes.
 
@@ -113,7 +113,7 @@ Quem quer acertar melhor pode gastar mais tempo no golpe: **Mirar é aumentar o 
 
 ### Distância e tempo de voo
 
-Cada arma de tiro tem uma **Efetiva** (a coluna Efetiva em [Armas & Armaduras](/regras/armas-e-armaduras)): a distância até a qual a distância não atrapalha a mira. **Além dela, cada meia Efetiva custa −3 no acerto, sem teto**: com a Efetiva E e o alvo a uma distância d, são n = ⌈(d − E) ÷ (E ÷ 2)⌉ passos, e a penalidade é −3 × n. Ela entra na jogada de acerto, e não na Defesa do alvo. No sistema P/G/R o projétil também leva tempo, e o tempo é o mesmo n:
+Cada arma de tiro tem uma **Efetiva** (a coluna Efetiva em [Armas & Armaduras](/regras/armas-e-armaduras)): a distância até a qual a distância não atrapalha a mira. **Além dela, cada meia Efetiva custa −3 no acerto, sem teto**: com a Efetiva E e o alvo a uma distância d, são n = ⌈(d − E) ÷ (E ÷ 2)⌉ passos, e a penalidade é −3 × n. Ela entra na jogada de acerto, e não na Defesa do alvo. O projétil também leva tempo, e o tempo é o mesmo n:
 
 - **Até a Efetiva**, o projétil chega no **mesmo Tick do Golpe**.
 - **Cada incremento além dela soma 1 Tick** entre o Golpe e a chegada: −3 no acerto e +1 Tick de voo, por incremento.
@@ -124,16 +124,16 @@ Cada arma de tiro tem uma **Efetiva** (a coluna Efetiva em [Armas & Armaduras](/
 
 <div class="callout exemplo"><span class="lbl">Exemplo</span>A <strong>Adaga de Arremesso</strong> (Efetiva 10 m) contra um alvo a <strong>25 m</strong>: n = 3, <strong>−9</strong> no acerto, e o projétil chega <strong>3 Ticks depois do Golpe</strong>. O <strong>Arco Longo</strong> (Efetiva 50 m) contra um alvo a <strong>150 m</strong>: n = 4, <strong>−12</strong>, chega 4 Ticks depois. Na Máxima do arco (Arco Longo com Força 3: 250 m): n = 8, <strong>−24</strong>, 8 Ticks de voo.</div>
 
-**O sistema Normal não tem tempo de voo**: o tiro continua rolado na declaração, e o projétil chega no mesmo instante. Isso favorece um pouco quem atira de longe, e é aceito: o equilíbrio do jogo é medido no P/G/R.
+**A versão simplificada não tem tempo de voo**: o tiro continua rolado na declaração, e o projétil chega no mesmo instante.
 
 **Projéteis do corpo.** Quem cospe, lança espinhos ou dispara um jato contra um alvo rola **o maior entre Vigor, Destreza e Percepção + Atirador**. A anatomia faz as vezes de arma; o treino é o do tiro. Se o jato cobre uma área, não há jogada de ataque: quem está na área se defende, como em toda área.
 
-## Dois sistemas de tempo, e qual é o padrão
+## Dois sistemas de tempo: o P/G/R e a versão simplificada
 
 Existe mais de um jeito de jogar esta mesma régua, e o que muda é o **quanto** se separam Preparo, Golpe e Recuperação em Ticks distintos.
 
-- **Normal** (**o padrão desta mesa**, e o sistema deste capítulo): a ação resolve inteira no Tick da declaração, com a Defesa em −2 durante o Preparo e −4 no Tick do golpe, exatamente como descrito acima, e **−2 até a próxima ação** pelo ataque que acabou de fazer (a Guarda sob pressão). **Rola-se ao declarar**, em todo golpe de arma: o acerto e o dano valem no Tick da declaração, e o Preparo e o Golpe que vêm depois só marcam a Defesa em −2 e em −4. A Velocidade é a soma do Preparo, do Golpe e da Recuperação, e a Defesa fica aberta em todos os Ticks da ação, num custo total de **2 × Velocidade + 2** (em pontos de Defesa somados nos Ticks da ação), seja qual for a divisão entre Preparo e Recuperação. A **Arte** é a exceção: só o tamanho de cada parâmetro se declara no primeiro Tick, e a Arte rola e produz o efeito no Tick do Golpe, o penúltimo da Velocidade (ver O tempo da Arte, em As Artes). Não há um Tick isolado de Recuperação: a Velocidade inteira empurra a próxima ação, e é por isso que este capítulo fala em "Velocidade" e raramente em "Recuperação" sozinha.
-- **Três fases (P/G/R)**, usado na mesa tática (o Grid): a mesma Velocidade se abre em Ticks separados de verdade. Todo gesto de ataque **telegrafa** (tem sempre ao menos 1 Tick de Preparo: dá para ver e interromper, não só o de quem conjura), e a Recuperação cobra **−2 de Defesa por golpe ainda pendurado**, a mesma Guarda sob pressão do Normal, além do Preparo e do Golpe. No Preparo ainda dá para desistir; na Recuperação já não dá, só dá para pagar. A variante **Simultâneo (Tick a Tick)** é a mesma física do P/G/R rodando um Tick por vez no tabuleiro digital, com o deslocamento acontecendo passo a passo.
+- **Três fases (P/G/R)**, a regra básica deste capítulo: a mesma Velocidade se abre em Ticks separados de verdade, e a jogada é rolada **no Golpe**, e não ao declarar. Todo gesto de ataque **telegrafa** (tem sempre ao menos 1 Tick de Preparo: dá para ver e interromper, não só o de quem conjura), e a Recuperação cobra **−2 de Defesa por golpe ainda pendurado**, a mesma Guarda sob pressão que a versão simplificada usa, além do Preparo e do Golpe. No Preparo ainda dá para desistir; na Recuperação já não dá, só dá para pagar. A variante **Simultâneo (Tick a Tick)** é a mesma física do P/G/R rodando um Tick por vez no tabuleiro digital, com o deslocamento acontecendo passo a passo; o tabuleiro só representa o combate e ajuda o Mestre a contar os Ticks, e o jogo não depende dele.
+- **Versão simplificada** (o antigo Normal), que conta cada ação só pela Velocidade: a ação resolve inteira no Tick da declaração, com a Defesa em −2 durante o Preparo e −4 no Tick do golpe, exatamente como descrito acima, e **−2 até a próxima ação** pelo ataque que acabou de fazer (a Guarda sob pressão). **Rola-se ao declarar**, em todo golpe de arma: o acerto e o dano valem no Tick da declaração, e o Preparo e o Golpe que vêm depois só marcam a Defesa em −2 e em −4. A Velocidade é a soma do Preparo, do Golpe e da Recuperação, e a Defesa fica aberta em todos os Ticks da ação, num custo total de **2 × Velocidade + 2** (em pontos de Defesa somados nos Ticks da ação), seja qual for a divisão entre Preparo e Recuperação. A **Arte** é a exceção: só o tamanho de cada parâmetro se declara no primeiro Tick, e a Arte rola e produz o efeito no Tick do Golpe, o penúltimo da Velocidade (ver O tempo da Arte, em As Artes). Não há um Tick isolado de Recuperação: a Velocidade inteira empurra a próxima ação. Esta versão também não tem tempo de voo: o tiro rola na declaração, e o projétil chega no mesmo instante.
 
 <p class="muted">Na mesa presencial, todos que agem no mesmo Tick rolam juntos; a ordem de resolução serve só para anotar.</p>
 
@@ -197,7 +197,7 @@ Ao desferir os dois golpes:
 - cada golpe rola o próprio acerto e o próprio dano, com a arma daquela mão (a Força soma uma vez em cada);
 - podem cair no **mesmo alvo** ou em **alvos diferentes**, um por mão.
 
-No sistema P/G/R a dupla ganha **um Tick de Golpe para cada mão**, as duas a −1d6, e o ciclo muda pouco:
+Na regra básica, a dupla ganha **um Tick de Golpe para cada mão**, as duas a −1d6, e o ciclo muda pouco:
 
 | Dupla | Preparo | Golpes | Recuperação | Ciclo |
 |---|:---:|:---:|:---:|:---:|
@@ -208,7 +208,7 @@ No par de leves o segundo Golpe **come um Tick de Recuperação**, e o ciclo nã
 
 **Dois Punhos contam como duas armas leves**, cada um com as estatísticas dos Punhos (1/1/3). Fazem par para a empunhadura dupla (a linha do par de leves), para a Rajada (teto de 3 golpes, o da classe leve), para o Bloqueio (+1 cada) e contam como **2 ataques** para a Guarda sob pressão. **Só as mãos fazem par**: os dois punhos e qualquer mão que conta como arma (a Mão de Ferro, por exemplo). Chute, mordida, cauda e patas de animal seguem a regra de que nada dá ataque extra sem dizer que dá: são opções de ataque, não um par.
 
-A dupla de armas de Velocidades diferentes fica a critério do Mestre: o ciclo é o da arma **mais lenta** das duas, em qualquer mão que ela esteja. Uma adaga na mão hábil e uma espada longa na inábil têm o ciclo da dupla com a espada, 7 Ticks (a Velocidade 6 dela mais 1, como na tabela acima), como se ela estivesse na mão hábil. Isso é do P/G/R. No sistema Normal, a dupla tem a Velocidade da arma mais lenta, 6.
+A dupla de armas de Velocidades diferentes fica a critério do Mestre: o ciclo é o da arma **mais lenta** das duas, em qualquer mão que ela esteja. Uma adaga na mão hábil e uma espada longa na inábil têm o ciclo da dupla com a espada, 7 Ticks (a Velocidade 6 dela mais 1, como na tabela acima), como se ela estivesse na mão hábil. Esse é o básico: 7. Na versão simplificada, a dupla tem a Velocidade da arma mais lenta, 6.
 
 O preço não está tanto nos dados (pela régua da Margem, um golpe que **encosta** já rende quase todo o dano), e sim na **exposição**: cada ataque que você faz baixa a Esquiva e o Bloqueio (ver *Guarda sob pressão*), então brigar com as duas mãos derruba a sua guarda o **dobro** de um golpe só, até a sua próxima ação.
 
@@ -218,7 +218,7 @@ Uma **arma de duas mãos** ocupa as duas e não permite o segundo ataque; um **e
 
 ## Manobras: agarrar, derrubar, empurrar
 
-Controlar alguém em vez de feri-lo é uma **Manobra**: agarrar, derrubar ou empurrar. É um ataque desarmado, rola-se ao declarar, como em todo golpe, e conta como ataque feito para a Guarda sob pressão. Na Manobra quem pesa é a **massa**, e não o tamanho: o bônus de tamanho do acerto não entra em agarrar, derrubar e empurrar (ver *Massa nas Manobras*, abaixo). Uma Proeza pode transformar um soco que acerta em agarrão.
+Controlar alguém em vez de feri-lo é uma **Manobra**: agarrar, derrubar ou empurrar. É um ataque desarmado, rola-se como em todo golpe, e conta como ataque feito para a Guarda sob pressão. Na Manobra quem pesa é a **massa**, e não o tamanho: o bônus de tamanho do acerto não entra em agarrar, derrubar e empurrar (ver *Massa nas Manobras*, abaixo). Uma Proeza pode transformar um soco que acerta em agarrão.
 
 **Agarrar.** Jogada de ataque: Força ou Destreza (à escolha, normalmente a maior) + Briga, mais a Centelha como em qualquer ataque (2 × menor entre Centelha e Briga), contra a **Defesa de agarrão** do alvo. A Defesa de agarrão é passiva: (Força ou Destreza + Briga ou Atletismo) × 2 + 2 × menor(Centelha, Habilidade usada), sempre o maior de cada par.
 
@@ -462,11 +462,11 @@ O espelho da Investida. Se investir é gastar o Preparo **correndo**, recarregar
 
 <p class="formula">Arma com <strong>recarga</strong> (as três bestas): durante o Preparo você <strong>não se desloca</strong>, e isso inclui o primeiro Tick de graça</p>
 
-É a única arma do jogo que perde o passo grátis. O arqueiro recua e dispara; o besteiro planta os pés e conta os Ticks. O tiro continua saindo no Tick do Golpe, como em toda arma de tiro: o que a besta perde é o passo, não o disparo. No sistema Normal, o tiro já foi rolado na declaração; o Preparo só marca a guarda aberta.
+É a única arma do jogo que perde o passo grátis. O arqueiro recua e dispara; o besteiro planta os pés e conta os Ticks. O tiro continua saindo no Tick do Golpe, como em toda arma de tiro: o que a besta perde é o passo, não o disparo. Na versão simplificada, o tiro já foi rolado na declaração; o Preparo só marca a guarda aberta.
 
-O preço é grande porque o ciclo é grande. A **Besta Grande** custa **15 Ticks**, e o Preparo dela é de **doze Ticks**: são doze Ticks de manivela, imóvel, com a Defesa em **−2** o tempo todo (o mesmo −2 de qualquer Preparo: ele não cresce, mas também não alivia), e só então o virote sai (no sistema Normal ele já foi rolado na declaração, e esses Ticks só marcam a guarda aberta). É exatamente a vulnerabilidade que o **pavês** existe para cobrir, e é por isso que o livro chama o pavês de parede portátil do besteiro.
+O preço é grande porque o ciclo é grande. A **Besta Grande** custa **15 Ticks**, e o Preparo dela é de **doze Ticks**: são doze Ticks de manivela, imóvel, com a Defesa em **−2** o tempo todo (o mesmo −2 de qualquer Preparo: ele não cresce, mas também não alivia), e só então o virote sai (na versão simplificada ele já foi rolado na declaração, e esses Ticks só marcam a guarda aberta). É exatamente a vulnerabilidade que o **pavês** existe para cobrir, e é por isso que o livro chama o pavês de parede portátil do besteiro.
 
-<div class="callout exemplo"><span class="lbl">Exemplo</span>Bram, de Besta Média (Velocidade 12), declara o tiro no Tick 0 e, no sistema Normal, rola ali mesmo. Ele fica dos Ticks 0 ao 8 em Preparo, sem sair do lugar, no Tick 9 em Golpe, com a guarda em −4, e os Ticks 10 e 11 são de Recuperação. Um espadachim de espada longa (Velocidade 6) atravessa esse mesmo intervalo golpeando duas vezes, e andando nos dois. Se Bram precisar sair do caminho de uma investida no Tick 7, a saída é a mesma de qualquer um pego no meio de um Preparo: o desvio de emergência, a 1 Tick por metro, fora da vez.</div>
+<div class="callout exemplo"><span class="lbl">Exemplo</span>Bram, de Besta Média (Velocidade 12), declara o tiro no Tick 0. Ele fica dos Ticks 0 ao 8 em Preparo, sem sair do lugar, e no Tick 9 em Golpe rola o tiro, com a guarda em −4, e os Ticks 10 e 11 são de Recuperação. Um espadachim de espada longa (Velocidade 6) atravessa esse mesmo intervalo golpeando duas vezes, e andando nos dois. Se Bram precisar sair do caminho de uma investida no Tick 7, a saída é a mesma de qualquer um pego no meio de um Preparo: o desvio de emergência, a 1 Tick por metro, fora da vez.</div>
 
 <p class="muted">O que acontece com os Ticks já investidos quando o besteiro se mexe (perde tudo, ou a recarga apenas pausa) ainda não foi decidido, e o Grid não trava o passo sozinho: por enquanto é o Mestre que segura.</p>
 
@@ -572,7 +572,7 @@ No Total, as Defesas zeradas são a Esquiva e o Bloqueio, e **não** a Defesa de
 
 Quando dois golpes caem no **mesmo Tick**, os dois atacantes estão abertos ao mesmo tempo: cada um ataca contra a guarda comprometida do outro. Não importa quem a mesa resolveu primeiro: a escada se lê pela **agenda**, e não pela ordem em que as jogadas foram narradas.
 
-<div class="callout exemplo"><span class="lbl">Exemplo</span>Duas adagas (Preparo 1) declaradas no <strong>Tick 3</strong> golpeiam no <strong>Tick 4</strong> (a conta é a do P/G/R, em que o golpe sai no Tick do Golpe). As duas golpeiam nesse instante, então as duas estão em <strong>−4</strong>: cada uma ataca uma Defesa aberta. Se uma delas fosse uma espada longa (Preparo 2) declarada no <strong>Tick 2</strong>, no sistema Normal ela rolaria no 2, mas o Golpe dela também cairia no 4: no Tick 4 a guarda dela estaria em −4, a mesma das adagas. O golpe dela já rolou no 2, contra a guarda que a adaga tinha então; o Tick 4 só marca a Defesa dela.</div>
+<div class="callout exemplo"><span class="lbl">Exemplo</span>Duas adagas (Preparo 1) declaradas no <strong>Tick 3</strong> golpeiam no <strong>Tick 4</strong> (a conta é a do P/G/R, em que o golpe sai no Tick do Golpe). As duas golpeiam nesse instante, então as duas estão em <strong>−4</strong>: cada uma ataca uma Defesa aberta. Se uma delas fosse uma espada longa (Preparo 2) declarada no <strong>Tick 2</strong>, o Golpe dela também cairia no 4, e o golpe rola ali: no Tick 4 a guarda dela estaria em −4, a mesma das adagas. Na versão simplificada ela rolaria no 2, contra a guarda que a adaga tinha então, e o Tick 4 só marcaria a Defesa dela.</div>
 
 <p class="muted">Vale a pena dizer por que a regra é essa: se a guarda de quem ainda não narrou a jogada contasse como inteira, a jogada certa seria sempre <em>deixar o outro atacar primeiro</em>, e a vantagem de ter rolado bem na Iniciativa se voltaria contra quem a ganhou.</p>
 
@@ -611,7 +611,7 @@ Cada inimigo extra desgasta a sua guarda, e cada golpe que **você** desfere tam
 
 <div class="callout regra"><span class="lbl">Guarda sob pressão</span>Cada ataque que você <strong>faz ou recebe</strong> reduz sua <strong>Esquiva e Bloqueio em −2</strong> (cada golpe de uma Rajada e cada Manobra é um ataque), e o efeito <strong>acumula até a sua próxima ação</strong>: quando você age, a guarda se refaz e o acúmulo zera. <strong>O golpe não desconta a si mesmo:</strong> o primeiro ataque recebido bate na Defesa cheia, e o segundo já pega −2. <strong>Sem teto:</strong> ninguém desvia de uma dúzia de golpes. Atacar te expõe (e atacar com as <strong>duas mãos</strong>, o dobro); ser cercado te expõe muito mais. Um único oponente brilhante resiste a alguns fracos, mas a maré da multidão acaba furando qualquer guarda.</div>
 
-No sistema P/G/R, o tiro com tempo de voo conta como **recebido** no Tick da **chegada** (ver *Distância e tempo de voo*), e não no do Golpe.
+Na regra básica, o tiro com tempo de voo conta como **recebido** no Tick da **chegada** (ver *Distância e tempo de voo*), e não no do Golpe.
 
 A posição fecha o cerco: quem ataca pelo **flanco ou pelas costas** ganha o **−2 na Defesa** do alvo, porque ele não pode voltar a melhor guarda contra todos ao mesmo tempo. Dois inimigos coordenados (um prendendo a frente, outro contornando) combinam a penalidade de pressão com a de flanco: é assim que o número vira vantagem tática, e não só mais dados.
 
