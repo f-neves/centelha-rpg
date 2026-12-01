@@ -545,8 +545,9 @@ const EX_CONTA: [string, string, number][] = [
     <h2>Guardar um feitiço</h2>
     <p>Dá para conjurar agora e soltar depois. O Mana é pago na hora de guardar, e o feitiço fica <strong>comitado</strong>: parte da cabeça do feiticeiro continua segurando aquilo o tempo todo. Enquanto estiver guardado, o <strong>Raciocínio</strong> paga a conta.</p>
     <div class="callout regra"><span class="lbl">O preço da espera</span>
-      <strong>Passivo:</strong> o Raciocínio conta como <strong>um nível mais baixo</strong> em tudo que é calculado com ele (Iniciativa, Defesa Mental e afins). &nbsp; <strong>Ativo:</strong> <strong>−1d6</strong> em qualquer rolagem que use Raciocínio. Soltar o feitiço, ou desfazê-lo, devolve o Raciocínio na hora.
+      <strong>Passivo:</strong> cada feitiço guardado tira <strong>mais um nível</strong> de Raciocínio em tudo que é calculado com ele (Iniciativa, Defesa Mental e afins). &nbsp; <strong>Ativo:</strong> <strong>−1d6</strong> em qualquer rolagem que use Raciocínio, um só, quantos forem os feitiços. &nbsp; <strong>Teto:</strong> o Raciocínio não cai abaixo de 1, então o máximo é <strong>Raciocínio − 1</strong> feitiços guardados. &nbsp; <strong>Prazo:</strong> o feitiço guardado não vence com o tempo: o Mana já foi pago, e a atenção presa é o preço. Soltar o feitiço, ou desfazê-lo, devolve o nível dele na hora.
     </div>
+    <p class="muted">Exemplo: com Raciocínio 3, dá para guardar até 2 feitiços (3 − 1). Com os dois guardados, o Raciocínio conta como 1 no Passivo, e o Ativo continua −1d6.</p>
 
     <h2>Fraqueza e resistência</h2>
     <p>Quase nenhuma criatura tem uma. Elas aparecem no sobrenatural (a múmia com o fogo, a luz e o sagrado; o vrock, um demônio, com a luz e o sagrado; o golem de gelo com o fogo) e no material de que a criatura é feita: o que é de folha, madeira, palha ou gelo teme o fogo; o que é de fogo ou de terra teme a água; o que é de metal ou pedra resiste ao fogo.</p>
@@ -576,7 +577,6 @@ const EX_CONTA: [string, string, number][] = [
         {FONTE.pendencias.map((p: string) => <li>{p}</li>)}
         <li>Preencher <strong>fraquezas</strong> e <strong>resistências</strong> nas criaturas do bestiário; a regra das duas já está fechada acima.</li>
         <li>Treze Efeitos <strong>elementais</strong> ainda estão sem número.</li>
-        <li>Se a penalidade de guardar feitiço acumula por feitiço, e se há teto de quantos dá para carregar.</li>
         <li><strong>Área × Volume está em revisão.</strong> A escada de Volume, a tabela de estado da matéria e o corte entre corpo e jurisdição podem mudar juntos.</li>
         {MANI.emAvaliacao.map((p: string) => <li><strong>Manifestação:</strong> {p}</li>)}
         {TEMPO.aRevisar.map((p: string) => <li><strong>Tempo e área:</strong> {p}</li>)}

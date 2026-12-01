@@ -11,7 +11,7 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
 > pela **distância**, que é como a regra em seis linhas do doc está escrita, e a A21 e a A22 seguem
 > abertas na caixa "Em revisão" da própria página.
 
-- [ ] **A1 · [AUTOR-REGRA] Guardar um feitiço: os limites.** A regra base está no site (paga o Mana na
+- [x] **~~A1 · [AUTOR-REGRA] Guardar um feitiço: os limites.~~ DECIDIDA (T50, D-418), em 2026-12-01:** cada feitiço guardado tira mais um nível de Raciocínio no Passivo; o −1d6 do Ativo é um só, quantos forem os feitiços; o Raciocínio não cai abaixo de 1, então o máximo é (Raciocínio − 1) feitiços guardados; o feitiço guardado não vence com o tempo. Texto em `/artes/regras` ("Guardar um feitiço") e em `regras.json` `arcano.guardar`. A regra base está no site (paga o Mana na
   hora, Raciocínio conta um nível abaixo e −1d6 nas rolagens enquanto carrega). Falta: a penalidade
   **acumula** por feitiço guardado? Há **teto** de quantos dá para carregar? O feitiço guardado
   **vence** com o tempo?
