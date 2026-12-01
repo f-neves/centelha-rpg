@@ -1725,6 +1725,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T41 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 129-decisoes.
 - Estado: aplicada no ramo `decisoes-t41` (`combate.md`).
 
+### D-411 · T42: Golpe Velado, Foice Grande −8, Besta Grande −10, Funda −8 [tags: combate, golpe-velado, armas, t42, d-406]
+- Data: 2026-12-01
+- Decisão (autor, 01/12/2026, 10:24), entre Foice Grande −8/Besta Grande −10/Funda −8, Foice Grande −6 como exceção/Besta Grande −10/Funda −6, ou Foice Grande −8 com Besta Grande e Funda proibidas: "Recomendado".
+- Contexto: completa a D-406, que deixou Besta Grande, Funda e Azagaia com atlatl sem linha. A Foice Grande segue a classe dela (Haste de Guerra, −8) e entra como exemplo na linha das hastes; a Besta Grande fica em −10, com o Arco Longo e Composto e a Besta Média; a Funda fica em −8. Nenhuma outra linha da tabela muda. A Azagaia com atlatl continua sem linha (não foi decidida). Nada que o capítulo diga da Funda ou da Besta Grande em outra tabela (as classes de Preparo) contradiz as novas linhas.
+- Origem: T42 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; observações da Revisora na consulta 046; prompt 130-decisoes.
+- Estado: aplicada no ramo `decisoes-t41` (`combate.md`, tabela do Golpe Velado).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
