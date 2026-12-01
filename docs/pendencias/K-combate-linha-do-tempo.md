@@ -151,8 +151,8 @@ revistos por ela.
     para −1d6), e o livro diz −1d6 nas duas. Nada muda agora.
 - [ ] **K19 · [FAZER] [ESPERA: a T7 e a T8; quem move: o Arquiteto] A cadeia foi medida só na arma leve.** Na média e na pesada cada elo custa 2
   e 3 Ticks, e as três curvas de freio não foram varridas ali. Bateria `--so T`.
-- [ ] **K21 · [AUTOR-REGRA] [FAZER/DECIDIR] As armas versáteis: a regra, a lista e o preço da forma de duas
-  mãos.** Esclarecido em 20/08/2026, e o catálogo diverge da regra em quase tudo.
+- [x] **~~K21 · [AUTOR-REGRA] [FAZER/DECIDIR] As armas versáteis: a regra, a lista e o preço da forma de duas
+  mãos.~~ DECIDIDA (T47, D-416): vale a decisão de 20/08, aplicada por etapas, em 2026-12-01.** A regra e a lista entraram no livro (`armas-e-armaduras.md`); os dados NÃO mudaram, porque o `motor.ts` (ficha e mesa) lê a tag `versátil` e marcá-la mudaria o dano do Grid (T21). O que resta virou a K40 (marcar os dados e o Rust), a K41 (o preço da forma de duas mãos) e a K42 (a divergência conhecida da espada longa). Esclarecido em 20/08/2026, e o catálogo diverge da regra em quase tudo.
   - **A regra:** a arma **versátil** pode ser usada com uma mão (Força **×1**) ou com as duas
     (Força **×2**). A exceção segue sendo a haste de estocada, que fere por alcance e não soma o
     dobro. **A espada longa NÃO é versátil: é arma de duas mãos**, a versão grande da espada.
@@ -380,6 +380,10 @@ revistos por ela.
   rate (a 45 m, P=0 dá 28,3% e P=2 dá 13,4%, que é a §7 publicada); com −2, o Preparo **paga** (a
   45 m, P=0 dá 11,7% e P=5 dá 54,0%). **O K4 não pode ser decidido antes disto.**
   **Fechado na revisão da rodada 94 (23/09/2026), com prova:** `b6af150` (19/08/2026). O `scripts/lib-tempo.mjs` diz no cabeçalho que o motor cobrava em dobro até essa data, e guarda o regime antigo em `pressaoDupla`.
+- [ ] **K40 · [FAZER] [FRENTE RUST / FICHA FUTURA] Armas versáteis nos dados e no site em Rust (T47, 01/12/2026).** Quando o site em Rust estiver finalizado (como na T38) ou quando se puder mexer na ficha e no Grid (T21): (1) a `espada-longa` passa a 2 mãos, sem a tag `versátil`, nos dados (`armas.json`) e na ficha; (2) marcar `versátil` em `machado`, `maca`, `picareta-de-guerra` e `espada-serrilhada`, e a `lanca` versátil sem o ×2 (haste de estocada). Isso não foi feito agora porque `src/lib/motor.ts` lê a tag (linhas 624, 912 e 939: o ×2 com as duas mãos e a versão "2 mãos" da ficha) e `ataqueDaArma` serve a ficha, a mesa e o Grid; marcar a tag mudaria o dano em jogo; (3) entram no catálogo as armas que faltam: espada comum, martelo de uma mão, porrete e as versões grandes de machado, maça, picareta e serrilhada, com preço pela conta da A-034. O rpg-system não tem lugar próprio para pendências da frente Rust: este item é o registro.
+- [ ] **K41 · [AUTOR-REGRA] [MEDIÇÃO] O custo da forma de duas mãos das armas versáteis (T47).** Hoje a forma de duas mãos é upgrade grátis (a espada longa a duas mãos vence a de uma em 72,9% dos duelos, medido em 20/08). Candidatos: +1 de Velocidade, Força ×1,5, ou dado sem Margem. A comparação justa com escudo e segunda arma depende da K14. Medir antes de decidir.
+- [ ] **K42 · [FAZER] [DIVERGÊNCIA CONHECIDA] A espada longa: o livro diz duas mãos, a ficha e o catálogo dizem uma (T47).** Até o K40, o livro (`armas-e-armaduras.md`) trata a Espada Longa como arma de duas mãos, a versão grande da espada, e a ficha atual e o `armas.json` a tratam como arma de uma mão com a tag `versátil` (a coluna Mãos do capítulo segue o catálogo e é travada por `test-capitulo-armas.mjs`). A linha da tabela do capítulo diz isso. Não é erro a corrigir agora: é a etapa seguinte da decisão.
+
 - [x] **K14 · [DECIDIR] A bancada só mede o canto "todo mundo esquiva".** O motor tem **uma**
   Defesa e ignora a `defesaArma`, que pelo `defesas.md:67` entra **só no Bloqueio**
   (`Bloqueio = (Des + Bloqueio)×2 + Centelha + Esp + defesa da arma`). Todo número de equilíbrio
