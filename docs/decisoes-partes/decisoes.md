@@ -1718,6 +1718,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Contexto: o bônus das duas Técnicas vale em Prontidão, Investigação e na Percepção Passiva; não vale no ataque com arco ou besta nem nas outras Habilidades de Percepção. O texto passa a nomear as Habilidades. Sentidos Apurados: "+3 em Prontidão, Investigação e na Percepção Passiva (as jogadas de notar; não no ataque com arco ou besta); nunca é pego totalmente de surpresa." Percepção Aguçada: o "+4 em Percepção" nomeia as mesmas jogadas, com o resto do texto e a frase de substituição. A soma de +7 citada na varredura não vale mais: a Percepção Aguçada substitui a Sentidos Apurados (os +4 não somam com o +3). O campo `efeito` ("bonus") não muda: o selo "+3" e o "+4" de /tecnicas seguem valendo. Nenhum código da ficha, da mesa ou do Grid lê as duas Técnicas. A águia gigante (`bestiario/aguia-gigante.json`) traz "Sentidos Apurados (Técnica): +3 na Percepção", que não foi mudado (fica para consulta). Aberto em seguida: se o bônus pesa na Dificuldade do Golpe Velado (T37). O item V-1e-D31 era da varredura de 26/11 e não tinha linha em `docs/pendencias/`.
 - Origem: T40 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompt 127-decisoes.
 - Estado: aplicada no ramo `decisoes-t39` (`tecnicas.json`).
+- Nota (01/12/2026): a águia gigante (`src/data/bestiario/aguia-gigante.json`) passou a seguir a T40: "Sentidos Apurados (Técnica): +3 em Prontidão, Investigação e na Percepção Passiva". Aplicado pelo `aplica-alteracoes.mjs`; `monsters.json` regerado (só o texto); nenhum número calculado mudou.
 
 ### D-410 · T41: Sentidos Apurados e Percepção Aguçada somam uma vez na Dificuldade do Golpe Velado [tags: combate, golpe-velado, tecnicas, percepcao, t41, d-406]
 - Data: 2026-12-01
@@ -1732,6 +1733,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Contexto: completa a D-406, que deixou Besta Grande, Funda e Azagaia com atlatl sem linha. A Foice Grande segue a classe dela (Haste de Guerra, −8) e entra como exemplo na linha das hastes; a Besta Grande fica em −10, com o Arco Longo e Composto e a Besta Média; a Funda fica em −8. Nenhuma outra linha da tabela muda. A Azagaia com atlatl continua sem linha (não foi decidida). Nada que o capítulo diga da Funda ou da Besta Grande em outra tabela (as classes de Preparo) contradiz as novas linhas.
 - Origem: T42 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; observações da Revisora na consulta 046; prompt 130-decisoes.
 - Estado: aplicada no ramo `decisoes-t41` (`combate.md`, tabela do Golpe Velado).
+- Nota (01/12/2026): as linhas de arremesso da tabela do Golpe Velado ganharam exemplos do catálogo, pela classe do capítulo de Armas: leve (Shuriken, Mini-faca, Kunai), médio (Adaga de Arremesso, Plumbata) e pesado (Machado de Arremesso, Azagaia, Pilum). Só exemplos, sem número novo.
 
 ### D-412 · T43 (G2): o custo da Especialidade vai para a revisão dos custos de XP; ela continua com o que representa [tags: especialidade, xp, custos, g2, t43, adiado]
 - Data: 2026-12-01
@@ -1746,6 +1748,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Contexto: Besta Pequena 300, Média 550 e Grande 950 pc (`armas.json`; capítulo `custo-qualidade-e-equipamento.md`), como preço de catálogo. As bestas ficaram fora da conta da A-034 ("custo = tempo da tabela de fabricação × salário do produtor; preço = 1,2 × custo base"): a tabela de fabricação (`acoes-oficio-e-mundo.md`) tem uma linha só, "Arco longo, besta". O aviso "Provisório" do capítulo diz que o preço das bestas é de catálogo, sem conta de fabricação, e que a Grande é peça de arsenal. Nenhum preço muda. A G41 fecha como decidida e volta junto da reconciliação de preços (G25, G36 a G39).
 - Origem: T44 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; G41 em `docs/pendencias/G-acoes-sistema.md`; prompt 132-decisoes.
 - Estado: aplicada no ramo `decisoes-t41` (`custo-qualidade-e-equipamento.md`); G41 fechada.
+- Nota (01/12/2026): a G41 cita também a G40 (preços provisórios de baixa confiança, sem linha de fabricação) na ligação com a reconciliação de preços.
 
 ### D-414 · T45 (G80): o teto de renda do lugar fica no ganho bruto, com a Forma 1 [tags: economia, renda, teto, servicos, forma-1, g80, t45]
 - Data: 2026-12-01
