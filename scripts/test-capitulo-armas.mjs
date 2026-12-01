@@ -1138,8 +1138,8 @@ function conferirOitoBis(T) {
   comeca(A, 'A mão nua bloqueia **qualquer ataque armado**', ['Este é o caso que foge da regra geral, em que o Bloqueio que supera o acerto faz o golpe errar: mesmo quando o Bloqueio com as mãos supera o acerto, o golpe **acerta**, o ataque **perde os dados de Margem** e você **toma o dano da arma normalmente**'], 'Luta desarmada (1)', ['Se o Bloqueio supera o acerto, o ataque **perde']);
   // 2
   const RG = T.regras?.arcano?.tempoDaArte?.ultimoTick?.regra || '';
-  if (!RG.includes('No sistema Normal, a ação comum resolve no primeiro Tick (ou nos primeiros), e o resto da Velocidade é recuperação; no P/G/R toda ação resolve no Tick do Golpe. A ARTE')) f.push('regras.json ultimoTick.regra (2): a ação comum que resolve no primeiro Tick vale no sistema Normal, e no P/G/R resolve no Golpe');
-  if (/(^|\. )Ação comum resolve no primeiro Tick/.test(RG)) f.push('regras.json ultimoTick.regra (2): sobrou "Ação comum resolve no primeiro Tick" sem o Normal');
+  if (!RG.includes('Na versão simplificada, a ação comum resolve no primeiro Tick (ou nos primeiros), e o resto da Velocidade é recuperação; no P/G/R toda ação resolve no Tick do Golpe. A ARTE')) f.push('regras.json ultimoTick.regra (2): a ação comum que resolve no primeiro Tick vale na versão simplificada, e no P/G/R resolve no Golpe');
+  if (/(^|\. )Ação comum resolve no primeiro Tick/.test(RG)) f.push('regras.json ultimoTick.regra (2): sobrou "Ação comum resolve no primeiro Tick" sem a versão simplificada');
   const FTN = T.regras?.arcano?.feiticoTicksNota || '';
   if (!FTN.includes('ao contrário da ação comum, que no sistema Normal resolve no primeiro Tick. Ver `tempoDaArte`.')) f.push('regras.json feiticoTicksNota (2): falta o "no sistema Normal"');
   // 3
@@ -1190,7 +1190,7 @@ function conferirOitoBis(T) {
   const trocaR = (fn) => (T) => ({ ...T, regras: (() => { const x = copia(T.regras); fn(x); return x; })() });
   const mutB = realB.length ? {} : {
     '1: a mão nua que bloqueia como a regra geral': troca('cap', 'Este é o caso que foge da regra geral, em que o Bloqueio que supera o acerto faz o golpe errar: mesmo quando o Bloqueio com as mãos supera o acerto, o golpe **acerta**, o ataque', 'Se o Bloqueio supera o acerto, o ataque'),
-    '2: a ação comum sem o Normal em regras.json': trocaR((x) => { x.arcano.tempoDaArte.ultimoTick.regra = x.arcano.tempoDaArte.ultimoTick.regra.replace('No sistema Normal, a ação comum resolve', 'Ação comum resolve'); }),
+    '2: a ação comum sem a versão simplificada em regras.json': trocaR((x) => { x.arcano.tempoDaArte.ultimoTick.regra = x.arcano.tempoDaArte.ultimoTick.regra.replace('Na versão simplificada, a ação comum resolve', 'Ação comum resolve'); }),
     '2: a feiticoTicksNota sem o Normal': trocaR((x) => { x.arcano.feiticoTicksNota = x.arcano.feiticoTicksNota.replace('que no sistema Normal resolve', 'que resolve'); }),
     '3: o parêntese da Velocidade esticada': troca('comb', '; ao esticar, a Velocidade que se multiplica é a do conjuro antes de esticar, pelo maior grau investido até o nível de Arte de quem conjura.', '.'),
     '4: o exemplo dos golpes sem o P/G/R': troca('comb', ' (a conta é a do P/G/R, em que o golpe sai no Tick do Golpe)', ''),
