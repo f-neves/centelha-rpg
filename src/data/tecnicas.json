@@ -969,10 +969,10 @@
     "custo": {},
     "prereq": [],
     "aliases": [],
-    "texto": "Gastando uma ação para mirar, +3 ao ataque à distância.",
+    "texto": "Ao mirar um ataque à distância, chega ao bônus máximo do Mirar um Tick antes: 1 Tick dá +2 e 2 Ticks dão +6.",
     "pendente": false,
     "nivel": 1,
-    "efeito": "bonus"
+    "efeito": "estado"
   },
   {
     "id": "tiro-rapido",

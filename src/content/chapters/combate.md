@@ -105,6 +105,12 @@ Cada fase custa Defesa, pela mesma moeda: estar comprometido com um gesto abre a
 
 É a régua que aparece mais adiante em *Correndo* (o mesmo −4 do Tick do Golpe), na Investida e na Recarga (o −2 do Preparo) e em *Golpes no mesmo instante* (o −4 no Tick do golpe). Empunhar duas armas e golpear só com uma alivia esse −4 para **−2** no Tick do Golpe: a outra mão continua guardando. Quem tem a Técnica **Ambidestria** tem o mesmo alívio golpeando com as duas.
 
+### Mirar: mais Preparo, mais Acerto
+
+Quem quer acertar melhor pode gastar mais tempo no golpe: **Mirar é aumentar o Preparo do ataque.** Cada Tick de Preparo a mais dá **+2 de Acerto**: 1 Tick, +2; 2 Ticks, +4; 3 Ticks, +6, que é o teto. A Velocidade sobe os mesmos Ticks, pela conta de cima. Vale só para o primeiro golpe de uma Rajada, o único que tem Preparo, e o Preparo mais longo se vê e se interrompe como qualquer outro.
+
+<div class="callout exemplo"><span class="lbl">Exemplo</span>Uma espada de classe Média tem Preparo 2 e Velocidade 6. Quem mira por 2 Ticks leva o Preparo a 4, a Velocidade a 8 e o Acerto a <strong>+4</strong>; mirando os 3 Ticks, Preparo 5, Velocidade 9 e <strong>+6</strong>.</div>
+
 ### Distância e tempo de voo
 
 Cada arma de tiro tem uma **Efetiva** (a coluna Efetiva em [Armas & Armaduras](/regras/armas-e-armaduras)): a distância até a qual a distância não atrapalha a mira. **Além dela, cada meia Efetiva custa −3 no acerto, sem teto**: com a Efetiva E e o alvo a uma distância d, são n = ⌈(d − E) ÷ (E ÷ 2)⌉ passos, e a penalidade é −3 × n. Ela entra na jogada de acerto, e não na Defesa do alvo. No sistema P/G/R o projétil também leva tempo, e o tempo é o mesmo n:
@@ -485,10 +491,11 @@ Posição, cobertura e postura mudam o combate sem mudar suas fichas: todos eles
 | Defesa total (abre mão do ataque) | **+4** |
 | Alvo errático (movimento imprevisível), à distância | **+2** |
 | Atacante em terreno alto | **−2** |
-| Mirar (gasta uma ação preparando o golpe) | **−2** |
 | Alvo caído, atacado **corpo a corpo** | **−2** |
 | Alvo caído, atacado **à distância** | **+2** |
 | Flanco ou pelas costas | **−2** |
+
+<p class="muted">O <strong>Mirar</strong> não é modificador da Defesa: ele compra Acerto com Preparo, em <em>Preparo, Golpe e Recuperação</em>, mais acima.</p>
 
 <p class="muted">A <strong>postura agressiva</strong> é a exceção que mexe nos dois lados: você baixa <strong>−2</strong> a sua própria Defesa até a próxima ação em troca de <strong>+2</strong> no seu ataque. Os modificadores desta tabela, a condição, a tabela de restrição e a Guarda sob pressão (adiante) <strong>se somam todos na mesma Defesa</strong>. <strong>Os bônus têm teto, as penalidades não:</strong> os bônus de Defesa (cobertura, Defesa total, alvo errático, caído à distância, a defesa reflexiva de Proeza e as resistências à magia e à mente das criaturas, em <a href="/centelha-rpg/regras/poderes-das-criaturas">Os Poderes das Criaturas</a>) somam no máximo <strong>+6</strong>, e as penalidades <strong>não têm teto nenhum</strong>. O piso é um só: a Defesa <strong>nunca fica abaixo de 0</strong>.</p>
 
