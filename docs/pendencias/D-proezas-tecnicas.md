@@ -171,7 +171,8 @@ Detalhe em `Proezas_revisao.md`.
   cada uma é a recalibração, não a revisão de textos: o texto das Técnicas não muda antes dela. A D18 (Ambidestria, fechada em 25/11/2026) e o cansaço do
   poder inato (fechado em 25/11/2026: frase para o Mestre em `poderes-das-criaturas.md`, consulta 009, com exemplo, D-087), que a D-358 já pôs na mesma recalibração, seguem nos itens deles.
 
-- [ ] **D21 · [AUTOR-REGRA] A ficha não calcula a Rajada nem a Investida com Técnica: o Frenesi (C20) e a Investida Devastadora (C21) valem só como texto (25/11/2026).** Decididos pelo coordenador por delegação do autor (consultas 010 e 011); texto no livro e em `tecnicas.json`.
+- [ ] **D21 · [ADIADO] [DECIDIR] A ficha não calcula a Rajada nem a Investida com Técnica: o Frenesi (C20) e a Investida Devastadora (C21) valem só como texto (25/11/2026).** Decididos pelo coordenador por delegação do autor (consultas 010 e 011); texto no livro e em `tecnicas.json`.
+  - **Adiado pelo autor (01/12/2026, T38, D-407):** "Recomendado, mas anotado que vamos colocar a ficha para calcular automaticamente no futuro, quando finalizarmos o site em Rust". Hoje a ficha não calcula Técnica de nenhuma Proeza (Frenesi e Investida Devastadora seguem como texto, como todas); a ficha vai calcular as Técnicas automaticamente quando o site em Rust estiver finalizado. A anotação para a frente Rust vai por quem a coordena; este repositório não tem pendências do Rust.
   - O livro diz: Frenesi, "por 6 Ticks, suas Rajadas saem sem o −1d6 acumulado por golpe; o teto de golpes é o da arma".
   - A ficha faz: a Rajada da ficha (`ficha-pgr.ts`, `ficha-engine.ts`) não lê Técnica nenhuma; quem usa o Frenesi aplica o texto à mão. Se o autor quiser a conta na ficha, é uma passada própria (código; consulta).
   - Investida Devastadora: "+1 de dano a cada 2 m percorridos na investida, até +7"; a Investida da ficha soma a Força mais uma vez e nada mais.
