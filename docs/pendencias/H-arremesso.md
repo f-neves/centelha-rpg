@@ -43,7 +43,7 @@ está no ar, e `Arremesso_Regra.md` é a **proposta nova**, em três regimes. A 
     `armas.json`); a Efetiva do Curto passa a ser 30 m, por arma (D-072), e a Máxima sai da tabela por Força no
     arco. O H5 (Arco de Guerra) segue aberto.
   Fechado em 26/11/2026 (varredura): D-075 "Só o Arco Curto tem Força máxima padrão (3)"; `armas.json:638` `forcaCap: 3`; `armas-e-armaduras.md:18,138` "Soma Força até 3"; Efetiva do Curto 30 m (`:46`). A linha velha (Força 2, 40 m) está em `Arremesso.md:253`, que o H5 já manda marcar
-- [ ] **H7 · [DECIDIR] [GRID-CÓDIGO] A bancada de calibração não modela alcance.** Achado pela Executora em
+- [ ] **H7 · [DECIDIR] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] A bancada de calibração não modela alcance.** Achado pela Executora em
   27/09/2026, ao decidir NÃO rodar a alavanca "Arremesso contra Atirador" do item 6c do despacho
   da Regra do Quase-Acerto. `scripts/sim/motor.mjs`/`cena.mjs` (o harness) e `decisaoAutomatica`
   não modelam alcance nem posição além da distância inicial fixa da cena (as peças sempre nascem

@@ -259,7 +259,7 @@ relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`
   que decidem dano. As 9 armaduras conferidas contra `armas-e-armaduras.md:109-119` batem número
   a número com `armaduras.json`: a Adaga (Perfuração 0) resvalando contra 7 das 9 é a régua, não
   inflação de catálogo. Só na mesa, não no harness (ver **L25**). Detalhe: `docs/simulacao/CATALOGO.md`.
-- [ ] **L25 · [DÍVIDA DE PRODUTO, NÃO DE INSTRUMENTO] [GRID-CÓDIGO] O item 1.0 da Etapa 1 foi dado como feito
+- [ ] **L25 · [DÍVIDA DE PRODUTO, NÃO DE INSTRUMENTO] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O item 1.0 da Etapa 1 foi dado como feito
   e não está feito.** Ele entregou o carimbo, a migração e a tela, e **não entregou a única coisa
   que fazia o carimbo valer: alguém que leia o perfil na hora de aplicar a regra.**
 
@@ -1074,7 +1074,7 @@ relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`
   **Não é para consertar agora.** É para o mapa existir, rodar quando alguém quiser, e a lista não
   crescer sem ninguém notar.
 
-- [ ] **L29 · [A FILA DO GRID, e ela substitui a leitura antiga da `09`] [GRID-CÓDIGO] Sete
+- [ ] **L29 · [A FILA DO GRID, e ela substitui a leitura antiga da `09`] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Sete
   consertos, e o `ESTADO.md` é a fonte.** O `Pendencias` é o índice único do que está
   aberto, e até 04/09 ele não conhecia esta fila: o `93,7` só existia no `ESTADO.md`
   (achado C3 da revisora, rodada 05). A leitura completa, com procedência linha a
@@ -1218,7 +1218,7 @@ relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`
   exigiria um elenco com criatura, que esta frente decidiu não construir (frente encerrada,
   `ESTADO.md`). A conversa com a mesa segue sem número, como estava.
   Fechado em 26/11/2026 (varredura): pergunta 1 respondida em 12/09: "o dado é rolado pelos jogadores e pelo mestre, e o que chega ao Grid é o TOTAL" (`L-simulacao-simultaneo.md`); pergunta 2 (frequência de efeito de chão) era medição da bateria encerrada (`ESTADO.md`). Resíduo "quem digita o total" fica no L29
-- [ ] **L24 · [DEPOIS] [GRID-CÓDIGO] O ⏭ é um terço do trabalho do mestre, e nenhuma regra o toca.** Medido em
+- [ ] **L24 · [DEPOIS] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O ⏭ é um terço do trabalho do mestre, e nenhuma regra o toca.** Medido em
   03/09 (`09` §2.3 e §2.4): o clique de avançar o Tick são 33% dos gestos do mestre na fase de
   combate, contra 50% de classe iii e 17% de classe ii. Ele é o item mais frequente da mesa, o
   único imune a todas as quinze bandeiras, e **61% das vezes ele não produz nada** (o Tick não
@@ -1728,7 +1728,7 @@ relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`
   leitura do aviso de graça) e recalculou os números direto em `efeitos.json`, confirma que a
   proteção principal é mesmo só o despacho DOM-only, sem caminho Node-testável hoje.
 
-- [ ] **L40 · [MITIGADO EM 05/09/2026 · O CONSERTO É A MIGRAÇÃO 34] [GRID-CÓDIGO] O registro do jogador que o
+- [ ] **L40 · [MITIGADO EM 05/09/2026 · O CONSERTO É A MIGRAÇÃO 34] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O registro do jogador que o
   mestre apaga sem saber** · *só o Grid. A metade que não depende de migração está no ar; a que
   depende espera a 34.*
 
@@ -1914,7 +1914,7 @@ relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`
   o dia em que uma terceira causa aparecer (por exemplo, duas abas de mestre) a lápide sozinha
   pode não bastar.
 
-- [ ] **L41 · [PENDÊNCIA DA MESMA FAMÍLIA] [GRID-CÓDIGO] Leitura-modificação-escrita de coleção inteira a partir
+- [ ] **L41 · [PENDÊNCIA DA MESMA FAMÍLIA] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Leitura-modificação-escrita de coleção inteira a partir
   de foto local** · *a forma, nomeada em 05/09/2026, a partir do L40.*
 
   **A FORMA:** o cliente lê uma coleção, muda um elemento e grava a coleção inteira de volta. **O
@@ -2360,7 +2360,7 @@ linha de log (é o item **I2** desta lista), e isso custa **uma reescrita de at�
 move, por Tick**. Com dez perseguidores são 450 KB por Tick, e perseguição é justamente o cenário que
 o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
 
-- [ ] **L47 · [ACHADO NA REVISÃO DE 06/09/2026, SÓ REGISTRO] [GRID-CÓDIGO] O portão por literal continua dentro
+- [ ] **L47 · [ACHADO NA REVISÃO DE 06/09/2026, SÓ REGISTRO] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O portão por literal continua dentro
   da própria bancada do avanço unificado.** A linha `/golpe caindo/i.test(fim.dica)`, `scripts/test-grid-simultaneo.mjs:231`, casa contra o TÍTULO do botão "⏭" (`fim.dica`, um texto para o
   mestre ler), no mesmo arquivo que já condena essa forma para o mestre-log da REDE (o teto do
   avanço unificado, comentário perto de `cenaAvancoParaSozinho`): reescrever a frase do título
@@ -2999,7 +2999,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   garantia que está de pé pelo motivo errado, e por isso não sobrevive a uma edição inocente. O
   `ui-dialog.ts` não estava na faixa da rodada, e por isso está aqui e não como conserto.
 
-- [ ] **L99 · [GRID-CÓDIGO] [MEDIDO pela Executora na rodada 79, 16/09/2026, e a escolha fica para o dia em que
+- [ ] **L99 · [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] [MEDIDO pela Executora na rodada 79, 16/09/2026, e a escolha fica para o dia em que
   um caminho real aparecer] A trava da cura não existe no SERVIDOR, e as quatro saídas têm preço.**
   A trava da `M-21b` (passou do limite, a cura não alcança) fechou as portas de INTERFACE em
   16/09/2026: o menu do mestre, as Artes e os botões da aba Combate, com o desfazer deixado aberto
@@ -3051,7 +3051,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   verdade. **A saída que o próprio `CLAUDE.md` já descreve é a worktree por frente**, e ela continua
   não feita.
 
-- [ ] **L97 · [ACHADO pelo Arquiteto em 15/09/2026, lendo o CI] [GRID-CÓDIGO] O `test-grid` do smoke falha de
+- [ ] **L97 · [ACHADO pelo Arquiteto em 15/09/2026, lendo o CI] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O `test-grid` do smoke falha de
   forma INTERMITENTE, e a taxa medida subiu: 3 falhas em 7 execuções (16/09/2026).** As duas falhas trazem
   exatamente as mesmas duas asserções, o que afasta ruído genérico: *"a peça saiu do lugar"* e
   *"mover custa de 2 a 7 idas ao banco (foram 0)"*. **Zero idas ao banco quer dizer que o gesto de
@@ -3070,7 +3070,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   saber se o clique de arrastar chegou à página (o teste conta idas ao banco, então zero é
   silêncio total), e isso se mede instrumentando o próprio teste, não relendo o código do Grid.
 
-- [ ] **L96 · [ESCALA 1 da Revisora na rodada 75, 15/09/2026] [GRID-CÓDIGO] Duas varreduras de dano contínuo
+- [ ] **L96 · [ESCALA 1 da Revisora na rodada 75, 15/09/2026] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Duas varreduras de dano contínuo
   escrevem a Vida por motores diferentes, e só uma tem piso.** O tique de condição contínua do
   Grid chama `gravarVida`, que é `curarPv` (`src/pages/mesa/grid.astro:2683`) e só tem TETO, nunca piso; a aba
   Combate faz a MESMA varredura por `mexerVida` (`src/pages/mesa/combate.astro:1340`), e o piso dela está em `:1338`, que tem
@@ -3082,7 +3082,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   a trava da cura pelo número vai mexer nos dois pisos de qualquer jeito, e aí se mede se o
   conserto fecha este item de passagem ou se ele sobrevive.
 
-- [ ] **L95 · [GRID-CÓDIGO] [ACHADO pela Executora no levantamento da rodada 54, CONFERIDO e AMPLIADO pelo
+- [ ] **L95 · [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] [ACHADO pela Executora no levantamento da rodada 54, CONFERIDO e AMPLIADO pelo
   Arquiteto em 12/09/2026] O peso de quem é empurrado nunca vem do bestiário: o campo lido não
   existe, e a estimativa por porte responde sempre, calada.**
 
@@ -3201,7 +3201,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   → `L70`, → `L88`, → `L66` (a recusa que não chega a quem chama).
   Fechado em 26/11/2026 (varredura): o texto do item: "FEITO E FECHADO na rodada 53, em 12/09/2026 (`75bcb32`), veredito PROCEDE (`fcf778e`)"; `POSICAO_PENDENTE` em `grid.astro`; `scripts\test-l93-passocolossal-mesa.mjs` existe. O checkbox é que ficou aberto
 
-- [ ] **L92 · [ACHADO pela Executora na rodada 51, em 12/09/2026, CONFERIDO pelo Arquiteto] [GRID-CÓDIGO] O tipo
+- [ ] **L92 · [ACHADO pela Executora na rodada 51, em 12/09/2026, CONFERIDO pelo Arquiteto] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O tipo
   não protege os dublês: campo novo obrigatório numa interface passa pelo compilador e quebra em
   tempo de execução, e só se um teste exercitar aquele caminho.**
 
@@ -5173,7 +5173,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   → `L70` (a medida), → `L84` (o retorno passivo), → `L87` (o pré-requisito), → `L86`.
   Fechado em 26/11/2026 (varredura): "FEITO E FECHADO na rodada 52, em 12/09/2026 (`8d7b450`), veredito PROCEDE (`697fc29`)"; `grid.astro` `function conferirOcupacao`, `:4866` `POSICAO_PENDENTE`; `scripts\test-l88-ocupacao-detector-mesa.mjs`
 
-- [ ] **L86 · [GRID-CÓDIGO] [ACHADO pela Revisora em 12/09/2026, auditando os caminhos do `L84`, CONFERIDO pelo
+- [ ] **L86 · [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] [ACHADO pela Revisora em 12/09/2026, auditando os caminhos do `L84`, CONFERIDO pelo
   Arquiteto do lado de fora] Sete Artes marcadas como cura não curam nada no tabuleiro, e o caminho
   não está escrito.**
 
@@ -5578,7 +5578,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   somar Vida. **A Arte não fica registrada como pronta por causa desta linha**, e quem a encostar de
   novo começa por aqui.
 
-- [ ] **L87 · [ACHADO pela Revisora em 12/09/2026, na mesma auditoria] [GRID-CÓDIGO] Duas escritas de condição
+- [ ] **L87 · [ACHADO pela Revisora em 12/09/2026, na mesma auditoria] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Duas escritas de condição
   gravam no banco sem repintar a coluna de iniciativa, e uma delas não avisa a mesa.**
 
   **A grave, e é o furo real dos cinco caminhos do `L84`:**
@@ -6026,7 +6026,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
 
   **A ordem:** entra depois da frente da voz. Registrado agora com a direção escrita, não aberto.
 
-- [ ] **L69 · [ANOTADO em 10/09/2026, observação para o futuro, sem análise e sem abrir] [GRID-CÓDIGO] Nem toda
+- [ ] **L69 · [ANOTADO em 10/09/2026, observação para o futuro, sem análise e sem abrir] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Nem toda
   criatura chega pelo caminho de borda.** Existem criaturas que se teleportam e criaturas que se
   deslocam por baixo da terra. Quando o movimento animado e as regras de caminho entrarem, essas
   não seguem o mesmo trajeto nem param na mesma borda que o resto. Registrado agora, ao lado do
@@ -6078,7 +6078,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   porte**, então ele não prova nada sobre essas duas parcelas. Se uma cena do espelho ganhar
   qualquer uma delas, o laço precisa da mesma soma antes.
 
-- [ ] **L104 · [ESCALA da Revisora na rodada 98, aberto pelo Arquiteto em 24/09/2026, diagnosticado na rodada 100, DECISÃO DO HUMANO] [GRID-CÓDIGO] Uma asserção do `test-grid` cai às vezes: 3 falhas em 60 runs do CI, sempre na "Criatura 17".** A asserção é `[aquece] a peça pegável não está na vez, e arrastá-la abriria pergunta em vez de mover`, e caiu em `8dc0f27` (run `35911397511`, 23/09 19:45), `26f0d59` (run `35914287185`, 23/09 20:11) e `575be67` (run `35941091164`, 24/09 01:01). Nas três, o commit seguinte passou no mesmo teste, e nenhum dos três mexe no Grid. **Não é o L97**, que é outra asserção (a peça que não sai do lugar, com zero idas ao banco). A Revisora viu, e não investigou, que a mensagem conta "21 pegáveis de 10 no palco": mais peças pegáveis que peças no palco. **Por que isto é pior que um teste vermelho:** um teste que falha às vezes ensina a mesa a mandar rodar de novo, e desse dia em diante um vermelho de verdade passa pelo mesmo gesto. O portão deixa de ser portão sem que ninguém tenha decidido isso. **O que o humano pediu (24/09/2026):** o diagnóstico antes do conserto. A causa é ordem de execução, tempo ou estado que sobrou de outro bloco? Se for intermitência real e não do código testado, a saída pode ser a asserção estar errada, e não o Grid. **Diagnosticado na rodada 100, sem conserto (`100-executora.md`): nem ordem, nem tempo, nem estado de outro bloco. É a bancada com a iniciativa rolada.** Na cena de 30, nove peças pequenas (C7, C10, C13, C16, C19, C22, C25, C28, H4) ficam sem ponto pegável, cobertas por uma águia (57 px: C7, C10, C13, H4) ou por uma aboleth (115 px: C16, C19, C22, C25, C28) da fileira vizinha, e não pela peça do lado (geometria medida pela Revisora no veredito da 100, que corrigiu a frase "cada aboleth cobre a peça pequena seguinte"). Quando o d6 da iniciativa dá o Tick 1 só a elas (conta de rolagem, cerca de 2%, conferida pela Revisora), ninguém na vez é pegável, e a escolha cai no `pegaveis[0]`, que é sempre a Criatura 17. Reproduzido com `?semente=1369` e `?semente=767`, com as duas assinaturas exatas do CI, pela sonda da Executora e por uma sonda própria da Revisora; com espera de 3 s antes da leitura continua caindo. Quem está na vez é quem a regra põe no Tick 1. "21 de 10" é rótulo errado nas três linhas que dividem `pegaveis` por `noPalco` (`test-grid.mjs:1174` `noPalco`, e as seguintes `:1187` e `:1205`: 21 pegáveis entre as 30, 10 no palco), e não é a causa.
+- [ ] **L104 · [ESCALA da Revisora na rodada 98, aberto pelo Arquiteto em 24/09/2026, diagnosticado na rodada 100, DECISÃO DO HUMANO] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Uma asserção do `test-grid` cai às vezes: 3 falhas em 60 runs do CI, sempre na "Criatura 17".** A asserção é `[aquece] a peça pegável não está na vez, e arrastá-la abriria pergunta em vez de mover`, e caiu em `8dc0f27` (run `35911397511`, 23/09 19:45), `26f0d59` (run `35914287185`, 23/09 20:11) e `575be67` (run `35941091164`, 24/09 01:01). Nas três, o commit seguinte passou no mesmo teste, e nenhum dos três mexe no Grid. **Não é o L97**, que é outra asserção (a peça que não sai do lugar, com zero idas ao banco). A Revisora viu, e não investigou, que a mensagem conta "21 pegáveis de 10 no palco": mais peças pegáveis que peças no palco. **Por que isto é pior que um teste vermelho:** um teste que falha às vezes ensina a mesa a mandar rodar de novo, e desse dia em diante um vermelho de verdade passa pelo mesmo gesto. O portão deixa de ser portão sem que ninguém tenha decidido isso. **O que o humano pediu (24/09/2026):** o diagnóstico antes do conserto. A causa é ordem de execução, tempo ou estado que sobrou de outro bloco? Se for intermitência real e não do código testado, a saída pode ser a asserção estar errada, e não o Grid. **Diagnosticado na rodada 100, sem conserto (`100-executora.md`): nem ordem, nem tempo, nem estado de outro bloco. É a bancada com a iniciativa rolada.** Na cena de 30, nove peças pequenas (C7, C10, C13, C16, C19, C22, C25, C28, H4) ficam sem ponto pegável, cobertas por uma águia (57 px: C7, C10, C13, H4) ou por uma aboleth (115 px: C16, C19, C22, C25, C28) da fileira vizinha, e não pela peça do lado (geometria medida pela Revisora no veredito da 100, que corrigiu a frase "cada aboleth cobre a peça pequena seguinte"). Quando o d6 da iniciativa dá o Tick 1 só a elas (conta de rolagem, cerca de 2%, conferida pela Revisora), ninguém na vez é pegável, e a escolha cai no `pegaveis[0]`, que é sempre a Criatura 17. Reproduzido com `?semente=1369` e `?semente=767`, com as duas assinaturas exatas do CI, pela sonda da Executora e por uma sonda própria da Revisora; com espera de 3 s antes da leitura continua caindo. Quem está na vez é quem a regra põe no Tick 1. "21 de 10" é rótulo errado nas três linhas que dividem `pegaveis` por `noPalco` (`test-grid.mjs:1174` `noPalco`, e as seguintes `:1187` e `:1205`: 21 pegáveis entre as 30, 10 no palco), e não é a causa.
 
   **A conclusão "defeito do teste e não do Grid" SAIU** (decisão do humano, 24/09/2026, depois do veredito da 100, `bd347d6`; o Arquiteto a tinha escrito antes de a pergunta em aberto voltar). **O que sobra é defeito de tela com consequência de regra.** A peça coberta se alcança pela lista lateral (`grid.astro:6812-6817` `gr-ficha` e `:6899-6906`), e o soltar dela (`:6989-7031`, `deOnde === 'lista'`) vai direto ao `porNoMapa`, que teleporta, pulando a pergunta do `L68` (fora da vez) e o `moverSimultaneo` (o custo de movimento). Então existe no Grid um jeito de mover peça sem pagar, para qualquer peça já posta e não só a coberta, e ninguém decidiu que ele existe. A leitura é da Revisora no código, e o gesto não foi exercitado no navegador. A falha intermitente do teste é o sintoma pelo qual isto apareceu: a cena de 30 é a mesa de amanhã, e não bancada mal montada.
 
@@ -6090,6 +6090,6 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
 
   **É o `L67` visto do outro lado.** O `L67` e o `L70` são o motor chegando a um estado com peça dentro de peça (a perseguição do corpo a corpo gravava dentro do inimigo; a gravação de posição não confere ocupação); o `L104` é a interface diante desse estado, e ninguém decidiu o que a tela faz com uma peça coberta. Na bancada, a sobreposição vem da montagem da cena e não do motor; se o jogo de verdade chega a ela por porte grande invadindo a casa vizinha, não foi medido. → `L67`, → `L70`, → `L68`, → `L105` (a caixa da iniciativa, achada no mesmo diagnóstico).
 
-- [ ] **L105 · [ANOTADO pelo Arquiteto em 24/09/2026, achado de passagem da rodada 100, sem conserto] [GRID-CÓDIGO] A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0".** `src/pages/mesa/grid.astro:5472`, o texto do `uiConfirmar` de "Rolar iniciativa": "Quem tirar o maior entra no Tick 0; os demais entram mais tarde". O comentário em `grid.astro:5493` e o de `scripts/test-grid.mjs:538` dizem o mesmo; a régua (`derivados.iniciativa`) e as asserções de `test-grid.mjs:569` (`Tick 1`) usam o Tick 1. **É a forma "consertar num lugar e não no outro":** o `C-22` (`docs/simulacao/caixa/jogador-novo-consertos.md`, fechado na rodada 99) tirou o "Tick 0" do livro, e a tela ficou. Já estava escrito em `00-diagnostico.md:354`, `01-diagnostico-carga.md:424` (item 13, "a frase da caixa mente") e `02-projeto-harness.md:1544`, que mandava "corrija a frase junto", e nunca virou item (achado da Revisora no veredito da 100). → `L104`.
+- [ ] **L105 · [ANOTADO pelo Arquiteto em 24/09/2026, achado de passagem da rodada 100, sem conserto] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0".** `src/pages/mesa/grid.astro:5472`, o texto do `uiConfirmar` de "Rolar iniciativa": "Quem tirar o maior entra no Tick 0; os demais entram mais tarde". O comentário em `grid.astro:5493` e o de `scripts/test-grid.mjs:538` dizem o mesmo; a régua (`derivados.iniciativa`) e as asserções de `test-grid.mjs:569` (`Tick 1`) usam o Tick 1. **É a forma "consertar num lugar e não no outro":** o `C-22` (`docs/simulacao/caixa/jogador-novo-consertos.md`, fechado na rodada 99) tirou o "Tick 0" do livro, e a tela ficou. Já estava escrito em `00-diagnostico.md:354`, `01-diagnostico-carga.md:424` (item 13, "a frase da caixa mente") e `02-projeto-harness.md:1544`, que mandava "corrija a frase junto", e nunca virou item (achado da Revisora no veredito da 100). → `L104`.
 
 - [ ] **L106 · [ANOTADO pelo Arquiteto em 24/09/2026, visto uma vez, sem diagnóstico e sem conserto] [ESPERA: a reaparição no CI (zero ocorrências em 60 runs); quem move: o Arquiteto] "No máximo 60 KB de HTML por movimento (foram 67,1 KB)".** A asserção de `scripts/test-grid.mjs:1286` (`KB de HTML por movimento`) caiu uma vez em 40 voltas numa sonda local da rodada 100 (a cena de 30 em laço, `100-executora.md`, "O que mais apareceu"). Nos 60 runs do CI lidos pela Revisora na rodada 98, zero ocorrências. Fica anotado com o número e a volta para o dia em que aparecer no CI; uma ocorrência local não abre conserto.

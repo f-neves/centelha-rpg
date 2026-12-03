@@ -242,7 +242,7 @@ revistos por ela.
   telas; no rastreador, só quando a cena está começando (a caixa "Reiniciar" com "zerar os Ticks"),
   porque rolar iniciativa no meio de uma luta é outra coisa.
 
-- [ ] **K27 · [DECIDIR] [GRID-CÓDIGO] O Golpe sai depois, e a mesa ainda resolve na declaração.** Estudo completo
+- [ ] **K27 · [DECIDIR] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Golpe sai depois, e a mesa ainda resolve na declaração.** Estudo completo
   em **`Golpe_Tardio.md`** (21/08), sem nenhuma mudança feita. O buraco: a régua diz que o golpe cai
   em `T + Preparo`, a tela desenha isso (fita, anel de Golpe, linha do tempo), e o motor resolve
   tudo no Tick da declaração: rolagem, dano e morte. O Preparo cobra Defesa e não adia nada.
@@ -287,7 +287,7 @@ revistos por ela.
   à mão. E falta a **prova de mesa**: a chave existe justamente porque a regra só se aprova jogando,
   e se reprovar um commit apaga o caminho novo e ela junto.
 
-- [ ] **K30 · [FAZER] [GRID-CÓDIGO] A CAIXA QUE ABRE NO TICK EM QUE A ARTE SAI** · *é a mesma mecânica do K27,
+- [ ] **K30 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] A CAIXA QUE ABRE NO TICK EM QUE A ARTE SAI** · *é a mesma mecânica do K27,
   e o nome existe para ninguém resolver as duas separadas.*
 
   **A régua está cumprida para 27 dos 140 Efeitos e não para 19.** Em 04/09 a Arte passou a resolver
@@ -395,7 +395,7 @@ revistos por ela.
   motor não souber escolher entre Esquiva e Bloqueio, **nenhum ajuste de catálogo (K11) deve ser
   feito com base nele**.
   Duplicado de K35 (varredura de 26/11/2026): mesmo assunto do K35 (o motor `lib-tempo.mjs`: `scripts\lib-tempo.mjs` "LIMITE CONHECIDO ... UMA Defesa e ignora a `defesaArma`"). Fica o K35. A bancada viva (`scripts\sim\`) usa a Defesa da mesa
-- [~] **K5 · [FAZER] [GRID-CÓDIGO] A implementação: os DOIS sistemas.** **Fase 4 fechada em 01/12/2026 (T49, D-419): o capítulo de Combate tem o P/G/R como regra básica e o antigo Normal como versão simplificada; resta o código do Grid (T21).** Decidido em 20/08: o jogo tem o
+- [~] **K5 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] A implementação: os DOIS sistemas.** **Fase 4 fechada em 01/12/2026 (T49, D-419): o capítulo de Combate tem o P/G/R como regra básica e o antigo Normal como versão simplificada; resta o código do Grid (T21).** Decidido em 20/08: o jogo tem o
   sistema normal (o de hoje) e o P/G/R como opção **por mesa**, com **um só conjunto de regras**
   escrito em moeda comum, e a dupla de média é a única regra com calibragem diferente por sistema
   (mesma Velocidade no normal, ciclo +1 no P/G/R). O plano em seis fases está na **§15 do
@@ -472,7 +472,7 @@ revistos por ela.
   o rastreador de combate ainda tem a coluna vertical antiga.
 
 
-- [ ] **K31 · [FAZER] [GRID-CÓDIGO] O Grid anda a Corrida só na primeira fase: a regra publicada tem duas, e o código aplica metade.** Aberto pelo Arquiteto em 24/09/2026, por decisão do humano, **com a direção escrita e sem abrir o conserto** (a rodada 101 está em curso). **A regra, publicada desde 11/06/2026 (`1418de1`):** `combate.md:298-302` e a nota de `regras.json` `derivados.deslocamento`: os 3 primeiros Ticks de uma Corrida vão na velocidade de ARRANQUE (`2 + Força ÷ 4 + Atletismo ÷ 4 + Destreza ÷ 2`), e do 4º em diante na de CORRIDA (`4 + 0,75 Destreza + 0,5 Atletismo`). **O que o Grid faz desde `6ba575e` (28/08/2026):** `passoNoModo` (`src/pages/mesa/grid.astro`) anda o Arranque em TODOS os Ticks de uma Corrida e de uma Investida, e nunca passa à segunda fase; o corte está justificado só num comentário ("quase toda perseguição de combate cabe neles"), e ninguém o decidiu. Forma no `CATALOGO.md`: "a metade de uma regra publicada que o código largou num comentário".
+- [ ] **K31 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Grid anda a Corrida só na primeira fase: a regra publicada tem duas, e o código aplica metade.** Aberto pelo Arquiteto em 24/09/2026, por decisão do humano, **com a direção escrita e sem abrir o conserto** (a rodada 101 está em curso). **A regra, publicada desde 11/06/2026 (`1418de1`):** `combate.md:298-302` e a nota de `regras.json` `derivados.deslocamento`: os 3 primeiros Ticks de uma Corrida vão na velocidade de ARRANQUE (`2 + Força ÷ 4 + Atletismo ÷ 4 + Destreza ÷ 2`), e do 4º em diante na de CORRIDA (`4 + 0,75 Destreza + 0,5 Atletismo`). **O que o Grid faz desde `6ba575e` (28/08/2026):** `passoNoModo` (`src/pages/mesa/grid.astro`) anda o Arranque em TODOS os Ticks de uma Corrida e de uma Investida, e nunca passa à segunda fase; o corte está justificado só num comentário ("quase toda perseguição de combate cabe neles"), e ninguém o decidiu. Forma no `CATALOGO.md`: "a metade de uma regra publicada que o código largou num comentário".
 
   **A DIREÇÃO, decidida pelo humano em 24/09/2026 (a opção 1):** o Grid passa a seguir as duas fases. **E o "50 a 67%" de `combate.md:291` e de `regras.json:2477` FICA:** ele é a faixa do Arranque (entrou em `0f191fe`, 22/08, com o exemplo do Kael, cujo "corre 6" é o arranque dele). O conserto do texto é dizer que aquela faixa é a da PRIMEIRA fase, e não a da Corrida inteira, senão o capítulo continua ensinando metade da própria regra.
 
@@ -533,7 +533,7 @@ revistos por ela.
   (`docs/calibracao/discussao/inventario-limites.md`, grupo a). Não escrever a regra aqui:
   aguardar o texto do autor.
   Fechado em 26/11/2026 (varredura): `combate.md:213-245`: "**Agarrar.** Jogada de ataque: Força ou Destreza + Briga ... contra a Defesa de agarrão"; "**Manter.** A cada 6 Ticks ..."; "Dano do agarrão. 2 × Força + Centelha"; D-019 "Manobra: o modelo novo (agarrar, manter, dano, estados)", D-048, D-081, D-327 (Engolir), D-333. Também `acoes-corpo-e-movimento.md:271` remete para lá, e agora o alvo existe
-- [ ] **K36 · [DECIDIR] [GRID-CÓDIGO] Dano fenômeno (armadura não absorve, só Centelha) não alcança
+- [ ] **K36 · [DECIDIR] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Dano fenômeno (armadura não absorve, só Centelha) não alcança
   ataque normal de criatura.** Registrado em 29/09/2026, B14 Fase 4, item 7 (Fantasma e
   Sombra deveriam causar dano fenômeno pelo toque). O mecanismo existe só dentro do motor
   de Artes do Grid (`danoNoAlvo()`, `src/lib/artes-grid.ts`, parâmetro `materia: null`);
@@ -542,7 +542,7 @@ revistos por ela.
   de Artes) para um ataque carregar essa marca. Não inventei campo novo. Decidir: criar um
   campo tipo `fenomeno: true` no ataque e fiar até `resolverGolpe`, ou aceitar que
   Fantasma/Sombra ficam com o dano físico comum (armadura absorve normal) até essa decisão.
-- [ ] **K37 · [DECIDIR] [GRID-CÓDIGO] `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra
+- [ ] **K37 · [DECIDIR] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra
   também o FEITO.** Registrado em 01/10/2026, B14 Fase 5b, Adendo 2, rodando a bancada de
   desafio. A Guarda sob pressão escrita diz "cada ataque que você FAZ OU RECEBE reduz sua
   Esquiva e Bloqueio em −2". `defesaPerdida()`, `src/lib/combate-tempo.ts:699`: `pressao = (acao?.pressao || 0) * pressaoPorAtaque`.
