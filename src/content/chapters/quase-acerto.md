@@ -7,6 +7,8 @@ resumo: "Errar por pouco ainda raspa: a válvula de dano que mantém o combate v
 
 No [Combate](/regras/combate), um ataque acerta quando a soma supera a Defesa. Mas **errar por pouco não é errar de tudo**: a lâmina ainda roça, a flecha ainda risca o couro.
 
+O Quase-Acerto é **regra opcional**: o Mestre decide se a mesa a usa, e o que o livro diz sobre raspão vale quando ela usa.
+
 O **Quase-Acerto** é essa válvula: um pingo de dano garantido que impede que duelos entre guardas altas (ou contra placa pesada) virem horas de zeros. É também o que dá identidade tátil a cada arma: a leve *nica* o tempo todo, de raspão; a pesada nica raramente, mas fundo.
 
 ## Como funciona

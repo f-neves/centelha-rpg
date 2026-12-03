@@ -2706,7 +2706,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   a pior em dano em toda situação medida, e o que deveria compensar (agir mais vezes) só vira
   vantagem real com Proezas: no tier mortal puro ela é só fraca. Recomendação lá: dar um
   payoff mortal-tier concreto (ação utilitária no mesmo Tick, ou bônus defensivo real).
-- [ ] **L57 · [AUTOR-REGRA] [ANOTADO, sem análise] Bookkeeping do Quase-Acerto.** `Relatorio.md` §4.4: quatro
+- [x] **L57 · [DECIDIDO 2026-12-03 (T102, D-463: o Quase-Acerto é regra opcional; o cálculo automático é da frente Rust)] [ANOTADO, sem análise] Bookkeeping do Quase-Acerto.** `Relatorio.md` §4.4: quatro
   números por confronto para ~18% de dano extra é contabilidade pesada pra mesa lembrar a cada
   golpe. Recomendação lá: esconder os números na ficha/bestiário, ou simplificar a regra.
 - [ ] **L58 · [ADIADO: M-45, resposta do humano: não mexer agora] [ANOTADO, sem análise] Trilha de aprendizado para quem chega agora.** `Relatorio.md`

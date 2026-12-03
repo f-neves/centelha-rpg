@@ -2102,6 +2102,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T101; prompt 194-decisoes; pergunta 61, lote 07.
 - Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A L56 fecha.
 
+### D-463 · T102: o Quase-Acerto é regra opcional; o Mestre decide se usa [tags: quase-acerto, combate, opcional, t102, l57]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:01, pelo site do GitLab) "a regra de Quase-Acerto é opcional, o Mestre que decide usá-la ou não. Quando passarmos para a parte do Grid vamos tentar simplificar ao máximo para o jogador (e também para o Mestre) de modo que a maior parte do cálculo já seja feito automático. Então o jogador vai apenas rolar o Acerto, inserir no sistema, e automaticamente já será calculado o Quase-Acerto."
+- Contexto: o autor não escolheu nenhuma das três opções; a regra é a frase dele. O capítulo do Quase-Acerto e o de Combate dizem, no começo, que a regra é opcional (o Mestre decide se a mesa a usa, e o que o livro diz de raspão vale quando ela usa); a seção "Quase-Acerto" do Combate também. A tabela pronta de arma por armadura (opção 1) não foi pedida e não foi feita. A automação é da frente Rust (T53). As Técnicas de Quase-Acerto (V-1e-D11) estão em pergunta ao autor e não foram tocadas.
+- Origem: DECISOES-AUTOR.md, T102; prompt 195-decisoes; pergunta 62, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A L57 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
