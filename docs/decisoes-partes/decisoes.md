@@ -2088,6 +2088,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T106; prompt 199-decisoes; pergunta 66, lote 08.
 - Estado: aplicada no ramo `decisoes-precos-armaduras`. A G37 fecha.
 
+### D-468 · T107: escudos grandes: uma escada contra projétil, Kite +1 e Scutum +2 [tags: escudos, kite, scutum, paves, projetil, t107, g38]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:42, pelo site do GitLab) "recomendado".
+- Contexto: o Kite ganha +1 e o Scutum +2 contra projéteis rápidos, como o Pavês já tem (+3); preços e Penalidades ficam. Heater leve e barato, Kite cobre mais, Scutum cobre quase tudo, Pavês é a parede. **Número de combate: no livro agora** (a tabela de escudos e um parágrafo de `armas-e-armaduras.md`); **no dado só com o site em Rust** (T21, como na T47): `escudos.json` guarda hoje `vsProjetilRapido.bonus` 3 no Pavês e 0 no Kite e no Scutum, e a mesa e o motor o leem; não foi mexido (N47). Da pergunta: o Scutum chega a +5 contra flecha com −3, perto do Pavês (+6 com −4), e é 1,5 kg mais pesado que ele.
+- Origem: DECISOES-AUTOR.md, T107; prompt 200-decisoes; pergunta 67, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`, só no livro. A G38 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

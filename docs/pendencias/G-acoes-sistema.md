@@ -319,7 +319,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   revisão econômica, proposta de preços das Fases 1 a 3. Absorções e Nível iguais (4, 8, 3 / N2), e
   a articulada tem Penalidade menor (−2 contra −3, `armas-e-armaduras.md:123` e `:125`) e custa
   menos (14 po contra 21 po, `custo-de-servico-e-itens.md:199` e `:202`).
-- [ ] **G38 · [AUTOR-REGRA] Kite × Heater e Pavês × Scutum.** Levantado em 24/09/2026, na revisão
+- [x] **G38 · [DECIDIDO 2026-12-03] Kite × Heater e Pavês × Scutum (T107, D-468: Kite +1 e Scutum +2 contra projétil rápido, no livro; o dado fica para o Rust, N47).** O texto abaixo é o histórico.
+  Histórico: **Kite × Heater e Pavês × Scutum.** Levantado em 24/09/2026, na revisão
   econômica, proposta de preços das Fases 1 a 3. Kite e Heater têm as mesmas estatísticas (+3,
   bloqueia, −2, `armas-e-armaduras.md:146-147`), e o Kite custa 2,5 vezes o Heater (25 pp contra
   1 po, `custo-de-servico-e-itens.md:213` e `:215`). O Scutum (acesso 3, `src/data/escudos.json:145`)
