@@ -2074,6 +2074,55 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T96; prompt 190-decisoes; pergunta 57, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. As decisões de regra do I5 e do I9 (terreno por hexágono, altura, face, linha de visão) fecham; o editor de cenário e o resto do caderno são código do Grid refeito.
 
+### D-459 · T98: armadura sob armadura no raspão: soma os Bônus de Quase-Acerto e vale a maior Redução [tags: quase-acerto, armadura, empilhar, t98, k33]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 15:35, pelo site do GitLab) "recomendado".
+- Contexto: em `/regras/quase-acerto`, ao lado do quadro Empilhar: "Quem veste uma armadura por baixo de outra (uma camisa de malha sob uma placa) soma os Bônus de Quase-Acerto das duas e usa a maior Redução do raspão; a peça de baixo não acrescenta mais nada ao raspão. Se a peça de baixo não couber sob a outra, o Mestre diz." Exemplo da camisa de malha (Bônus +1, Redução 1) sob a placa completa (Bônus +3, Redução 5): Bônus +4, Redução 5. Nenhum número muda.
+- Origem: DECISOES-AUTOR.md, T98; prompt 191-decisoes; pergunta 58, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A K33 fecha.
+
+### D-460 · T99: a Técnica reflexiva de Defesa se declara quando o golpe é visto, antes de o atacante rolar [tags: combate, tecnicas, reflexiva, defesa, t99, v-1e-d11]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 15:35, pelo site do GitLab) "recomendado".
+- Contexto: em `combate.md`, junto da tabela das Técnicas: "A Técnica reflexiva de Defesa se declara depois que o golpe é visto e antes de o atacante rolar, e soma ao número fixo da Defesa. No P/G/R, isso é do Preparo do atacante até o Tick do Golpe; na versão simplificada, que rola ao declarar, é junto da declaração do golpe." Das implicações da pergunta, adotadas: na Rajada decide-se golpe a golpe; no tiro com tempo de voo, antes do Golpe; contra ataque surpresa e Golpe Velado (T37) não se declara.
+- Origem: DECISOES-AUTOR.md, T99; prompt 192-decisoes; pergunta 59, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A V-1e-D11 fecha (item da Veterana, sem linha em `docs/pendencias`; as Técnicas de Quase-Acerto estão em pergunta ao autor).
+
+### D-461 · T100: penalidades de fontes diferentes somam quando fazem sentido para a ação; o Mestre julga [tags: vida, desgaste, ferimento, penalidade, t100, g12]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 15:45, pelo site do GitLab) "todos as penalidades que fazem sentido, somam. ferimento + cansaço + veneno + doença + cegueira + etc e claro, é para uma atividade que faça sentido. vamos deixar para julgamento do mestre o que acumula dependendo da ação do personagem."
+- Contexto: o autor foi além da opção 1 da pergunta. Em `/regras/vida-ferimentos-cura`, depois do quadro "As duas moedas": "O teto de 4 é só do Desgaste. O ferimento soma por cima, do mesmo pool, e só o piso de 1d6 segura o personagem: quem está em Desgaste 3 e leva um golpe Grave perde 4d6, e quem não tem tantos dados rola 1d6" (a frase da opção 1) e a frase geral "Penalidades de fontes diferentes somam quando todas pesam na ação; o Mestre diz quais pesam", com a lista do autor e o Cego da T59 (soma por fora, com o mesmo piso). A frase geral é a leitura da pergunta, da frase do autor.
+- Origem: DECISOES-AUTOR.md, T100; prompt 193-decisoes; pergunta 60, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A G12 fecha.
+
+### D-462 · T101: arma leve no tier mortal: nenhuma regra nova; uma frase diz o que ela rende [tags: combate, armas, leve, t101, l56]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 15:47, pelo site do GitLab) "recomendado".
+- Contexto: uma frase em `combate.md`, junto de "Armas leves agem mais vezes e defendem melhor": a leve acerta mais (Acerto +2), guarda melhor (+1 no Bloqueio), expõe menos (1 Tick de Preparo) e perde contra armadura de propósito. Nenhum número muda. A implicação da pergunta sobre a T62 (a leve quase não interrompe) espera o limiar da pergunta 33e e não foi escrita.
+- Origem: DECISOES-AUTOR.md, T101; prompt 194-decisoes; pergunta 61, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A L56 fecha.
+
+### D-463 · T102: o Quase-Acerto é regra opcional; o Mestre decide se usa [tags: quase-acerto, combate, opcional, t102, l57]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:01, pelo site do GitLab) "a regra de Quase-Acerto é opcional, o Mestre que decide usá-la ou não. Quando passarmos para a parte do Grid vamos tentar simplificar ao máximo para o jogador (e também para o Mestre) de modo que a maior parte do cálculo já seja feito automático. Então o jogador vai apenas rolar o Acerto, inserir no sistema, e automaticamente já será calculado o Quase-Acerto."
+- Contexto: o autor não escolheu nenhuma das três opções; a regra é a frase dele. O capítulo do Quase-Acerto e o de Combate dizem, no começo, que a regra é opcional (o Mestre decide se a mesa a usa, e o que o livro diz de raspão vale quando ela usa); a seção "Quase-Acerto" do Combate também. A tabela pronta de arma por armadura (opção 1) não foi pedida e não foi feita. A automação é da frente Rust (T53). As Técnicas de Quase-Acerto (V-1e-D11) estão em pergunta ao autor e não foram tocadas.
+- Origem: DECISOES-AUTOR.md, T102; prompt 195-decisoes; pergunta 62, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A L57 fecha.
+
+### D-464 · T103: faixa de peso de arma pela Força: até P ÷ 20 com as duas mãos, até P ÷ 40 com uma [tags: armas, forca, peso, t103, b25]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:21, pelo site do GitLab) "recomendado".
+- Contexto: em `armas-e-armaduras.md` ("Quem empunha"), no lugar de "Além da Pesada, o Mestre julga se o personagem consegue usá-la": "Quem empunha usa uma arma de até um vigésimo do seu peso máximo P (Levantar Peso) com as duas mãos, e de até um quadragésimo com uma. A classe da arma diz quantas mãos ela pede; o peso diz se você consegue usá-la." Exemplo: humano de Força 3 (P 123 kg), 6,2 kg com as duas mãos e 3,1 kg com uma. O que a arma vira além da Pesada continua com o Mestre. A ficha mostrar o limite fica para o site em Rust.
+- Origem: DECISOES-AUTOR.md, T103; prompt 196-decisoes; pergunta 63a, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. Com a T104, a B25 fecha.
+
+### D-465 · T104: o peso da arma de outro tamanho: o dobro por categoria acima de Médio, a metade por categoria abaixo [tags: armas, tamanho, peso, t104, b25]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:21, pelo site do GitLab) "recomendado".
+- Contexto: em "Armas de outro tamanho" (`armas-e-armaduras.md`): "O peso também muda: o dobro por categoria acima de Médio e a metade por categoria abaixo. O montante de um Grande pesa 5,6 kg; o de um Enorme, 11,2 kg." (o montante do catálogo pesa 2,8 kg). Uma arma Enorme pesa ×4, e uma Colossal ×16 (da pergunta). O peso da arma da criatura sai do catálogo, sem campo novo.
+- Origem: DECISOES-AUTOR.md, T104; prompt 197-decisoes; pergunta 63b, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. Com a T103, a B25 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

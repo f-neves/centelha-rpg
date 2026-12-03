@@ -7,6 +7,8 @@ resumo: "Errar por pouco ainda raspa: a válvula de dano que mantém o combate v
 
 No [Combate](/regras/combate), um ataque acerta quando a soma supera a Defesa. Mas **errar por pouco não é errar de tudo**: a lâmina ainda roça, a flecha ainda risca o couro.
 
+O Quase-Acerto é **regra opcional**: o Mestre decide se a mesa a usa, e o que o livro diz sobre raspão vale quando ela usa.
+
 O **Quase-Acerto** é essa válvula: um pingo de dano garantido que impede que duelos entre guardas altas (ou contra placa pesada) virem horas de zeros. É também o que dá identidade tátil a cada arma: a leve *nica* o tempo todo, de raspão; a pesada nica raramente, mas fundo.
 
 ## Como funciona
@@ -87,6 +89,8 @@ Repare na contramão: quanto **mais pesada** a armadura, **mais** ela aumenta a 
 Em troca, a **Redução** come o dano do raspão. Resultado: o cavaleiro de placa é nicado quase o tempo todo, mas a maioria desses raspões bate em **0**. A armadura leve quase não muda a Margem e reduz **pouco**: protege pela Absorção, não pela Redução do raspão.
 
 <div class="callout"><span class="lbl">Empilhar</span>Ao usar mais de uma peça de armadura, <strong>some</strong> os Bônus de Quase-Acerto. A Redução do raspão não se soma: use só a <strong>maior</strong> Redução entre elas.</div>
+
+Quem veste uma armadura por baixo de outra (uma camisa de malha sob uma placa) soma os Bônus de Quase-Acerto das duas e usa a maior Redução do raspão; a peça de baixo não acrescenta mais nada ao raspão. Se a peça de baixo não couber sob a outra, o Mestre diz. *Exemplo:* a camisa de malha (Bônus +1, Redução 1) sob a placa completa (Bônus +3, Redução 5) dá Bônus +4 e Redução 5.
 
 ## Modificadores
 

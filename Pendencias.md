@@ -48,19 +48,19 @@ está na seção 3.
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 15 | 0 | 23 | 7 | 6 | 2 | 0 | 0 | 0 |
-| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 38 | 22 | 0 | 16 | 4 | 11 | 4 | 0 | 1 | 2 |
+| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 38 | 21 | 0 | 17 | 4 | 11 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 8 | 0 | 13 | 1 | 0 | 1 | 0 | 0 | 6 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 12 | 5 | 0 | 7 | 0 | 4 | 1 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 8 | 0 | 2 | 0 | 0 | 8 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 82 | 35 | 1 | 46 | 2 | 23 | 7 | 0 | 0 | 4 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 82 | 34 | 1 | 47 | 2 | 23 | 6 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 3 | 7 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 16 | 1 | 26 | 6 | 8 | 2 | 0 | 0 | 1 |
-| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 45 | 1 | 61 | 0 | 12 | 2 | 0 | 26 | 6 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 15 | 1 | 27 | 6 | 8 | 1 | 0 | 0 | 1 |
+| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 1 | 63 | 0 | 12 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 45 | 38 | 0 | 7 | 1 | 32 | 0 | 5 | 0 | 0 |
-| | **Total** | | **442** | **222** | **5** | **215** | **25** | **111** | **33** | **6** | **28** | **24** |
+| | **Total** | | **442** | **217** | **5** | **220** | **25** | **111** | **28** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -310,7 +310,6 @@ Fechados (23): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A17, A18, A22, A23,
 | B20 | aberto | FAZER | Bestiário novo: refazer as fichas pelas descrições da ficha humana, começando pelos animais. |
 | B22 | aberto, ADIADO | ESPERA: | Os planos: aguarda o lore (R42, D-321). |
 | B24 | aberto | FAZER | Catálogo de armas: as que as fichas usam por equivalência (itens 014, 016, 017, 019, 020 e 021; D-344). |
-| B25 | aberto | AUTOR-REGRA | Quem empunha arma de outro tamanho: a regra por peso e Força (G4, D-366). |
 | B26 | aberto, ADIADO | FAZER | Armas improvisadas: uma seção no livro que ensine o Mestre a calcular o dano de objetos que não são armas … |
 | B28 | aberto | AUTOR-REGRA | Carrossel de imagens do bestiário: o código está pronto; as imagens reais ainda não entraram no repositório … |
 | B29 | aberto, FRENTE RUST | FAZER | A Mesa e o Grid seguem com a imagem antiga do bestiário (resposta 067, 25/11/2026). |
@@ -322,7 +321,7 @@ Fechados (23): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A17, A18, A22, A23,
 | B36 | aberto | AUTOR-REGRA | Fichas provisórias do íncubo e do sereiano (D-420, 02/12/2026). |
 | B37 | aberto | BESTIARIO | A lupa do visor pode ficar fora da tela depois do Esc, quando a página mudou de altura. |
 
-Fechados (16): B12, B1, B1b, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B27, B34.
+Fechados (17): B12, B1, B1b, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B34.
 
 ### C · Trilhas de Feitiçaria
 
@@ -380,7 +379,6 @@ Fechados (2): F3, F9.
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
 | G2 | aberto, ADIADO | DECIDIR | Reequilibrar a Especialidade. |
-| G12 | aberto | AUTOR-REGRA | Desgaste e ferimento não se conhecem. |
 | G13 | aberto | AUTOR-REGRA | As sobras das duas famílias escritas. |
 | G11 | aberto | FAZER | `regras.json → acoes`. |
 | G15 | aberto | FAZER | Como o bônus fixo de Proeza entra na Longa. |
@@ -416,7 +414,7 @@ Fechados (2): F3, F9.
 | G78 | aberto | FAZER | Catálogo de armas: o campo de estilo e as imagens por raça (I1, D-371). |
 | G80 | parcial | AUTOR-REGRA | TETO em Livre (Veterana), a Forma 2 do modelo de economia e a tabela `custo_qualidade` do lore (Forma 1, … |
 
-Fechados (46): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G14, G17, G18, G19, G20, G22, G24, G28, G29, G32, G33, G41, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79.
+Fechados (47): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G14, G17, G18, G19, G20, G22, G24, G28, G29, G32, G33, G41, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79.
 
 ### H · Arremesso
 
@@ -485,13 +483,12 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K5 | parcial, FRENTE RUST | FAZER | A implementação: os DOIS sistemas. |
 | K31 | aberto, FRENTE RUST | FAZER | O Grid anda a Corrida só na primeira fase: a regra publicada tem duas, e o código aplica metade. |
 | K32 | aberto | FAZER | Tags de arma sem definição. |
-| K33 | aberto | AUTOR-REGRA | Redução de raspão quando armaduras são vestidas juntas. |
 | K35 | aberto | DECIDIR | `lib-tempo.mjs` continua na régua antiga de Centelha |
 | K36 | aberto | DECIDIR | Dano fenômeno (armadura não absorve, só Centelha) não alcança ataque normal de criatura. |
 | K37 | aberto, FRENTE RUST | FAZER | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
 
-Fechados (26): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K28, K25, K12, K13, K14, K34, K36.
+Fechados (27): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K28, K25, K12, K13, K14, K33, K34, K36.
 
 ### L · Simulação em massa e as oito regras novas do Simultâneo
 
@@ -516,8 +513,6 @@ Fechados (26): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 | L52 | aberto, ADIADO | PARCIAL | Duas contagens que nunca existiram. |
 | L54 | aberto | FAZER | `scripts/mapa.mjs`, a forma final do `docs/MAPA.md`. |
 | L55 | aberto | BLOQUEADO | O `~42%` de `regras.json:910` está errado; o número certo para o lugar dele ainda não existe. |
-| L56 | aberto | AUTOR-REGRA | Payoff da arma leve. |
-| L57 | aberto | AUTOR-REGRA | Bookkeeping do Quase-Acerto. |
 | L58 | aberto, ADIADO | ANOTADO | Trilha de aprendizado para quem chega agora. |
 | L62 | aberto, ADIADO |  |  |
 | L63 | aberto | FAZER | Os três termos do trabalho do mestre aparecem com dois arredondamentos diferentes. |
@@ -544,7 +539,7 @@ Fechados (26): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 | L105 | aberto, FRENTE RUST | ANOTADO | A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0". |
 | L106 | aberto | ANOTADO | "No máximo 60 KB de HTML por movimento (foram 67,1 KB)". |
 
-Fechados (61): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L59, L60, L61, L64, L101, L94, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L83, L88, L85, L84, L68, L66.
+Fechados (63): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L56, L57, L59, L60, L61, L64, L101, L94, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L83, L88, L85, L84, L68, L66.
 
 ### N · Grid e mesa · o que o livro diz e o tabuleiro ainda não faz
 

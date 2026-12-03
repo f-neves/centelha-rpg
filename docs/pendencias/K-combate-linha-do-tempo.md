@@ -494,7 +494,8 @@ revistos por ela.
   só o arco composto). Nenhum código lê a tag `caro` (busca em `src/`). Decidir se cada uma ganha
   definição na seção ou sai do dado. (O pedido original listava também "pesada" e "imobiliza" como
   sem definição; as duas estão definidas em `armas-e-armaduras.md:51` e `:52`.)
-- [ ] **K33 · [AUTOR-REGRA] Redução de raspão quando armaduras são vestidas juntas.** Registrado pelo
+- [x] **K33 · [DECIDIDO 2026-12-03] Redução de raspão quando armaduras são vestidas juntas (T98, D-459: soma os Bônus e vale a maior Redução).** O texto abaixo é o histórico.
+  Histórico: **Redução de raspão quando armaduras são vestidas juntas.** Registrado pelo
   autor em 27/09/2026 (item 7b do despacho da Regra do Quase-Acerto), sem resolver. Hoje
   `qaDeArmaduras` (`src/lib/quase-acerto.ts:125-138`) já soma o Bônus de QA de todas as peças e
   usa a MAIOR Redução entre elas (regra de "Empilhar" já publicada no capítulo Quase-Acerto). A
