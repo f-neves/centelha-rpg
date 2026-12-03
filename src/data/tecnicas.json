@@ -244,7 +244,7 @@
     "texto": "Seus Punhos passam a valer como arma de classe média por inteiro: dano de **1d6 + Força** (sem o −2 dos Punhos), Quase-Acerto de classe média e Velocidade 6 (Preparo 2, Golpe 1, Recuperação 3). O Acerto e a Defesa de arma ficam os dos Punhos (+1 e +1). Substitui a linha dos Punhos (dano e classe) e soma com Golpe Pesado e Mão de Ferro.",
     "pendente": false,
     "nivel": 1,
-    "efeito": "dano"
+    "efeito": "estado"
   },
   {
     "id": "golpe-pesado",
