@@ -1524,6 +1524,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - **Exceção escrita pela L17** (autor, 06/11/2026; D-354): as duas frases do Correndo no Grid ("até a sua próxima ação começar", em `combate-tempo.ts` e `grid.astro`) e o comentário do `mesa-core.ts` (Retardado e Acelerado ±1) entram num commit só, por serem texto, sem número do motor. O resto do N23 fica para a passada única do Grid.
 
 - Nota de 02/12/2026 (T53, D-423): o Grid só será refeito no site em Rust, junto com o resto; o Grid do site atual não é remontado.
+
 ### D-055 · Dúvida 1 (A): o teto 3 da Centelha cai na criação [tags: criacao, centelha, teto, mestre]
 - Data: 2026-10-04
 - Decisão: "Cai. A ficha básica não tem restrição; quem informa as restrições da campanha aos jogadores é o Mestre. Deixe isso dito no texto da Criação."
