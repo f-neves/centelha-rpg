@@ -149,6 +149,10 @@ Na Recuperação também cabem uma Técnica **Reflexiva** (0 Ticks, paga em Ener
 
 **Desistir no Preparo.** No Preparo ainda dá para desistir: quem desiste fica livre no Tick de agora e perde os Ticks de Preparo que já gastou e o que já pagou (o Mana de uma Arte, por exemplo); o que só seria pago mais tarde, no Golpe ou na Recuperação, não se perde. Desiste-se só para mover (1 Tick por metro), para desviar de uma área (o desvio de emergência, com a jogada de Destreza + Esquiva) ou para se interpor, nunca para atacar. No Golpe não se desiste: o braço já está caindo.
 
+**Interpor-se.** Interpor-se é entrar na frente de um golpe que ia num aliado e levá-lo no lugar dele, em seis pontos. **1.** O acerto e o dano já resolvidos contra o aliado passam inteiros para quem se interpôs, e a Absorção que vale é a dele; não se rola o acerto de novo. **2.** Não há teste: pagando os Ticks e estando ao alcance, a interposição acontece. **3.** No corpo a corpo, quem se interpõe precisa estar ao alcance da arma do agressor (na prática, junto dele); à distância, precisa terminar dentro do alcance da arma, na linha entre o atirador e o aliado (na mesa presencial o Mestre julga a linha). **4.** O escudo de quem se interpõe não entra, porque o acerto não é rolado de novo. **5.** Vale um golpe só, o que disparou a interposição. **6.** Há duas portas, com dois preços: no Preparo, interpor-se é uma das saídas de desistir, a 1 Tick por metro, perdendo o próprio Preparo; na Recuperação, é uma ação fora de hora, que custa a distância em metros, no mínimo 2 Ticks, paga em dívida e uma por ação. O Interpor não vale contra área (não há golpe a interceptar), e o golpe que já saiu com tempo de voo cai na decisão do Mestre. O **aliado à frente** da Vantagem tática é outra coisa: ele só tapa o alvo (+2 na Defesa), e ninguém leva o golpe.
+
+*Exemplo.* Um inimigo vai golpear Sora, que conjura, e Bram, no Preparo da besta a 2 m do inimigo, desiste do Preparo e anda os 2 m (2 Ticks) até ficar ao alcance dele: o golpe que ia em Sora cai em Bram, com a Absorção de Bram, e o escudo dele não entra.
+
 ## O ataque: acertar e a Margem
 
 Para atacar, monte o pool de **Atributo + Habilidade**, some o **Acerto da Arma**, aplique Firulas e Técnicas, e role. Você acerta se o total **superar a Defesa** do alvo (empate erra).
@@ -509,6 +513,8 @@ Posição, cobertura e postura mudam o combate sem mudar suas fichas: todos eles
 | Alvo caído, atacado **corpo a corpo** | **−2** |
 | Alvo caído, atacado **à distância** | **+2** |
 | Flanco ou pelas costas | **−2** |
+
+<p class="muted">O <strong>aliado à frente</strong> da cobertura parcial só tapa o alvo: ninguém leva o golpe. Quem entra na frente de um golpe e o leva <em>se interpõe</em> (ver <em>Três fases: o que se faz no Preparo e na Recuperação</em>).</p>
 
 <p class="muted">O <strong>Mirar</strong> não é modificador da Defesa: ele compra Acerto com Preparo, em <em>Preparo, Golpe e Recuperação</em>, mais acima.</p>
 

@@ -2018,6 +2018,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T91; prompt 185-decisoes; pergunta 53a, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. A L34 (Abortar e Desviar; já marcada fechada em 07/09/2026 pelo tabuleiro) e a K20 fecham pelo livro.
 
+### D-454 · T92: o Interpor entra no livro com os seis pontos do Grid [tags: combate, pgr, interpor, t92, l34]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:32, pelo site do GitLab) "recomendado".
+- Contexto: parágrafo na subseção "Três fases", depois do desistir, com os seis pontos (quem leva o dano, sem teste, alcance, o escudo não entra, um golpe só, duas portas e dois preços) e um exemplo curto; à distância, "na linha entre o atirador e o aliado", sem casas, e o Mestre julga a linha na mesa presencial. O livro separa o Interpor da linha "aliado à frente" da Vantagem tática (a nota entra na própria linha da tabela). Das implicações da pergunta, adotadas: o Interpor não vale contra área, e o golpe que já saiu com tempo de voo cai na frase do Mestre que o livro já tem; quem está livre e quer se interpor não tem porta própria no texto (a pergunta deixa a dúvida: pela régua de sair da área, pagaria o próprio Deslocamento; não escrevi isso).
+- Origem: DECISOES-AUTOR.md, T92; prompt 186-decisoes; pergunta 53b, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. Com a T91, a L34 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
