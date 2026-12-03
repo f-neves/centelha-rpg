@@ -154,12 +154,12 @@ Cada ponto compra um efeito. A soma dos modificadores tem de **fechar no orçame
 | Couro endurecido | Leve | 130 pc |
 | Gambeson (acolchoado) | Leve | 140 pc |
 | Peitoral | Leve | 280 pc |
-| Brigandina / coat of plates | Média | 680 pc |
+| Brigandina / coat of plates | Média | 1.600 pc |
 | Cota de malha | Média | 1.300 pc |
 | Lamelar | Média | 700 pc |
 | Malha completa | Pesada | 1.800 pc |
 | Peitoral reforçado | Pesada | 900 pc |
-| Placa articulada | Pesada | 1.400 pc |
+| Placa articulada | Pesada | 2.300 pc |
 | Placa completa | Pesada | 3.600 pc |
 | Placa de munição | Pesada | 1.400 pc |
 | Placa de transição | Pesada | 2.100 pc |

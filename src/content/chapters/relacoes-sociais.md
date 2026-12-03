@@ -286,7 +286,19 @@ Um passo que falta 15 pontos, com gestos de +4, rende 5 por intervalo e fecha em
 
 **A Firula Infeliz pode derrubar um passo.** Ela entra com o sinal trocado (−1, −2 ou −4), e pode deixar o saldo do passo **abaixo de zero**. Quando isso acontece, a relação **desce um passo** na régua e o passo de baixo **recomeça com saldo zero**: o excesso negativo se perde. Um gesto derruba no máximo **um** passo. Valem as regras de sempre: o teto de vidro segura a queda em −2 (Desafeto), e no Neutro a posição fica guardada, como acima (quem desce um passo a partir de +1 fica Neutro, a um passo de voltar).
 
-Gesto alto **custa dinheiro**, e o preço cresce rápido com o nível. O que ele compra é **pressa**, e o trade é real: um bruto reconquistando um Nêmesis gasta **81 intervalos** com carisma nenhum além do próprio, **42** empilhando gestos de +1, e **19** com gestos de +4. O que cada gesto custa em moeda o Mestre decide pela mesa e pelo mundo ⚑, porque o preço de um presente não é número de ficha.
+Gesto alto **custa dinheiro**, e o preço cresce rápido com o nível. O que ele compra é **pressa**, e o trade é real: um bruto reconquistando um Nêmesis gasta **81 intervalos** com carisma nenhum além do próprio, **42** empilhando gestos de +1, e **19** com gestos de +4. O preço do gesto em moeda é medido pelo **alvo**: nível 1, um dia do custo de vida dele; nível 2, dois dias; nível 3, quatro dias (arredondado).
+
+| Nível de vida do alvo | Custo por semana | Nível 1 | Nível 2 | Nível 3 |
+|---|:-:|:-:|:-:|:-:|
+| Miserável | 12 pc | 2 pc | 3 pc | 6 pc |
+| Pobre | 16 pc | 2 pc | 4 pc | 8 pc |
+| Modesto | 45 pc | 6 pc | 10 pc | 25 pc |
+| Confortável | 65 pc | 8 pc | 15 pc | 35 pc |
+| Abastado | 200 pc | 25 pc | 50 pc | 100 pc |
+| Rico | 700 pc | 90 pc | 180 pc | 350 pc |
+| Aristocrata | 1.500 pc | 190 pc | 380 pc | 750 pc |
+
+O nível continua vindo da descrição e de acertar o que o alvo quer: o preço é o do presente que a cena pede, e o dinheiro não garante o nível.
 
 <div class="callout exemplo"><span class="lbl">Exemplo</span>Um sujeito mediano (<strong>ataque parado 7</strong>) corteja a Dama Vesna (<strong>defesa parada 11</strong>), que está no Neutro (termo zero). Sem gesto nenhum: 11 − 7 = <strong>4 intervalos por passo</strong>, e com o intervalo humano de 8 dias isso é um mês por passo. Com um gesto de nível 2 (+2) por intervalo, cada intervalo rende 1 + 2 = 3 pontos: 4 ÷ 3 = <strong>2 intervalos</strong> (arredondado para cima). Dezesseis dias e um presente bem escolhido no lugar de um mês.</div>
 

@@ -237,11 +237,13 @@ Contra **projéteis rápidos** (flecha, virote, bala de funda, Shuriken, Mini-fa
 | Targe | +1 | não | 0 | duelista, cobertura limitada; ineficaz contra projéteis |
 | Hoplon | +2 | bloqueia | −1 | o melhor todo-terreno barato |
 | Heater | +3 | bloqueia | −2 | cobre o tronco, a pé ou a cavalo |
-| Kite | +3 | bloqueia | −2 | muita cobertura, pesado |
-| Scutum | +3 | bloqueia | −3 | brilha em formação (testudo) |
+| Kite | +3 | bloqueia (+1) | −2 | muita cobertura, pesado; contra projéteis rápidos, mais +1 somado aos +3 do escudo |
+| Scutum | +3 | bloqueia (+2) | −3 | brilha em formação (testudo); contra projéteis rápidos, mais +2 somados aos +3 do escudo |
 | Pavês | +3 | bloqueia (+3) | −4 | parede portátil do besteiro: contra projéteis rápidos, mais +3 somados aos +3 do escudo (+6 no Bloqueio) |
 
 </div>
+
+Contra projéteis rápidos, os escudos grandes formam uma escada: o Heater não soma nada, o Kite soma +1, o Scutum +2 e o Pavês +3 (cada um sobre o Bloqueio do próprio escudo). O Heater é o leve e barato, o Kite cobre mais, o Scutum cobre quase tudo e o Pavês é a parede.
 
 ## Integridade do equipamento
 

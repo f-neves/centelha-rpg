@@ -54,7 +54,8 @@
   No modelo novo não há furo: o passo custa **intervalos**. A rodada 85 escreveu "um intervalo do
   que ainda falta", que é a tradução mínima da mesma forma, **e é redação da Executora, não
   decisão da mesa**. Uma linha resolve.
-- [ ] **E6 · [AUTOR-REGRA] ⚑ O preço de um gesto em moeda.** O modelo do ritmo da régua diz que o
+- [x] **E6 · [DECIDIDO 2026-12-03] O preço de um gesto em moeda (T111, D-470, opção 2: um dia, dois e quatro dias do custo de vida do alvo; o ⚑ saiu).** O texto abaixo é o histórico.
+  Histórico: **O preço de um gesto em moeda.** O modelo do ritmo da régua diz que o
   dinheiro compra pressa e que o custo cresce por nível, e a medida publicada (81 → 42 → 25
   intervalos) depende de um preço por nível que não existe na régua. O capítulo publicou os
   intervalos e deixou o preço com o Mestre, marcado com ⚑, em vez de inventar a tabela.
@@ -91,3 +92,4 @@
   - O livro diz: Antecedente não custa XP, nenhum dos catorze (D-385; `antecedentes.md`, `criacao-de-personagem.md`, `regras.json` `xp.antecedente` como `gratis`).
   - Os documentos de trabalho dizem outra coisa e não foram tocados (não são o site): `Antecedentes.md` na raiz do repositório (seção "Custo e a economia", linhas 61 a 71, com "×2 / ×5 / ×10 / ×15" e "perícia"); `docs/MAPA.md` linha 41 ("14 antecedentes, XP ×3"); `Arcano_revisao.md` linha 1615; e dois trechos de `lore/economia/etapas-abc/revisao-economica-etapas-abc.md` (linhas 629 e 751, sobre o Mentor: "evita cobrar duas vezes (XP e pc)", "A dívida de XP é a mesma").
   - Conserto quando o autor quiser limpar os documentos: tirar o custo de XP desses trechos; nada do site lê isso.
+- [ ] **E13 · [FAZER] O nível de vida do alvo nas fichas de NPC (T111, D-470, 03/12/2026).** O preço do gesto do cortejo depende do nível de vida do alvo (Miserável a Aristocrata), e as fichas de NPC e de criatura não trazem esse campo: o Mestre precisa saber o nível de cada alvo. Falta decidir onde o campo mora (a ficha do bestiário? o cartão?) e preenchê-lo; as fichas não foram preenchidas.

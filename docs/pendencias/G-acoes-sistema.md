@@ -129,7 +129,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   `2b08d7a` (22/09/2026), `vida-ferimentos-cura.md` diz que ferimento e Desgaste cortam do MESMO
   pool, somando direto, com o piso comum em 1d6: os dois já se conhecem, e o Mestre não arbitra a
   soma. **Aberto de verdade está só se o teto 4 do Desgaste vale para a soma dos dois.**
-- [ ] **G13 · [AUTOR-REGRA] As sobras das duas famílias escritas.** Sete assuntos que as fichas
+- [ ] **G13 · [AUTOR-REGRA] As sobras das duas famílias escritas (a colheita e a extração fecharam na T109, D-469; os venenos seguem na pergunta 69c).** Sete assuntos que as fichas
   encostaram e não cobriram. Do ofício (§7.10): **preço da peça pronta** (o `precos.json` não cobre
   arma, armadura nem obra), **material sobrenatural** como ponte com Artes e bestiário, **a oficina
   como traço** do personagem em vez de modificador de circunstância, e **colheita e extração**
@@ -306,7 +306,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   pela Revisora no veredito da 106 (`dc3e6ac`). `Acoes_Catalogo.md:75` diz "o ajudante rola e dá +2
   mais +1d6 por Margem. Ver §3.5", e o §3.5 mudou na 106. O verbete é registro da bancada: uma nota
   apontando para o §3.5 novo basta.
-- [ ] **G36 · [AUTOR-REGRA] A Brigandina domina a Cota de malha e a Camisa de malha.** Levantado em
+- [x] **G36 · [DECIDIDO 2026-12-03] A Brigandina domina a Cota de malha e a Camisa de malha (T105, D-466: a Brigandina do catálogo é o conjunto sobre a malha, 1.600 pc e 16 kg; a peça sem a malha é a pergunta 65b).** O texto abaixo é o histórico.
+  Histórico: **A Brigandina domina a Cota de malha e a Camisa de malha.** Levantado em
   24/09/2026, na revisão econômica, proposta de preços das Fases 1 a 3. Pela tabela de armaduras
   (`armas-e-armaduras.md:118-120`), a Brigandina (Impacto 4, Corte 6, Perfuração 3 / N1, −2) supera
   a Cota de malha (1, 6, 1 / N1, −2) em tudo, e a Camisa de malha (1, 5, 1 / N1, −1) em tudo menos a
@@ -314,11 +315,13 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   `custo-de-servico-e-itens.md:190`, `:194-195`). O legado diz que ela era vestida "sobre malha"
   (`legacy/raiz/armaduras_escudos_centelha.txt:187`), e a descrição do JSON repete "sobre malha"
   (`src/data/armaduras.json:108`). As estatísticas dela supõem malha por baixo?
-- [ ] **G37 · [AUTOR-REGRA] A Placa articulada domina a Placa de transição.** Levantado em 24/09/2026, na
+- [x] **G37 · [DECIDIDO 2026-12-03] A Placa articulada domina a Placa de transição (T106, D-467: a articulada sobe para 2.300 pc).** O texto abaixo é o histórico.
+  Histórico: **A Placa articulada domina a Placa de transição.** Levantado em 24/09/2026, na
   revisão econômica, proposta de preços das Fases 1 a 3. Absorções e Nível iguais (4, 8, 3 / N2), e
   a articulada tem Penalidade menor (−2 contra −3, `armas-e-armaduras.md:123` e `:125`) e custa
   menos (14 po contra 21 po, `custo-de-servico-e-itens.md:199` e `:202`).
-- [ ] **G38 · [AUTOR-REGRA] Kite × Heater e Pavês × Scutum.** Levantado em 24/09/2026, na revisão
+- [x] **G38 · [DECIDIDO 2026-12-03] Kite × Heater e Pavês × Scutum (T107, D-468: Kite +1 e Scutum +2 contra projétil rápido, no livro; o dado fica para o Rust, N47).** O texto abaixo é o histórico.
+  Histórico: **Kite × Heater e Pavês × Scutum.** Levantado em 24/09/2026, na revisão
   econômica, proposta de preços das Fases 1 a 3. Kite e Heater têm as mesmas estatísticas (+3,
   bloqueia, −2, `armas-e-armaduras.md:146-147`), e o Kite custa 2,5 vezes o Heater (25 pp contra
   1 po, `custo-de-servico-e-itens.md:213` e `:215`). O Scutum (acesso 3, `src/data/escudos.json:145`)
