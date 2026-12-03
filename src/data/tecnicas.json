@@ -467,7 +467,7 @@
       "tom-de-autoridade"
     ],
     "aliases": [],
-    "texto": "Influência + Intimidação contra a Defesa Mental: o alvo obedece uma ordem simples e não-autodestrutiva por uma ação (\"pare\", \"largue\", \"ajoelhe\").",
+    "texto": "Influência + Intimidação contra a Defesa Social: o alvo obedece uma ordem simples e não-autodestrutiva por uma ação (\"pare\", \"largue\", \"ajoelhe\").",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -521,7 +521,7 @@
       "encarar"
     ],
     "aliases": [],
-    "texto": "Num confronto, quebra a coragem do alvo: ele se encolhe, foge ou se rende (vontade forte gasta Vontade para resistir).",
+    "texto": "Num confronto, quebra a coragem do alvo: ele se encolhe, foge ou se rende (vontade forte gasta Vontade para resistir). Dura 1 cena.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -559,7 +559,7 @@
       "voz-de-comando"
     ],
     "aliases": [],
-    "texto": "Uma ordem (contra a Defesa Mental) que o alvo deve gastar **Vontade a cada 6 Ticks** para resistir; pode compelir atos perigosos (não diretamente suicidas).",
+    "texto": "Uma ordem (contra a Defesa Mental) que o alvo deve gastar **Vontade a cada 6 Ticks** para resistir; pode compelir atos perigosos (não diretamente suicidas). Dura várias cenas.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -577,7 +577,7 @@
       "submissao"
     ],
     "aliases": [],
-    "texto": "Instila terror sobrenatural (contra a Defesa Mental); um grupo inteiro foge ou paralisa.",
+    "texto": "Instila terror sobrenatural (contra a Defesa Mental); um grupo inteiro foge ou paralisa. Dura várias cenas.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -616,7 +616,7 @@
       "comando-irresistivel"
     ],
     "aliases": [],
-    "texto": "Estilhaça a vontade do alvo (contra a Defesa Mental), deixando-o quebrado e dócil por um tempo.",
+    "texto": "Estilhaça a vontade do alvo (contra a Defesa Mental), deixando-o quebrado e dócil por horas.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -635,7 +635,7 @@
       "dominacao"
     ],
     "aliases": [],
-    "texto": "Sua ordem falada torna-se quase absoluta (contra a Defesa Mental); multidões e exércitos obedecem um decreto divino. Resistir custa vários pontos de Vontade.",
+    "texto": "Sua ordem falada torna-se quase absoluta (contra a Defesa Mental); multidões e exércitos obedecem um decreto divino. Dura 1 dia ou mais. A recusa custa 2 + Margem de Força de Vontade, com teto de 6.",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -931,10 +931,10 @@
       "pele-de-pedra"
     ],
     "aliases": [],
-    "texto": "A pele apara golpes mundanos que não a penetram; imune a cortes leves.",
+    "texto": "+6 de Absorção contra Cortante e Perfurante (golpes mundanos). Enquanto ativa, substitui a Pele de Pedra nesses dois tipos: a Absorção não soma.",
     "pendente": false,
     "nivel": 4,
-    "efeito": "estado"
+    "efeito": "soak"
   },
   {
     "id": "fortaleza-viva",
@@ -950,7 +950,7 @@
       "carne-de-granito"
     ],
     "aliases": [],
-    "texto": "Imune a dano não-mágico por 6 Ticks.",
+    "texto": "Imune a dano mundano por 6 Ticks.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -2452,7 +2452,7 @@
       "fingir"
     ],
     "aliases": [],
-    "texto": "Uma mentira que resiste a escrutínio (contra a Defesa Social ou o Olho da Verdade). Substitui a Técnica Mentira Sólida.",
+    "texto": "Uma mentira que resiste a escrutínio: contra leitura comum, a Defesa Social; contra o Olho da Verdade, a disputa de nível (só a Verdade Nua, nível 4, ou acima, a vê). Substitui a Técnica Mentira Sólida.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -3519,7 +3519,7 @@
       "imunidade"
     ],
     "aliases": [],
-    "texto": "Sobrevive em ambientes mortais (sem ar, submerso, veneno no ar) por um tempo.",
+    "texto": "Sobrevive em ambientes mortais (sem ar, submerso, veneno no ar) por 1 dia ou mais.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -4553,7 +4553,7 @@
     },
     "prereq": [],
     "aliases": [],
-    "texto": "Planta um impulso simples que o alvo tende a seguir (contra a Defesa Social).",
+    "texto": "Planta um impulso simples que o alvo tende a seguir (contra a Defesa Mental). Dura 1 ação.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -4587,7 +4587,7 @@
       "sugestao"
     ],
     "aliases": [],
-    "texto": "Inclina uma decisão indecisa na direção que você quer.",
+    "texto": "Inclina uma decisão indecisa na direção que você quer. Dura 1 ação.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -4605,7 +4605,7 @@
       "sugestao"
     ],
     "aliases": [],
-    "texto": "Impõe um desejo passageiro que o alvo racionaliza como seu (contra a Defesa Mental). Substitui a Técnica Impulso Plantado.",
+    "texto": "Impõe um desejo que o alvo racionaliza como seu (contra a Defesa Mental). Dura 1 cena. Substitui a Técnica Impulso Plantado.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -4642,7 +4642,7 @@
       "fios-invisiveis"
     ],
     "aliases": [],
-    "texto": "Controla as ações do alvo por um curto tempo (contra a Defesa Mental; resistível com Vontade).",
+    "texto": "Controla as ações do alvo por uma cena (contra a Defesa Mental; resistível com Vontade).",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -4661,7 +4661,7 @@
       "titereiro"
     ],
     "aliases": [],
-    "texto": "Altera o que o alvo deseja de forma duradoura (contra a Defesa Mental).",
+    "texto": "Altera o que o alvo deseja por 1 dia ou mais (contra a Defesa Mental).",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -4680,7 +4680,7 @@
       "reescrever-desejos"
     ],
     "aliases": [],
-    "texto": "Domina um alvo por completo, corpo e vontade, como um fantoche (contra a Defesa Mental).",
+    "texto": "Domina um alvo por completo, corpo e vontade, como um fantoche (contra a Defesa Mental). Dura 1 dia ou mais.",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -5177,7 +5177,7 @@
       "aura-sutil"
     ],
     "aliases": [],
-    "texto": "Impõe uma emoção a todos numa área por um tempo.",
+    "texto": "Impõe uma emoção a todos numa área por uma cena.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -5302,7 +5302,7 @@
       "face-neutra"
     ],
     "aliases": [],
-    "texto": "Mente sem nenhum sinal físico (contra o Olho da Verdade).",
+    "texto": "Mente sem nenhum sinal físico: quem a lê com uma Técnica do Olho da Verdade só a percebe com Técnica de nível maior que 1.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -5763,7 +5763,7 @@
       "ver-atraves"
     ],
     "aliases": [],
-    "texto": "Revela um disfarce ou mentira mundana (contra o Camaleão ou a Máscara). Substitui as Técnicas Farejar a Farsa e Ver Através (revelar é o passo seguinte de sentir e de notar).",
+    "texto": "Revela o disfarce ou a mentira de Técnica do Camaleão ou da Máscara de nível 1 e 2; a de nível 3 ou mais resiste. Substitui as Técnicas Farejar a Farsa e Ver Através (revelar é o passo seguinte de sentir e de notar).",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -6190,7 +6190,7 @@
       "improvisar"
     ],
     "aliases": [],
-    "texto": "Conserta ou monta algo complexo numa fração do tempo.",
+    "texto": "Conserta ou monta algo complexo numa fração do tempo: faz a tarefa um degrau mais rápido na escada de intervalo do Cap. VIII (o dia vira hora).",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -7063,7 +7063,7 @@
       "transe"
     ],
     "aliases": [],
-    "texto": "Blindagem contra intrusões e domínios mentais (contra a Fascinação ou a Marionete).",
+    "texto": "Blindagem contra intrusões e domínios mentais: barra Técnicas de Comando e de Marionete e Efeitos de Fascinação de nível até 4; os de nível 5 e 6 passam.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -7468,7 +7468,7 @@
       "estomago-de-ferro"
     ],
     "aliases": [],
-    "texto": "Neutraliza um veneno ou toxina já no corpo e aguenta um ambiente hostil (frio, calor, ar rarefeito) por um tempo. Soma com a Técnica Aclimatação.",
+    "texto": "Neutraliza um veneno ou toxina já no corpo e aguenta um ambiente hostil (frio, calor, ar rarefeito) por horas. Soma com a Técnica Aclimatação.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
@@ -7629,7 +7629,7 @@
       "tom-de-autoridade"
     ],
     "aliases": [],
-    "texto": "Uma ordem curta que o alvo obedece por reflexo (contra a Defesa Mental); resistir custa Força de Vontade.",
+    "texto": "Uma ordem curta que o alvo obedece por reflexo (contra a Defesa Mental); resistir custa Força de Vontade. Dura 6 Ticks.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
@@ -7681,7 +7681,7 @@
       "sugestao"
     ],
     "aliases": [],
-    "texto": "Implanta um desejo passageiro que o alvo racionaliza como seu (contra a Defesa Mental).",
+    "texto": "Implanta um desejo que o alvo racionaliza como seu (contra a Defesa Mental). Dura 6 Ticks.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
