@@ -113,7 +113,8 @@ revistos por ela.
     Punhos: **decidido pelo autor em 10/10/2026** (cláusula da D-083): contam como duas armas leves (1/1/3, D-082)
     para a empunhadura dupla, a Rajada (teto 3), o Bloqueio (+1 cada) e a Guarda sob pressão (2 ataques); só as
     mãos fazem par (os dois punhos e a mão que conta como arma, D-070); chute, mordida, cauda e patas seguem a D-068.
-- [ ] **K20 · [DECIDIR] [LIVRO-NO-GRID] O que se pode fazer no Preparo e na Recuperação.** A §14.6 do
+- [x] **K20 · [DECIDIDO 2026-12-03] O que se pode fazer no Preparo e na Recuperação (T88 e T91, D-450 e D-453; o que o Grid faz diferente do livro está em N46).** O texto abaixo é o histórico.
+  Histórico: **O que se pode fazer no Preparo e na Recuperação.** A §14.6 do
   `Combate_Tempo.md` tem um primeiro recorte, mas ele foi escrito antes de duas coisas mudarem, e
   precisa de uma passada inteira. O que já está resolvido: **no Preparo você aborta** (perdendo os
   Ticks investidos, e só para mover, desviar ou se interpor, nunca para atacar); **no Golpe não há

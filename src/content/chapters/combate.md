@@ -147,6 +147,8 @@ Na Recuperação também cabem uma Técnica **Reflexiva** (0 Ticks, paga em Ener
 
 **Duas áreas na mesma janela.** Cada área que pega o personagem pode ser desviada, pagando os Ticks de novo, e os Ticks se somam à dívida. O desvio de área **não conta na trava de uma por ação; os Ticks se somam**: quem desviou de uma área ainda pode desviar da segunda e ainda pode fazer a sua ação fora de hora. A exceção vale também para quem ainda não entrou na luta.
 
+**Desistir no Preparo.** No Preparo ainda dá para desistir: quem desiste fica livre no Tick de agora e perde os Ticks de Preparo que já gastou e o que já pagou (o Mana de uma Arte, por exemplo); o que só seria pago mais tarde, no Golpe ou na Recuperação, não se perde. Desiste-se só para mover (1 Tick por metro), para desviar de uma área (o desvio de emergência, com a jogada de Destreza + Esquiva) ou para se interpor, nunca para atacar. No Golpe não se desiste: o braço já está caindo.
+
 ## O ataque: acertar e a Margem
 
 Para atacar, monte o pool de **Atributo + Habilidade**, some o **Acerto da Arma**, aplique Firulas e Técnicas, e role. Você acerta se o total **superar a Defesa** do alvo (empate erra).
@@ -479,7 +481,7 @@ O preço é grande porque o ciclo é grande. A **Besta Grande** custa **15 Ticks
 
 <div class="callout exemplo"><span class="lbl">Exemplo</span>Bram, de Besta Média (Velocidade 12), declara o tiro no Tick 0. Ele fica dos Ticks 0 ao 8 em Preparo, sem sair do lugar, e no Tick 9 em Golpe rola o tiro, com a guarda em −4, e os Ticks 10 e 11 são de Recuperação. Um espadachim de espada longa (Velocidade 6) atravessa esse mesmo intervalo golpeando duas vezes, e andando nos dois. Se Bram precisar sair do caminho de uma investida no Tick 7, a saída é a mesma de qualquer um pego no meio de um Preparo: o desvio de emergência, a 1 Tick por metro, fora da vez.</div>
 
-<p class="muted">O que acontece com os Ticks já investidos quando o besteiro se mexe (perde tudo, ou a recarga apenas pausa) ainda não foi decidido, e o Grid não trava o passo sozinho: por enquanto é o Mestre que segura.</p>
+<p class="muted">Mexer-se durante a recarga é desistir dela: os Ticks de manivela já girados se perdem (ver <em>Desistir no Preparo</em>, em <em>Dois sistemas de tempo</em>). O Grid não trava o passo sozinho: por enquanto é o Mestre que segura.</p>
 
 ### Salto (Velocidade 3)
 

@@ -2011,6 +2011,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T90; prompt 184-decisoes; pergunta 52, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. Com a T88 e a T89, o K8 fecha.
 
+### D-453 · T91: o abortar do Preparo entra no livro como o Grid faz; desviar é o desvio de área; a recarga perde tudo [tags: combate, pgr, abortar, desviar, recarga, t91, l34, k20]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:32, pelo site do GitLab) "recomendado".
+- Contexto: parágrafo "Desistir no Preparo" na subseção "Três fases": quem desiste fica livre no Tick de agora e perde os Ticks e o que já pagou (T55, T62); desiste-se só para mover (1 Tick por metro), desviar de uma área (o desvio de emergência, com a jogada) ou se interpor (T92), nunca para atacar. A linha em aberto da Recarga fecha: mexer-se na recarga é desistir dela, e os Ticks de manivela se perdem. Da pergunta: no Golpe não se desiste.
+- Origem: DECISOES-AUTOR.md, T91; prompt 185-decisoes; pergunta 53a, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A L34 (Abortar e Desviar; já marcada fechada em 07/09/2026 pelo tabuleiro) e a K20 fecham pelo livro.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
