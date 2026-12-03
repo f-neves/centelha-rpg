@@ -2102,6 +2102,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T109; prompt 201-decisoes; pergunta 69a, lote 08.
 - Estado: aplicada no ramo `decisoes-precos-armaduras`. A G13 segue aberta (só a colheita e a extração fecham).
 
+### D-470 · T111: o preço do gesto do cortejo: uma tabela em pc pelo nível de vida do alvo (opção 2); o ⚑ sai [tags: social, cortejo, gesto, preco, t111, e6]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:57, pelo site do GitLab) "opção 2" (contra a recomendada).
+- Contexto: em `relacoes-sociais.md`, o ⚑ sai da frase do preço do gesto, que passa a dizer: nível 1 custa um dia do custo de vida do alvo, nível 2 dois dias, nível 3 quatro dias (arredondado), com a tabela da pergunta 70 (de Miserável, 12 pc por semana, a Aristocrata, 1.500 pc: de 2 a 6 pc até 190, 380 e 750 pc), e a frase de que o nível vem da descrição, e não do dinheiro. Número de economia novo num capítulo social; o `custo-de-vida.json` e os arquivos que a D-386 congelou não foram tocados. A implicação escrita na pergunta (o nível de vida do alvo precisa aparecer nas fichas de NPC, o que hoje não acontece) virou a pendência E13; as fichas não foram preenchidas.
+- Origem: DECISOES-AUTOR.md, T111; prompt 202-decisoes; pergunta 70, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`. A E6 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

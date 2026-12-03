@@ -51,7 +51,7 @@ está na seção 3.
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 38 | 22 | 0 | 16 | 4 | 11 | 4 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 8 | 0 | 13 | 1 | 0 | 1 | 0 | 0 | 6 |
-| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 12 | 5 | 0 | 7 | 0 | 4 | 1 | 0 | 0 | 0 |
+| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 13 | 5 | 0 | 8 | 0 | 5 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 8 | 0 | 2 | 0 | 0 | 8 | 0 | 0 | 0 |
 | G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 82 | 32 | 1 | 49 | 2 | 23 | 4 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
@@ -60,7 +60,7 @@ está na seção 3.
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 16 | 1 | 26 | 6 | 8 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 45 | 1 | 61 | 0 | 12 | 2 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 46 | 39 | 0 | 7 | 1 | 33 | 0 | 5 | 0 | 0 |
-| | **Total** | | **443** | **220** | **5** | **218** | **25** | **112** | **30** | **6** | **28** | **24** |
+| | **Total** | | **444** | **220** | **5** | **219** | **25** | **113** | **29** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -354,11 +354,11 @@ Fechados (13): D1, D2, D4, D5, D7, D8, D9, D10, D12, D13, D16, D18, D20.
 |---|---|---|---|
 | E2 | aberto | FAZER | Portar `Ataques_Mentais.md` ao site. |
 | E4 | aberto | FAZER | A jornada "Neutro → +2 Apreço" do ritmo da régua não se reconstrói pela fórmula. |
-| E6 | aberto | AUTOR-REGRA | ⚑ O preço de um gesto em moeda. |
 | E7 | aberto | FAZER | A Dama Vesna tem três estados diferentes no mesmo capítulo. |
 | E12 | aberto | FAZER | Documentos de trabalho fora do site ainda dizem que Antecedente custa XP (T24, 26/11/2026). |
+| E13 | aberto | FAZER | O nível de vida do alvo nas fichas de NPC (T111, D-470, 03/12/2026). |
 
-Fechados (7): E1, E3, E8, E5, E9, E10, E11.
+Fechados (8): E1, E3, E8, E5, E6, E9, E10, E11.
 
 ### F · Lore
 
