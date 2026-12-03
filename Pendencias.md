@@ -47,10 +47,10 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 17 | 0 | 21 | 8 | 6 | 3 | 0 | 0 | 0 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 16 | 0 | 22 | 8 | 6 | 2 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 38 | 22 | 0 | 16 | 4 | 11 | 4 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 11 | 0 | 10 | 1 | 0 | 4 | 0 | 0 | 6 |
+| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 9 | 0 | 12 | 1 | 0 | 2 | 0 | 0 | 6 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 12 | 6 | 0 | 6 | 0 | 4 | 2 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 8 | 0 | 2 | 0 | 0 | 8 | 0 | 0 | 0 |
 | G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 82 | 35 | 1 | 46 | 2 | 23 | 7 | 0 | 0 | 4 |
@@ -59,8 +59,8 @@ está na seção 3.
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 9 | 7 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 42 | 36 | 0 | 6 | 2 | 29 | 0 | 5 | 0 | 0 |
-| | **Total** | | **439** | **233** | **5** | **201** | **31** | **108** | **38** | **6** | **31** | **24** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 43 | 37 | 0 | 6 | 2 | 30 | 0 | 5 | 0 | 0 |
+| | **Total** | | **440** | **231** | **5** | **204** | **31** | **109** | **35** | **6** | **31** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -278,7 +278,6 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A2 | aberto | DECIDIR | Focos das Artes não elementais. |
 | A36 | aberto | DECIDIR | A ficha não tem a opção de fonte do elemento no cálculo do Mana. |
 | A4 | aberto | DECIDIR | Rituais. |
-| A37 | aberto | AUTOR-REGRA | Recalibrar a condição Cego (hoje −1d6 no ataque e nas ações de visão, `condicoes.json`). |
 | A6 | aberto | AUTOR-REGRA | O campo `escalonavel`. |
 | A7 | aberto | AUTOR | Treze Efeitos elementais ainda sem número |
 | A8 | aberto | FAZER | Revisar em mesa a primeira leva |
@@ -293,7 +292,7 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
 
-Fechados (21): A1, A3, A5, A9, A11, A12, A13, A24, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35.
+Fechados (22): A1, A3, A5, A37, A9, A11, A12, A13, A24, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35.
 
 ### B · Bestiário
 
@@ -341,15 +340,13 @@ Fechados (2): C2, C4.
 | D5 | aberto | AUTOR-REGRA | Reorg de conteúdo. |
 | D6 | aberto, ADIADO | DECIDIR | Custo de Técnica e de Arte em ×10. |
 | D11 | aberto | AUTOR-REGRA | Proeza de Quase-acerto, com duas alavancas. |
-| D13 | aberto | AUTOR-REGRA | Proeza "punho como arma média". |
 | D14 | aberto | DECIDIR | Custo de Habilidades a revisar depois da Parte B. |
 | D15 | aberto, ADIADO |  | Botão de Atributo puro. |
 | D17 | aberto, ADIADO | DECIDIR | Revisar as fichas de exemplo (Kael, Sora, Veil, Bram) ao fim da revisão do sistema. |
 | D19 | aberto, ADIADO |  | Orçamento de XP da criação (R54). |
-| D20 | aberto | AUTOR-REGRA | Recalibração das Proezas (D-358): as Técnicas de nível maior que repetem o bônus de uma de nível menor sem … |
 | D21 | aberto, ADIADO | DECIDIR | A ficha não calcula a Rajada nem a Investida com Técnica: o Frenesi (C20) e a Investida Devastadora (C21) … |
 
-Fechados (10): D1, D2, D4, D7, D8, D9, D10, D12, D16, D18.
+Fechados (12): D1, D2, D4, D7, D8, D9, D10, D12, D13, D16, D18, D20.
 
 ### E · Social, Mental e Antecedentes
 
@@ -596,6 +593,7 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N40 | aberto | FAZER | A ordem de declaração do Simultâneo (T48; N4 e N5 de `02-projeto-harness.md` §0.46) não está no Grid … |
 | N41 | aberto | FAZER | Onda, Maremoto e Tromba sem figura no Grid (T57, D-424, 02/12/2026). |
 | N42 | aberto | FAZER | Terremoto: o livro está na Explosão (T58), o Grid segue desenhando a escala própria (02/12/2026). |
+| N43 | aberto | FAZER | O Cego da mesa ainda aplica −1d6 (T59, D-426, 02/12/2026). |
 | N44 | aberto | DECIDIR | Inverno e Semear o Ermo: Explosão como as outras zonas, ou arena inteira com regra própria? (T58, 02/12/2026). |
 
 Fechados (6): N9, N11, N12, N15, N26, N33.
