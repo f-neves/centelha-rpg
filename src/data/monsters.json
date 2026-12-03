@@ -97167,7 +97167,8 @@
    },
    "ecologia": {
     "terreno": [
-     "qualquer; pântano e imundície"
+     "qualquer",
+     "pântano"
     ],
     "clima": [
      "extraplanar"
@@ -97258,7 +97259,8 @@
   "ecologia": {
    "tipo": "corruptor",
    "terreno": [
-    "qualquer; pântano e imundície"
+    "qualquer",
+    "pântano"
    ],
    "clima": [
     "extraplanar"
