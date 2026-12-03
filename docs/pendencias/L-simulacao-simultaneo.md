@@ -3113,7 +3113,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   própria com controle próprio. → `L85` (que lê peso duas vezes, nos dois tetos),
   → `B10` (correção por cima de arquivo gerado morre no regen).
 
-- [ ] **L94 · [LIVRO-NO-GRID] [ACHADO pela Executora na rodada 53 ao consertar o `L93`, DESENHADO pelo humano em
+- [x] **L94 · [DECIDIDO 2026-12-03 (T93, D-455; o que o Grid faz diferente do livro está em N46)] [LIVRO-NO-GRID] [ACHADO pela Executora na rodada 53 ao consertar o `L93`, DESENHADO pelo humano em
   12/09/2026] Passar pelo espaço de outra criatura: hoje é impossível, e "cercado não é preso" é o
   nome de um cenário de teste, não uma regra escrita.**
 
@@ -5028,7 +5028,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   ser daquele atalho.
   Fechado em 26/11/2026 (varredura): decidido pelo humano em 11/09 ("a conferência passa a morar na GRAVAÇÃO"), feito: `grid.astro` `gravarToken` confere `ocupadoPor` e devolve o motivo; rodada 49 (`5a6bb93`, SEGUE) e rodada 50; a trava no banco virou o detector do L88; testes `scripts\test-l70-ocupacao-mesa.mjs` e `test-l70-empurrao.mjs`
 
-- [ ] **L83 · [LIVRO-NO-GRID] [PERGUNTADO pelo Arquiteto em 12/09/2026 ao abrir a rodada 50, DESENHADO pelo humano
+- [x] **L83 · [DECIDIDO 2026-12-03 (T94, D-456; o que o Grid faz diferente do livro está em N46)] [LIVRO-NO-GRID] [PERGUNTADO pelo Arquiteto em 12/09/2026 ao abrir a rodada 50, DESENHADO pelo humano
   no mesmo dia] O que acontece quando um empurrão joga um corpo para cima de outro. A regra passou a
   existir; o que falta são seis peças dela, e uma delas contradiz uma decisão antiga.**
 
@@ -5790,7 +5790,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   regra está completa o que falta é só a rodada. → `L83` (a regra do empurrão, que depende
   destes números), → `L70`.
 
-- [ ] **L84 · [LIVRO-NO-GRID] [MEDIDO pelo Arquiteto em 12/09/2026 ao conferir o modelo do `L83`, DECIDIDO pelo humano
+- [x] **L84 · [DECIDIDO 2026-12-03 (T95, D-457; o que o Grid faz diferente do livro está em N46)] [LIVRO-NO-GRID] [MEDIDO pelo Arquiteto em 12/09/2026 ao conferir o modelo do `L83`, DECIDIDO pelo humano
   no mesmo dia] `noChao` responde duas perguntas diferentes com uma função só, e a condição "Caído"
   paga a conta.**
 

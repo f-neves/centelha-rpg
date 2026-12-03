@@ -2011,6 +2011,69 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T87; prompt 181-decisoes; pergunta 48c, lote 05.
 - Estado: aplicada no ramo `decisoes-proezas-4`. A V-1e-D42 fecha.
 
+### D-450 · T88: o livro escreve o que se faz na Recuperação e fora da vez, como o Grid faz, com três acertos [tags: combate, pgr, recuperacao, fora-de-hora, divida, t88, k20, k8]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:28, pelo site do GitLab) "recomendado".
+- Contexto: em `combate.md`, subseção nova "Três fases: o que se faz no Preparo e na Recuperação" (depois de "Dois sistemas de tempo"): na Recuperação, uma ação fora de hora, paga em dívida, com a guarda travada e uma por ação, pelo catálogo; uma Reflexiva; andar a 1 Tick por metro; testes de ação a −1d6, menos o ataque fora de hora, que rola sem penalidade. Entram as quatro travas, a borda 6 (uma Reflexiva e uma ação fora de hora no mesmo gatilho cabem as duas) e a borda 8 (a dívida acaba com a cena). Falar, largar um item e olhar em volta ficam com o Mestre. Os três acertos: sair da área vale no Tick do Golpe; levantar-se fora da vez custa 3 (a Velocidade do livro, e não os 2 do catálogo do Grid); o teste de Virtude para "levar o golpe adiante" não entra. O −1d6 não soma à escada do desvio de área. A pergunta 50 não traz frase entre aspas; a redação é da Executora, sobre as soluções da pergunta e o contexto dela.
+- Origem: DECISOES-AUTOR.md, T88; prompt 182-decisoes; pergunta 50, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A K20 fecha (com a T91). Para a frente Rust (N46): o catálogo do Grid cobra 2 para levantar-se, e os dados guardam o teste de Virtude de "levar o golpe adiante".
+
+### D-451 · T89: o espelho da ação fora de hora continua e soma com o teste do golpe no Preparo (T62) [tags: combate, pgr, espelho, interrupcao, t89, t62, k8]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:31, pelo site do GitLab) "recomendado".
+- Contexto: o ataque fora de hora que acerta alguém no Preparo atrasa a ação dele pelo espelho (tantos Ticks quantos o atacante pagou); se ainda causar dano, o alvo faz o teste da T62: falhando, perde a ação; passando, segue com a ação atrasada. O livro ganha a frase do espelho (em "Três fases", depois do que se faz na Recuperação), e o espelho vale quando o golpe acerta (como no §4.4), não só quando fere. A regra do teste da T62 (o limiar) ainda não fechou (pergunta 33e): o livro diz que o teste é o de quem recebe dano no Preparo, sem números. A frase da Rajada fica como está.
+- Origem: DECISOES-AUTOR.md, T89; prompt 183-decisoes; pergunta 51, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A borda 9 do K8 fecha.
+
+### D-452 · T90: duas áreas na mesma janela: o desvio de área não conta na trava de uma por ação, mas soma a dívida [tags: combate, pgr, area, desvio, divida, t90, k8]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:31, pelo site do GitLab) "recomendado".
+- Contexto: cada área que pega o personagem pode ser desviada, pagando os Ticks de novo, que se somam à dívida; o desvio não conta como a ação fora de hora da trava. O texto do desvio (em "Contra área") ganha a frase "O desvio não conta na trava de uma por ação; os Ticks se somam.", e a subseção "Três fases" repete a regra. Da pergunta (trava 2): a exceção vale também para quem ainda não entrou na luta.
+- Origem: DECISOES-AUTOR.md, T90; prompt 184-decisoes; pergunta 52, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. Com a T88 e a T89, o K8 fecha.
+
+### D-453 · T91: o abortar do Preparo entra no livro como o Grid faz; desviar é o desvio de área; a recarga perde tudo [tags: combate, pgr, abortar, desviar, recarga, t91, l34, k20]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:32, pelo site do GitLab) "recomendado".
+- Contexto: parágrafo "Desistir no Preparo" na subseção "Três fases": quem desiste fica livre no Tick de agora e perde os Ticks e o que já pagou (T55, T62); desiste-se só para mover (1 Tick por metro), desviar de uma área (o desvio de emergência, com a jogada) ou se interpor (T92), nunca para atacar. A linha em aberto da Recarga fecha: mexer-se na recarga é desistir dela, e os Ticks de manivela se perdem. Da pergunta: no Golpe não se desiste.
+- Origem: DECISOES-AUTOR.md, T91; prompt 185-decisoes; pergunta 53a, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A L34 (Abortar e Desviar; já marcada fechada em 07/09/2026 pelo tabuleiro) e a K20 fecham pelo livro.
+
+### D-454 · T92: o Interpor entra no livro com os seis pontos do Grid [tags: combate, pgr, interpor, t92, l34]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:32, pelo site do GitLab) "recomendado".
+- Contexto: parágrafo na subseção "Três fases", depois do desistir, com os seis pontos (quem leva o dano, sem teste, alcance, o escudo não entra, um golpe só, duas portas e dois preços) e um exemplo curto; à distância, "na linha entre o atirador e o aliado", sem casas, e o Mestre julga a linha na mesa presencial. O livro separa o Interpor da linha "aliado à frente" da Vantagem tática (a nota é um parágrafo abaixo da tabela). Das implicações da pergunta, adotadas: o Interpor não vale contra área, e o golpe que já saiu com tempo de voo cai na frase do Mestre que o livro já tem; quem está livre e quer se interpor não tem porta própria no texto (a pergunta deixa a dúvida: pela régua de sair da área, pagaria o próprio Deslocamento; não escrevi isso).
+- Origem: DECISOES-AUTOR.md, T92; prompt 186-decisoes; pergunta 53b, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. Com a T91, a L34 fecha.
+
+### D-455 · T93: atravessar o espaço de outra criatura: aliado e caído deixam passar; inimigo barra; pular e esgueirar com o Mestre [tags: combate, movimento, espaco, t93, l94]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:32, pelo site do GitLab) "recomendado".
+- Contexto: parágrafo em "Movimento: Deslocamento, Corrida e Salto": atravessa-se o espaço de aliado e de quem está no chão, sem terminar o movimento nele, salvo sobre o caído; o inimigo de pé barra (passar é derrubar, empurrar, atropelar ou contornar); pular por cima ou passar por baixo fica com o Mestre (D-087), com Atletismo ou Ginástica contra Dificuldade pelo tamanho, e quem falha para antes. Das implicações, adotadas: quem não quer barrar não barra, e o aliado que não quer deixar passar barra.
+- Origem: DECISOES-AUTOR.md, T93; prompt 187-decisoes; pergunta 54, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A L94 fecha.
+
+### D-456 · T94: o empurrão que joga um corpo em cima de outro: o modelo do autor, com quem empurrou rolando pelo corpo e quatro freios [tags: combate, manobras, empurrar, colisao, t94, l83]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:33, pelo site do GitLab) "recomendado".
+- Contexto: parágrafo depois do Empurrar, com os seis pontos da pergunta 55 (sair da frente; disputa de (Força ou Destreza) + Briga com as Massas; quem é atingido vence ou empata e segura, com 1d6 de Impacto e cai uma casa antes; quem empurrou vence e os dois ficam Caídos no mesmo lugar, e vencendo por 6 ou mais seguem o resto do recuo; uma colisão por empurrão; a criatura grande bate na primeira que toca). Os Efeitos de Arte que empurram ficam no interino (bate e cai uma casa antes) até uma pergunta própria ao autor. Pela T62, o 1d6 de quem bate é dano e pede o teste se ele estava no Preparo; quem é derrubado no Preparo não testa (da pergunta, não escrito no capítulo).
+- Origem: DECISOES-AUTOR.md, T94; prompt 188-decisoes; pergunta 55, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A L83 fecha.
+
+### D-457 · T95: levantar do chão com alguém em cima: o desenho do autor, com o −2 só na disputa [tags: combate, manobras, derrubar, levantar, t95, l84]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:34, pelo site do GitLab) "recomendado".
+- Contexto: depois do Derrubar: "Quem está Caído age normalmente, e levantar-se é uma ação de Velocidade 3. Se alguém está de pé no mesmo lugar, quem levanta vai para uma casa vizinha livre, pelo mesmo preço. Se não houver casa livre, ou se quiser ficar, disputa com quem está em cima: (Força ou Destreza) + Briga dos dois, −2 para quem está deitado, e o empate fica com quem está em cima. Perdendo, continua no chão e gastou a ação." O Caído continua sem penalidade nas outras jogadas. Da pergunta: um aliado em cima não disputa, sai (o Mestre resolve).
+- Origem: DECISOES-AUTOR.md, T95; prompt 189-decisoes; pergunta 56, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A L84 fecha.
+
+### D-458 · T96: terreno difícil corta o movimento pela metade; linha de visão, altura e face ficam com o Mestre [tags: combate, movimento, terreno, visao, altura, t96, i5, i9]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:34, pelo site do GitLab) "recomendado".
+- Contexto: frase em Movimento: "Em terreno difícil (lama, escombros, gelo, mato fechado, água pela cintura) o Deslocamento de Batalha, a Corrida e os Saltos caem pela metade. O que ele faz com a luta já está na tabela de restrição." As ações não custam Tick a mais. Linha de visão com o Mestre, sem traçado (D-087); altura na linha que já existe (terreno alto, −2); quem está de costas o Mestre diz. O desvio de emergência continua a 1 Tick por metro. O painel da mesa perde o "+1 Tick" (frente Rust, T53: N46).
+- Origem: DECISOES-AUTOR.md, T96; prompt 190-decisoes; pergunta 57, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. As decisões de regra do I5 e do I9 (terreno por hexágono, altura, face, linha de visão) fecham; o editor de cenário e o resto do caderno são código do Grid refeito.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

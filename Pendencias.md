@@ -55,16 +55,16 @@ está na seção 3.
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 8 | 0 | 2 | 0 | 0 | 8 | 0 | 0 | 0 |
 | G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 82 | 35 | 1 | 46 | 2 | 23 | 7 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
-| I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 11 | 2 | 2 | 4 | 8 | 0 | 0 | 0 | 1 |
+| I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 3 | 7 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 8 | 8 | 2 | 0 | 0 | 1 |
-| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 44 | 37 | 0 | 7 | 1 | 31 | 0 | 5 | 0 | 0 |
-| | **Total** | | **441** | **228** | **5** | **208** | **28** | **111** | **33** | **6** | **31** | **24** |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 16 | 1 | 26 | 6 | 8 | 2 | 0 | 0 | 1 |
+| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 45 | 1 | 61 | 0 | 12 | 2 | 0 | 26 | 6 |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 45 | 38 | 0 | 7 | 1 | 32 | 0 | 5 | 0 | 0 |
+| | **Total** | | **442** | **222** | **5** | **215** | **25** | **111** | **33** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 68 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 9, J 1, K 5, L 16, N 35). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 69 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 9, J 1, K 5, L 16, N 36). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -435,19 +435,17 @@ Fechados (3): H1, H2, H6.
 |---|---|---|---|
 | I1 | aberto, FRENTE RUST | FAZER | Fechar o canal. |
 | I2 | aberto, FRENTE RUST | FAZER | O registro da arena ainda é um `jsonb` reescrito inteiro. |
-| I5 | aberto | FAZER | Um editor de cenário no Grid. |
 | I3 | aberto, FRENTE RUST | FAZER | As outras abas ainda não ouvem. |
 | I4 | aberto, FRENTE RUST | FAZER | Nada garante entrega. |
 | I14 | aberto, FRENTE RUST | FAZER | O anel de Vida remoto aparece em salto. |
 | I15 | aberto, FRENTE RUST | DECIDIR | Sugestão de interface: mostrar juntos os resultados de todos os golpes de um Tick. |
 | I6 | aberto, FRENTE RUST | FAZER | A presença não distingue quem está olhando. |
 | I8 | aberto, ADIADO, FRENTE RUST | DECIDIR | Ponteiro ao vivo. |
-| I9 | aberto | DECIDIR | O caderno de melhorias do tabuleiro. |
 | I10 | aberto, FRENTE RUST | FAZER | As pontas soltas do jogador no tabuleiro. |
 | I11 | parcial | DECIDIR | A Arte sai no ÚLTIMO Tick, no tabuleiro. PARCIAL em 2026-08-21. |
 | I12 | parcial | DECIDIR | O Grid como copiloto: menos toque, mais escolha. FEITO em 21/08, menos uma decisão de regra. |
 
-Fechados (2): I7, I13.
+Fechados (4): I5, I7, I9, I13.
 
 ### J · Infraestrutura · endereço, hospedagem e versão
 
@@ -476,8 +474,6 @@ Fechados (5): J1, J11, J10, J4, J5.
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
 | K11 | aberto | DECIDIR | Alabarda, Maça e o Impacto de uma mão. |
-| K8 | aberto | DECIDIR | Cinco das nove bordas. |
-| K20 | aberto | DECIDIR | O que se pode fazer no Preparo e na Recuperação. |
 | K17 | aberto | DECIDIR | O arqueiro ficou forte demais. |
 | K19 | aberto | FAZER | A cadeia foi medida só na arma leve. |
 | K24 | aberto | DECIDIR | O montante e o martelo pagam duas vezes, e o dano não conserta. |
@@ -495,7 +491,7 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K37 | aberto, FRENTE RUST | FAZER | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
 
-Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K22, K23, K26, K28, K25, K12, K13, K14, K34, K36.
+Fechados (26): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K28, K25, K12, K13, K14, K34, K36.
 
 ### L · Simulação em massa e as oito regras novas do Simultâneo
 
@@ -531,7 +527,6 @@ Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K2
 | L97 | aberto, FRENTE RUST | ACHADO | O `test-grid` do smoke falha de forma INTERMITENTE, e a taxa medida subiu: 3 falhas em 7 execuções … |
 | L96 | aberto, FRENTE RUST | ESCALA 1 | Duas varreduras de dano contínuo escrevem a Vida por motores diferentes, e só uma tem piso. |
 | L95 | aberto, FRENTE RUST | GRID-CÓDIGO | O peso de quem é empurrado nunca vem do bestiário: o campo lido não existe, e a estimativa por porte responde … |
-| L94 | aberto | LIVRO-NO-GRID | Passar pelo espaço de outra criatura: hoje é impossível, e "cercado não é preso" é o nome de um cenário de … |
 | L92 | aberto, FRENTE RUST | ACHADO | O tipo não protege os dublês: campo novo obrigatório numa interface passa pelo compilador e quebra em tempo … |
 | L91 | aberto | FAZER | Sobram 59 travessões de prosa em SEIS documentos que nunca foram varridos, e o `L79` não mentiu sobre isso. |
 | L65 | aberto | ANOTADO | Dez citações de linha em `grid.astro` foram reapontadas TRÊS vezes num só dia, e vão envelhecer de novo no … |
@@ -540,10 +535,8 @@ Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K2
 | L78 | aberto, ADIADO | PEDIDO | Falta um campo de ALCANCE por criatura: o braço derivado do porte trata corpos diferentes como iguais. |
 | L80 | aberto | FAZER | O portão da procedência confere DOIS documentos, e há dez outros com citação de código viva. |
 | L82 | aberto, ADIADO | SEPARADO | A dívida de travessão no CÓDIGO: 702 ocorrências em 116 arquivos, e 55 delas não são pontuação. |
-| L83 | aberto | LIVRO-NO-GRID | O que acontece quando um empurrão joga um corpo para cima de outro. A regra passou a existir; o que falta são … |
 | L86 | aberto, FRENTE RUST | GRID-CÓDIGO | Sete Artes marcadas como cura não curam nada no tabuleiro, e o caminho não está escrito. |
 | L87 | aberto, FRENTE RUST | ACHADO | Duas escritas de condição gravam no banco sem repintar a coluna de iniciativa, e uma delas não avisa a mesa. |
-| L84 | aberto | LIVRO-NO-GRID | `noChao` responde duas perguntas diferentes com uma função só, e a condição "Caído" paga a conta. |
 | L69 | aberto, FRENTE RUST | ANOTADO | Nem toda criatura chega pelo caminho de borda. |
 | L102 | aberto | FAZER | M-18, Canalizar Virtude: teto ou contrapartida. Regra nova de verdade, não conserto pontual. |
 | L103 | aberto | ANOTADO | O laço do harness não soma ao ataque as condições nem o porte que a mesa soma. |
@@ -551,7 +544,7 @@ Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K2
 | L105 | aberto, FRENTE RUST | ANOTADO | A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0". |
 | L106 | aberto | ANOTADO | "No máximo 60 KB de HTML por movimento (foram 67,1 KB)". |
 
-Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L59, L60, L61, L64, L101, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L88, L85, L68, L66.
+Fechados (61): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L59, L60, L61, L64, L101, L94, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L83, L88, L85, L84, L68, L66.
 
 ### N · Grid e mesa · o que o livro diz e o tabuleiro ainda não faz
 
@@ -594,6 +587,7 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N43 | aberto, FRENTE RUST | FAZER | O Cego da mesa ainda aplica −1d6 (T59, D-426, 02/12/2026). |
 | N44 | aberto | DECIDIR | Inverno e Semear o Ermo: Explosão como as outras zonas, ou arena inteira com regra própria? (T58, 02/12/2026). |
 | N45 | aberto, FRENTE RUST | FAZER | O que o Grid lê diferente do livro depois da T64 e da T65 (D-430, D-431, 03/12/2026). |
+| N46 | aberto, FRENTE RUST | FAZER | O que o Grid faz diferente do livro depois da T88 a T96 (D-450 a D-458, 03/12/2026). |
 
 Fechados (7): N9, N11, N12, N15, N26, N33, N34.
 

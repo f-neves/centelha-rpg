@@ -16,7 +16,8 @@ Medido: 1,1 s do dedo sair do mouse até a peça aparecer na outra tela, uma con
   barateia a LEITURA (uma linha por entrada, as 60 últimas); a ESCRITA continua subindo o array
   todo, até uns 45 KB, a cada peça movida. O conserto é o mesmo da migração 19 com os efeitos:
   `arena_log` como tabela, uma linha por entrada, e o desfazer virando um `delete`.
-- [ ] **I5 · [FAZER] [LIVRO-NO-GRID] Um editor de cenário no Grid.** Hoje o mestre só põe peças: o tabuleiro não
+- [x] **I5 · [DECIDIDO 2026-12-03] Um editor de cenário no Grid (T96, D-458: terreno difícil, visão e altura decididos no livro; o editor é código do Grid refeito, N46).** O texto abaixo é o histórico.
+  Histórico: **Um editor de cenário no Grid.** Hoje o mestre só põe peças: o tabuleiro não
   tem parede, terreno difícil nem item no chão, e o único veto de passo é casa ocupada
   (`ocupadoPor`, `grid.astro:7457`). Decidido em 02/09/2026, ao desenhar o harness de simulação
   (`docs/simulacao/02-projeto-harness.md` §0.4 P2): a **parede entra como funcionalidade**, e o
@@ -58,7 +59,8 @@ Medido: 1,1 s do dedo sair do mouse até a peça aparecer na outra tela, uma con
   mesas virtuais grandes fazem. Custa uma mensagem a cada ~50 ms por pessoa que estiver mexendo o
   mouse, e é a única coisa desta lista que pesa de verdade: vale a pena?
   **Adiado na rodada 96 (23/09/2026), por proposta do humano:** o próprio item pergunta se o ponteiro ao vivo vale a pena.
-- [ ] **I9 · [DECIDIR] [LIVRO-NO-GRID] O caderno de melhorias do tabuleiro.** `Grid_melhorias.md` guarda a lista
+- [x] **I9 · [DECIDIDO 2026-12-03] O caderno de melhorias do tabuleiro (T96, D-458: as três decisões de regra, terreno por hexágono, altura e face da peça, estão no livro; o código vai com o Grid refeito, N46).** O texto abaixo é o histórico.
+  Histórico: **O caderno de melhorias do tabuleiro.** `Grid_melhorias.md` guarda a lista
   inteira do que as mesas virtuais têm, do que os usuários reclamam que falta nelas e do que os
   jogos de combate por turno resolveram (Fire Emblem, FFT, Into the Breach, Grandia, Valkyria,
   XCOM, Divinity, BG3). São ~25 ideias com custo estimado; três delas precisam de decisão de regra
