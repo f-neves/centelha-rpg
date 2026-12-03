@@ -305,7 +305,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   pela Revisora no veredito da 106 (`dc3e6ac`). `Acoes_Catalogo.md:75` diz "o ajudante rola e dá +2
   mais +1d6 por Margem. Ver §3.5", e o §3.5 mudou na 106. O verbete é registro da bancada: uma nota
   apontando para o §3.5 novo basta.
-- [ ] **G36 · [AUTOR-REGRA] A Brigandina domina a Cota de malha e a Camisa de malha.** Levantado em
+- [x] **G36 · [DECIDIDO 2026-12-03] A Brigandina domina a Cota de malha e a Camisa de malha (T105, D-466: a Brigandina do catálogo é o conjunto sobre a malha, 1.600 pc e 16 kg; a peça sem a malha é a pergunta 65b).** O texto abaixo é o histórico.
+  Histórico: **A Brigandina domina a Cota de malha e a Camisa de malha.** Levantado em
   24/09/2026, na revisão econômica, proposta de preços das Fases 1 a 3. Pela tabela de armaduras
   (`armas-e-armaduras.md:118-120`), a Brigandina (Impacto 4, Corte 6, Perfuração 3 / N1, −2) supera
   a Cota de malha (1, 6, 1 / N1, −2) em tudo, e a Camisa de malha (1, 5, 1 / N1, −1) em tudo menos a

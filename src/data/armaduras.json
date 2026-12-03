@@ -101,11 +101,11 @@
     "nome": "Brigandina / coat of plates",
     "tipo": "armadura",
     "preco": {
-      "pc": 680
+      "pc": 1600
     },
-    "peso": 9,
+    "peso": 16,
     "acesso": 6,
-    "descricao": "Placas pequenas rebitadas em tecido, sobre malha. Melhor custo-benefício do período: defesa tipo-placa com acesso médio. Ponto fraco nas frestas.",
+    "descricao": "Placas pequenas rebitadas em tecido, sobre malha: a peça já vem com a camisa de malha por baixo, e por isso o preço e o peso somam os da Camisa. Defesa tipo-placa com acesso médio. Ponto fraco nas frestas.",
     "tags": [],
     "arma": null,
     "armadura": {

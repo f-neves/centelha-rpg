@@ -2074,6 +2074,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T96; prompt 190-decisoes; pergunta 57, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. As decisões de regra do I5 e do I9 (terreno por hexágono, altura, face, linha de visão) fecham; o editor de cenário e o resto do caderno são código do Grid refeito.
 
+### D-466 · T105: a Brigandina do catálogo já é o conjunto sobre a malha; vai haver também a Brigandina sem a malha [tags: armaduras, brigandina, precos, t105, g36]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:29, pelo site do GitLab) "opção 1. a brigantina já vem com a cota de malha, podemos colocar uma versão sem a cota de malha, com valores mais condizentes de absorção. a cota de malha costuma ser mais cara porque ela é o que as pessoas usam por baixo da armadura, para aumentar a proteção."
+- Contexto: só a opção 1: a Brigandina do catálogo passa a contar a Camisa de malha por baixo. Em `armaduras.json`: preço 680 para 1.600 pc e peso 9 para 16 kg (680 + 900 = 1.580, arredondado pela regra da A-034; 9 + 7 = 16), a descrição diz que a peça vem com a camisa de malha e perde o "Melhor custo-benefício do período"; Absorções e Penalidade ficam. O catálogo de `custo-qualidade-e-equipamento.md` é gerado de `armaduras.json` (`gen-cap-itens.mjs`) e acompanha, como o `combate-tempo-bench.html` (gerado). A Brigandina sem a malha (peça nova, com valores próprios de Absorção) está em pergunta ao autor (65b) e não foi feita. **Fichas de jogador guardam cópia da peça (`src/lib/equip.ts`): nada foi migrado**, e quem já comprou a Brigandina fica com 9 kg e 680 pc até trocar a peça. Nenhuma ficha do bestiário usa a Brigandina.
+- Origem: DECISOES-AUTOR.md, T105; prompt 198-decisoes; pergunta 65, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`. A G36 fecha (a dominância entre as médias acaba).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
