@@ -1990,6 +1990,27 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T83; prompt 178-decisoes; pergunta 47b, lote 05.
 - Estado: aplicada no ramo `decisoes-proezas-3`. Fecha a parte de número da V-1e-D37 (item da Veterana).
 
+### D-447 · T85: as Técnicas de 0 PV: os textos da Veterana, Segurar o Baque até Crítico, e "estabilizar" no sentido do livro [tags: proezas, tecnicas, zero-pv, carne-teimosa, cerne-vital, t85]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:26, pelo site do GitLab) "recomendado".
+- Contexto: Não Vou Cair ("Ao chegar a 0 PV ou menos, fica de pé por mais 6 Ticks; o dano continua contando para o limite de morte; ao fim, desmaia no PV em que estiver"; soma com o Segurar o Baque em sequência), Inquebrantável ("Golpe de Impacto deixa você em 0 PV, desmaiado, e PARA ali: só dano de outro tipo leva você abaixo do zero"), Não Sentir Dor ("Em fúria, continua lutando abaixo de 0 PV até o limite de morte; ao fim da cena, desmaia"), Vontade de Viver ("Por uma cena, age normalmente até Crítico"), Segurar o Baque (até Crítico; cair a 0 fica com o Não Vou Cair), Recuperação Acelerada (o Sangramento para sozinho ao chegar a 0 PV ou menos, sem a jogada do Estabilizar; no Tratar, o "recupera" dá 2 × Vigor em vez do Vigor, ainda até no máximo 1 PV), Segundo Fôlego e Estancar só em si. Em `tecnicas.json`.
+- Origem: DECISOES-AUTOR.md, T85; prompt 179-decisoes; pergunta 48a, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-4`. Fecha os itens 1, 2, 5, 7, 8, 9 e 12 da CAL-3 D.2.2 (documentos da Veterana).
+
+### D-448 · T86: Recusa à Morte segura a cena inteira; Imortalidade Tênue devolve da morte uma vez por dia [tags: proezas, tecnicas, carne-teimosa, cerne-vital, t86]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:26, pelo site do GitLab) "recomendado".
+- Contexto: as duas viram reflexivas (o campo `tipo` passa de `ativa` a `reflexiva`; o custo não muda). Recusa à Morte: "Reflexiva, ao chegar a 0 PV ou menos. Até o fim da cena você não desmaia e não morre, qualquer que seja o PV, e age normalmente. No fim da cena, se o PV estiver no limite de morte ou abaixo, você morre; se não, desmaia." Imortalidade Tênue: "Reflexiva, quando um golpe levaria você ao limite de morte. Em vez de morrer, você fica 1 PV acima do limite, desmaiado, e depois de uma hora volta a 1 PV e acorda. Uma vez por dia. Só a destruição do corpo (queimado até as cinzas, desfeito, esmagado sob uma muralha) mata você." "Regenera membros" saiu. Os textos são propostas da pergunta, adotadas. O Tarrasque cita a Imortalidade Tênue por id e não muda.
+- Origem: DECISOES-AUTOR.md, T86; prompt 180-decisoes; pergunta 48b, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-4`. Fecha os itens 4 e 11 da CAL-3 D.2.2; com a T85, a V-1e-CAL3-1 fecha.
+
+### D-449 · T87: Mão de Ferro conta como arma no nível 1; atravessar o zero do Inquebrantável sobe para o Quebra-Montanhas [tags: proezas, tecnicas, punho-de-ferro, mao-de-ferro, inquebrantavel, t87]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:28, pelo site do GitLab) "recomendado".
+- Contexto: Mão de Ferro: "Golpes desarmados contam como arma." (saem "(sem penalidade contra armados)" e a cláusula do zero). Quebra-Montanhas (nível 5): "O golpe também atravessa o zero do Inquebrantável." A descrição dos Punhos em `armas.json` e o `combate-tempo-bench.html` (gerado a partir dela) acompanham: "com a Técnica Mão de Ferro ele conta como arma; atravessar o zero do Inquebrantável é do Quebra-Montanhas".
+- Origem: DECISOES-AUTOR.md, T87; prompt 181-decisoes; pergunta 48c, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-4`. A V-1e-D42 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
