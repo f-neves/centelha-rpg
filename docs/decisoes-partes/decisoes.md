@@ -1990,6 +1990,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T83; prompt 178-decisoes; pergunta 47b, lote 05.
 - Estado: aplicada no ramo `decisoes-proezas-3`. Fecha a parte de número da V-1e-D37 (item da Veterana).
 
+### D-450 · T88: o livro escreve o que se faz na Recuperação e fora da vez, como o Grid faz, com três acertos [tags: combate, pgr, recuperacao, fora-de-hora, divida, t88, k20, k8]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:28, pelo site do GitLab) "recomendado".
+- Contexto: em `combate.md`, subseção nova "Três fases: o que se faz no Preparo e na Recuperação" (depois de "Dois sistemas de tempo"): na Recuperação, uma ação fora de hora, paga em dívida, com a guarda travada e uma por ação, pelo catálogo; uma Reflexiva; andar a 1 Tick por metro; testes de ação a −1d6, menos o ataque fora de hora, que rola sem penalidade. Entram as quatro travas, a borda 6 (uma Reflexiva e uma ação fora de hora no mesmo gatilho cabem as duas) e a borda 8 (a dívida acaba com a cena). Falar, largar um item e olhar em volta ficam com o Mestre. Os três acertos: sair da área vale no Tick do Golpe; levantar-se fora da vez custa 3 (a Velocidade do livro, e não os 2 do catálogo do Grid); o teste de Virtude para "levar o golpe adiante" não entra. O −1d6 não soma à escada do desvio de área. O texto é do autor da pergunta 50, não tem frase entre aspas: a redação é minha, sobre as soluções da pergunta e o contexto dela.
+- Origem: DECISOES-AUTOR.md, T88; prompt 182-decisoes; pergunta 50, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A K20 fecha (com a T91). Para a frente Rust (N46): o catálogo do Grid cobra 2 para levantar-se, e os dados guardam o teste de Virtude de "levar o golpe adiante".
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

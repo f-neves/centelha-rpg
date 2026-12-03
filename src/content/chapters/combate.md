@@ -137,6 +137,12 @@ Existe mais de um jeito de jogar esta mesma régua, e o que muda é o **quanto**
 
 <p class="muted">Na mesa presencial, todos que agem no mesmo Tick rolam juntos; a ordem de resolução serve só para anotar.</p>
 
+### Três fases: o que se faz no Preparo e na Recuperação
+
+Na Recuperação já não dá para desistir, mas dá para **pagar**: quem já agiu pode fazer **uma ação fora de hora**, que cobra a Velocidade da ação nova e a empurra para o próprio futuro (a **dívida**). A guarda não se refaz, e cabe **uma por ação sua**. Os preços seguem o catálogo: sair da área, 1 Tick por metro; levantar-se do chão, 3 (a Velocidade do livro); avançar para fechar distância, 1 por metro; interpor-se, a distância em metros, no mínimo 2; agarrar o braço de quem conjura, a Velocidade do agarrão; atacar, a Velocidade inteira da arma. Quatro travas seguram o resto: quem está em Preparo não reage; ninguém reage antes da própria primeira ação na luta; só se reage ao gatilho da janela (interromper ou finalizar), não para adiantar dano; e é uma por ação.
+
+Na Recuperação também cabem uma Técnica **Reflexiva** (0 Ticks, paga em Energia; uma Reflexiva e uma ação fora de hora no mesmo gatilho cabem as duas, uma de cada, porque são moedas diferentes), andar a 1 Tick por metro e os testes de ação (pulo, acrobacia, ajudar), a **−1d6**. O **ataque** fora de hora é a exceção: rola sem penalidade. O −1d6 não soma à escada do desvio de área, e sair da área vale também no Tick do Golpe. Falar, largar um item e olhar em volta ficam com o Mestre. A dívida acaba com a cena: luta nova, iniciativa nova.
+
 ## O ataque: acertar e a Margem
 
 Para atacar, monte o pool de **Atributo + Habilidade**, some o **Acerto da Arma**, aplique Firulas e Técnicas, e role. Você acerta se o total **superar a Defesa** do alvo (empate erra).
