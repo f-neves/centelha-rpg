@@ -267,6 +267,8 @@ Há duas saídas: abrir uma ferida por dentro, de tantos PV quanto a ficha diz (
 
 **Empurrar.** Ataque comum, contra a Defesa do alvo. O alvo recua 1 m mais 1 m por Margem, afastando-se de quem empurra. Se o recuo o leva a uma borda, valem [Cair](/regras/acoes-corpo-e-movimento) e Agarrar a borda, no Cap. VIII. Se o recuo termina contra algo que não cede (parede, rocha, tronco), o alvo sofre 1d6 de Impacto a mais, uma vez por ação, e esse dano passa pela Absorção, como todo dano; prensar contra o obstáculo pede manter um agarrão.
 
+**Empurrar um corpo contra outro.** Se o recuo leva o alvo contra outro corpo: **1.** quem está no caminho pode sair da frente antes (livre, pelo próprio passo; no meio de uma ação, pelo desvio de emergência, 1 Tick por metro), e saiu, o corpo segue o recuo; **2.** se não sai, há disputa: quem empurrou rola de novo (Força ou Destreza) + Briga pelo corpo que voa, contra o (Força ou Destreza) + Briga de quem é atingido, e as Massas das Manobras valem entre os dois corpos; **3.** quem é atingido vence ou empata e segura: o corpo bate, sofre o 1d6 de Impacto de quem bate no que não cede e cai uma casa antes; **4.** quem empurrou vence: o atingido fica Caído, e os dois ficam no chão no mesmo lugar (vencendo por 6 ou mais, os dois seguem o resto do recuo e caem no fim dele); **5.** cada empurrão faz no máximo uma colisão: se o resto do recuo encontra outro corpo ou parede, os dois param ali; **6.** a criatura grande bate na primeira que toca. Os Efeitos de Arte que empurram (Empurrão, Onda, Maremoto, Tromba e outros) não têm jogada de força de quem conjura: por enquanto o corpo atirado bate e cai uma casa antes.
+
 ### Massa nas Manobras
 
 A massa se conta em **sete faixas**:

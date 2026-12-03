@@ -5028,7 +5028,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   ser daquele atalho.
   Fechado em 26/11/2026 (varredura): decidido pelo humano em 11/09 ("a conferência passa a morar na GRAVAÇÃO"), feito: `grid.astro` `gravarToken` confere `ocupadoPor` e devolve o motivo; rodada 49 (`5a6bb93`, SEGUE) e rodada 50; a trava no banco virou o detector do L88; testes `scripts\test-l70-ocupacao-mesa.mjs` e `test-l70-empurrao.mjs`
 
-- [ ] **L83 · [LIVRO-NO-GRID] [PERGUNTADO pelo Arquiteto em 12/09/2026 ao abrir a rodada 50, DESENHADO pelo humano
+- [x] **L83 · [DECIDIDO 2026-12-03 (T94, D-456; o que o Grid faz diferente do livro está em N46)] [LIVRO-NO-GRID] [PERGUNTADO pelo Arquiteto em 12/09/2026 ao abrir a rodada 50, DESENHADO pelo humano
   no mesmo dia] O que acontece quando um empurrão joga um corpo para cima de outro. A regra passou a
   existir; o que falta são seis peças dela, e uma delas contradiz uma decisão antiga.**
 

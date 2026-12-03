@@ -58,9 +58,9 @@ está na seção 3.
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 11 | 2 | 2 | 4 | 8 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 16 | 1 | 26 | 6 | 8 | 2 | 0 | 0 | 1 |
-| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 47 | 1 | 59 | 0 | 12 | 2 | 0 | 28 | 6 |
+| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 46 | 1 | 60 | 0 | 12 | 2 | 0 | 27 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 44 | 37 | 0 | 7 | 1 | 31 | 0 | 5 | 0 | 0 |
-| | **Total** | | **441** | **225** | **5** | **211** | **26** | **111** | **33** | **6** | **30** | **24** |
+| | **Total** | | **441** | **224** | **5** | **212** | **26** | **111** | **33** | **6** | **29** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -537,7 +537,6 @@ Fechados (26): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 | L78 | aberto, ADIADO | PEDIDO | Falta um campo de ALCANCE por criatura: o braço derivado do porte trata corpos diferentes como iguais. |
 | L80 | aberto | FAZER | O portão da procedência confere DOIS documentos, e há dez outros com citação de código viva. |
 | L82 | aberto, ADIADO | SEPARADO | A dívida de travessão no CÓDIGO: 702 ocorrências em 116 arquivos, e 55 delas não são pontuação. |
-| L83 | aberto | LIVRO-NO-GRID | O que acontece quando um empurrão joga um corpo para cima de outro. A regra passou a existir; o que falta são … |
 | L86 | aberto, FRENTE RUST | GRID-CÓDIGO | Sete Artes marcadas como cura não curam nada no tabuleiro, e o caminho não está escrito. |
 | L87 | aberto, FRENTE RUST | ACHADO | Duas escritas de condição gravam no banco sem repintar a coluna de iniciativa, e uma delas não avisa a mesa. |
 | L84 | aberto | LIVRO-NO-GRID | `noChao` responde duas perguntas diferentes com uma função só, e a condição "Caído" paga a conta. |
@@ -548,7 +547,7 @@ Fechados (26): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 | L105 | aberto, FRENTE RUST | ANOTADO | A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0". |
 | L106 | aberto | ANOTADO | "No máximo 60 KB de HTML por movimento (foram 67,1 KB)". |
 
-Fechados (59): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L59, L60, L61, L64, L101, L94, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L88, L85, L68, L66.
+Fechados (60): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L59, L60, L61, L64, L101, L94, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L83, L88, L85, L68, L66.
 
 ### N · Grid e mesa · o que o livro diz e o tabuleiro ainda não faz
 

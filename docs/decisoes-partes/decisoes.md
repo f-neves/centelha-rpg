@@ -2032,6 +2032,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T93; prompt 187-decisoes; pergunta 54, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. A L94 fecha.
 
+### D-456 · T94: o empurrão que joga um corpo em cima de outro: o modelo do autor, com quem empurrou rolando pelo corpo e quatro freios [tags: combate, manobras, empurrar, colisao, t94, l83]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:33, pelo site do GitLab) "recomendado".
+- Contexto: parágrafo depois do Empurrar, com os seis pontos da pergunta 55 (sair da frente; disputa de (Força ou Destreza) + Briga com as Massas; quem é atingido vence ou empata e segura, com 1d6 de Impacto e cai uma casa antes; quem empurrou vence e os dois ficam Caídos no mesmo lugar, e vencendo por 6 ou mais seguem o resto do recuo; uma colisão por empurrão; a criatura grande bate na primeira que toca). Os Efeitos de Arte que empurram ficam no interino (bate e cai uma casa antes) até uma pergunta própria ao autor. Pela T62, o 1d6 de quem bate é dano e pede o teste se ele estava no Preparo; quem é derrubado no Preparo não testa (da pergunta, não escrito no capítulo).
+- Origem: DECISOES-AUTOR.md, T94; prompt 188-decisoes; pergunta 55, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A L83 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
