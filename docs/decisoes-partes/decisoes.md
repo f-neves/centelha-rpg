@@ -2039,6 +2039,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T94; prompt 188-decisoes; pergunta 55, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. A L83 fecha.
 
+### D-457 · T95: levantar do chão com alguém em cima: o desenho do autor, com o −2 só na disputa [tags: combate, manobras, derrubar, levantar, t95, l84]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:34, pelo site do GitLab) "recomendado".
+- Contexto: depois do Derrubar: "Quem está Caído age normalmente, e levantar-se é uma ação de Velocidade 3. Se alguém está de pé no mesmo lugar, quem levanta vai para uma casa vizinha livre, pelo mesmo preço. Se não houver casa livre, ou se quiser ficar, disputa com quem está em cima: (Força ou Destreza) + Briga dos dois, −2 para quem está deitado, e o empate fica com quem está em cima. Perdendo, continua no chão e gastou a ação." O Caído continua sem penalidade nas outras jogadas. Da pergunta: um aliado em cima não disputa, sai (o Mestre resolve).
+- Origem: DECISOES-AUTOR.md, T95; prompt 189-decisoes; pergunta 56, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A L84 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

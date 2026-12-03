@@ -5790,7 +5790,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   regra está completa o que falta é só a rodada. → `L83` (a regra do empurrão, que depende
   destes números), → `L70`.
 
-- [ ] **L84 · [LIVRO-NO-GRID] [MEDIDO pelo Arquiteto em 12/09/2026 ao conferir o modelo do `L83`, DECIDIDO pelo humano
+- [x] **L84 · [DECIDIDO 2026-12-03 (T95, D-457; o que o Grid faz diferente do livro está em N46)] [LIVRO-NO-GRID] [MEDIDO pelo Arquiteto em 12/09/2026 ao conferir o modelo do `L83`, DECIDIDO pelo humano
   no mesmo dia] `noChao` responde duas perguntas diferentes com uma função só, e a condição "Caído"
   paga a conta.**
 
