@@ -146,6 +146,8 @@ Quem pensa é o mestre; o ajudante executa serviço simples, e serviço simples 
 
 **Apressar.** Dobrar a jornada do próprio ofício rende um intervalo extra a cada dois, e custa **+2 na Dificuldade** pelo cansaço e pela pressa. Vale a pena em peça fácil e é ruinoso em peça fina.
 
+**Tirar o material do mundo.** Tirar o material do mundo (caçar e abater, cortar lenha, colher erva, minerar) é trabalho como outro: para vender, é Ganhar a vida com a Habilidade que cobre o trabalho (Sobrevivência, Herbologia, Agricultura, Couraria para curtir; quem minera sem ofício trabalha na faixa de serviço simples); para usar na própria peça, o que se tira vale o preço da mercadoria e substitui o material. O Mestre põe Requisito e Dificuldade pela linha da tabela que mais se parecer. Exemplo: uma semana de caça rende as peles que o curtidor transforma em couro, e o couro vale o preço do catálogo.
+
 ## As tabelas de referência
 
 O tempo da última coluna é o do **oficial**, o artesão comum de vila (soma 6, Habilidade 3, média 9), para uma unidade, sem ajuda, em qualidade Comum. O perito é soma 9 (média 14) e o mestre é soma 12 (média 18).

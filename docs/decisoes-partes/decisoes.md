@@ -2123,6 +2123,41 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T104; prompt 197-decisoes; pergunta 63b, lote 07.
 - Estado: aplicada no ramo `decisoes-quase-acerto-armas`. Com a T103, a B25 fecha.
 
+### D-466 · T105: a Brigandina do catálogo já é o conjunto sobre a malha; vai haver também a Brigandina sem a malha [tags: armaduras, brigandina, precos, t105, g36]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:29, pelo site do GitLab) "opção 1. a brigantina já vem com a cota de malha, podemos colocar uma versão sem a cota de malha, com valores mais condizentes de absorção. a cota de malha costuma ser mais cara porque ela é o que as pessoas usam por baixo da armadura, para aumentar a proteção."
+- Contexto: só a opção 1: a Brigandina do catálogo passa a contar a Camisa de malha por baixo. Em `armaduras.json`: preço 680 para 1.600 pc e peso 9 para 16 kg (680 + 900 = 1.580, arredondado pela regra da A-034; 9 + 7 = 16), a descrição diz que a peça vem com a camisa de malha e perde o "Melhor custo-benefício do período"; Absorções e Penalidade ficam. O catálogo de `custo-qualidade-e-equipamento.md` é gerado de `armaduras.json` (`gen-cap-itens.mjs`) e acompanha, como o `combate-tempo-bench.html` (gerado). A Brigandina sem a malha (peça nova, com valores próprios de Absorção) está em pergunta ao autor (65b) e não foi feita. **Fichas de jogador guardam cópia da peça (`src/lib/equip.ts`): nada foi migrado**, e quem já comprou a Brigandina fica com 9 kg e 680 pc até trocar a peça. Nenhuma ficha do bestiário usa a Brigandina.
+- Origem: DECISOES-AUTOR.md, T105; prompt 198-decisoes; pergunta 65, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`. A G36 fecha (a dominância entre as médias acaba).
+
+### D-467 · T106: a Placa articulada sobe para 2.300 pc [tags: armaduras, placa-articulada, precos, t106, g37]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:42, pelo site do GitLab) "recomendado".
+- Contexto: só preço: em `armaduras.json` e no catálogo de `custo-qualidade-e-equipamento.md`, a Placa articulada passa de 1.400 a 2.300 pc (1.894 × 1,2, a conta da A-034 pela família da transição); Absorção, Penalidade e peso não mudam. Ela vira a melhor e a mais cara das pesadas abaixo da completa. Nenhuma ficha do bestiário usa a articulada. Da pergunta: a reconciliação com a base 3 por dado ("a reconciliação final vem depois") move todas as pesadas juntas.
+- Origem: DECISOES-AUTOR.md, T106; prompt 199-decisoes; pergunta 66, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`. A G37 fecha.
+
+### D-468 · T107: escudos grandes: uma escada contra projétil, Kite +1 e Scutum +2 [tags: escudos, kite, scutum, paves, projetil, t107, g38]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:42, pelo site do GitLab) "recomendado".
+- Contexto: o Kite ganha +1 e o Scutum +2 contra projéteis rápidos, como o Pavês já tem (+3); preços e Penalidades ficam. Heater leve e barato, Kite cobre mais, Scutum cobre quase tudo, Pavês é a parede. **Número de combate: no livro agora** (a tabela de escudos e um parágrafo de `armas-e-armaduras.md`); **no dado só com o site em Rust** (T21, como na T47): `escudos.json` guarda hoje `vsProjetilRapido.bonus` 3 no Pavês e 0 no Kite e no Scutum, e a mesa e o motor o leem; não foi mexido (N47). Da pergunta: o Scutum chega a +5 contra flecha com −3, perto do Pavês (+6 com −4), e é 1,5 kg mais pesado que ele.
+- Origem: DECISOES-AUTOR.md, T107; prompt 200-decisoes; pergunta 67, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`, só no livro. A G38 fecha.
+
+### D-469 · T109: colheita e extração: tirar o material do mundo é trabalho como outro qualquer [tags: oficios, extracao, colheita, material, t109, g13]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:55, pelo site do GitLab) "recomendado".
+- Contexto: em "Oficina, material e ajuda" de `acoes-oficio-e-mundo.md`, sem tabela nova: "Tirar o material do mundo (caçar e abater, cortar lenha, colher erva, minerar) é trabalho como outro: para vender, é Ganhar a vida com a Habilidade que cobre o trabalho (Sobrevivência, Herbologia, Agricultura, Couraria para curtir; quem minera sem ofício trabalha na faixa de serviço simples); para usar na própria peça, o que se tira vale o preço da mercadoria e substitui o material. O Mestre põe Requisito e Dificuldade pela linha da tabela que mais se parecer. Exemplo: uma semana de caça rende as peles que o curtidor transforma em couro, e o couro vale o preço do catálogo." Minerar fica sem Habilidade própria. A parte de venenos do G13 segue na pergunta 69c e o catálogo de venenos não foi tocado.
+- Origem: DECISOES-AUTOR.md, T109; prompt 201-decisoes; pergunta 69a, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`. A G13 segue aberta (só a colheita e a extração fecham).
+
+### D-470 · T111: o preço do gesto do cortejo: uma tabela em pc pelo nível de vida do alvo (opção 2); o ⚑ sai [tags: social, cortejo, gesto, preco, t111, e6]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:57, pelo site do GitLab) "opção 2" (contra a recomendada).
+- Contexto: em `relacoes-sociais.md`, o ⚑ sai da frase do preço do gesto, que passa a dizer: nível 1 custa um dia do custo de vida do alvo, nível 2 dois dias, nível 3 quatro dias (arredondado), com a tabela da pergunta 70 (de Miserável, 12 pc por semana, a Aristocrata, 1.500 pc: de 2 a 6 pc até 190, 380 e 750 pc), e a frase de que o nível vem da descrição, e não do dinheiro. Número de economia novo num capítulo social; o `custo-de-vida.json` e os arquivos que a D-386 congelou não foram tocados. A implicação escrita na pergunta (o nível de vida do alvo precisa aparecer nas fichas de NPC, o que hoje não acontece) virou a pendência E13; as fichas não foram preenchidas.
+- Origem: DECISOES-AUTOR.md, T111; prompt 202-decisoes; pergunta 70, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`. A E6 fecha.
+
 ### D-471 · Prompt 203: I11 (a parte da Arte), I12 e K36 já estavam decididos; saem como frente Rust, e duas pontas de texto viram pergunta [tags: pendencias, grid, rust, i11, i12, k36, d-072, d-084, c-041]
 - Data: 2026-12-03
 - Decisão: registro, sem decisão nova do autor (prompt 203 das Decisões). I11, a parte da Arte: decidida no livro (`regras.json`, `arcano.tempoDaArte`, D-084: "Na declaração se compra o tamanho, no Tick do Golpe se dá a forma e a mira"); só o Grid diverge, e o item leva `[FRENTE RUST]`; a parte do golpe de arma foi ao autor com o K27 (pergunta 96). I12: decidido na D-072 (a Máxima do arremesso vem do FAA e do peso); o dado (`distMax` das armas de arremesso em `armas.json`, `combate.alcance.faixas` em `regras.json`) NÃO foi mexido, porque a mesa o lê (`grid.astro` importa `src/lib/alcance.ts`): a parte do dado e do código leva `[FRENTE RUST]`. K36: decidido (C-041, R21); o campo `tipoDano: "fenomeno"` já existe nas fichas de Fantasma, Sombra, Espectro e Assombração e no schema; o texto da K36, que dizia que não havia campo, foi corrigido, e falta o Grid ler o valor (`[FRENTE RUST]`). Duas pendências [DECIDIR] novas, sem mudar texto: D22 (a Fortaleza Mental não diz quanto dura) e D23 (a última frase da Imortalidade Tênue pode valer também depois do uso do dia).
