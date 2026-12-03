@@ -47,7 +47,7 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 16 | 0 | 22 | 8 | 6 | 2 | 0 | 0 | 0 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 15 | 0 | 23 | 7 | 6 | 2 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 38 | 22 | 0 | 16 | 4 | 11 | 4 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 9 | 0 | 12 | 1 | 0 | 2 | 0 | 0 | 6 |
@@ -59,12 +59,12 @@ está na seção 3.
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 8 | 8 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 43 | 37 | 0 | 6 | 2 | 30 | 0 | 5 | 0 | 0 |
-| | **Total** | | **440** | **231** | **5** | **204** | **30** | **110** | **35** | **6** | **31** | **24** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 44 | 37 | 0 | 7 | 1 | 31 | 0 | 5 | 0 | 0 |
+| | **Total** | | **441** | **230** | **5** | **206** | **28** | **111** | **35** | **6** | **31** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 67 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 9, J 1, K 5, L 16, N 34). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 68 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 9, J 1, K 5, L 16, N 35). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -285,7 +285,6 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A8 | aberto | FAZER | Revisar em mesa a primeira leva |
 | A10 | aberto | FAZER | Abertura do capítulo para iniciante. |
 | A14 | aberto | FAZER | Revisar os textos de Regras das Artes |
-| A25 | aberto | DECIDIR | A geometria das Artes que não manifestam elemento. |
 | A15 | aberto | FAZER | Revisar as descrições de nível das Artes |
 | A19 | aberto | DECIDIR | O que a matéria dentro da fatia faz em número. |
 | A16 | aberto | DECIDIR | A Fonte do Elemento: os elementos que faltam. |
@@ -294,7 +293,7 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
 
-Fechados (22): A1, A3, A5, A37, A9, A11, A12, A13, A24, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35.
+Fechados (23): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35.
 
 ### B · Bestiário
 
@@ -586,7 +585,6 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N30 | aberto, FRENTE RUST | FAZER | O Frenesi (C20, 25/11/2026) tira o −1d6 acumulado por golpe das Rajadas por 6 Ticks; o Grid não lê a Técnica. |
 | N31 | aberto, FRENTE RUST | FAZER | A Investida Devastadora (C21, 25/11/2026) soma +1 de dano a cada 2 m percorridos, até +7, e derruba e empurra … |
 | N32 | aberto, FRENTE RUST | FAZER | O card "Ver a ficha por dentro" da mesa mostra o chip cru de uma Técnica removida (achado da Revisora no D16, … |
-| N34 | aberto | DECIDIR | Os sete Efeitos de forma fora da tabela: trocar ou tirar a Área muda o que a caixa do Grid lê (RT-069, T21 do … |
 | N35 | aberto, FRENTE RUST | CONSERTAR | O card do bestiário na mesa ainda usa a curva velha de Aparência (achado 090, 26/11/2026). |
 | N36 | aberto, FRENTE RUST | CONSERTAR | O Grid aplica Ofuscado (−2) no Clarão Cegante; o livro diz Penalidade −(nível da Arte) nas ações de visão … |
 | N37 | aberto, FRENTE RUST | CONSERTAR | O Grid deixa o improviso nascer em qualquer lugar (T29, 30/11/2026). |
@@ -597,7 +595,8 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N42 | aberto, FRENTE RUST | FAZER | Terremoto: o livro está na Explosão (T58), o Grid segue desenhando a escala própria (02/12/2026). |
 | N43 | aberto, FRENTE RUST | FAZER | O Cego da mesa ainda aplica −1d6 (T59, D-426, 02/12/2026). |
 | N44 | aberto | DECIDIR | Inverno e Semear o Ermo: Explosão como as outras zonas, ou arena inteira com regra própria? (T58, 02/12/2026). |
+| N45 | aberto, FRENTE RUST | FAZER | O que o Grid lê diferente do livro depois da T64 e da T65 (D-430, D-431, 03/12/2026). |
 
-Fechados (6): N9, N11, N12, N15, N26, N33.
+Fechados (7): N9, N11, N12, N15, N26, N33, N34.
 
 <!-- /gen:pendencias-itens -->
