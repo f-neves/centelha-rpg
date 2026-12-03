@@ -1043,6 +1043,10 @@ if(fs.existsSync(path.join(DIR,'inimigos-custom.json'))){
   const ARMD=new Set((data.armaduras||[]).map(x=>x.id));
   const ARMAS=new Set((data.armas||[]).map(x=>x.id));
   const extras=new Set(HABILIDADES_DE_CRIATURA);
+  // Terreno e clima são VOCABULÁRIO FECHADO (o de `TERRENO_DO_SITE` e `CLIMA_DO_SITE` em conversor-criatura.mjs): o filtro do
+  // bestiário faz um checkbox por valor, e texto livre ("qualquer; pântano e imundície", no hezrou) virava um checkbox a mais.
+  const TERRENOS_OK=new Set(['gélido','deserto','floresta','selva','montanha','planície','pântano','subterrâneo','urbano','aquático','litoral','céu','ruínas','qualquer']);
+  const CLIMAS_OK=new Set(['frio','temperado','tropical','extraplanar']);
   const arqs=fs.readdirSync(PASTA).filter(f=>f.endsWith('.json'));
   for(const f of arqs){
     const onde='bestiario/'+f;let c;
@@ -1058,6 +1062,8 @@ if(fs.existsSync(path.join(DIR,'inimigos-custom.json'))){
       if(a.habilidade!==undefined&&!H.has(a.habilidade)&&!SEC.has(a.habilidade)&&!extras.has(a.habilidade))fail(onde+': Habilidade de ataque inexistente '+a.habilidade);
     }
     for(const imagem of c.imagens)if(!fs.existsSync(path.join(DIR,'..','..','public',imagem)))fail(onde+': imagem inexistente '+imagem);
+    for(const t of c.ecologia.terreno)if(!TERRENOS_OK.has(t))fail(onde+': terreno fora do vocabulário fechado: "'+t+'" (use uma palavra da lista, uma por valor)');
+    for(const t of c.ecologia.clima)if(!CLIMAS_OK.has(t))fail(onde+': clima fora do vocabulário fechado: "'+t+'" (use uma palavra da lista, uma por valor)');
     for(const h of c.habilidadesEspeciais){
       if(h.tecnica&&!T.has(h.tecnica.id))fail(onde+': Técnica inexistente '+h.tecnica.id);
       if(h.arte&&!ART.has(h.arte.id))fail(onde+': Arte inexistente '+h.arte.id);
