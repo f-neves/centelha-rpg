@@ -674,6 +674,8 @@ As Técnicas das Proezas entram na luta por **dois medidores independentes**: a 
 | **Ativa suplementar** | +0 | Turbina uma ação que você já vai fazer (*"seu golpe ganha +2d6"*). Dobra junto com o ataque; você só paga a Energia. |
 | **Ativa independente** | própria | A Técnica **é** a ação (um deslocamento, um grito em área). Custa Velocidade pelo nível: **5** (níveis 1–3), **6** (nível 4), **7** (níveis 5–6). |
 
+A Técnica reflexiva de Defesa se declara depois que o golpe é visto e antes de o atacante rolar, e soma ao número fixo da Defesa. No P/G/R, isso é do Preparo do atacante até o Tick do Golpe; na versão simplificada, que rola ao declarar, é junto da declaração do golpe. Na Rajada, decide-se golpe a golpe; no tiro com tempo de voo, antes do Golpe; contra ataque surpresa e contra o Golpe Velado não há o que ver, e a Técnica não se declara.
+
 ### Combos: concentrar num golpe só
 
 Numa única ação você pode **empilhar várias Técnicas suplementares** sobre o mesmo golpe, mas cada acréscimo encarece. A **k-ésima** Técnica somada à ação cobra uma **sobretaxa de +(k−1) de Energia** (a 2ª custa +1, a 3ª +2, a 4ª +3…).

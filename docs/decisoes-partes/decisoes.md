@@ -2081,6 +2081,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T98; prompt 191-decisoes; pergunta 58, lote 07.
 - Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A K33 fecha.
 
+### D-460 · T99: a Técnica reflexiva de Defesa se declara quando o golpe é visto, antes de o atacante rolar [tags: combate, tecnicas, reflexiva, defesa, t99, v-1e-d11]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 15:35, pelo site do GitLab) "recomendado".
+- Contexto: em `combate.md`, junto da tabela das Técnicas: "A Técnica reflexiva de Defesa se declara depois que o golpe é visto e antes de o atacante rolar, e soma ao número fixo da Defesa. No P/G/R, isso é do Preparo do atacante até o Tick do Golpe; na versão simplificada, que rola ao declarar, é junto da declaração do golpe." Das implicações da pergunta, adotadas: na Rajada decide-se golpe a golpe; no tiro com tempo de voo, antes do Golpe; contra ataque surpresa e Golpe Velado (T37) não se declara.
+- Origem: DECISOES-AUTOR.md, T99; prompt 192-decisoes; pergunta 59, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A V-1e-D11 fecha (item da Veterana, sem linha em `docs/pendencias`; as Técnicas de Quase-Acerto estão em pergunta ao autor).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
