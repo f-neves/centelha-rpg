@@ -47,7 +47,7 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 19 | 0 | 19 | 8 | 6 | 5 | 0 | 0 | 0 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 18 | 0 | 20 | 8 | 6 | 4 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 38 | 22 | 0 | 16 | 4 | 11 | 4 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 11 | 0 | 10 | 1 | 0 | 4 | 0 | 0 | 6 |
@@ -59,8 +59,8 @@ está na seção 3.
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 9 | 7 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 39 | 34 | 0 | 5 | 2 | 27 | 0 | 5 | 0 | 0 |
-| | **Total** | | **436** | **233** | **5** | **198** | **31** | **106** | **40** | **6** | **31** | **24** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 40 | 35 | 0 | 5 | 2 | 28 | 0 | 5 | 0 | 0 |
+| | **Total** | | **437** | **233** | **5** | **199** | **31** | **107** | **39** | **6** | **31** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -283,7 +283,6 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A7 | aberto | AUTOR | Treze Efeitos elementais ainda sem número |
 | A8 | aberto | FAZER | Revisar em mesa a primeira leva |
 | A10 | aberto | FAZER | Abertura do capítulo para iniciante. |
-| A13 | aberto | AUTOR | Revisar Área × Volume. |
 | A14 | aberto | FAZER | Revisar os textos de Regras das Artes |
 | A24 | aberto | AUTOR | Dar um molde a cada Efeito que ainda declara `zona`. |
 | A25 | aberto | DECIDIR | A geometria das Artes que não manifestam elemento. |
@@ -295,7 +294,7 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
 
-Fechados (19): A1, A3, A5, A9, A11, A12, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35.
+Fechados (20): A1, A3, A5, A9, A11, A12, A13, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35.
 
 ### B · Bestiário
 
@@ -597,6 +596,7 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N38 | aberto | CONSERTAR | Mirar novo (T33): +2 por Tick de Preparo a mais, teto 3; o Grid ainda aplica o Mirar antigo (30/11/2026). |
 | N39 | aberto | CONSERTAR | Golpe Velado (T37) não existe no Grid (01/12/2026). |
 | N40 | aberto | FAZER | A ordem de declaração do Simultâneo (T48; N4 e N5 de `02-projeto-harness.md` §0.46) não está no Grid … |
+| N41 | aberto | FAZER | Onda, Maremoto e Tromba sem figura no Grid (T57, D-424, 02/12/2026). |
 
 Fechados (5): N9, N11, N12, N15, N26.
 

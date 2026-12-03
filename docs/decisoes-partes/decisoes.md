@@ -1826,6 +1826,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T53; prompt 146-decisoes.
 - Estado: registrada; a marcação das pendências espera o OK das Decisões.
 
+### D-424 · T57: os dez Efeitos que "medem corpo" usam o molde da forma que declaram; o Volume fica só para matéria que fica e se pega [tags: arcano, efeitos, moldes, volume, area, a13, t57]
+- Data: 2026-12-02
+- Decisão (autor): (02/12/2026, 14:02, pelo site do GitLab) "recomendado".
+- Contexto: A13 (Área × Volume). Lascas e Sopro do Norte: Leque. Clarão Cegante: Aura. Sarçal, Aurora e Erguer a Montanha: Explosão. Escudo de Força: Muralha. Onda, Maremoto e Tromba (andam e não têm molde): Explosão, como a região que varrem. Cada um no mesmo grau do Efeito (a régua do molde indexada pelo grau); o custo em pontos não muda. Em `efeitos.json`, a Área de cada um continua `padrao` (é assim que o Grid a lê, e o Grid não se toca, T21) e ganha o campo `molde` e uma `nota` com a régua do molde, que o `valorPar` (`src/lib/artes-fmt.ts`) e a página dos Efeitos passam a mostrar no lugar de "normal" (o texto do Escudo de Força deixa de dizer "do tamanho da Área" e diz "do comprimento da Muralha do grau"); Erguer a Montanha, Maremoto e Tromba ganham a frase "Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre." (a mesma das sete zonas grandes). A nota do Volume (`notaAreaOuVolume`, `notaVolume`) passa a dizer que ele mede só a matéria que o Efeito cria e que fica e se pega, e o chão é molde; sai da caixa "Em revisão" a frase "Dez deles nem chão medem, medem corpo...". O bloco `grid` dos Efeitos não foi tocado, e o Grid desenha o que desenhava (a forma declarada já escolhia o molde).
+- Origem: `../tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`, T57; prompt 151-decisoes.
+- Estado: aplicada no ramo `decisoes-t57-t58`. A A13 fecha. Pendência para a frente Rust (T53): N41, a figura de Onda, Maremoto e Tromba no Grid novo.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
