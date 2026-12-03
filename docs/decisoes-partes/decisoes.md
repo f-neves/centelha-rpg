@@ -2095,6 +2095,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T100; prompt 193-decisoes; pergunta 60, lote 07.
 - Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A G12 fecha.
 
+### D-462 · T101: arma leve no tier mortal: nenhuma regra nova; uma frase diz o que ela rende [tags: combate, armas, leve, t101, l56]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 15:47, pelo site do GitLab) "recomendado".
+- Contexto: uma frase em `combate.md`, junto de "Armas leves agem mais vezes e defendem melhor": a leve acerta mais (Acerto +2), guarda melhor (+1 no Bloqueio), expõe menos (1 Tick de Preparo) e perde contra armadura de propósito. Nenhum número muda. A implicação da pergunta sobre a T62 (a leve quase não interrompe) espera o limiar da pergunta 33e e não foi escrita.
+- Origem: DECISOES-AUTOR.md, T101; prompt 194-decisoes; pergunta 61, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A L56 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

@@ -2702,7 +2702,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   rodar a mesma conta nos mesmos três pontos (soma 6, 8, 12, com e sem arma, mesma fórmula)
   fecha se é denominador ou se sobra alguma coisa depois de igualar a soma. Enquanto isso não
   rodar, `L55` fica bloqueado nessa medição, não em decisão do Arquiteto.
-- [ ] **L56 · [AUTOR-REGRA] [ANOTADO, sem análise] Payoff da arma leve.** `Relatorio.md` §4.3: a arma leve é
+- [x] **L56 · [DECIDIDO 2026-12-03 (T101, D-462: uma frase no livro; nenhum número muda)] [ANOTADO, sem análise] Payoff da arma leve.** `Relatorio.md` §4.3: a arma leve é
   a pior em dano em toda situação medida, e o que deveria compensar (agir mais vezes) só vira
   vantagem real com Proezas: no tier mortal puro ela é só fraca. Recomendação lá: dar um
   payoff mortal-tier concreto (ação utilitária no mesmo Tick, ou bônus defensivo real).
