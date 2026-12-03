@@ -3004,6 +3004,98 @@
    "original": "homunculus_criatura.png"
   }
  ],
+ "incubo": [
+  {
+   "n": 1,
+   "arquivo": "incubo_01.webp",
+   "mini": "incubo_01_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 1",
+   "estilo": "padrao",
+   "original": "incubo_criatura_01.png"
+  },
+  {
+   "n": 2,
+   "arquivo": "incubo_02.webp",
+   "mini": "incubo_02_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 2",
+   "estilo": "padrao",
+   "original": "incubo_criatura_02.png"
+  },
+  {
+   "n": 3,
+   "arquivo": "incubo_03.webp",
+   "mini": "incubo_03_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 3",
+   "estilo": "padrao",
+   "original": "incubo_criatura_03.png"
+  },
+  {
+   "n": 4,
+   "arquivo": "incubo_04.webp",
+   "mini": "incubo_04_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 4",
+   "estilo": "padrao",
+   "original": "incubo_criatura_04.png"
+  },
+  {
+   "n": 5,
+   "arquivo": "incubo_05.webp",
+   "mini": "incubo_05_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 5",
+   "estilo": "padrao",
+   "original": "incubo_criatura_05.png"
+  },
+  {
+   "n": 6,
+   "arquivo": "incubo_06.webp",
+   "mini": "incubo_06_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 6",
+   "estilo": "padrao",
+   "original": "incubo_criatura_06.png"
+  },
+  {
+   "n": 7,
+   "arquivo": "incubo_07.webp",
+   "mini": "incubo_07_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 7",
+   "estilo": "padrao",
+   "original": "incubo_criatura_07.png"
+  },
+  {
+   "n": 8,
+   "arquivo": "incubo_08.webp",
+   "mini": "incubo_08_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 8",
+   "estilo": "padrao",
+   "original": "incubo_criatura_08.png"
+  },
+  {
+   "n": 9,
+   "arquivo": "incubo_09.webp",
+   "mini": "incubo_09_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 9",
+   "estilo": "padrao",
+   "original": "incubo_criatura_09.png"
+  },
+  {
+   "n": 10,
+   "arquivo": "incubo_10.webp",
+   "mini": "incubo_10_mini.webp",
+   "sexo": null,
+   "legenda": "Íncubo, imagem 10",
+   "estilo": "padrao",
+   "original": "incubo_criatura_10.png"
+  }
+ ],
  "janni": [
   {
    "n": 1,
@@ -3525,6 +3617,26 @@
    "legenda": "Mephit do fogo junto a uma fenda vulcânica",
    "estilo": "padrao",
    "original": "mephit_criatura.png"
+  }
+ ],
+ "merfolk": [
+  {
+   "n": 1,
+   "arquivo": "merfolk_01.webp",
+   "mini": "merfolk_01_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Merfolk, mulher, imagem 1",
+   "estilo": "padrao",
+   "original": "merfolk_criatura_mulher.png"
+  },
+  {
+   "n": 2,
+   "arquivo": "merfolk_02.webp",
+   "mini": "merfolk_02_mini.webp",
+   "sexo": "homem",
+   "legenda": "Merfolk, homem, imagem 2",
+   "estilo": "padrao",
+   "original": "merfolk_criatura_homem.png"
   }
  ],
  "mimico": [
@@ -4453,6 +4565,449 @@
    "original": "satiro_criatura_homem.png"
   }
  ],
+ "sereiano": [
+  {
+   "n": 1,
+   "arquivo": "sereiano_01.webp",
+   "mini": "sereiano_01_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 1",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_01.png"
+  },
+  {
+   "n": 2,
+   "arquivo": "sereiano_02.webp",
+   "mini": "sereiano_02_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 2",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_01.png"
+  },
+  {
+   "n": 3,
+   "arquivo": "sereiano_03.webp",
+   "mini": "sereiano_03_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 3",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_02.png"
+  },
+  {
+   "n": 4,
+   "arquivo": "sereiano_04.webp",
+   "mini": "sereiano_04_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 4",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_02.png"
+  },
+  {
+   "n": 5,
+   "arquivo": "sereiano_05.webp",
+   "mini": "sereiano_05_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 5",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_03.png"
+  },
+  {
+   "n": 6,
+   "arquivo": "sereiano_06.webp",
+   "mini": "sereiano_06_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 6",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_03.png"
+  },
+  {
+   "n": 7,
+   "arquivo": "sereiano_07.webp",
+   "mini": "sereiano_07_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 7",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_04.png"
+  },
+  {
+   "n": 8,
+   "arquivo": "sereiano_08.webp",
+   "mini": "sereiano_08_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 8",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_04.png"
+  },
+  {
+   "n": 9,
+   "arquivo": "sereiano_09.webp",
+   "mini": "sereiano_09_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 9",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_05.png"
+  },
+  {
+   "n": 10,
+   "arquivo": "sereiano_10.webp",
+   "mini": "sereiano_10_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 10",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_05.png"
+  },
+  {
+   "n": 11,
+   "arquivo": "sereiano_11.webp",
+   "mini": "sereiano_11_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 11",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_06.png"
+  },
+  {
+   "n": 12,
+   "arquivo": "sereiano_12.webp",
+   "mini": "sereiano_12_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 12",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_06.png"
+  },
+  {
+   "n": 13,
+   "arquivo": "sereiano_13.webp",
+   "mini": "sereiano_13_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 13",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_07.png"
+  },
+  {
+   "n": 14,
+   "arquivo": "sereiano_14.webp",
+   "mini": "sereiano_14_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 14",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_07.png"
+  },
+  {
+   "n": 15,
+   "arquivo": "sereiano_15.webp",
+   "mini": "sereiano_15_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 15",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_08.png"
+  },
+  {
+   "n": 16,
+   "arquivo": "sereiano_16.webp",
+   "mini": "sereiano_16_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 16",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_08.png"
+  },
+  {
+   "n": 17,
+   "arquivo": "sereiano_17.webp",
+   "mini": "sereiano_17_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 17",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_09.png"
+  },
+  {
+   "n": 18,
+   "arquivo": "sereiano_18.webp",
+   "mini": "sereiano_18_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 18",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_09.png"
+  },
+  {
+   "n": 19,
+   "arquivo": "sereiano_19.webp",
+   "mini": "sereiano_19_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 19",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_10.png"
+  },
+  {
+   "n": 20,
+   "arquivo": "sereiano_20.webp",
+   "mini": "sereiano_20_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 20",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_10.png"
+  },
+  {
+   "n": 21,
+   "arquivo": "sereiano_21.webp",
+   "mini": "sereiano_21_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 21",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_11.png"
+  },
+  {
+   "n": 22,
+   "arquivo": "sereiano_22.webp",
+   "mini": "sereiano_22_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 22",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_11.png"
+  },
+  {
+   "n": 23,
+   "arquivo": "sereiano_23.webp",
+   "mini": "sereiano_23_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 23",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_12.png"
+  },
+  {
+   "n": 24,
+   "arquivo": "sereiano_24.webp",
+   "mini": "sereiano_24_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 24",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_12.png"
+  },
+  {
+   "n": 25,
+   "arquivo": "sereiano_25.webp",
+   "mini": "sereiano_25_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 25",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_13.png"
+  },
+  {
+   "n": 26,
+   "arquivo": "sereiano_26.webp",
+   "mini": "sereiano_26_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 26",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_13.png"
+  },
+  {
+   "n": 27,
+   "arquivo": "sereiano_27.webp",
+   "mini": "sereiano_27_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 27",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_14.png"
+  },
+  {
+   "n": 28,
+   "arquivo": "sereiano_28.webp",
+   "mini": "sereiano_28_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 28",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_14.png"
+  },
+  {
+   "n": 29,
+   "arquivo": "sereiano_29.webp",
+   "mini": "sereiano_29_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 29",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_15.png"
+  },
+  {
+   "n": 30,
+   "arquivo": "sereiano_30.webp",
+   "mini": "sereiano_30_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 30",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_15.png"
+  },
+  {
+   "n": 31,
+   "arquivo": "sereiano_31.webp",
+   "mini": "sereiano_31_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 31",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_16.png"
+  },
+  {
+   "n": 32,
+   "arquivo": "sereiano_32.webp",
+   "mini": "sereiano_32_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 32",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_16.png"
+  },
+  {
+   "n": 33,
+   "arquivo": "sereiano_33.webp",
+   "mini": "sereiano_33_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 33",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_17.png"
+  },
+  {
+   "n": 34,
+   "arquivo": "sereiano_34.webp",
+   "mini": "sereiano_34_mini.webp",
+   "sexo": "homem",
+   "legenda": "Sereiano, homem, imagem 34",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_homem_17.png"
+  },
+  {
+   "n": 35,
+   "arquivo": "sereiano_35.webp",
+   "mini": "sereiano_35_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 35",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_18.png"
+  },
+  {
+   "n": 36,
+   "arquivo": "sereiano_36.webp",
+   "mini": "sereiano_36_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 36",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_19.png"
+  },
+  {
+   "n": 37,
+   "arquivo": "sereiano_37.webp",
+   "mini": "sereiano_37_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 37",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_20.png"
+  },
+  {
+   "n": 38,
+   "arquivo": "sereiano_38.webp",
+   "mini": "sereiano_38_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 38",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_21.png"
+  },
+  {
+   "n": 39,
+   "arquivo": "sereiano_39.webp",
+   "mini": "sereiano_39_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 39",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_22.png"
+  },
+  {
+   "n": 40,
+   "arquivo": "sereiano_40.webp",
+   "mini": "sereiano_40_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 40",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_23.png"
+  },
+  {
+   "n": 41,
+   "arquivo": "sereiano_41.webp",
+   "mini": "sereiano_41_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 41",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_24.png"
+  },
+  {
+   "n": 42,
+   "arquivo": "sereiano_42.webp",
+   "mini": "sereiano_42_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 42",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_25.png"
+  },
+  {
+   "n": 43,
+   "arquivo": "sereiano_43.webp",
+   "mini": "sereiano_43_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 43",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_26.png"
+  },
+  {
+   "n": 44,
+   "arquivo": "sereiano_44.webp",
+   "mini": "sereiano_44_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 44",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_27.png"
+  },
+  {
+   "n": 45,
+   "arquivo": "sereiano_45.webp",
+   "mini": "sereiano_45_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 45",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_28.png"
+  },
+  {
+   "n": 46,
+   "arquivo": "sereiano_46.webp",
+   "mini": "sereiano_46_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 46",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_29.png"
+  },
+  {
+   "n": 47,
+   "arquivo": "sereiano_47.webp",
+   "mini": "sereiano_47_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 47",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_30.png"
+  },
+  {
+   "n": 48,
+   "arquivo": "sereiano_48.webp",
+   "mini": "sereiano_48_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 48",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_31.png"
+  },
+  {
+   "n": 49,
+   "arquivo": "sereiano_49.webp",
+   "mini": "sereiano_49_mini.webp",
+   "sexo": "mulher",
+   "legenda": "Sereiano, mulher, imagem 49",
+   "estilo": "padrao",
+   "original": "sereiano_criatura_mulher_32.png"
+  }
+ ],
  "serpente-marinha": [
   {
    "n": 1,
@@ -4822,96 +5377,6 @@
    "legenda": "Súcubo, imagem 27",
    "estilo": "padrao",
    "original": "sucubo_criatura_27.png"
-  },
-  {
-   "n": 28,
-   "arquivo": "sucubo_28.webp",
-   "mini": "sucubo_28_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 28",
-   "estilo": "padrao",
-   "original": "incubo_criatura_01.png"
-  },
-  {
-   "n": 29,
-   "arquivo": "sucubo_29.webp",
-   "mini": "sucubo_29_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 29",
-   "estilo": "padrao",
-   "original": "incubo_criatura_02.png"
-  },
-  {
-   "n": 30,
-   "arquivo": "sucubo_30.webp",
-   "mini": "sucubo_30_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 30",
-   "estilo": "padrao",
-   "original": "incubo_criatura_03.png"
-  },
-  {
-   "n": 31,
-   "arquivo": "sucubo_31.webp",
-   "mini": "sucubo_31_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 31",
-   "estilo": "padrao",
-   "original": "incubo_criatura_04.png"
-  },
-  {
-   "n": 32,
-   "arquivo": "sucubo_32.webp",
-   "mini": "sucubo_32_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 32",
-   "estilo": "padrao",
-   "original": "incubo_criatura_05.png"
-  },
-  {
-   "n": 33,
-   "arquivo": "sucubo_33.webp",
-   "mini": "sucubo_33_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 33",
-   "estilo": "padrao",
-   "original": "incubo_criatura_06.png"
-  },
-  {
-   "n": 34,
-   "arquivo": "sucubo_34.webp",
-   "mini": "sucubo_34_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 34",
-   "estilo": "padrao",
-   "original": "incubo_criatura_07.png"
-  },
-  {
-   "n": 35,
-   "arquivo": "sucubo_35.webp",
-   "mini": "sucubo_35_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 35",
-   "estilo": "padrao",
-   "original": "incubo_criatura_08.png"
-  },
-  {
-   "n": 36,
-   "arquivo": "sucubo_36.webp",
-   "mini": "sucubo_36_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 36",
-   "estilo": "padrao",
-   "original": "incubo_criatura_09.png"
-  },
-  {
-   "n": 37,
-   "arquivo": "sucubo_37.webp",
-   "mini": "sucubo_37_mini.webp",
-   "sexo": null,
-   "legenda": "Íncubo, imagem 37",
-   "estilo": "padrao",
-   "original": "incubo_criatura_10.png"
   }
  ],
  "svirfneblin": [
