@@ -115,6 +115,7 @@ jobs:
           - test-ficha-item-inteiro
           - test-luas
           - test-galeria-bestiario
+          - test-filtro-bestiario
           - test-bestiario-mesa-botao
           - test-editor-fonte
     steps:
