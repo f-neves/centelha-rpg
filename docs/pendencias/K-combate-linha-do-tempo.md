@@ -242,7 +242,7 @@ revistos por ela.
   telas; no rastreador, só quando a cena está começando (a caixa "Reiniciar" com "zerar os Ticks"),
   porque rolar iniciativa no meio de uma luta é outra coisa.
 
-- [ ] **K27 · [DECIDIR] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Golpe sai depois, e a mesa ainda resolve na declaração.** Estudo completo
+- [ ] **K27 · [DECIDIR] [GRID-CÓDIGO] O Golpe sai depois, e a mesa ainda resolve na declaração.** Estudo completo
   em **`Golpe_Tardio.md`** (21/08), sem nenhuma mudança feita. O buraco: a régua diz que o golpe cai
   em `T + Preparo`, a tela desenha isso (fita, anel de Golpe, linha do tempo), e o motor resolve
   tudo no Tick da declaração: rolagem, dano e morte. O Preparo cobra Defesa e não adia nada.
@@ -533,7 +533,7 @@ revistos por ela.
   (`docs/calibracao/discussao/inventario-limites.md`, grupo a). Não escrever a regra aqui:
   aguardar o texto do autor.
   Fechado em 26/11/2026 (varredura): `combate.md:213-245`: "**Agarrar.** Jogada de ataque: Força ou Destreza + Briga ... contra a Defesa de agarrão"; "**Manter.** A cada 6 Ticks ..."; "Dano do agarrão. 2 × Força + Centelha"; D-019 "Manobra: o modelo novo (agarrar, manter, dano, estados)", D-048, D-081, D-327 (Engolir), D-333. Também `acoes-corpo-e-movimento.md:271` remete para lá, e agora o alvo existe
-- [ ] **K36 · [DECIDIR] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Dano fenômeno (armadura não absorve, só Centelha) não alcança
+- [ ] **K36 · [DECIDIR] [GRID-CÓDIGO] Dano fenômeno (armadura não absorve, só Centelha) não alcança
   ataque normal de criatura.** Registrado em 29/09/2026, B14 Fase 4, item 7 (Fantasma e
   Sombra deveriam causar dano fenômeno pelo toque). O mecanismo existe só dentro do motor
   de Artes do Grid (`danoNoAlvo()`, `src/lib/artes-grid.ts`, parâmetro `materia: null`);
@@ -542,7 +542,7 @@ revistos por ela.
   de Artes) para um ataque carregar essa marca. Não inventei campo novo. Decidir: criar um
   campo tipo `fenomeno: true` no ataque e fiar até `resolverGolpe`, ou aceitar que
   Fantasma/Sombra ficam com o dano físico comum (armadura absorve normal) até essa decisão.
-- [ ] **K37 · [DECIDIR] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra
+- [ ] **K37 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra
   também o FEITO.** Registrado em 01/10/2026, B14 Fase 5b, Adendo 2, rodando a bancada de
   desafio. A Guarda sob pressão escrita diz "cada ataque que você FAZ OU RECEBE reduz sua
   Esquiva e Bloqueio em −2". `defesaPerdida()`, `src/lib/combate-tempo.ts:699`: `pressao = (acao?.pressao || 0) * pressaoPorAtaque`.

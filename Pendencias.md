@@ -27,7 +27,7 @@ colchete: **[AUTOR-REGRA]** e **[AUTOR-ESCRITA]** = só o autor decide (regra ou
 AUTOR; **[MESTRE: frase proposta]** = caso de borda que o bom senso do Mestre resolve (D-087), a
 frase espera a conferência do coordenador; **[ESPERA: o que espera, quem move]** = depende de outro
 item ou frente; **[LIVRO-NO-GRID]** = regra do livro que hoje só aparece no Grid ou na mesa;
-**[GRID-CÓDIGO]** = só código do Grid ou da mesa; **[FRENTE RUST: motivo]** = (desde 03/12/2026, T53, D-423) o item é só código do Grid ou da mesa e passa para a frente do site em Rust: o Grid do site atual não é refeito, e o pacote vai para lá quando as decisões terminarem. É marca de frente, como o ADIADO é de fila: o item continua aberto e contado, junto da marca de tipo, e sai da fila de trabalho do site atual. Item de decisão de regra e item de livro não levam a marca; o LIVRO-NO-GRID só a recebe depois que o texto do livro entra e só falta o tabuleiro; **[INCERTO: o que falta]** = a prova não bastou.
+**[GRID-CÓDIGO]** = só código do Grid ou da mesa; **[FRENTE RUST: motivo]** = (desde 03/12/2026, T53, D-423) o item é só código do Grid ou da mesa e passa para a frente do site em Rust: o Grid do site atual não é refeito, e o pacote vai para lá quando as decisões terminarem. É marca de frente, como o ADIADO é de fila: o item continua aberto e contado, junto da marca de tipo, e sai da fila de trabalho do site atual. Item com decisão de regra pendente do autor e item de livro não levam a marca (a regra vale no dado: o `[DECIDIR]` que sobra com a marca é decisão de interface ou de ferramenta, não de regra); o LIVRO-NO-GRID só a recebe depois que o texto do livro entra e só falta o tabuleiro; **[INCERTO: o que falta]** = a prova não bastou.
 
 **Quando o humano pedir "traga as pendências"**, a resposta é mostrar a contagem (seção 0), as
 frentes (seção 1) e as trilhas (seção 6) para ele escolher, e não abrir todos os arquivos nem
@@ -57,14 +57,14 @@ está na seção 3.
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 11 | 2 | 2 | 4 | 8 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 9 | 7 | 2 | 0 | 0 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 8 | 8 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 43 | 37 | 0 | 6 | 2 | 30 | 0 | 5 | 0 | 0 |
-| | **Total** | | **440** | **231** | **5** | **204** | **31** | **109** | **35** | **6** | **31** | **24** |
+| | **Total** | | **440** | **231** | **5** | **204** | **30** | **110** | **35** | **6** | **31** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 71 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 7, L 16, N 34). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 67 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 9, J 1, K 5, L 16, N 34). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -447,8 +447,8 @@ Fechados (3): H1, H2, H6.
 | I8 | aberto, ADIADO, FRENTE RUST | DECIDIR | Ponteiro ao vivo. |
 | I9 | aberto | DECIDIR | O caderno de melhorias do tabuleiro. |
 | I10 | aberto, FRENTE RUST | FAZER | As pontas soltas do jogador no tabuleiro. |
-| I11 | parcial, FRENTE RUST | DECIDIR | A Arte sai no ÚLTIMO Tick, no tabuleiro. PARCIAL em 2026-08-21. |
-| I12 | parcial, FRENTE RUST | DECIDIR | O Grid como copiloto: menos toque, mais escolha. FEITO em 21/08, menos uma decisão de regra. |
+| I11 | parcial | DECIDIR | A Arte sai no ÚLTIMO Tick, no tabuleiro. PARCIAL em 2026-08-21. |
+| I12 | parcial | DECIDIR | O Grid como copiloto: menos toque, mais escolha. FEITO em 21/08, menos uma decisão de regra. |
 
 Fechados (2): I7, I13.
 
@@ -484,7 +484,7 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K17 | aberto | DECIDIR | O arqueiro ficou forte demais. |
 | K19 | aberto | FAZER | A cadeia foi medida só na arma leve. |
 | K24 | aberto | DECIDIR | O montante e o martelo pagam duas vezes, e o dano não conserta. |
-| K27 | aberto, FRENTE RUST | DECIDIR | O Golpe sai depois, e a mesa ainda resolve na declaração. |
+| K27 | aberto | DECIDIR | O Golpe sai depois, e a mesa ainda resolve na declaração. |
 | K30 | aberto, FRENTE RUST | FAZER | A CAIXA QUE ABRE NO TICK EM QUE A ARTE SAI |
 | K40 | aberto, FRENTE RUST | FAZER | Armas versáteis nos dados e no site em Rust (T47, 01/12/2026). |
 | K41 | aberto | AUTOR-REGRA | O custo da forma de duas mãos das armas versáteis (T47). |
@@ -494,8 +494,8 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K32 | aberto | FAZER | Tags de arma sem definição. |
 | K33 | aberto | AUTOR-REGRA | Redução de raspão quando armaduras são vestidas juntas. |
 | K35 | aberto | DECIDIR | `lib-tempo.mjs` continua na régua antiga de Centelha |
-| K36 | aberto, FRENTE RUST | DECIDIR | Dano fenômeno (armadura não absorve, só Centelha) não alcança ataque normal de criatura. |
-| K37 | aberto, FRENTE RUST | DECIDIR | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
+| K36 | aberto | DECIDIR | Dano fenômeno (armadura não absorve, só Centelha) não alcança ataque normal de criatura. |
+| K37 | aberto, FRENTE RUST | FAZER | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
 
 Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K22, K23, K26, K28, K25, K12, K13, K14, K34, K36.
