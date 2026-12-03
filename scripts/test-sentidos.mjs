@@ -114,11 +114,11 @@ for(const arquivo of fs.readdirSync(path.join(ROOT,'src/data/bestiario'))) {
   const m=CHEIO.find(x=>x.id===c.id);
   ok((m?.habilidades?.furtividade ?? m?.habilidadesSec?.furtividade)===(c.habilidades.furtividade ?? c.habilidadesSec.furtividade ?? 0),c.id+': Furtividade escrita, sem ajuste por porte');
 }
-ok(fontesNovas===324,'324 fontes guardam a Habilidade Furtividade, sem tabela de semente');
+ok(fontesNovas===326,'326 fontes guardam a Habilidade Furtividade, sem tabela de semente');
 
 if (falhas.length) {
   console.error(`\n✘ Sentidos FALHOU (${falhas.length}):`);
   for (const f of falhas) console.error('  • ' + f);
   process.exit(1);
 }
-console.log('✓ Sentidos OK · Passiva e Furtividade escrita nas 324 fontes');
+console.log('✓ Sentidos OK · Passiva e Furtividade escrita nas 326 fontes');

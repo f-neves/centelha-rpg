@@ -11,7 +11,7 @@
 //   --site   a pasta dos JSON do site de hoje (padrão src/data/bestiario), de onde vêm o lore, as imagens e o
 //            que a ficha não tem (Terreno e Clima, a Ameaça)
 // Grava <id>.json de cada criatura sem parada e relatorio.txt com as paradas e as lacunas, ficha por ficha.
-// O site não muda: o JSON novo só substitui o de src/data/bestiario/ na troca, com as 324 (A5, D-227).
+// O site não muda: o JSON novo só substitui o de src/data/bestiario/ na troca, com as 324 de então (A5, D-227).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

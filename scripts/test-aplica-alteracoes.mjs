@@ -44,7 +44,7 @@ const arqNum = arquivoDeMudancas('numero', [{ id: 'lobo', caminho: ['atributos',
 const dry = cli(arqNum, '--site', pasta);
 ok(dry.status === 0 && /DRY-RUN/.test(dry.stdout) && /MUDANÇAS DE NÚMERO/.test(dry.stdout), 'dry-run: roda, diz DRY-RUN e lista as mudanças de número à parte: ' + dry.stderr.slice(-300));
 ok(/lobo atributos\.vigor: \d+ -> \d+/.test(dry.stdout) && /lobo \(motor\) pv: \d+ -> \d+/.test(dry.stdout), 'e lista o Vigor mudado e o PV que o motor calcula antes e depois');
-ok(fs.readdirSync(pasta).map((f) => sha(path.join(pasta, f))).join() === antesTudo, 'dry-run não escreve nada (os 324 arquivos iguais)');
+ok(fs.readdirSync(pasta).map((f) => sha(path.join(pasta, f))).join() === antesTudo, 'dry-run não escreve nada (os 326 arquivos iguais)');
 
 // ---- APLICAR: formato, ordem de chaves, backup, só uma linha no diff
 const bk = path.join(tmp, 'bk');
