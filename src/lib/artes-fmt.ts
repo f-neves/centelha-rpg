@@ -33,6 +33,8 @@ export const ordemPar = (ps: any[]) =>
  * Artes em que o Efeito aparece ali: sob a Terra, o Dano diz que o dado dobra (RT-062, "Terra dobra o dado"). */
 export const valorPar = (p: any, artes: string[] = []) => {
   if (p.tipo === 'fixo') return p.valor;
+  // o Efeito que usa um MOLDE (T57, T58) diz qual e a régua dele; o Grid segue lendo o parâmetro como `padrao`
+  if (p.molde && p.nota) return p.nota;
   if (p.tipo === 'substitui') return p.nota || `${p.escala.join(' · ')}${p.unidade ? ` (${p.unidade})` : ''}`;
   if (p.regua) return p.regua === 'longa' ? 'Longa' : 'Breve';
   // a Cura tem régua e preço próprios (2 de Mana por nível), então não segue o dano

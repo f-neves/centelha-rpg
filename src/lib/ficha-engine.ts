@@ -693,7 +693,7 @@ export function montarFicha(opts: FichaOpts) {
     const sabores = artesDe(e).filter((x: any) => x.sabor)
       .map((x: any) => `<div class="ef-pop-sab"><b>${nomeArte(idRef(x.id))}:</b> ${x.sabor}</div>`).join('');
     const pars = ordemPar(e.parametros).map((p: any) => {
-      const nota = p.tipo === 'substitui'
+      const nota = p.molde ? '' : p.tipo === 'substitui'
         ? (p.nota ? `<small>${p.escala.join(' · ')}${p.unidade ? ` (${p.unidade})` : ''}</small>` : '')
         : (p.nota ? `<small>${p.nota}</small>` : '');
       return `<div class="ef-pop-p"><b>${rotPar(p.nome)}:</b> ${valorPar(p, artesDe(e).map((x: any) => idRef(x.id)))}${nota}</div>`;

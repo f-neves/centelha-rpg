@@ -56,7 +56,8 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   Terra** aberto por **Trilha**: os verbos dele são coisas que se fazem com equipamento (e coisa
   que se faz é Efeito), não tem dano nem parâmetro próprio, e a tabela de estado já o põe junto da
   Terra em "sólido, metade". Falta escrever os Efeitos, o que é conteúdo e cai na A15.
-- [ ] **A13 · [AUTOR] [LIVRO-NO-GRID] Revisar Área × Volume.** **Encaminhado pela A17**, que separou os dois de vez:
+- [x] **A13 · [DECIDIDO 2026-12-02] Área × Volume (T57, D-424).** Decidido: os dez Efeitos que mediam corpo usam o molde da forma que declaram (Lascas e Sopro do Norte, Leque; Clarão Cegante, Aura; Sarçal, Aurora, Erguer a Montanha, Onda, Maremoto e Tromba, Explosão; Escudo de Força, Muralha), e o Volume fica só para a matéria que fica e se pega. O texto abaixo é o histórico.
+  Histórico:  **Encaminhado pela A17**, que separou os dois de vez:
   chão é molde, matéria é Volume. **E encaminhado outra vez em 18/08**, quando o improviso ficou com
   o Volume: o parâmetro passou a ter duas réguas, a da **manifestação** (o lado da base, 0,5 a 6 m) e
   a da **matéria** (o lado, 2 cm a 2 m), e a Área ficou sem dono, sobrevivendo na tabela só pelos 46
@@ -71,7 +72,8 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   capítulo cresceu por acréscimo em várias conversas seguidas (grau 0, as três travas do improviso,
   Área ou Volume, estado da matéria) e precisa de uma passada de edição: ordem das seções, o que
   ficou repetido e o que ficou sem explicação de por quê.
-- [ ] **A24 · [AUTOR] [LIVRO-NO-GRID] Dar um molde a cada Efeito que ainda declara `zona`.** Aberta em 2026-08-18,
+- [x] **A24 · [DECIDIDO 2026-12-02] Dar um molde a cada Efeito que ainda declara `zona` (T58, D-425).** Decidido: zonas na Explosão e auras na Aura, no mesmo grau; o Terremoto segue na Explosão só no livro (o Grid mantém a escala própria, N42), e o Inverno e o Semear o Ermo ficam na régua velha (N44). O texto abaixo é o histórico.
+  Histórico: Dar um molde a cada Efeito que ainda declara `zona`. Aberta em 2026-08-18,
   quando o Grid passou a ler as réguas da **§5.3** e da **§5.4**. A forma declarada por um Efeito já
   escolhe o molde dele (`cone` é o Leque, `muro` é a Muralha, `aura` é a Aura), e isso resolveu 12 dos
   48 sozinho. Sobram os **23 que declaram `zona`**, a genérica que engordou: hoje todos caem na
