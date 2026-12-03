@@ -2074,6 +2074,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T96; prompt 190-decisoes; pergunta 57, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. As decisões de regra do I5 e do I9 (terreno por hexágono, altura, face, linha de visão) fecham; o editor de cenário e o resto do caderno são código do Grid refeito.
 
+### D-459 · T98: armadura sob armadura no raspão: soma os Bônus de Quase-Acerto e vale a maior Redução [tags: quase-acerto, armadura, empilhar, t98, k33]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 15:35, pelo site do GitLab) "recomendado".
+- Contexto: em `/regras/quase-acerto`, ao lado do quadro Empilhar: "Quem veste uma armadura por baixo de outra (uma camisa de malha sob uma placa) soma os Bônus de Quase-Acerto das duas e usa a maior Redução do raspão; a peça de baixo não acrescenta mais nada ao raspão. Se a peça de baixo não couber sob a outra, o Mestre diz." Exemplo da camisa de malha (Bônus +1, Redução 1) sob a placa completa (Bônus +3, Redução 5): Bônus +4, Redução 5. Nenhum número muda.
+- Origem: DECISOES-AUTOR.md, T98; prompt 191-decisoes; pergunta 58, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A K33 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

@@ -88,6 +88,8 @@ Em troca, a **Redução** come o dano do raspão. Resultado: o cavaleiro de plac
 
 <div class="callout"><span class="lbl">Empilhar</span>Ao usar mais de uma peça de armadura, <strong>some</strong> os Bônus de Quase-Acerto. A Redução do raspão não se soma: use só a <strong>maior</strong> Redução entre elas.</div>
 
+Quem veste uma armadura por baixo de outra (uma camisa de malha sob uma placa) soma os Bônus de Quase-Acerto das duas e usa a maior Redução do raspão; a peça de baixo não acrescenta mais nada ao raspão. Se a peça de baixo não couber sob a outra, o Mestre diz. *Exemplo:* a camisa de malha (Bônus +1, Redução 1) sob a placa completa (Bônus +3, Redução 5) dá Bônus +4 e Redução 5.
+
 ## Modificadores
 
 A Margem e o dano do raspão são o ponto de partida; várias coisas os ajustam:
