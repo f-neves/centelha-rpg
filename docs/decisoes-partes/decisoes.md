@@ -1934,6 +1934,27 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T73; prompt 170-decisoes; pergunta 43c, lote 05.
 - Estado: aplicada no ramo `decisoes-proezas-1`. Fecha a ponta do V-1e-D21 (o número do punhado).
 
+### D-439 · T74: ações extras e ação mental: cota única, e cada Técnica diz o que é [tags: proezas, tecnicas, acao-extra, acao-mental, cota, t74]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 10:04, pelo site do GitLab) "recomendado".
+- Contexto: fica a trava do Cap. IX (uma ação extra a cada 6 Ticks). "Ação mental" ganha uma linha em `combate.md` (o que não move o corpo nem pede fala: lembrar, calcular, decidir, ler a situação). Em `tecnicas.json`: Coordenar (o próximo Preparo de um aliado custa −2 Ticks, mín. 1; sai "reposiciona a iniciativa"), Duplo Tempo (reflexiva: uma ação mental junto da física, fora da vez, sem Ticks), Pensar e Agir (a mesma, na sua vez), Maestria de Campo (o −2 do Coordenar para até 10 aliados), Mil Dedos (várias ações manuais finas numa ação só, de Velocidade 4), Pensamento Acelerado (por uma cena, as ações mentais não custam Ticks), Mente Acelerada (uma ação extra, que conta na cota). Da pergunta: as marcadas com asterisco (Coordenar, Maestria de Campo, Pensamento Acelerado) são proposta da pergunta, adotada. A ficha não calcula Técnicas (T38); o Grid lê a cota quando for refeito (T53).
+- Origem: DECISOES-AUTOR.md, T74; prompt 171-decisoes; pergunta 44a, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-2`. Fecha a V-1e-D4 (com a T76; item dos documentos da Veterana, sem linha em `docs/pendencias`).
+
+### D-440 · T75: Velocidade Divina: a próxima ação cabe num Tick, sem ação extra [tags: proezas, tecnicas, vento, velocidade-divina, t75]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 10:25, pelo site do GitLab) "recomendado".
+- Contexto: "O tempo parece congelar: a sua próxima ação inteira (Preparo, Golpe e Recuperação) acontece num só Tick. Ninguém vê o sinal, ninguém a interrompe e ninguém responde a ela com uma Reflexiva." Da proposta da pergunta: só ações de Velocidade até 7, 1 vez por cena, custo de hoje (6 de Energia e 1 de Vontade); soma com o Ataque Relâmpago sem quebrar a cota. Em `tecnicas.json`.
+- Origem: DECISOES-AUTOR.md, T75; prompt 172-decisoes; pergunta 44b, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-2`. A V-1e-D51 fecha (item dos documentos da Veterana).
+
+### D-441 · T76: os "reduzidos" ganham número pela régua que cada Técnica imita [tags: proezas, tecnicas, ticks, rajada, t76]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 10:30, pelo site do GitLab) "recomendado".
+- Contexto: Tiro Rápido (o saque não custa os 3 Ticks; entra no Preparo do tiro). Disparo Múltiplo (um disparo na Velocidade da arma contra dois alvos a até 2 m um do outro; rola o acerto uma vez e compara com a Defesa de cada um, com −1d6 nos dois, sem o +2 de Velocidade). Ataque Relâmpago (o ataque extra ocupa só o Tick do Golpe, sem Preparo nem Recuperação; continua a ação extra da cota). Mil Cortes (na Rajada, cada golpe extra custa +1 de Velocidade em vez de +2; o −1d6 acumulado continua). Os números são propostas da pergunta, adotadas. Em `tecnicas.json`.
+- Origem: DECISOES-AUTOR.md, T76; prompt 173-decisoes; pergunta 44c, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-2`. Fecha a parte de V-1e-D10 e a parte de Ticks de V-1e-D6 (itens dos documentos da Veterana).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
