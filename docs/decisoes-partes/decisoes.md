@@ -2088,6 +2088,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T99; prompt 192-decisoes; pergunta 59, lote 07.
 - Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A V-1e-D11 fecha (item da Veterana, sem linha em `docs/pendencias`; as Técnicas de Quase-Acerto estão em pergunta ao autor).
 
+### D-461 · T100: penalidades de fontes diferentes somam quando fazem sentido para a ação; o Mestre julga [tags: vida, desgaste, ferimento, penalidade, t100, g12]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 15:45, pelo site do GitLab) "todos as penalidades que fazem sentido, somam. ferimento + cansaço + veneno + doença + cegueira + etc e claro, é para uma atividade que faça sentido. vamos deixar para julgamento do mestre o que acumula dependendo da ação do personagem."
+- Contexto: o autor foi além da opção 1 da pergunta. Em `/regras/vida-ferimentos-cura`, depois do quadro "As duas moedas": "O teto de 4 é só do Desgaste. O ferimento soma por cima, do mesmo pool, e só o piso de 1d6 segura o personagem: quem está em Desgaste 3 e leva um golpe Grave perde 4d6, e quem não tem tantos dados rola 1d6" (a frase da opção 1) e a frase geral "Penalidades de fontes diferentes somam quando todas pesam na ação; o Mestre diz quais pesam", com a lista do autor e o Cego da T59 (soma por fora, com o mesmo piso). A frase geral é a leitura da pergunta, da frase do autor.
+- Origem: DECISOES-AUTOR.md, T100; prompt 193-decisoes; pergunta 60, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A G12 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

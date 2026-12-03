@@ -118,7 +118,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   caracteres eram o dobro do maior capítulo do livro): `acoes-e-sistema` (A Régua Comum),
   `acoes-corpo-e-movimento`, `acoes-resistir`, `acoes-sentidos-e-engano` e `acoes-oficio-e-mundo`.
   As quatro famílias que ainda não têm ficha couberam numa página só.
-- [ ] **G12 · [AUTOR-REGRA] Desgaste e ferimento não se conhecem.** Levantado na §8.8 do
+- [x] **G12 · [DECIDIDO 2026-12-03] Desgaste e ferimento não se conhecem (T100, D-461: as penalidades de fontes diferentes somam quando pesam na ação, o Mestre julga, e o teto de 4 é só do Desgaste).** O texto abaixo é o histórico.
+  Histórico: **Desgaste e ferimento não se conhecem.** Levantado na §8.8 do
   `Acoes_Sistema.md` e é o que mais importa das sobras: o Desgaste (−1d6 por degrau, teto 4) não
   conversa com PV nem com as penalidades de ferimento do capítulo de Vida & Ferimentos, e os dois
   **vão se somar em mesa** no primeiro personagem envenenado que também apanhou. Ou o teto 4 passa
