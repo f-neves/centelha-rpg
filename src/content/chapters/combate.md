@@ -203,10 +203,11 @@ Na regra básica, a dupla ganha **um Tick de Golpe para cada mão**, as duas a �
 |---|:---:|:---:|:---:|:---:|
 | Par de armas leves | 1 | 2 | 2 | 5 |
 | Arma média na mão hábil | 2 | 2 | 3 | 7 |
+| Par de médias (só os Punhos com a Técnica Punho como Arma Média) | 2 | 2 | 3 | 7 |
 
 No par de leves o segundo Golpe **come um Tick de Recuperação**, e o ciclo não muda; com arma média na mão hábil o ciclo **cresce 1**. Segurando a segunda arma (ou o escudo) **sem golpear com ela**, o Tick do Golpe fica a **−2** em vez de −4: a outra mão continua guardando. Os dois golpes contam, os dois, como ataques feitos para a Guarda sob pressão. O tempo é a identidade da dupla, e os dados são o preço dela.
 
-**Dois Punhos contam como duas armas leves**, cada um com as estatísticas dos Punhos (1/1/3). Fazem par para a empunhadura dupla (a linha do par de leves), para a Rajada (teto de 3 golpes, o da classe leve), para o Bloqueio (+1 cada) e contam como **2 ataques** para a Guarda sob pressão. **Só as mãos fazem par**: os dois punhos e qualquer mão que conta como arma (a Mão de Ferro, por exemplo). Chute, mordida, cauda e patas de animal seguem a regra de que nada dá ataque extra sem dizer que dá: são opções de ataque, não um par.
+**Dois Punhos contam como duas armas leves**, cada um com as estatísticas dos Punhos (1/1/3). Fazem par para a empunhadura dupla (a linha do par de leves), para a Rajada (teto de 3 golpes, o da classe leve), para o Bloqueio (+1 cada) e contam como **2 ataques** para a Guarda sob pressão. **Só as mãos fazem par**: os dois punhos e qualquer mão que conta como arma (a Mão de Ferro, por exemplo). Com a Técnica **Punho como Arma Média** (Punho de Ferro), os dois Punhos ficam médios e fazem par: cada mão bate 1d6 + Força, e a dupla usa o ciclo 7 da arma mais lenta (a linha "par de médias" da tabela). Chute, mordida, cauda e patas de animal seguem a regra de que nada dá ataque extra sem dizer que dá: são opções de ataque, não um par.
 
 A dupla de armas de Velocidades diferentes fica a critério do Mestre: o ciclo é o da arma **mais lenta** das duas, em qualquer mão que ela esteja. Uma adaga na mão hábil e uma espada longa na inábil têm o ciclo da dupla com a espada, 7 Ticks (a Velocidade 6 dela mais 1, como na tabela acima), como se ela estivesse na mão hábil. Esse é o básico: 7. Na versão simplificada, a dupla tem a Velocidade da arma mais lenta, 6.
 

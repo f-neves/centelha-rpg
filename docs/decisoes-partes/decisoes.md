@@ -1885,6 +1885,34 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T65; prompt 164-decisoes; pergunta 36, lote 04.
 - Estado: aplicada no ramo `decisoes-artes`. A N34 fecha.
 
+### D-435 · T63: o par de punhos com a Técnica Punho como Arma Média: os dois ficam médios e fazem par, no ciclo 7 [tags: combate, punhos, par, tecnicas, d13, t63]
+- Data: 2026-12-02
+- Decisão (autor): (02/12/2026, 15:43, pelo site do GitLab) "opção 2" (contra a recomendada, sabendo do contra escrito na pergunta: o desarmado com a Técnica vira a melhor dupla do jogo, de graça).
+- Contexto: com a Técnica (T61), cada mão bate 1d6 + Força e a dupla de punhos usa o ciclo 7 da arma mais lenta. Em `combate.md`, a tabela da dupla ganha a linha "Par de médias (só os Punhos com a Técnica Punho como Arma Média)" com 2 | 2 | 3 | 7 (a mesma divisão da "arma média na mão hábil", que também fecha em 7: o ciclo 7 é o decidido, a divisão é a conta da tabela existente), e o parágrafo "Dois Punhos contam como duas armas leves" ganha a frase do par de médias; a Técnica em `tecnicas.json` diz o mesmo. A decisão não diz o que acontece com a Rajada (o teto de 3 golpes é o da classe leve) nem com o Bloqueio quando os Punhos são médios: ficam como estão no texto dos Punhos leves, e isso não foi mexido. O nome da Técnica segue "Punho como Arma Média" (pergunta 92).
+- Origem: DECISOES-AUTOR.md, T63; prompt 162-decisoes; pergunta 34, lote 03.
+- Estado: aplicada no ramo `decisoes-proezas-1`. O D13 fecha.
+
+### D-436 · T71: Agarrão do Urso: uma régua para as sete Técnicas [tags: proezas, tecnicas, agarrao-do-urso, agarrar, t71]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 09:54, pelo site do GitLab) "recomendado".
+- Contexto: Projeção: solta e empurra pela regra do Empurrar (1 m mais 1 m por Margem da manutenção), com o dano do agarrão daquela manutenção. Prensa Crescente: a manutenção que supera soma +1d6; sai "o preso age com −1". Esmagar nos Braços: o dano base cai também no Igual. Escudo de Carne: contra quem ataca de fora, cobertura parcial (+2), e o golpe que erra você por até 2 acerta o agarrado. Dominar: a manutenção que supera soma +3d6; sai "quebra membros". Aperto Esmagador: a manutenção que supera parte a arma ou o escudo do agarrado (o objeto pelo Romper, pela T72) e ignora a Absorção da armadura dele. Abraço do Titã: o Abaixo conta como Igual; sai "nada escapa" e fica o tamanho "qualquer" da trilha. Em `tecnicas.json`; os textos vêm da pergunta (a proposta da Veterana, e a proposta da pergunta nos quatro marcados com asterisco). O Escudo de Carne mexe no Grid quando ele for refeito (T53); hoje é só texto.
+- Origem: DECISOES-AUTOR.md, T71; prompt 168-decisoes; pergunta 43a, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-1`. Fecha o V-1e-D16 (D16, D54, D55, D56 e parte da V-1e-CAL1-f, itens dos documentos da Veterana, sem linha em `docs/pendencias`).
+
+### D-437 · T72: Esmagamento pela Veterana; o Terremoto da Técnica é o Efeito de mesmo nome, no grau do nível [tags: proezas, tecnicas, esmagamento, terremoto, t72, t58]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 09:55, pelo site do GitLab) "recomendado".
+- Contexto: Esmagamento (Atlas, nível 3): "Agarra um objeto e o esmaga: um Romper com +6 (trilha de Bônus, nível 3), sem gastar ação à parte. Contra o membro de alguém, é o dano comum de um golpe, sem localização." Terremoto (Quebra-Muralhas, nível 5): bate o chão e todos na área do Efeito Terremoto no grau 5 ficam Caídos, sem jogada, como no Efeito; aliados também; as fendas são descrição. A pergunta citava 4 x 4 m (a escala própria antiga do Efeito); o livro já passou o Terremoto para a Explosão (T58), então o texto diz a área do Efeito no grau 5 e a conta: a Explosão do grau 5, 6,5 m de diâmetro (da nota do prompt, que manda valer o tamanho do livro).
+- Origem: DECISOES-AUTOR.md, T72; prompt 169-decisoes; pergunta 43b, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-1`. Fecha D18 (já fechada) e a ponta do Terremoto na V-1e-CAL1-f.
+
+### D-438 · T73: o punhado de cura: o Segundo Fôlego cura o Vigor; o Estancar cura o dobro do Vigor [tags: proezas, tecnicas, cerne-vital, cura, t73]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 09:57, pelo site do GitLab) "recomendado".
+- Contexto: Segundo Fôlego: "Recupera PV igual ao seu Vigor numa ação". Estancar: "Fecha um sangramento e recupera PV igual ao dobro do seu Vigor numa ação". As duas somam com a Regeneração (o texto dela passa a listar também o Estancar). Valem só em si pela T85 (prompt 179, outro ramo). Da pergunta: falta dizer se valem em outra pessoa; não foi escrito (a Veterana recomenda que sim; fica para a T85).
+- Origem: DECISOES-AUTOR.md, T73; prompt 170-decisoes; pergunta 43c, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-1`. Fecha a ponta do V-1e-D21 (o número do punhado).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

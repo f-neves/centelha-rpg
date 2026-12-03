@@ -81,7 +81,7 @@ Detalhe em `Proezas_revisao.md`.
   o autor foram decididos em 02/10/2026 (despacho dos achados de duas leituras): a provocação do orc
   (`racas.md:169`) é Força de Vontade × 2 + 2 × mín(Centelha, Integridade), como na Defesa Mental;
   e o teste de Virtude não leva a Centelha (achado 16 da Revisão 119).
-- [x] **D13 · [DECIDIDO 2026-12-02] Proeza "punho como arma média" (T61, D-428: Técnica Punho como Arma Média, Punho de Ferro nível 1; em aberto só se dois punhos médios fazem par, pergunta 34).** Registrado em 28/09/2026, Fase 3 da
+- [x] **D13 · [DECIDIDO 2026-12-02] Proeza "punho como arma média" (T61, D-428: Técnica Punho como Arma Média, Punho de Ferro nível 1; o par de punhos médios fechou na T63, D-435: os dois ficam médios e fazem par, no ciclo 7).** Registrado em 28/09/2026, Fase 3 da
   Reforma da Centelha/Briga (item 3). O desarmado (`armas.json:1278`, id `desarmado`) subiu de
   acerto 0 → 1 e defesaArma 0 → 1 nessa rodada, mas continua classe **leve** no Quase-Acerto (dano
   médio 1,5) e na régua de dano (1d6−2). Uma Proeza/Técnica que fizesse o punho valer como arma
