@@ -2046,6 +2046,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T95; prompt 189-decisoes; pergunta 56, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. A L84 fecha.
 
+### D-458 · T96: terreno difícil corta o movimento pela metade; linha de visão, altura e face ficam com o Mestre [tags: combate, movimento, terreno, visao, altura, t96, i5, i9]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:34, pelo site do GitLab) "recomendado".
+- Contexto: frase em Movimento: "Em terreno difícil (lama, escombros, gelo, mato fechado, água pela cintura) o Deslocamento de Batalha, a Corrida e os Saltos caem pela metade. O que ele faz com a luta já está na tabela de restrição." As ações não custam Tick a mais. Linha de visão com o Mestre, sem traçado (D-087); altura na linha que já existe (terreno alto, −2); quem está de costas o Mestre diz. O desvio de emergência continua a 1 Tick por metro. O painel da mesa perde o "+1 Tick" (frente Rust, T53: N46).
+- Origem: DECISOES-AUTOR.md, T96; prompt 190-decisoes; pergunta 57, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. As decisões de regra do I5 e do I9 (terreno por hexágono, altura, face, linha de visão) fecham; o editor de cenário e o resto do caderno são código do Grid refeito.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

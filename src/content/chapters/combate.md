@@ -421,6 +421,8 @@ Ele é, na prática, **um Tick de movimento**: como um Tick é mais ou menos um 
 
 **Atravessar o espaço de outra criatura.** Dá para atravessar o espaço de um aliado e o de quem está no chão, mas não terminar o movimento nele; o caído é a exceção: quem está de pé pode parar em cima dele. O inimigo de pé barra: passar por ele é derrubá-lo, empurrá-lo, atropelá-lo ou contornar. Pular por cima ou passar por baixo de alguém fica com o Mestre: Atletismo ou Ginástica contra uma Dificuldade que ele escolhe pelo tamanho de quem está no caminho, e quem falha para antes. Quem não quer barrar (fugindo, distraído, imobilizado) não barra, e o aliado que não quer deixar passar (enfeitiçado, em pânico) barra; o Mestre julga.
 
+**Terreno difícil.** Em terreno difícil (lama, escombros, gelo, mato fechado, água pela cintura) o Deslocamento de Batalha, a Corrida e os Saltos caem pela metade. O que ele faz com a luta já está na tabela de restrição. As ações não custam Tick a mais, e o desvio de emergência continua a 1 Tick por metro. A linha de visão é o que o Mestre julga, sem traçado; a altura fica na linha que já existe (atacante em terreno alto, −2), e quem está de costas é o Mestre que diz.
+
 Para ir além, gaste a vez numa **ação de movimento**: Corrida ou Salto, ambas **Velocidade 3**.
 
 ### Corrida (Velocidade 3)
