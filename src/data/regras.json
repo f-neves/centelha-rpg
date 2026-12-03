@@ -1958,12 +1958,13 @@
       "identificar": {
         "nota": "Nem todo mundo entende o que está vendo se juntar. Há duas maneiras de saber.",
         "deGraca": "Sem teste: quem tem a mesma Tradição daquela Arte, o nível da Arte e, sendo Efeito Especial, conhece aquele Efeito, reconhece na hora. Você identifica de imediato o que você mesmo saberia fazer.",
-        "teste": "Para todos os outros: Inteligência + Ocultismo (ou a habilidade específica que aquela Arte pedir) contra uma Dificuldade que CAI a cada Tick que passa. No primeiro Tick o sinal é um arrepio no ar; no Tick do Golpe é uma bola de fogo pronta na mão.",
+        "teste": "Para todos os outros: Inteligência + Ocultismo (ou a habilidade específica que aquela Arte pedir) contra uma Dificuldade de 5 + 2 × os Ticks que faltam para o Golpe, que por isso CAI a cada Tick que passa. No primeiro Tick o sinal é um arrepio no ar; no Tick do Golpe é uma bola de fogo pronta na mão.",
         "regras": [
           "Um teste por efeito. Não se insiste.",
           "O jogador escolhe em que Tick testa, e essa é a decisão interessante: cedo é difícil e rende tempo para agir, tarde é fácil e não rende nada.",
           "Só se repete havendo motivo novo: o feiticeiro diz o nome, o elemento se revela, um aliado identificou e avisou."
         ],
+        "exemplo": "Exemplo: uma Arte de Velocidade 6 com o Golpe no Tick 5. Ao declarar, faltam 5 Ticks e a Dificuldade é 15; no meio, faltam 3 e ela é 11; no último Tick antes do Golpe, falta 1 e ela é 7. Vale também para a conjuração esticada, que começa mais difícil.",
         "ocultismo": "É o emprego que o Ocultismo ganhou quando o \"Ocultismo + Atributo\" saiu da conjuração: ele não conjura, ele LÊ."
       },
       "area": {
@@ -2036,6 +2037,7 @@
             ],
             "porqueDobrar": "Dobrar funciona como teto de propósito. Sair ILESO na borda (Dif 20) é o limite do que um mortal de ponta consegue: a régua já chama esse patamar de Limite humano, e é justamente o teto de Atributo + Habilidade sem Centelha (12). Um passo além da borda, zerar o dano exige Dif 30, Sobre-humano, que a mesma régua reserva a quem tem Centelha, Proeza ou Arte turbinando a rolagem. A partir de 3 metros a Dificuldade dobrada sai da escada inteira: não é regra dizendo que é impossível, é a própria tabela dizendo isso sozinha."
           },
+          "coberturaEDesvio": "Cobertura e desvio se multiplicam. Quem está parcialmente coberto (as pernas na faixa, por exemplo) já sofre metade do dano por cobertura; se ainda passa no desvio, a metade do desvio vale sobre essa metade, e ele sofre um QUARTO do dano. Exemplo: o fogo traz 12 de dano, e o personagem tem só as pernas na faixa: 6 pela cobertura; ele passa no desvio da linha \"metade\" e sofre 3. Passando também a Dificuldade dobrada, o dano é nenhum, como sempre.",
           "condicoes": [
             "A JOGADA É A MESMA na vez e fora dela: a área pegou os dois, e os dois rolam Destreza + Esquiva contra os mesmos dois patamares. Estar livre não dispensa a rolagem. O que ela dispensa é o preço de um Tick por metro e a escada em cima do total.",
             "Para rolar é preciso TENTAR SAIR DE VERDADE. Quem fica no lugar não testa e come inteiro. Não existe \"me encolho e rolo os dados\".",
@@ -2114,8 +2116,6 @@
       },
       "aRevisar": [
         "A calibragem de 5 + 5 × metros no desvio precisa de mesa: a forma está decidida e os números são provisórios. Os dois botões são o 5 (que move todo mundo) e o 5 por metro (que move só quem está fundo).",
-        "Metade por cobertura e metade por desvio não deveriam se multiplicar. Quem está com só as pernas dentro da faixa já sofre metade por física, e passando no desvio sofreria metade disso. A saída provável é valer a melhor das duas, não o produto.",
-        "A Dificuldade da identificação, e o quanto ela cai por Tick: precisa casar com a régua do capítulo de Ações e com o fato de que o teste é escolha de momento.",
         "Se o teste de concentração (O que o improviso pode combinar) vale também para o PREPARO, e se o Mana volta quando o feitiço cai.",
         "Os números de ficar parado (o teste de Bravura ou Temperança) ainda não passaram por mesa.",
         "Proezas de Destreza são o lugar da exceção, e não como \"rolar para desviar\": como SAIR MAIS BARATO, com menos Ticks por metro, um Deslocamento de Batalha maior contra área ou o direito comprado de se mover fora da vez sem teste."
