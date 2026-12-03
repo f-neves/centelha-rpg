@@ -170,7 +170,7 @@
       "borrao"
     ],
     "aliases": [],
-    "texto": "1× a cada 6 Ticks, faça um **ataque extra** a custo de Ticks reduzido: golpe antes que percebam.",
+    "texto": "1× a cada 6 Ticks, faça um **ataque extra** que ocupa só o Tick do Golpe, sem Preparo nem Recuperação: golpe antes que percebam. Continua sendo a ação extra da cota.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -227,7 +227,7 @@
       "cavalgar-o-vento"
     ],
     "aliases": [],
-    "texto": "O tempo parece congelar: **aja uma vez extra** na linha de Ticks neste intervalo.",
+    "texto": "O tempo parece congelar: a sua próxima ação inteira (Preparo, Golpe e Recuperação) acontece num só Tick. Ninguém vê o sinal, ninguém a interrompe e ninguém responde a ela com uma Reflexiva. Só vale para ação de Velocidade até 7, 1 vez por cena, e soma com o Ataque Relâmpago sem quebrar a cota.",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -1001,7 +1001,7 @@
       "mira-firme"
     ],
     "aliases": [],
-    "texto": "Saca e dispara num só gesto (reduz os Ticks do disparo).",
+    "texto": "Saca e dispara num só gesto: o saque não custa os 3 Ticks; entra no Preparo do tiro.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -1053,7 +1053,7 @@
       "tiro-rapido"
     ],
     "aliases": [],
-    "texto": "Dispara em 2 alvos próximos com penalidade reduzida.",
+    "texto": "Um disparo só, na Velocidade da arma, contra dois alvos a até 2 m um do outro; rola o acerto uma vez e compara com a Defesa de cada um, com −1d6 nos dois, sem o +2 de Velocidade.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -1798,7 +1798,7 @@
       "danca-entre-laminas"
     ],
     "aliases": [],
-    "texto": "Vários ataques num só gesto, cada um a custo reduzido.",
+    "texto": "Uma Rajada em que cada golpe extra custa +1 de Velocidade, e não +2; o −1d6 acumulado continua.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -2203,7 +2203,7 @@
       "ler-a-situacao"
     ],
     "aliases": [],
-    "texto": "Pensa muitas vezes mais rápido; planeja em segundos, ganha ações mentais extras.",
+    "texto": "Pensa muitas vezes mais rápido: por uma cena, as ações mentais não custam Ticks.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -3202,7 +3202,7 @@
       "toque-preciso"
     ],
     "aliases": [],
-    "texto": "Várias ações manuais finas numa única ação. Substitui as Técnicas Mãos Borradas e Mãos Rápidas Demais no que se repete (várias ações manuais finas numa ação).",
+    "texto": "Várias ações manuais finas (pegar, guardar, abrir, trocar de mão) numa ação só, de Velocidade 4. Substitui as Técnicas Mãos Borradas e Mãos Rápidas Demais no que se repete (várias ações manuais finas numa ação).",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -3711,7 +3711,7 @@
       "voz-de-lider"
     ],
     "aliases": [],
-    "texto": "Um aliado age no melhor momento (concede uma reação ou reposiciona a iniciativa).",
+    "texto": "Um aliado age no melhor momento: o próximo Preparo dele custa −2 Ticks (mín. 1).",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -3784,7 +3784,7 @@
       "coordenar"
     ],
     "aliases": [],
-    "texto": "Comanda um grupo como uma unidade; concede ações coordenadas.",
+    "texto": "Comanda um grupo como uma unidade: o −2 do Coordenar vale para até 10 aliados.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -6617,7 +6617,7 @@
       "reacao"
     ],
     "aliases": [],
-    "texto": "Realiza uma ação mental e uma física quase simultâneas. Substitui a Técnica Duplo Tempo no que as duas fazem igual (uma ação mental e uma física quase simultâneas); a Duplo Tempo segue valendo como reação.",
+    "texto": "Uma ação mental sai junto da física, na sua vez, sem Ticks. Substitui a Técnica Duplo Tempo no que as duas fazem igual (uma ação mental junto da física); a Duplo Tempo segue valendo fora da vez.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -6655,7 +6655,7 @@
       "tempo-de-sobra"
     ],
     "aliases": [],
-    "texto": "Reage tão rápido que age várias vezes enquanto outros pensam.",
+    "texto": "Reage tão rápido que age enquanto outros pensam: uma ação extra, que conta na cota de uma a cada 6 Ticks.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -8071,7 +8071,7 @@
       "mente-rapida"
     ],
     "aliases": [],
-    "texto": "Resolve uma tarefa mental e uma física quase ao mesmo tempo, sem perder o momento de nenhuma.",
+    "texto": "Uma ação mental sai junto da física, fora da vez, sem Ticks.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
