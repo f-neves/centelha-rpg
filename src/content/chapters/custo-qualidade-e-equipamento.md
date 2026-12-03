@@ -159,7 +159,7 @@ Cada ponto compra um efeito. A soma dos modificadores tem de **fechar no orçame
 | Lamelar | Média | 700 pc |
 | Malha completa | Pesada | 1.800 pc |
 | Peitoral reforçado | Pesada | 900 pc |
-| Placa articulada | Pesada | 1.400 pc |
+| Placa articulada | Pesada | 2.300 pc |
 | Placa completa | Pesada | 3.600 pc |
 | Placa de munição | Pesada | 1.400 pc |
 | Placa de transição | Pesada | 2.100 pc |

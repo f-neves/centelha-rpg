@@ -2081,6 +2081,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T105; prompt 198-decisoes; pergunta 65, lote 08.
 - Estado: aplicada no ramo `decisoes-precos-armaduras`. A G36 fecha (a dominância entre as médias acaba).
 
+### D-467 · T106: a Placa articulada sobe para 2.300 pc [tags: armaduras, placa-articulada, precos, t106, g37]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:42, pelo site do GitLab) "recomendado".
+- Contexto: só preço: em `armaduras.json` e no catálogo de `custo-qualidade-e-equipamento.md`, a Placa articulada passa de 1.400 a 2.300 pc (1.894 × 1,2, a conta da A-034 pela família da transição); Absorção, Penalidade e peso não mudam. Ela vira a melhor e a mais cara das pesadas abaixo da completa. Nenhuma ficha do bestiário usa a articulada. Da pergunta: a reconciliação com a base 3 por dado ("a reconciliação final vem depois") move todas as pesadas juntas.
+- Origem: DECISOES-AUTOR.md, T106; prompt 199-decisoes; pergunta 66, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`. A G37 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

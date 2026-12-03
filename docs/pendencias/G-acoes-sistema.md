@@ -314,7 +314,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   `custo-de-servico-e-itens.md:190`, `:194-195`). O legado diz que ela era vestida "sobre malha"
   (`legacy/raiz/armaduras_escudos_centelha.txt:187`), e a descrição do JSON repete "sobre malha"
   (`src/data/armaduras.json:108`). As estatísticas dela supõem malha por baixo?
-- [ ] **G37 · [AUTOR-REGRA] A Placa articulada domina a Placa de transição.** Levantado em 24/09/2026, na
+- [x] **G37 · [DECIDIDO 2026-12-03] A Placa articulada domina a Placa de transição (T106, D-467: a articulada sobe para 2.300 pc).** O texto abaixo é o histórico.
+  Histórico: **A Placa articulada domina a Placa de transição.** Levantado em 24/09/2026, na
   revisão econômica, proposta de preços das Fases 1 a 3. Absorções e Nível iguais (4, 8, 3 / N2), e
   a articulada tem Penalidade menor (−2 contra −3, `armas-e-armaduras.md:123` e `:125`) e custa
   menos (14 po contra 21 po, `custo-de-servico-e-itens.md:199` e `:202`).
