@@ -72,16 +72,20 @@ function marcaDoColchete(dentro) {
 function etiquetasDe(txt) {
   let resto = txt.replace(/^\s*(\([^)]*\))?\s*·?\s*/, '');
   let adiado = false;
+  let rust = false;
   let marcacao = '';
   for (let m = resto.match(/^\[([^\]]*)\]?\s*/); m; m = resto.match(/^\[([^\]]*)\]?\s*/)) {
     const marca = marcaDoColchete(m[1]);
     if (/^ADIADO\b/.test(marca)) adiado = true;
+    // `[FRENTE RUST: ...]` (T53, D-423) é marca de frente, como o ADIADO é de fila: o item segue aberto e contado, e a
+    // marca de tipo continua sendo a outra.
+    else if (/^FRENTE RUST\b/.test(marca)) rust = true;
     else if (!marcacao) marcacao = marca;
     resto = resto.slice(m[0].length);
     // Lê TODOS os colchetes seguidos, e não só até a primeira etiqueta de verdade: com a ordem
     // trocada (`[DECIDIR] [ADIADO]`), parar no primeiro perdia o adiamento calado (nota da 96).
   }
-  return { adiado, marcacao };
+  return { adiado, rust, marcacao };
 }
 
 /** O tipo de trabalho, pela primeira palavra da casa que a marcação traz (`FAZER/DECIDIR` é FAZER). */
@@ -135,9 +139,9 @@ const dados = temas.map((arq) => {
     const semRisco = resto.replace(/^~~/, '').replace(/^\*\*(~~)?/, '');
     const s = semRisco.match(SIGLA);
     const sigla = s ? s[1] : null;
-    const { adiado, marcacao } = etiquetasDe(semRisco.slice(sigla ? sigla.length : 0));
+    const { adiado, rust, marcacao } = etiquetasDe(semRisco.slice(sigla ? sigla.length : 0));
     itens.push({
-      sigla, estado: ESTADO[m[1]], riscado, adiado, marcacao, tipo: tipoDe(marcacao),
+      sigla, estado: ESTADO[m[1]], riscado, adiado, rust, marcacao, tipo: tipoDe(marcacao),
       titulo: tituloDe(resto, sigla),
     });
   }
@@ -166,6 +170,8 @@ for (const t of dados) {
   }
 }
 
+const rustAbertos = dados.flatMap((t) => t.itens.filter((i) => i.estado !== 'fechado' && i.rust));
+const porTema = dados.map((t) => [t.letra, t.itens.filter((i) => i.estado !== 'fechado' && i.rust).length]).filter(([, n]) => n).map(([l, n]) => `${l} ${n}`);
 const conta = (its, e) => its.filter((i) => i.estado === e).length;
 // As somas por tipo contam o trabalho que está na fila: aberto ou parcial, e NÃO adiado.
 const naFila = (its, tipo) => its.filter((i) => i.estado !== 'fechado' && !i.adiado && i.tipo === tipo).length;
@@ -192,6 +198,8 @@ const contagem = [
     + ' da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo'
     + ' do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla.'
     + ' Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*',
+  '',
+  `**Frente Rust (T53, D-423):** ${rustAbertos.length} itens abertos ou parciais levam \`[FRENTE RUST]\` (${porTema.join(', ')}). Seguem abertos e contados acima; saem da fila de trabalho do site atual.`,
   ...(anomalias.length ? ['', '**O que a contagem esconde, e o gerador acusa sem consertar:**', '', ...anomalias.map((a) => `- ${a}`)] : []),
 ].join('\n');
 
@@ -202,7 +210,7 @@ const itensMd = dados.map((t) => {
   if (abertos.length) {
     partes.push('| Sigla | Estado | Marcação | Título |', '|---|---|---|---|');
     for (const i of abertos) {
-      partes.push(`| ${i.sigla ?? '(sem sigla)'} | ${i.estado}${i.riscado ? ', riscado' : ''}${i.adiado ? ', ADIADO' : ''} | ${i.marcacao} | ${i.titulo} |`);
+      partes.push(`| ${i.sigla ?? '(sem sigla)'} | ${i.estado}${i.riscado ? ', riscado' : ''}${i.adiado ? ', ADIADO' : ''}${i.rust ? ', FRENTE RUST' : ''} | ${i.marcacao} | ${i.titulo} |`);
     }
   } else partes.push('Nenhum aberto.');
   partes.push('', `Fechados (${fechados.length}): ${fechados.map((i) => i.sigla ?? `"${i.titulo}"`).join(', ') || 'nenhum'}.`);

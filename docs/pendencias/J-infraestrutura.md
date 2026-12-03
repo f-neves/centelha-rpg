@@ -37,7 +37,7 @@
   misturam**: superfícies e riscos de natureza diferente, e juntas ninguém sabe qual quebrou
   o quê. Os dois bloqueios técnicos da subida já saíram em 14/08 (o dev server centralizado
   e a aposentadoria do `@vite-pwa/astro`), e o `rehypeBaseLinks` sai na fase B do endereço.
-- [ ] **J6 · [CONSERTAR] [GRID-CÓDIGO] `/mesa/referencia` rola de lado no telefone, e a culpa é da classe
+- [ ] **J6 · [CONSERTAR] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] `/mesa/referencia` rola de lado no telefone, e a culpa é da classe
   do embrulho.** Medido em 15/09/2026 (rodada 75, `M-08`) a 390px: a página tem `scrollWidth`
   494 contra 390 de tela, e quem passa é uma `table.tab-mesa` de 449px. **`global.css` dá
   `overflow-x: auto` à `.table-wrap`, mas não à `.tab-wrap`**, que é a que as tabelas da mesa

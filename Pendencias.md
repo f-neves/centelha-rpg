@@ -27,7 +27,7 @@ colchete: **[AUTOR-REGRA]** e **[AUTOR-ESCRITA]** = só o autor decide (regra ou
 AUTOR; **[MESTRE: frase proposta]** = caso de borda que o bom senso do Mestre resolve (D-087), a
 frase espera a conferência do coordenador; **[ESPERA: o que espera, quem move]** = depende de outro
 item ou frente; **[LIVRO-NO-GRID]** = regra do livro que hoje só aparece no Grid ou na mesa;
-**[GRID-CÓDIGO]** = só código do Grid ou da mesa; **[INCERTO: o que falta]** = a prova não bastou.
+**[GRID-CÓDIGO]** = só código do Grid ou da mesa; **[FRENTE RUST: motivo]** = (desde 03/12/2026, T53, D-423) o item é só código do Grid ou da mesa e passa para a frente do site em Rust: o Grid do site atual não é refeito, e o pacote vai para lá quando as decisões terminarem. É marca de frente, como o ADIADO é de fila: o item continua aberto e contado, junto da marca de tipo, e sai da fila de trabalho do site atual. Item com decisão de regra pendente do autor e item de livro não levam a marca (a regra vale no dado: o `[DECIDIR]` que sobra com a marca é decisão de interface ou de ferramenta, não de regra); o LIVRO-NO-GRID só a recebe depois que o texto do livro entra e só falta o tabuleiro; **[INCERTO: o que falta]** = a prova não bastou.
 
 **Quando o humano pedir "traga as pendências"**, a resposta é mostrar a contagem (seção 0), as
 frentes (seção 1) e as trilhas (seção 6) para ele escolher, e não abrir todos os arquivos nem
@@ -57,12 +57,14 @@ está na seção 3.
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 11 | 2 | 2 | 4 | 8 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 9 | 7 | 2 | 0 | 0 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 8 | 8 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 43 | 37 | 0 | 6 | 2 | 30 | 0 | 5 | 0 | 0 |
-| | **Total** | | **440** | **231** | **5** | **204** | **31** | **109** | **35** | **6** | **31** | **24** |
+| | **Total** | | **440** | **231** | **5** | **204** | **30** | **110** | **35** | **6** | **31** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
+
+**Frente Rust (T53, D-423):** 67 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 9, J 1, K 5, L 16, N 34). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -312,7 +314,7 @@ Fechados (22): A1, A3, A5, A37, A9, A11, A12, A13, A24, A17, A18, A22, A23, A27,
 | B25 | aberto | AUTOR-REGRA | Quem empunha arma de outro tamanho: a regra por peso e Força (G4, D-366). |
 | B26 | aberto, ADIADO | FAZER | Armas improvisadas: uma seção no livro que ensine o Mestre a calcular o dano de objetos que não são armas … |
 | B28 | aberto | AUTOR-REGRA | Carrossel de imagens do bestiário: o código está pronto; as imagens reais ainda não entraram no repositório … |
-| B29 | aberto | FAZER | A Mesa e o Grid seguem com a imagem antiga do bestiário (resposta 067, 25/11/2026). |
+| B29 | aberto, FRENTE RUST | FAZER | A Mesa e o Grid seguem com a imagem antiga do bestiário (resposta 067, 25/11/2026). |
 | B30 | aberto | DECIDIR | Os losangos de Ameaça têm contraste baixo sobre a aquarela (conjunto real das imagens do bestiário). |
 | B31 | aberto | FAZER | O fluxo "o Arquiteto propõe, o autor aprova" do editor antigo de criaturas não foi portado para o editor novo … |
 | B32 | aberto | FAZER | Fichas da T4 (D-377) não aplicadas: trol, vampiro, planetar, solar. |
@@ -426,7 +428,7 @@ Fechados (46): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7
 | H3 | aberto | AUTOR-REGRA | Os quatro assuntos que a proposta levanta e não fecha |
 | H4 | aberto, ADIADO | DECIDIR | O degrau de baixo do fator de forma: ÷2 ou ÷3? |
 | H5 | aberto | FAZER | O Arco de Guerra não existe no catálogo. |
-| H7 | aberto | DECIDIR | A bancada de calibração não modela alcance. |
+| H7 | aberto, FRENTE RUST | DECIDIR | A bancada de calibração não modela alcance. |
 
 Fechados (3): H1, H2, H6.
 
@@ -434,17 +436,17 @@ Fechados (3): H1, H2, H6.
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
-| I1 | aberto | FAZER | Fechar o canal. |
-| I2 | aberto | FAZER | O registro da arena ainda é um `jsonb` reescrito inteiro. |
+| I1 | aberto, FRENTE RUST | FAZER | Fechar o canal. |
+| I2 | aberto, FRENTE RUST | FAZER | O registro da arena ainda é um `jsonb` reescrito inteiro. |
 | I5 | aberto | FAZER | Um editor de cenário no Grid. |
-| I3 | aberto | FAZER | As outras abas ainda não ouvem. |
-| I4 | aberto | FAZER | Nada garante entrega. |
-| I14 | aberto | FAZER | O anel de Vida remoto aparece em salto. |
-| I15 | aberto | DECIDIR | Sugestão de interface: mostrar juntos os resultados de todos os golpes de um Tick. |
-| I6 | aberto | FAZER | A presença não distingue quem está olhando. |
-| I8 | aberto, ADIADO | DECIDIR | Ponteiro ao vivo. |
+| I3 | aberto, FRENTE RUST | FAZER | As outras abas ainda não ouvem. |
+| I4 | aberto, FRENTE RUST | FAZER | Nada garante entrega. |
+| I14 | aberto, FRENTE RUST | FAZER | O anel de Vida remoto aparece em salto. |
+| I15 | aberto, FRENTE RUST | DECIDIR | Sugestão de interface: mostrar juntos os resultados de todos os golpes de um Tick. |
+| I6 | aberto, FRENTE RUST | FAZER | A presença não distingue quem está olhando. |
+| I8 | aberto, ADIADO, FRENTE RUST | DECIDIR | Ponteiro ao vivo. |
 | I9 | aberto | DECIDIR | O caderno de melhorias do tabuleiro. |
-| I10 | aberto | FAZER | As pontas soltas do jogador no tabuleiro. |
+| I10 | aberto, FRENTE RUST | FAZER | As pontas soltas do jogador no tabuleiro. |
 | I11 | parcial | DECIDIR | A Arte sai no ÚLTIMO Tick, no tabuleiro. PARCIAL em 2026-08-21. |
 | I12 | parcial | DECIDIR | O Grid como copiloto: menos toque, mais escolha. FEITO em 21/08, menos uma decisão de regra. |
 
@@ -458,7 +460,7 @@ Fechados (2): I7, I13.
 | J1b | aberto | FAZER | SMTP próprio no Supabase. |
 | J2 | aberto | AUTOR-REGRA | Qual hospedeiro. |
 | J3 | aberto | FAZER | Sair do GitHub Pages, e só então subir para o Astro 7. |
-| J6 | aberto | CONSERTAR | `/mesa/referencia` rola de lado no telefone, e a culpa é da classe do embrulho. |
+| J6 | aberto, FRENTE RUST | CONSERTAR | `/mesa/referencia` rola de lado no telefone, e a culpa é da classe do embrulho. |
 | J9 | aberto | FAZER | `gen-mermaid.mjs` redesenha os seis diagramas a cada execução, e o `--check` não enxerga isso. |
 | (sem sigla) | aberto |  | A linha de fechamento do `test-grid` é texto fixo · [DECIDIR] |
 | J12 | aberto | AUTOR-REGRA | Os apelidos ambíguos do glossário: 99 links errados em oito linhas, depois do conserto da Compostura e do … |
@@ -483,17 +485,17 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K19 | aberto | FAZER | A cadeia foi medida só na arma leve. |
 | K24 | aberto | DECIDIR | O montante e o martelo pagam duas vezes, e o dano não conserta. |
 | K27 | aberto | DECIDIR | O Golpe sai depois, e a mesa ainda resolve na declaração. |
-| K30 | aberto | FAZER | A CAIXA QUE ABRE NO TICK EM QUE A ARTE SAI |
-| K40 | aberto | FAZER | Armas versáteis nos dados e no site em Rust (T47, 01/12/2026). |
+| K30 | aberto, FRENTE RUST | FAZER | A CAIXA QUE ABRE NO TICK EM QUE A ARTE SAI |
+| K40 | aberto, FRENTE RUST | FAZER | Armas versáteis nos dados e no site em Rust (T47, 01/12/2026). |
 | K41 | aberto | AUTOR-REGRA | O custo da forma de duas mãos das armas versáteis (T47). |
 | K42 | aberto | FAZER | A espada longa: o livro diz duas mãos, a ficha e o catálogo dizem uma (T47). |
-| K5 | parcial | FAZER | A implementação: os DOIS sistemas. |
-| K31 | aberto | FAZER | O Grid anda a Corrida só na primeira fase: a regra publicada tem duas, e o código aplica metade. |
+| K5 | parcial, FRENTE RUST | FAZER | A implementação: os DOIS sistemas. |
+| K31 | aberto, FRENTE RUST | FAZER | O Grid anda a Corrida só na primeira fase: a regra publicada tem duas, e o código aplica metade. |
 | K32 | aberto | FAZER | Tags de arma sem definição. |
 | K33 | aberto | AUTOR-REGRA | Redução de raspão quando armaduras são vestidas juntas. |
 | K35 | aberto | DECIDIR | `lib-tempo.mjs` continua na régua antiga de Centelha |
 | K36 | aberto | DECIDIR | Dano fenômeno (armadura não absorve, só Centelha) não alcança ataque normal de criatura. |
-| K37 | aberto | DECIDIR | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
+| K37 | aberto, FRENTE RUST | FAZER | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
 
 Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K22, K23, K26, K28, K25, K12, K13, K14, K34, K36.
@@ -504,18 +506,18 @@ Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K2
 |---|---|---|---|
 | L1 | parcial | FAZER | As oito regras novas do Simultâneo (N1 a N8), na mesa. |
 | L10 | aberto | ANTES DE LER O RESULTADO | Duas coisas que não bloqueiam o começo e bloqueiam a leitura. |
-| L25 | aberto | DÍVIDA DE PRODUTO, NÃO DE INSTRUMENTO | O item 1.0 da Etapa 1 foi dado como feito e não está feito. |
+| L25 | aberto, FRENTE RUST | DÍVIDA DE PRODUTO, NÃO DE INSTRUMENTO | O item 1.0 da Etapa 1 foi dado como feito e não está feito. |
 | L30 | aberto | FAZER | OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE |
-| L29 | aberto | A FILA DO GRID | Sete consertos, e o `ESTADO.md` é a fonte. |
+| L29 | aberto, FRENTE RUST | A FILA DO GRID | Sete consertos, e o `ESTADO.md` é a fonte. |
 | L28 | aberto | FAZER | O alarme do E4 inerte é o único sem teste. |
-| L24 | aberto | DEPOIS | O ⏭ é um terço do trabalho do mestre, e nenhuma regra o toca. |
+| L24 | aberto, FRENTE RUST | DEPOIS | O ⏭ é um terço do trabalho do mestre, e nenhuma regra o toca. |
 | L23 | aberto | DEPOIS | A fração de gestos com JOGADOR na mesa. |
 | L20 | aberto | DEPOIS | Uma política que recua |
 | L7 | aberto | DEPOIS | A medição de campo do Supabase real |
-| L40 | aberto | MITIGADO EM 05/09/2026 | O registro do jogador que o mestre apaga sem saber |
-| L41 | aberto | PENDÊNCIA DA MESMA FAMÍLIA | Leitura-modificação-escrita de coleção inteira a partir de foto local |
+| L40 | aberto, FRENTE RUST | MITIGADO EM 05/09/2026 | O registro do jogador que o mestre apaga sem saber |
+| L41 | aberto, FRENTE RUST | PENDÊNCIA DA MESMA FAMÍLIA | Leitura-modificação-escrita de coleção inteira a partir de foto local |
 | L36 | aberto | QUANDO A REGRA APARECER | O `resumoParaBanco` é vitrine, e não entrada de conta. |
-| L47 | aberto | ACHADO NA REVISÃO DE 06/09/2026, SÓ REGISTRO | O portão por literal continua dentro da própria bancada do avanço unificado. |
+| L47 | aberto, FRENTE RUST | ACHADO NA REVISÃO DE 06/09/2026, SÓ REGISTRO | O portão por literal continua dentro da própria bancada do avanço unificado. |
 | L48 | aberto | ABERTO | O harness chamava 20 funções da lib, e a mesa 41. |
 | L51 | aberto | FAZER | Só 1 das 4 views do lado do jogador tem prova automática contra o SQL real. |
 | L52 | aberto, ADIADO | PARCIAL | Duas contagens que nunca existiram. |
@@ -527,13 +529,13 @@ Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K2
 | L62 | aberto, ADIADO |  |  |
 | L63 | aberto | FAZER | Os três termos do trabalho do mestre aparecem com dois arredondamentos diferentes. |
 | L100 | aberto | FAZER | O foco da caixa de diálogo cai no botão errado por ordem do DOM, e a intenção escrita é a oposta. |
-| L99 | aberto | GRID-CÓDIGO | A trava da cura não existe no SERVIDOR, e as quatro saídas têm preço. |
+| L99 | aberto, FRENTE RUST | GRID-CÓDIGO | A trava da cura não existe no SERVIDOR, e as quatro saídas têm preço. |
 | L98 | aberto | FAZER | O gancho passou a escrever `.astro/` a cada commit de código, e o `.astro/` é compartilhado por quem divide a … |
-| L97 | aberto | ACHADO | O `test-grid` do smoke falha de forma INTERMITENTE, e a taxa medida subiu: 3 falhas em 7 execuções … |
-| L96 | aberto | ESCALA 1 | Duas varreduras de dano contínuo escrevem a Vida por motores diferentes, e só uma tem piso. |
-| L95 | aberto | GRID-CÓDIGO | O peso de quem é empurrado nunca vem do bestiário: o campo lido não existe, e a estimativa por porte responde … |
+| L97 | aberto, FRENTE RUST | ACHADO | O `test-grid` do smoke falha de forma INTERMITENTE, e a taxa medida subiu: 3 falhas em 7 execuções … |
+| L96 | aberto, FRENTE RUST | ESCALA 1 | Duas varreduras de dano contínuo escrevem a Vida por motores diferentes, e só uma tem piso. |
+| L95 | aberto, FRENTE RUST | GRID-CÓDIGO | O peso de quem é empurrado nunca vem do bestiário: o campo lido não existe, e a estimativa por porte responde … |
 | L94 | aberto | LIVRO-NO-GRID | Passar pelo espaço de outra criatura: hoje é impossível, e "cercado não é preso" é o nome de um cenário de … |
-| L92 | aberto | ACHADO | O tipo não protege os dublês: campo novo obrigatório numa interface passa pelo compilador e quebra em tempo … |
+| L92 | aberto, FRENTE RUST | ACHADO | O tipo não protege os dublês: campo novo obrigatório numa interface passa pelo compilador e quebra em tempo … |
 | L91 | aberto | FAZER | Sobram 59 travessões de prosa em SEIS documentos que nunca foram varridos, e o `L79` não mentiu sobre isso. |
 | L65 | aberto | ANOTADO | Dez citações de linha em `grid.astro` foram reapontadas TRÊS vezes num só dia, e vão envelhecer de novo no … |
 | L74 | aberto, ADIADO |  | O teste do status da voz fica verde com o defeito de volta: a costura RECALCULA o texto em vez de OBSERVAR o … |
@@ -542,14 +544,14 @@ Fechados (24): K29, K1, K2, K3, K10, K7, K4, K9, K6, K39, K15, K16, K18, K21, K2
 | L80 | aberto | FAZER | O portão da procedência confere DOIS documentos, e há dez outros com citação de código viva. |
 | L82 | aberto, ADIADO | SEPARADO | A dívida de travessão no CÓDIGO: 702 ocorrências em 116 arquivos, e 55 delas não são pontuação. |
 | L83 | aberto | LIVRO-NO-GRID | O que acontece quando um empurrão joga um corpo para cima de outro. A regra passou a existir; o que falta são … |
-| L86 | aberto | GRID-CÓDIGO | Sete Artes marcadas como cura não curam nada no tabuleiro, e o caminho não está escrito. |
-| L87 | aberto | ACHADO | Duas escritas de condição gravam no banco sem repintar a coluna de iniciativa, e uma delas não avisa a mesa. |
+| L86 | aberto, FRENTE RUST | GRID-CÓDIGO | Sete Artes marcadas como cura não curam nada no tabuleiro, e o caminho não está escrito. |
+| L87 | aberto, FRENTE RUST | ACHADO | Duas escritas de condição gravam no banco sem repintar a coluna de iniciativa, e uma delas não avisa a mesa. |
 | L84 | aberto | LIVRO-NO-GRID | `noChao` responde duas perguntas diferentes com uma função só, e a condição "Caído" paga a conta. |
-| L69 | aberto | ANOTADO | Nem toda criatura chega pelo caminho de borda. |
+| L69 | aberto, FRENTE RUST | ANOTADO | Nem toda criatura chega pelo caminho de borda. |
 | L102 | aberto | FAZER | M-18, Canalizar Virtude: teto ou contrapartida. Regra nova de verdade, não conserto pontual. |
 | L103 | aberto | ANOTADO | O laço do harness não soma ao ataque as condições nem o porte que a mesa soma. |
-| L104 | aberto | ESCALA | Uma asserção do `test-grid` cai às vezes: 3 falhas em 60 runs do CI, sempre na "Criatura 17". |
-| L105 | aberto | ANOTADO | A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0". |
+| L104 | aberto, FRENTE RUST | ESCALA | Uma asserção do `test-grid` cai às vezes: 3 falhas em 60 runs do CI, sempre na "Criatura 17". |
+| L105 | aberto, FRENTE RUST | ANOTADO | A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0". |
 | L106 | aberto | ANOTADO | "No máximo 60 KB de HTML por movimento (foram 67,1 KB)". |
 
 Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L59, L60, L61, L64, L101, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L88, L85, L68, L66.
@@ -558,42 +560,42 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
-| N1 | aberto | FAZER | Velocidade da conjuração pelo maior grau investido (ART-35). |
-| N2 | aberto | FAZER | O primeiro alvo da Cura é grátis (ART-33). |
-| N3 | aberto | FAZER | A escada da Defesa no desvio fora da vez (ART-11). |
-| N4 | aberto | FAZER | Projétil e arma de Gelo, Água e Terra são matéria (ART-36). |
-| N5 | aberto | FAZER | Bloquear uma Arte pelo critério da matéria (ART-42). |
-| N6 | aberto | FAZER | Acelerar a Cura na escala dos dias (D-062, ART-47). |
-| N7 | aberto | FAZER | Mãos sobre a Multidão pelo maior grau investido (D-060, ART-37). |
-| N8 | aberto | FAZER | Chamar à Mão com Dificuldade (D-060, ART-23). |
-| N10 | aberto | FAZER | O estado Preso não existe na mesa (D-064). |
-| N13 | aberto | FAZER | A Prisão deixa Preso, e não Imobilizado (D-064). |
+| N1 | aberto, FRENTE RUST | FAZER | Velocidade da conjuração pelo maior grau investido (ART-35). |
+| N2 | aberto, FRENTE RUST | FAZER | O primeiro alvo da Cura é grátis (ART-33). |
+| N3 | aberto, FRENTE RUST | FAZER | A escada da Defesa no desvio fora da vez (ART-11). |
+| N4 | aberto, FRENTE RUST | FAZER | Projétil e arma de Gelo, Água e Terra são matéria (ART-36). |
+| N5 | aberto, FRENTE RUST | FAZER | Bloquear uma Arte pelo critério da matéria (ART-42). |
+| N6 | aberto, FRENTE RUST | FAZER | Acelerar a Cura na escala dos dias (D-062, ART-47). |
+| N7 | aberto, FRENTE RUST | FAZER | Mãos sobre a Multidão pelo maior grau investido (D-060, ART-37). |
+| N8 | aberto, FRENTE RUST | FAZER | Chamar à Mão com Dificuldade (D-060, ART-23). |
+| N10 | aberto, FRENTE RUST | FAZER | O estado Preso não existe na mesa (D-064). |
+| N13 | aberto, FRENTE RUST | FAZER | A Prisão deixa Preso, e não Imobilizado (D-064). |
 | N14 | aberto | FAZER | A escala de 0 a 6 do Escapismo. |
-| N17 | aberto | FAZER | Os dois punhos somam no Bloqueio (D-065). |
-| N18 | aberto | FAZER | Lâmina contra o corpo (D-057, D-065). |
-| N19 | aberto | FAZER | A escolha da melhor combinação de defesa (D-065). |
-| N20 | aberto | FAZER | A classe de ataque dos golems de Punhos (D-065, D-054). |
-| N21 | aberto | FAZER | Religar o `test-grid` no começo da passada única do Grid (D-071). |
-| N22 | aberto | FAZER | O catálogo de Arremesso e tiro da rodada 1 (D-072 a D-076, D-082): o que o Grid herda e o que ele ainda não … |
-| N23 | aberto | FAZER | As condições das decisões R8 a R20 (D-281 a D-294, 03/11/2026): o que o painel já tem e o que o Grid e a aba … |
-| N24 | aberto | FAZER | Os Efeitos que ganharam parâmetro na revisão de textos (RT-124, RT-126 e RT-127, decisões T7 e T8 do autor, … |
-| N25 | aberto | FAZER | O dano de Luz fere todos, pela metade contra quem não tem fraqueza a luz (RT-123, decisão T6 do autor, … |
-| N27 | aberto | FAZER | Os parâmetros que a RT-071 (T13, 25/11/2026) passou de fixos a comprados: o Grid só lê o Dano, a Área e o … |
-| N28 | aberto | FAZER | O campo `projetilVeloz` de `scripts/lib-tempo.mjs` agora lê a tag "projétil rápido" e pode ser renomeado na … |
-| N29 | aberto | FAZER | A Ambidestria (D18, 25/11/2026) alivia a Defesa no Tick do Golpe de −4 para −2 também golpeando com as duas … |
-| N30 | aberto | FAZER | O Frenesi (C20, 25/11/2026) tira o −1d6 acumulado por golpe das Rajadas por 6 Ticks; o Grid não lê a Técnica. |
-| N31 | aberto | FAZER | A Investida Devastadora (C21, 25/11/2026) soma +1 de dano a cada 2 m percorridos, até +7, e derruba e empurra … |
-| N32 | aberto | FAZER | O card "Ver a ficha por dentro" da mesa mostra o chip cru de uma Técnica removida (achado da Revisora no D16, … |
+| N17 | aberto, FRENTE RUST | FAZER | Os dois punhos somam no Bloqueio (D-065). |
+| N18 | aberto, FRENTE RUST | FAZER | Lâmina contra o corpo (D-057, D-065). |
+| N19 | aberto, FRENTE RUST | FAZER | A escolha da melhor combinação de defesa (D-065). |
+| N20 | aberto, FRENTE RUST | FAZER | A classe de ataque dos golems de Punhos (D-065, D-054). |
+| N21 | aberto, FRENTE RUST | FAZER | Religar o `test-grid` no começo da passada única do Grid (D-071). |
+| N22 | aberto, FRENTE RUST | FAZER | O catálogo de Arremesso e tiro da rodada 1 (D-072 a D-076, D-082): o que o Grid herda e o que ele ainda não … |
+| N23 | aberto, FRENTE RUST | FAZER | As condições das decisões R8 a R20 (D-281 a D-294, 03/11/2026): o que o painel já tem e o que o Grid e a aba … |
+| N24 | aberto, FRENTE RUST | FAZER | Os Efeitos que ganharam parâmetro na revisão de textos (RT-124, RT-126 e RT-127, decisões T7 e T8 do autor, … |
+| N25 | aberto, FRENTE RUST | FAZER | O dano de Luz fere todos, pela metade contra quem não tem fraqueza a luz (RT-123, decisão T6 do autor, … |
+| N27 | aberto, FRENTE RUST | FAZER | Os parâmetros que a RT-071 (T13, 25/11/2026) passou de fixos a comprados: o Grid só lê o Dano, a Área e o … |
+| N28 | aberto, FRENTE RUST | FAZER | O campo `projetilVeloz` de `scripts/lib-tempo.mjs` agora lê a tag "projétil rápido" e pode ser renomeado na … |
+| N29 | aberto, FRENTE RUST | FAZER | A Ambidestria (D18, 25/11/2026) alivia a Defesa no Tick do Golpe de −4 para −2 também golpeando com as duas … |
+| N30 | aberto, FRENTE RUST | FAZER | O Frenesi (C20, 25/11/2026) tira o −1d6 acumulado por golpe das Rajadas por 6 Ticks; o Grid não lê a Técnica. |
+| N31 | aberto, FRENTE RUST | FAZER | A Investida Devastadora (C21, 25/11/2026) soma +1 de dano a cada 2 m percorridos, até +7, e derruba e empurra … |
+| N32 | aberto, FRENTE RUST | FAZER | O card "Ver a ficha por dentro" da mesa mostra o chip cru de uma Técnica removida (achado da Revisora no D16, … |
 | N34 | aberto | DECIDIR | Os sete Efeitos de forma fora da tabela: trocar ou tirar a Área muda o que a caixa do Grid lê (RT-069, T21 do … |
-| N35 | aberto | CONSERTAR | O card do bestiário na mesa ainda usa a curva velha de Aparência (achado 090, 26/11/2026). |
-| N36 | aberto | CONSERTAR | O Grid aplica Ofuscado (−2) no Clarão Cegante; o livro diz Penalidade −(nível da Arte) nas ações de visão … |
-| N37 | aberto | CONSERTAR | O Grid deixa o improviso nascer em qualquer lugar (T29, 30/11/2026). |
-| N38 | aberto | CONSERTAR | Mirar novo (T33): +2 por Tick de Preparo a mais, teto 3; o Grid ainda aplica o Mirar antigo (30/11/2026). |
-| N39 | aberto | CONSERTAR | Golpe Velado (T37) não existe no Grid (01/12/2026). |
-| N40 | aberto | FAZER | A ordem de declaração do Simultâneo (T48; N4 e N5 de `02-projeto-harness.md` §0.46) não está no Grid … |
-| N41 | aberto | FAZER | Onda, Maremoto e Tromba sem figura no Grid (T57, D-424, 02/12/2026). |
-| N42 | aberto | FAZER | Terremoto: o livro está na Explosão (T58), o Grid segue desenhando a escala própria (02/12/2026). |
-| N43 | aberto | FAZER | O Cego da mesa ainda aplica −1d6 (T59, D-426, 02/12/2026). |
+| N35 | aberto, FRENTE RUST | CONSERTAR | O card do bestiário na mesa ainda usa a curva velha de Aparência (achado 090, 26/11/2026). |
+| N36 | aberto, FRENTE RUST | CONSERTAR | O Grid aplica Ofuscado (−2) no Clarão Cegante; o livro diz Penalidade −(nível da Arte) nas ações de visão … |
+| N37 | aberto, FRENTE RUST | CONSERTAR | O Grid deixa o improviso nascer em qualquer lugar (T29, 30/11/2026). |
+| N38 | aberto, FRENTE RUST | CONSERTAR | Mirar novo (T33): +2 por Tick de Preparo a mais, teto 3; o Grid ainda aplica o Mirar antigo (30/11/2026). |
+| N39 | aberto, FRENTE RUST | CONSERTAR | Golpe Velado (T37) não existe no Grid (01/12/2026). |
+| N40 | aberto, FRENTE RUST | FAZER | A ordem de declaração do Simultâneo (T48; N4 e N5 de `02-projeto-harness.md` §0.46) não está no Grid … |
+| N41 | aberto, FRENTE RUST | FAZER | Onda, Maremoto e Tromba sem figura no Grid (T57, D-424, 02/12/2026). |
+| N42 | aberto, FRENTE RUST | FAZER | Terremoto: o livro está na Explosão (T58), o Grid segue desenhando a escala própria (02/12/2026). |
+| N43 | aberto, FRENTE RUST | FAZER | O Cego da mesa ainda aplica −1d6 (T59, D-426, 02/12/2026). |
 | N44 | aberto | DECIDIR | Inverno e Semear o Ermo: Explosão como as outras zonas, ou arena inteira com regra própria? (T58, 02/12/2026). |
 
 Fechados (6): N9, N11, N12, N15, N26, N33.
