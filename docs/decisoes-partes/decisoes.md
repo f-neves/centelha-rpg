@@ -2109,6 +2109,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T102; prompt 195-decisoes; pergunta 62, lote 07.
 - Estado: aplicada no ramo `decisoes-quase-acerto-armas`. A L57 fecha.
 
+### D-464 · T103: faixa de peso de arma pela Força: até P ÷ 20 com as duas mãos, até P ÷ 40 com uma [tags: armas, forca, peso, t103, b25]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:21, pelo site do GitLab) "recomendado".
+- Contexto: em `armas-e-armaduras.md` ("Quem empunha"), no lugar de "Além da Pesada, o Mestre julga se o personagem consegue usá-la": "Quem empunha usa uma arma de até um vigésimo do seu peso máximo P (Levantar Peso) com as duas mãos, e de até um quadragésimo com uma. A classe da arma diz quantas mãos ela pede; o peso diz se você consegue usá-la." Exemplo: humano de Força 3 (P 123 kg), 6,2 kg com as duas mãos e 3,1 kg com uma. O que a arma vira além da Pesada continua com o Mestre. A ficha mostrar o limite fica para o site em Rust.
+- Origem: DECISOES-AUTOR.md, T103; prompt 196-decisoes; pergunta 63a, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. Com a T104, a B25 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
