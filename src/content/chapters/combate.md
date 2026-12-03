@@ -145,6 +145,8 @@ Na Recuperação também cabem uma Técnica **Reflexiva** (0 Ticks, paga em Ener
 
 **O espelho.** O ataque fora de hora que acerta alguém no Preparo atrasa a ação dele em tantos Ticks quantos o atacante pagou (o espelho). Se o golpe ainda causar dano, o alvo faz o teste de quem recebe dano no Preparo (regra à parte, ainda sem números neste capítulo): se falha, perde a ação e o atraso deixa de importar; se passa, segue com a ação atrasada. O espelho vale quando o golpe **acerta**, e não só quando fere: pagar para interromper continua valendo alguma coisa mesmo quando o golpe bate na armadura ou é uma Manobra.
 
+**Duas áreas na mesma janela.** Cada área que pega o personagem pode ser desviada, pagando os Ticks de novo, e os Ticks se somam à dívida. O desvio de área **não conta na trava de uma por ação; os Ticks se somam**: quem desviou de uma área ainda pode desviar da segunda e ainda pode fazer a sua ação fora de hora. A exceção vale também para quem ainda não entrou na luta.
+
 ## O ataque: acertar e a Margem
 
 Para atacar, monte o pool de **Atributo + Habilidade**, some o **Acerto da Arma**, aplique Firulas e Técnicas, e role. Você acerta se o total **superar a Defesa** do alvo (empate erra).
@@ -382,7 +384,7 @@ Mas **nem tudo se bloqueia ou se esquiva**: uma avalanche e uma onda de fogo cob
 <span id="contra-area"></span>**Contra área, a saída é sair.** Área não vem de uma direção, ela ocupa o espaço, então não há número de Esquiva nem de Bloqueio a opor. Sair tem duas versões e **nenhuma delas é de graça**: as duas gastam Tick e as duas pedem a mesma jogada, porque a área pegou os dois.
 
 - **Livre**, com a vez ainda na mão: você sai pelas próprias pernas, um Tick de **Deslocamento de Batalha** (ou o Arranque da Corrida, que rende mais). O Tick é gasto, porque aqui sair *é* o movimento e não o passo de brinde que acompanha outra ação, mas ele cobre vários metros de uma vez, a rolagem sai limpa e depois você continua livre para agir.
-- **Fora da vez**, no meio de um Preparo, de um Golpe ou de uma Recuperação: é o **desvio de emergência**, a **1 Tick por metro** que falte para o corpo sair, e esses Ticks empurram a próxima ação para frente. Você já agiu, então não tem Tick na mão: empresta do próprio futuro, e ainda rola com a escada aberta em cima dos dados.
+- **Fora da vez**, no meio de um Preparo, de um Golpe ou de uma Recuperação: é o **desvio de emergência**, a **1 Tick por metro** que falte para o corpo sair, e esses Ticks empurram a próxima ação para frente. Você já agiu, então não tem Tick na mão: empresta do próprio futuro, e ainda rola com a escada aberta em cima dos dados. O desvio não conta na trava de uma por ação; os Ticks se somam.
 
 A Dificuldade é a mesma nos dois casos, e sai da distância: **5 + 5 × os metros** que faltam para ficar fora, para sofrer metade; o **dobro** disso, para não sofrer nada. A jogada é **Destreza + Esquiva**. A regra inteira está em [O tempo da Arte](/artes/regras#tempo).
 

@@ -2004,6 +2004,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T89; prompt 183-decisoes; pergunta 51, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. A borda 9 do K8 fecha.
 
+### D-452 · T90: duas áreas na mesma janela: o desvio de área não conta na trava de uma por ação, mas soma a dívida [tags: combate, pgr, area, desvio, divida, t90, k8]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:31, pelo site do GitLab) "recomendado".
+- Contexto: cada área que pega o personagem pode ser desviada, pagando os Ticks de novo, que se somam à dívida; o desvio não conta como a ação fora de hora da trava. O texto do desvio (em "Contra área") ganha a frase "O desvio não conta na trava de uma por ação; os Ticks se somam.", e a subseção "Três fases" repete a regra. Da pergunta (trava 2): a exceção vale também para quem ainda não entrou na luta.
+- Origem: DECISOES-AUTOR.md, T90; prompt 184-decisoes; pergunta 52, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. Com a T88 e a T89, o K8 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

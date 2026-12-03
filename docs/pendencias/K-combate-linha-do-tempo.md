@@ -70,7 +70,8 @@ revistos por ela.
   para 1 (como a Lança), ou o dado dela cai. E a arma de Impacto de uma mão não tem nicho nenhum:
   contra alvo nu a Absorção natural a esmaga, contra armadura ela perde para a de duas mãos. §9 do
   `Combate_Tempo.md`.
-- [ ] **K8 · [DECIDIR] [LIVRO-NO-GRID] Cinco das nove bordas.** Quatro já foram medidas e fechadas (quem está em
+- [x] **K8 · [DECIDIDO 2026-12-03] Cinco das nove bordas (T88 a T90, D-450 a D-452: as bordas 6 e 8 pela T88, a 9 pela T89 e a 5 pela T90; o que o Grid faz diferente do livro está em N46).** O texto abaixo é o histórico.
+  Histórico: **Cinco das nove bordas.** Quatro já foram medidas e fechadas (quem está em
   Preparo não reage, ninguém reage antes da própria estreia na cena, o gatilho é só a janela, e uma
   por ação). Faltam: duas áreas na mesma janela, reação e Reflexiva no mesmo gatilho, abortar
   (Firme × Solta), a dívida na virada da cena e **se o golpe normal interrompe** (a mais
