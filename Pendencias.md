@@ -59,8 +59,8 @@ está na seção 3.
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 9 | 7 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 41 | 35 | 0 | 6 | 1 | 29 | 0 | 5 | 0 | 0 |
-| | **Total** | | **438** | **232** | **5** | **201** | **30** | **108** | **38** | **6** | **31** | **24** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 42 | 36 | 0 | 6 | 2 | 29 | 0 | 5 | 0 | 0 |
+| | **Total** | | **439** | **233** | **5** | **201** | **31** | **108** | **38** | **6** | **31** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -595,7 +595,8 @@ Fechados (58): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N39 | aberto | CONSERTAR | Golpe Velado (T37) não existe no Grid (01/12/2026). |
 | N40 | aberto | FAZER | A ordem de declaração do Simultâneo (T48; N4 e N5 de `02-projeto-harness.md` §0.46) não está no Grid … |
 | N41 | aberto | FAZER | Onda, Maremoto e Tromba sem figura no Grid (T57, D-424, 02/12/2026). |
-| N42 | aberto | FAZER | Terremoto: o livro manda a Explosão (T58), o dado e o Grid ainda têm a escala própria (02/12/2026). |
+| N42 | aberto | FAZER | Terremoto: o livro está na Explosão (T58), o Grid segue desenhando a escala própria (02/12/2026). |
+| N44 | aberto | DECIDIR | Inverno e Semear o Ermo: Explosão como as outras zonas, ou arena inteira com regra própria? (T58, 02/12/2026). |
 
 Fechados (6): N9, N11, N12, N15, N26, N33.
 
