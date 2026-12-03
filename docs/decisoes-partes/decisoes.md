@@ -1955,6 +1955,41 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T76; prompt 173-decisoes; pergunta 44c, lote 05.
 - Estado: aplicada no ramo `decisoes-proezas-2`. Fecha a parte de V-1e-D10 e a parte de Ticks de V-1e-D6 (itens dos documentos da Veterana).
 
+### D-442 · T79: "contra a Proeza X" é disputa de nível; contra quem não tem a Proeza, vale a Defesa [tags: proezas, tecnicas, social, disputa, t79]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 10:43, pelo site do GitLab) "recomendado".
+- Contexto: frase no "Como ler" de `/caminhos`: quando uma Técnica diz "contra" uma Proeza ou uma Arte, vale contra quem usa uma Técnica daquela Proeza ou um Efeito daquela Arte, e a disputa é de nível (o efeito só cede a nível efetivamente maior); contra quem não usa nada disso, vale a Defesa da regra comum. Mentira de Olhos (só a percebe Técnica do Olho da Verdade de nível maior que 1), Mentira Perfeita (Defesa Social contra leitura comum; contra o Olho da Verdade, só a Verdade Nua, nível 4, ou acima), Desmascarar (revela disfarce ou mentira de Técnica do Camaleão ou da Máscara de nível 1 e 2; "mundana" saiu do texto, pela T82), Fortaleza Mental (barra Comando, Marionete e Efeitos de Fascinação de nível até 4; os de 5 e 6 passam). Fascinação compara pelo nível do Efeito. A Fortaleza Mental é forte (quase imunidade a Comando e Marionete abaixo do 5).
+- Origem: DECISOES-AUTOR.md, T79; prompt 174-decisoes; pergunta 45a, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-3`. Fecha a V-1e-D14 (com a T80; item da Veterana).
+
+### D-443 · T80: Comando e Marionete: Defesa Social ou Mental, Técnica por Técnica, pelo verbo do texto (opção 2) [tags: proezas, tecnicas, comando, marionete, defesa, t80]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 10:54, pelo site do GitLab) "opção 2", contra a recomendada (o corte da Veterana).
+- Contexto: Sugestão passa a Mental (contra a Defesa Mental). Ordem Curta, que rola Intimidação, passa a Social. Ordem que Pesa ("por reflexo") e Voz de Comando ficam Mental, e o resto de Comando também. A Ordem Curta fica a única de Comando contra a Social, ao lado do Tom de Autoridade. Em `tecnicas.json`.
+- Origem: DECISOES-AUTOR.md, T80; prompt 175-decisoes; pergunta 45b, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-3`. Fecha V-1e-D30, o resto de V-1e-D22 e o item 23 de V-1e-CAL1-e (itens da Veterana).
+
+### D-444 · T81: duração das Técnicas: o degrau escrito nas 16, pela tabela da pergunta [tags: proezas, tecnicas, duracao, comando, marionete, t81]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 10:58, pelo site do GitLab) "recomendado".
+- Contexto: as 16 Técnicas ganham o degrau da tabela da pergunta 46: Sugestão e Empurrão Sutil 1 ação; Ordem que Pesa e Impulso Plantado 6 Ticks; Submissão, Compulsão, Campo Emocional e Titereiro 1 cena; Comando Irresistível e Aterrorizar várias cenas; Quebrar o Espírito e Purgar o Veneno horas; Reescrever Desejos, Palavra de Lei, Marionete e Corpo Inóspito 1 dia ou mais. Reparo Veloz faz a tarefa um degrau mais rápido na escada de intervalo do Cap. VIII. O "vários pontos" da Palavra de Lei vira "a recusa custa 2 + Margem de Força de Vontade, com teto de 6", e o "Como ler" ganha essa exceção ao teto de 4. Os degraus são propostas da pergunta, adotadas. A Carne de Granito e a Pele de Pedra não estão na tabela: ficam sem degrau escrito.
+- Origem: DECISOES-AUTOR.md, T81; prompt 176-decisoes; pergunta 46, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-3`. Fecha V-1e-D6 e V-1e-D57 (itens da Veterana).
+
+### D-445 · T82: mundano, para as Técnicas: o que não vem de Técnica, Arte, feitiçaria, poder de criatura nem item Nomeado [tags: proezas, tecnicas, mundano, t82]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 10:58, pelo site do GitLab) "recomendado".
+- Contexto: frase no "Como ler" de `/caminhos`: "Mundano é o que não vem de Técnica, de Efeito de Arte, de feitiçaria, de poder de criatura nem de item Nomeado. A Centelha de quem age, sozinha, não tira o mundano: o soco de quem tem Centelha 3 é mundano, o Golpe do Titã não é." A Fortaleza Viva troca "não-mágico" por "mundano". Inescrutável e Imunidade deixam de proteger contra Técnica pela própria definição (a leitura por Técnica cai na T79): os textos delas já dizem "mundano" e não mudam. A 47c (gate de Perfuração) segue aberta, não foi tocada.
+- Origem: DECISOES-AUTOR.md, T82; prompt 177-decisoes; pergunta 47a, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-3`. Fecha a parte de definição da V-1e-D37 (item da Veterana).
+
+### D-446 · T83: Carne de Granito: +6 de Absorção contra Cortante e Perfurante [tags: proezas, tecnicas, pele-de-pedra, carne-de-granito, absorcao, t83]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 10:59, pelo site do GitLab) "recomendado".
+- Contexto: "+6 de Absorção contra Cortante e Perfurante (golpes mundanos). Enquanto ativa, substitui a Pele de Pedra nesses dois tipos: a Absorção não soma." O "cortes leves" saiu, e a palavra "imune" também. O número é o da trilha de Absorção no nível 4, então o `efeito` da Técnica passa de `estado` a `soak` (a página mostra o selo +6). A duração não foi escrita: a tabela da T81 não cobre a Carne de Granito nem a Pele de Pedra.
+- Origem: DECISOES-AUTOR.md, T83; prompt 178-decisoes; pergunta 47b, lote 05.
+- Estado: aplicada no ramo `decisoes-proezas-3`. Fecha a parte de número da V-1e-D37 (item da Veterana).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
