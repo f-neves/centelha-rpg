@@ -1405,7 +1405,7 @@
           "1 mês"
         ],
         "notaDano": "Terra dobra o dado: cada nível de dano dela vale 2d6. Ar e Sombra não têm parâmetro de dano no improviso; o dano deles fica nos Efeitos que o declaram.",
-        "notaArea": "O nível compra um DIÂMETRO, e a área é a do círculo que ele desenha (grau 3 = 2 m de diâmetro = 3,1 m² de chão). Em círculo, o raio é sempre metade do diâmetro comprado. Esta régua é a dos Efeitos que ainda declaram Área: os sete sem forma (Empurrão Elemental, Onde É Embaixo, Eco do Lugar, Dissipar, Sentir o Ermo, Legião e Hoste) e os dois de arena inteira (Inverno e Semear o Ermo). Ela está de saída: o chão dos demais Efeitos já se compra por MOLDE, com régua por forma e no mesmo grau do Efeito (T57 e T58, 02/12/2026). As zonas e a Fenda usam a Explosão (grau 3 = 3,5 m de diâmetro), as auras usam a Aura (grau 3 = 1,5 m de raio). O Terremoto também vai para a Explosão (T58), mas o dado dele segue com a escala própria até o Grid ser refeito (N42).",
+        "notaArea": "O nível compra um DIÂMETRO, e a área é a do círculo que ele desenha (grau 3 = 2 m de diâmetro = 3,1 m² de chão). Em círculo, o raio é sempre metade do diâmetro comprado. Esta régua é a dos Efeitos que ainda declaram Área: os sete sem forma (Empurrão Elemental, Onde É Embaixo, Eco do Lugar, Dissipar, Sentir o Ermo, Legião e Hoste) e os dois de arena inteira (Inverno e Semear o Ermo). Ela está de saída: o chão dos demais Efeitos já se compra por MOLDE, com régua por forma e no mesmo grau do Efeito (T57 e T58, 02/12/2026). As zonas e a Fenda usam a Explosão (grau 3 = 3,5 m de diâmetro), as auras usam a Aura (grau 3 = 1,5 m de raio). O Terremoto também vai para a Explosão no livro (T58), mas o dado que o Grid lê dele segue com a escala própria até o Grid ser refeito (N42).",
         "notaAlcance": "O toque é o grau 0 e é grátis: nenhum efeito paga para acontecer na própria mão. Quem CRIA algo para ser arremessado (uma bola de neve) não paga Alcance: o objeto voa até acertar, e se o alvo estiver longe pode precisar de Duração. Já o projétil que sai da mão e voa sozinho paga Alcance, e a jogada é Percepção + Acerto Arcano.",
         "volume": [
           "0,02x0,02x0,02",
@@ -1858,7 +1858,7 @@
       "hexagonosNota": "Os hexágonos são coluna de leitura, não unidade: a régua é em metros, e o molde ancora onde o efeito nasce.",
       "aRevisar": "A escola está fechada; as réguas acima são provisórias.",
       "porForma": {
-        "nota": "A forma que o Efeito declara já diz o molde dele. A `zona`, que era a genérica que engordou, usa a Explosão no mesmo grau do Efeito, e a Fenda também, com a Linha como opção escrita no verbete (T58, 02/12/2026). O Terremoto está decidido para a Explosão e espera o Grid (N42).",
+        "nota": "A forma que o Efeito declara já diz o molde dele. A `zona`, que era a genérica que engordou, usa a Explosão no mesmo grau do Efeito, e a Fenda também, com a Linha como opção escrita no verbete (T58, 02/12/2026). O Terremoto também está na Explosão no livro (T58); o Grid segue com a escala própria dele (N42).",
         "zona": "explosao",
         "cone": "leque",
         "linha": "linha",

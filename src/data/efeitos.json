@@ -1109,7 +1109,8 @@
           "4x4",
           "5x5"
         ],
-        "nota": "começa um nível acima da Área; molda em círculo em volta de você ou em linha de pelo menos 1 m de largura"
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito; a Linha, de pelo menos 1 m de largura, é a opção escrita aqui",
+        "molde": "explosao"
       },
       {
         "nome": "Duração",

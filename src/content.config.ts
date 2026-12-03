@@ -144,6 +144,8 @@ const efeitos = defineCollection({
       escala: z.array(z.string()).optional(),
       valor: z.string().optional(),
       nota: z.string().optional(),
+      // o Efeito que usa um MOLDE (T57, T58): a página mostra a `nota` com a régua dele no lugar de "normal"
+      molde: z.enum(['explosao', 'leque', 'aura', 'muralha']).optional(),
     })).min(1),
     efeito: z.string(),
     notas: z.string().optional(),
