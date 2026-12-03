@@ -363,20 +363,20 @@ const vista=(id)=>{const c=JSON.parse(fs.readFileSync(`src/data/bestiario/${id}.
 const [rm,mi]=vista('minotauro');assert.equal(rm.bloqueio,8);assert.equal(mi.defesa,rm.bloqueio-2+1,'minotauro: Bloqueio 8, −2 do machado, +1 do chifre');assert.equal(mi.defesa,7);assert.equal(mi.defesaOutraArma,undefined,'o minotauro não tem outra arma do catálogo');
 const [rs,so]=vista('solar');assert.equal(rs.bloqueio,24);assert.equal(so.defesa,22,'solar com o montante');assert.deepEqual(so.defesaOutraArma,{arma:'Arco longo',armaPrincipal:'Montante',bloqueio:24,defesa:24},'solar de arco, sem o −2');
 for(const id of ['arconte-trombeta','planetar','cavaleiro-de-elite','bruto'])assert.equal(vista(id)[1].defesaOutraArma,undefined,id);
-const mon=JSON.parse(fs.readFileSync('src/data/monsters.json','utf8'));const outras=mon.filter(m=>m.combate.defesaOutraArma).map(m=>m.id).sort();assert.deepEqual(outras,['ciclope','gigante-da-colina','gigante-do-fogo','gigante-do-gelo','merfolk','solar'],'as criaturas com duas Defesas por arma (os quatro gigantes de arma de duas mãos e rocha, G1, D-363)');
+const mon=JSON.parse(fs.readFileSync('src/data/monsters.json','utf8'));const outras=mon.filter(m=>m.combate.defesaOutraArma).map(m=>m.id).sort();assert.deepEqual(outras,['ciclope','gigante-da-colina','gigante-do-fogo','gigante-do-gelo','merfolk','sereiano','solar'],'as criaturas com duas Defesas por arma (os quatro gigantes de arma de duas mãos e rocha, G1, D-363)');
 const mesa=JSON.parse(fs.readFileSync('src/data/monsters-mesa.json','utf8'));assert.equal(mesa.find(m=>m.id==='solar').combate.defesa,22,'a mesa usa a do primeiro ataque, o montante');assert.equal(mesa.find(m=>m.id==='minotauro').combate.defesa,7);
 for(const f of ['src/components/BestaCard.astro','src/components/FormaCriatura.astro'])assert.match(fs.readFileSync(f,'utf8'),/\{i\.combate\.defesaOutraArma && <><small> c\/ \{i\.combate\.defesaOutraArma\.armaPrincipal\}<\/small> · \{i\.combate\.defesaOutraArma\.defesa\}<small> c\/ \{i\.combate\.defesaOutraArma\.arma\}<\/small><\/>\}/,f);
 const MB=await carregarTS('src/lib/mesa-bestiario.ts');const h=MB.cardCriaturaHTML(mon.find(m=>m.id==='solar'));assert.match(h,/<dt>Defesa<\/dt><dd>22 <small>\(c\/ Montante; c\/ Arco longo: 24\)<\/small><\/dd>/);
 });
 // C1 (revisão de af3697c7): "sem dado" na linha "Prende a respiração" não chega ao JSON, na principal e na forma, com a
-// marca ou sem ela; e nenhum valor de texto dos 324 JSON nem dos três gerados é só "sem dado", em campo nenhum.
+// marca ou sem ela; e nenhum valor de texto dos 326 JSON nem dos três gerados é só "sem dado", em campo nenhum.
 cases.set('C1-sem-dado', async () => {
 for(const cel of ['sem dado.','sem dado','**[sem dado]**.']){const r=conv(raw.replace('- Prende a respiração: a de um humano.','- Prende a respiração: '+cel));assert.ok(!('prendeRespiracao' in r.criatura.fisiologia),'principal, "'+cel+'": '+JSON.stringify(r.criatura.fisiologia.prendeRespiracao));}
 const v=conv(variant('Prende a respiração: sem dado.'));const fh=v.criatura.formas.find(f=>f.id==='humana');assert.ok(fh,'a forma humana existe');assert.ok(!('prendeRespiracao' in (fh.fisiologia||{})),'forma: '+JSON.stringify(fh.fisiologia?.prendeRespiracao));
 const ok=conv(raw.replace('- Prende a respiração: a de um humano.','- Prende a respiração: 2 minutos.'));assert.equal(ok.criatura.fisiologia.prendeRespiracao,'2 minutos','o valor de verdade continua');
 const SD=/^\s*(\*\*\[)?sem dado(\]\*\*)?\.?\s*$/i;const achados=[];
 const anda=(x,p,f)=>{if(typeof x==='string'){if(SD.test(x))achados.push(f+':'+p);}else if(Array.isArray(x))x.forEach((y,i)=>anda(y,p+'['+i+']',f));else if(x&&typeof x==='object')for(const [k,y] of Object.entries(x))anda(y,p+'.'+k,f);};
-const arqs=fs.readdirSync('src/data/bestiario').filter(f=>f.endsWith('.json'));assert.equal(arqs.length,324);
+const arqs=fs.readdirSync('src/data/bestiario').filter(f=>f.endsWith('.json'));assert.equal(arqs.length,326);
 for(const f of arqs)anda(JSON.parse(fs.readFileSync('src/data/bestiario/'+f,'utf8')),'',f);
 for(const f of ['monsters.json','monsters-mesa.json','inimigos.json'])anda(JSON.parse(fs.readFileSync('src/data/'+f,'utf8')),'',f);
 assert.deepEqual(achados,[],'valores "sem dado" gravados: '+achados.length+' '+achados.slice(0,5).join(' '));
@@ -409,7 +409,7 @@ const dm=JSON.parse(fs.readFileSync('src/data/monsters-mesa.json','utf8')).find(
 assert.equal(dm.defesa,14,'a mesa: o disfarce sem a Maça');assert.deepEqual(dm.ataques,[],'a mesa: o disfarce sem a Maça');
 });
 // Pontas, 3 (30/10/2026): a chave corpo.linhaPVMotivo (db208549) é chave aceita do formato, e não "a confirmar". Guarda
-// geral: toda chave de corpo que um dos 324 JSON grava (principal e formas) tem linha no formato-criatura.md, e nenhuma
+// geral: toda chave de corpo que um dos 326 JSON grava (principal e formas) tem linha no formato-criatura.md, e nenhuma
 // linha de chave do formato fica "a confirmar".
 cases.set('pontas-3', async () => {
 const doc=fs.readFileSync('docs/bestiario/formato-criatura.md','utf8');const ks=new Set();

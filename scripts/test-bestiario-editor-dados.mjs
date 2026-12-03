@@ -24,7 +24,7 @@ ok(fs.readFileSync(s1, 'utf8') === fs.readFileSync(s2, 'utf8'), 'reproduzível: 
 
 const lista = JSON.parse(fs.readFileSync(s1, 'utf8'));
 const arquivos = fs.readdirSync(PASTA).filter((f) => f.endsWith('.json')).sort();
-ok(Array.isArray(lista) && lista.length === arquivos.length && lista.length >= 324, `uma LISTA com uma entrada por criatura (${lista.length} de ${arquivos.length} arquivos)`);
+ok(Array.isArray(lista) && lista.length === arquivos.length && lista.length >= 326, `uma LISTA com uma entrada por criatura (${lista.length} de ${arquivos.length} arquivos)`);
 ok(JSON.stringify(lista.map((x) => x.id)) === JSON.stringify(arquivos.map((f) => f.slice(0, -5))), 'os ids são os dos arquivos, na ordem do id');
 
 // o contrato com a Curadora (tmp/curadora/scripts/bestiario_index.py): lê `id` e `titulo`, e tira os parênteses para a legenda curta
@@ -38,7 +38,7 @@ for (const x of lista) {
   assert.deepEqual(x.criatura, c, `${x.id}: a criatura do editor é o JSON do site, sem mudar nada`); n++;
   ok(JSON.stringify(x.categorias) === JSON.stringify(c.categoria ? [c.categoria] : []), `${x.id}: categorias`);
 }
-n++; // o laço acima conferiu as 324
+n++; // o laço acima conferiu as 326
 
 // o caminho que a Curadora lê (se a árvore tem a pasta dela; no CI não tem)
 ok(/tmp[\\/]arquiteto[\\/]bestiario[\\/]editor[\\/]fichas-dados\.json$/.test(caminhoPadrao()), 'o caminho padrão do arquivo é tmp/arquiteto/bestiario/editor/fichas-dados.json');
