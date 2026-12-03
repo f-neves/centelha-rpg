@@ -289,7 +289,7 @@
       "golpe-pesado"
     ],
     "aliases": [],
-    "texto": "Golpes desarmados contam como arma (sem penalidade contra armados) e **atravessam o zero mesmo contra quem pararia o Impacto nele** (o Inquebrantável e o que vier depois dele).",
+    "texto": "Golpes desarmados contam como arma.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -396,7 +396,7 @@
       "punho-que-parte-pedra"
     ],
     "aliases": [],
-    "texto": "Destrói estruturas, portões e muralhas com um golpe.",
+    "texto": "Destrói estruturas, portões e muralhas com um golpe. O golpe também atravessa o zero do Inquebrantável.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -913,7 +913,7 @@
       "aguentar-o-tranco"
     ],
     "aliases": [],
-    "texto": "Golpe de Impacto derruba você e PARA em 0: só dano de outro tipo leva você abaixo do zero, na direção do limite.",
+    "texto": "Golpe de Impacto deixa você em 0 PV, desmaiado, e PARA ali: só dano de outro tipo leva você abaixo do zero.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -1406,7 +1406,7 @@
     "custo": {},
     "prereq": [],
     "aliases": [],
-    "texto": "Cura o dobro do normal (da cura que recebe de outra fonte; não dobra a própria Regeneração) e estabiliza sozinho ao cair.",
+    "texto": "Cura o dobro do normal (da cura que recebe de outra fonte; não dobra a própria Regeneração; no Tratar, o \"recupera\" dá 2 × Vigor em vez do Vigor, ainda até no máximo 1 PV) e, ao chegar a 0 PV ou menos, o Sangramento para sozinho, sem a jogada do Estabilizar.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -1442,7 +1442,7 @@
       "recuperacao-acelerada"
     ],
     "aliases": [],
-    "texto": "Recupera PV igual ao seu Vigor numa ação.",
+    "texto": "Recupera PV igual ao seu Vigor numa ação. Só em si.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -1523,7 +1523,7 @@
     "nome": "Imortalidade Tênue",
     "caminho": "cerne-vital",
     "atributo": "vigor",
-    "tipo": "ativa",
+    "tipo": "reflexiva",
     "custo": {
       "energia": 6,
       "vontade": 2
@@ -1532,7 +1532,7 @@
       "recompor-se"
     ],
     "aliases": [],
-    "texto": "Volta de golpes que matariam e regenera membros; só a destruição total o mata.",
+    "texto": "Reflexiva, quando um golpe levaria você ao limite de morte. Em vez de morrer, você fica 1 PV acima do limite, desmaiado, e depois de uma hora volta a 1 PV e acorda. Uma vez por dia. Só a destruição do corpo (queimado até as cinzas, desfeito, esmagado sob uma muralha) mata você.",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -1938,7 +1938,7 @@
       "frenesi"
     ],
     "aliases": [],
-    "texto": "Em fúria, continua lutando mesmo abaixo de 0 PV até o fim da cena.",
+    "texto": "Em fúria, continua lutando abaixo de 0 PV até o limite de morte; ao fim da cena, desmaia.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -3622,7 +3622,7 @@
       "cerrar-os-dentes"
     ],
     "aliases": [],
-    "texto": "Ao chegar a 0 PV, fica de pé por mais 6 Ticks. Soma com a Técnica Segurar o Baque.",
+    "texto": "Ao chegar a 0 PV ou menos, fica de pé por mais 6 Ticks; o dano continua contando para o limite de morte; ao fim, desmaia no PV em que estiver. Soma com a Técnica Segurar o Baque, em sequência: o Baque segura até Crítico, e esta segura em 0.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -3641,7 +3641,7 @@
       "nao-vou-cair"
     ],
     "aliases": [],
-    "texto": "Age normalmente mesmo gravemente ferido por uma cena.",
+    "texto": "Por uma cena, age normalmente até Crítico.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -3670,7 +3670,7 @@
     "nome": "Recusa à Morte",
     "caminho": "carne-teimosa",
     "atributo": "vigor",
-    "tipo": "ativa",
+    "tipo": "reflexiva",
     "custo": {
       "energia": 6,
       "vontade": 2
@@ -3679,7 +3679,7 @@
       "ultimo-suspiro"
     ],
     "aliases": [],
-    "texto": "Adia a própria morte por pura vontade até terminar o que precisa.",
+    "texto": "Reflexiva, ao chegar a 0 PV ou menos. Até o fim da cena você não desmaia e não morre, qualquer que seja o PV, e age normalmente. No fim da cena, se o PV estiver no limite de morte ou abaixo, você morre; se não, desmaia.",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -7416,7 +7416,7 @@
       "aguentar-firme"
     ],
     "aliases": [],
-    "texto": "Quando cairia a um estado de ferimento pior, resiste por 6 Ticks e segue de pé como se não fosse.",
+    "texto": "Quando cairia a um estado de ferimento pior, até Crítico, resiste por 6 Ticks e segue de pé como se não fosse. Cair a 0 fica com o Não Vou Cair.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
@@ -7434,7 +7434,7 @@
       "recuperacao-acelerada"
     ],
     "aliases": [],
-    "texto": "Fecha um sangramento e recupera PV igual ao dobro do seu Vigor numa ação.",
+    "texto": "Fecha um sangramento e recupera PV igual ao dobro do seu Vigor numa ação. Só em si.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
