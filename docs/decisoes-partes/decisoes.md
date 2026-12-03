@@ -1826,6 +1826,28 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T53; prompt 146-decisoes.
 - Estado: registrada; a marcação das pendências espera o OK das Decisões.
 
+### D-426 · T59: Cego dá −2d6, com o piso de 1d6 [tags: condicoes, cego, a37, t59]
+- Data: 2026-12-02
+- Decisão (autor): (02/12/2026, 13:48, pelo site do GitLab), entre −2d6 com piso de 1d6 (recomendada), −3d6 ou −6 em pontos: "recomendado".
+- Contexto: A37. O Cego dá −2d6 no ataque e em toda ação que dependa da visão, e o pool nunca desce abaixo de 1d6 (a mesma trava do Ferimento e do Desgaste, agora escrita também no Cego). O resto fica: as Defesas da tabela, o "saber onde o alvo está", o Mestre julgando, Cego e Ofuscado que não somam. Trocados: `condicoes.md` (as duas frases, o ataque e o corpo a corpo "onde acha que o alvo está", mais o piso), a nota do Cego em `condicoes.json`, e a frase "Cego aplica −1d6 nas ações de visão" de capa-sombria, marid, ninfa e rastejador-sombrio (pelo editor B3, com o "antes" e o dry-run; as quatro são mudança de número, listada à parte; `monsters.json` regerado). Aurora, Dia, Noite e Devorar a Luz não citam o número (aplicam a condição) e ficam mais fortes pelo mesmo nível. O campo `dados: -1` do Cego em `condicoes.json` NÃO mudou: a mesa o lê (`mesa-core.ts`) e aplica −1d6 até ser refeita (T21, N43).
+- Origem: DECISOES-AUTOR.md, T59; prompt 153-decisoes.
+- Estado: aplicada no ramo `decisoes-t59-t61`. A A37 fecha.
+
+### D-427 · T60: a "Margem alta" do Enigma Vivo é uma Margem ou mais [tags: tecnicas, porte-inabalavel, enigma-vivo, d20, t60]
+- Data: 2026-12-02
+- Decisão (autor): (02/12/2026, 13:49, pelo site do GitLab), entre uma Margem ou mais (recomendada), duas Margens ou mais ou sem definição: "recomendado".
+- Contexto: Em `tecnicas.json`, o Enigma Vivo (Porte Inabalável, nível 4) passa a dizer "falham salvo com uma Margem ou mais (6 acima da Defesa Social)", e a segunda frase, "o −6 das Águas Profundas e a Margem exigida daqui valem juntos". Nada na ficha nem no Grid.
+- Origem: DECISOES-AUTOR.md, T60; prompt 154-decisoes.
+- Estado: aplicada no ramo `decisoes-t59-t61`. O D20 fecha (o último resíduo da recalibração das Proezas).
+
+### D-428 · T61: a Técnica Punho como Arma Média, no Caminho Punho de Ferro, nível 1 [tags: tecnicas, punho-de-ferro, briga, desarmado, d13, c-029, t61]
+- Data: 2026-12-02
+- Decisão (autor): (02/12/2026, 14:01, pelo site do GitLab), entre fazer a Técnica como a C-029 descreve (recomendada), guardar para um Caminho novo de Briga ou descartar: "recomendado".
+- Contexto: D13 e a C-029 ("punho como arma média... Transforma o punho em classe média por inteiro (1d6 + Força, QA de classe média, 6 Ticks)"). Nova Técnica passiva `punho-como-arma-media` ("Punho como Arma Média", o nome que a C-029 dá; a C-029 não traz outro) em `tecnicas.json`, Punho de Ferro, nível 1, sem pré-requisito: os Punhos passam a 1d6 + Força, Quase-Acerto de classe média, Velocidade 6 (Preparo 2, Golpe 1, Recuperação 3); o Acerto e a Defesa de arma ficam os dos Punhos (+1 e +1); substitui a linha dos Punhos e soma com Golpe Pesado e Mão de Ferro. A ficha não calcula Técnicas (T38) e segue mostrando os Punhos leves; `armas.json` e as regras de par não mudam.
+- Em aberto: se dois punhos médios ainda fazem par como as leves (pergunta 34, lote 03 do GitLab). Nada foi escrito sobre o par.
+- Origem: DECISOES-AUTOR.md, T61; prompt 155-decisoes.
+- Estado: aplicada no ramo `decisoes-t59-t61`. O D13 fecha, com a ponta do par em aberto.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
