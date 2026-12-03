@@ -2025,6 +2025,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T92; prompt 186-decisoes; pergunta 53b, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. Com a T91, a L34 fecha.
 
+### D-455 · T93: atravessar o espaço de outra criatura: aliado e caído deixam passar; inimigo barra; pular e esgueirar com o Mestre [tags: combate, movimento, espaco, t93, l94]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:32, pelo site do GitLab) "recomendado".
+- Contexto: parágrafo em "Movimento: Deslocamento, Corrida e Salto": atravessa-se o espaço de aliado e de quem está no chão, sem terminar o movimento nele, salvo sobre o caído; o inimigo de pé barra (passar é derrubar, empurrar, atropelar ou contornar); pular por cima ou passar por baixo fica com o Mestre (D-087), com Atletismo ou Ginástica contra Dificuldade pelo tamanho, e quem falha para antes. Das implicações, adotadas: quem não quer barrar não barra, e o aliado que não quer deixar passar barra.
+- Origem: DECISOES-AUTOR.md, T93; prompt 187-decisoes; pergunta 54, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A L94 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

@@ -417,6 +417,8 @@ Ele é, na prática, **um Tick de movimento**: como um Tick é mais ou menos um 
 
 <p class="muted">A <strong>armadura</strong> também pesa no movimento: no Deslocamento, na Corrida e nos Saltos, ela tira metade da Penalidade dela, arredondada para baixo: um metro a cada dois pontos nas medidas horizontais; no <a href="/centelha-rpg/regras/combate#salto-velocidade-3">Salto Vertical</a>, dez centímetros a cada dois pontos, sem passar de zero.</p>
 
+**Atravessar o espaço de outra criatura.** Dá para atravessar o espaço de um aliado e o de quem está no chão, mas não terminar o movimento nele; o caído é a exceção: quem está de pé pode parar em cima dele. O inimigo de pé barra: passar por ele é derrubá-lo, empurrá-lo, atropelá-lo ou contornar. Pular por cima ou passar por baixo de alguém fica com o Mestre: Atletismo ou Ginástica contra uma Dificuldade que ele escolhe pelo tamanho de quem está no caminho, e quem falha para antes. Quem não quer barrar (fugindo, distraído, imobilizado) não barra, e o aliado que não quer deixar passar (enfeitiçado, em pânico) barra; o Mestre julga.
+
 Para ir além, gaste a vez numa **ação de movimento**: Corrida ou Salto, ambas **Velocidade 3**.
 
 ### Corrida (Velocidade 3)

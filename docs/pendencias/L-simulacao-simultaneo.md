@@ -3113,7 +3113,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   própria com controle próprio. → `L85` (que lê peso duas vezes, nos dois tetos),
   → `B10` (correção por cima de arquivo gerado morre no regen).
 
-- [ ] **L94 · [LIVRO-NO-GRID] [ACHADO pela Executora na rodada 53 ao consertar o `L93`, DESENHADO pelo humano em
+- [x] **L94 · [DECIDIDO 2026-12-03 (T93, D-455; o que o Grid faz diferente do livro está em N46)] [LIVRO-NO-GRID] [ACHADO pela Executora na rodada 53 ao consertar o `L93`, DESENHADO pelo humano em
   12/09/2026] Passar pelo espaço de outra criatura: hoje é impossível, e "cercado não é preso" é o
   nome de um cenário de teste, não uma regra escrita.**
 
