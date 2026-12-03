@@ -143,6 +143,8 @@ Na Recuperação já não dá para desistir, mas dá para **pagar**: quem já ag
 
 Na Recuperação também cabem uma Técnica **Reflexiva** (0 Ticks, paga em Energia; uma Reflexiva e uma ação fora de hora no mesmo gatilho cabem as duas, uma de cada, porque são moedas diferentes), andar a 1 Tick por metro e os testes de ação (pulo, acrobacia, ajudar), a **−1d6**. O **ataque** fora de hora é a exceção: rola sem penalidade. O −1d6 não soma à escada do desvio de área, e sair da área vale também no Tick do Golpe. Falar, largar um item e olhar em volta ficam com o Mestre. A dívida acaba com a cena: luta nova, iniciativa nova.
 
+**O espelho.** O ataque fora de hora que acerta alguém no Preparo atrasa a ação dele em tantos Ticks quantos o atacante pagou (o espelho). Se o golpe ainda causar dano, o alvo faz o teste de quem recebe dano no Preparo (regra à parte, ainda sem números neste capítulo): se falha, perde a ação e o atraso deixa de importar; se passa, segue com a ação atrasada. O espelho vale quando o golpe **acerta**, e não só quando fere: pagar para interromper continua valendo alguma coisa mesmo quando o golpe bate na armadura ou é uma Manobra.
+
 ## O ataque: acertar e a Margem
 
 Para atacar, monte o pool de **Atributo + Habilidade**, some o **Acerto da Arma**, aplique Firulas e Técnicas, e role. Você acerta se o total **superar a Defesa** do alvo (empate erra).

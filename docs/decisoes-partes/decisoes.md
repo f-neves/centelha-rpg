@@ -1997,6 +1997,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T88; prompt 182-decisoes; pergunta 50, lote 06.
 - Estado: aplicada no ramo `decisoes-combate`. A K20 fecha (com a T91). Para a frente Rust (N46): o catálogo do Grid cobra 2 para levantar-se, e os dados guardam o teste de Virtude de "levar o golpe adiante".
 
+### D-451 · T89: o espelho da ação fora de hora continua e soma com o teste do golpe no Preparo (T62) [tags: combate, pgr, espelho, interrupcao, t89, t62, k8]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 11:31, pelo site do GitLab) "recomendado".
+- Contexto: o ataque fora de hora que acerta alguém no Preparo atrasa a ação dele pelo espelho (tantos Ticks quantos o atacante pagou); se ainda causar dano, o alvo faz o teste da T62: falhando, perde a ação; passando, segue com a ação atrasada. O livro ganha a frase do espelho (em "Três fases", depois do que se faz na Recuperação), e o espelho vale quando o golpe acerta (como no §4.4), não só quando fere. A regra do teste da T62 (o limiar) ainda não fechou (pergunta 33e): o livro diz que o teste é o de quem recebe dano no Preparo, sem números. A frase da Rajada fica como está.
+- Origem: DECISOES-AUTOR.md, T89; prompt 183-decisoes; pergunta 51, lote 06.
+- Estado: aplicada no ramo `decisoes-combate`. A borda 9 do K8 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
