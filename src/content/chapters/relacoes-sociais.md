@@ -118,7 +118,7 @@ O meio da régua é **largo de propósito**: do centro até a primeira Simpatia 
 
 A ficha abre uma segunda porta: um Antecedente em contexto (Reputação, Contato, Posição, e o Refúgio em casa; [Cap. VII](/regras/antecedentes)) desconta passos desses três, pela metade do nível do traço (para baixo), e só o nível 6 desconta os três e já começa a relação em +1 (Simpatia). Dali para cima valem as regras de sempre: o teto de vidro de ±2 segura o que acumula, e só ato atravessa.
 
-Isso modela uma verdade simples: **o difícil é deixar de ser um estranho.** Conversa nenhuma tira alguém do Neutro, por boa que seja, porque em cena a régua não anda. Um **ato** tira: um "serviço grande" (+2) já leva quase todo o caminho; "salvar a vida" (+3) rompe de uma vez. Sem ato, o caminho é o **cortejo com calma**, gesto sobre gesto, e ele leva o tempo que leva.
+Isso modela uma verdade simples: **o difícil é deixar de ser um estranho.** Conversa nenhuma tira alguém do Neutro, por boa que seja, porque em cena a régua não anda (a única exceção é o Coração nas Mãos, da Voz de Mel). Um **ato** tira: um "serviço grande" (+2) já leva quase todo o caminho; "salvar a vida" (+3) rompe de uma vez. Sem ato, o caminho é o **cortejo com calma**, gesto sobre gesto, e ele leva o tempo que leva.
 
 **O teto de vidro é ±2, e ele é o segundo teto.** Tudo o que **acumula** (gesto e cortejo) para em **+2 (Apreço)** de um lado e em **−2 (Desafeto)** do outro. Só **ato** atravessa dali: para que uma pessoa **arrisque a vida por você** (+3 e acima), ou queira sua ruína (−3 e abaixo), é preciso um **vínculo** de verdade, um laço que nasce de histórias vividas juntos, não de favores contados. Amizade profunda, lealdade e ódio de morte se conquistam na aventura, não na conversa.
 
