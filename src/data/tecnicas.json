@@ -241,7 +241,7 @@
     "custo": {},
     "prereq": [],
     "aliases": [],
-    "texto": "Seus Punhos passam a valer como arma de classe média por inteiro: dano de **1d6 + Força** (sem o −2 dos Punhos), Quase-Acerto de classe média e Velocidade 6 (Preparo 2, Golpe 1, Recuperação 3). O Acerto e a Defesa de arma ficam os dos Punhos (+1 e +1). Substitui a linha dos Punhos (dano e classe) e soma com Golpe Pesado e Mão de Ferro.",
+    "texto": "Seus Punhos passam a valer como arma de classe média por inteiro: dano de **1d6 + Força** (sem o −2 dos Punhos), Quase-Acerto de classe média e Velocidade 6 (Preparo 2, Golpe 1, Recuperação 3). O Acerto e a Defesa de arma ficam os dos Punhos (+1 e +1). Substitui a linha dos Punhos (dano e classe) e soma com Golpe Pesado e Mão de Ferro. Os dois Punhos ficam médios e fazem par: cada mão bate 1d6 + Força, e a dupla usa o ciclo 7 da arma mais lenta.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -1442,7 +1442,7 @@
       "recuperacao-acelerada"
     ],
     "aliases": [],
-    "texto": "Recupera um punhado de PV de Impacto numa ação.",
+    "texto": "Recupera PV igual ao seu Vigor numa ação.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -1494,7 +1494,7 @@
       "fechar-feridas"
     ],
     "aliases": [],
-    "texto": "Recupera PV igual ao seu Vigor a cada 6 Ticks. Soma com as Técnicas Recuperação Acelerada, Segundo Fôlego e Fechar Feridas.",
+    "texto": "Recupera PV igual ao seu Vigor a cada 6 Ticks. Soma com as Técnicas Recuperação Acelerada, Segundo Fôlego, Estancar e Fechar Feridas.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -2611,7 +2611,7 @@
       "levantamento-poderoso"
     ],
     "aliases": [],
-    "texto": "Agarra e esmaga um objeto ou membro.",
+    "texto": "Agarra um objeto e o esmaga: um Romper com +6 (trilha de Bônus, nível 3), sem gastar ação à parte. Contra o membro de alguém, é o dano comum de um golpe, sem localização.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -2792,7 +2792,7 @@
       "esmaga-pedra"
     ],
     "aliases": [],
-    "texto": "Bate o chão, abre fendas e derruba quem está perto.",
+    "texto": "Bate o chão: todos a sua volta, na área do Efeito Terremoto no grau 5 (a Explosão do grau 5, 6,5 m de diâmetro), ficam Caídos, sem jogada, como no Efeito; aliados também. As fendas são descrição.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -2861,7 +2861,7 @@
       "pegada-de-ferro"
     ],
     "aliases": [],
-    "texto": "Arremessa um inimigo agarrado (dano + afasta).",
+    "texto": "Solta o agarrado e o empurra pela regra do Empurrar (1 m mais 1 m por Margem da manutenção), com o dano do agarrão daquela manutenção.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -2879,7 +2879,7 @@
       "pegada-de-ferro"
     ],
     "aliases": [],
-    "texto": "Dano contínuo a quem está agarrado.",
+    "texto": "O dano base cai também no Igual, o único resultado em que o agarrão não machuca.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -2897,7 +2897,7 @@
       "imobilizar"
     ],
     "aliases": [],
-    "texto": "Usa o agarrado como escudo.",
+    "texto": "Contra quem ataca de fora, você tem a cobertura parcial (+2), e o golpe que erra você por até 2 acerta o agarrado.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -2916,7 +2916,7 @@
       "imobilizar"
     ],
     "aliases": [],
-    "texto": "Controla o corpo do oponente (sufoca, quebra membros).",
+    "texto": "A manutenção que supera soma +3d6; controla o corpo do oponente (sufoca).",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -2935,7 +2935,7 @@
       "dominar"
     ],
     "aliases": [],
-    "texto": "Esmaga ossos e armaduras no abraço; parte armas e escudos.",
+    "texto": "A manutenção que supera parte a arma ou o escudo do agarrado (o objeto, pelo Romper) e ignora a Absorção da armadura dele.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -2954,7 +2954,7 @@
       "aperto-esmagador"
     ],
     "aliases": [],
-    "texto": "Agarra e esmaga criaturas de qualquer tamanho; nada escapa.",
+    "texto": "Agarra e esmaga criaturas de qualquer tamanho; o resultado Abaixo conta como Igual (o agarrado só se solta se você desistir).",
     "pendente": false,
     "nivel": 6,
     "efeito": "tamanho"
@@ -7328,7 +7328,7 @@
       "pegada-de-ferro"
     ],
     "aliases": [],
-    "texto": "Enquanto segura o alvo, começa a comprimir: dano leve a cada 6 Ticks e o preso age com −1 até se soltar.",
+    "texto": "Enquanto segura o alvo, começa a comprimir: a manutenção que supera soma +1d6.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
@@ -7434,7 +7434,7 @@
       "recuperacao-acelerada"
     ],
     "aliases": [],
-    "texto": "Fecha um sangramento e recupera um punhado de PV numa ação; a carne já responde depressa.",
+    "texto": "Fecha um sangramento e recupera PV igual ao dobro do seu Vigor numa ação.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
