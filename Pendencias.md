@@ -50,8 +50,8 @@ está na seção 3.
 | A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 15 | 0 | 23 | 7 | 6 | 2 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 38 | 22 | 0 | 16 | 4 | 11 | 4 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 9 | 0 | 12 | 1 | 0 | 2 | 0 | 0 | 6 |
-| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 12 | 6 | 0 | 6 | 0 | 4 | 2 | 0 | 0 | 0 |
+| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 21 | 8 | 0 | 13 | 1 | 0 | 1 | 0 | 0 | 6 |
+| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 12 | 5 | 0 | 7 | 0 | 4 | 1 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 8 | 0 | 2 | 0 | 0 | 8 | 0 | 0 | 0 |
 | G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 82 | 35 | 1 | 46 | 2 | 23 | 7 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
@@ -60,7 +60,7 @@ está na seção 3.
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 18 | 1 | 24 | 8 | 8 | 2 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 48 | 1 | 58 | 0 | 12 | 2 | 0 | 29 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 44 | 37 | 0 | 7 | 1 | 31 | 0 | 5 | 0 | 0 |
-| | **Total** | | **441** | **230** | **5** | **206** | **28** | **111** | **35** | **6** | **31** | **24** |
+| | **Total** | | **441** | **228** | **5** | **208** | **28** | **111** | **33** | **6** | **31** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -338,7 +338,6 @@ Fechados (2): C2, C4.
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
 | D3 | aberto, ADIADO | DECIDIR | Densidade dos funis. |
-| D5 | aberto | AUTOR-REGRA | Reorg de conteúdo. |
 | D6 | aberto, ADIADO | DECIDIR | Custo de Técnica e de Arte em ×10. |
 | D11 | aberto | AUTOR-REGRA | Proeza de Quase-acerto, com duas alavancas. |
 | D14 | aberto | DECIDIR | Custo de Habilidades a revisar depois da Parte B. |
@@ -347,7 +346,7 @@ Fechados (2): C2, C4.
 | D19 | aberto, ADIADO |  | Orçamento de XP da criação (R54). |
 | D21 | aberto, ADIADO | DECIDIR | A ficha não calcula a Rajada nem a Investida com Técnica: o Frenesi (C20) e a Investida Devastadora (C21) … |
 
-Fechados (12): D1, D2, D4, D7, D8, D9, D10, D12, D13, D16, D18, D20.
+Fechados (13): D1, D2, D4, D5, D7, D8, D9, D10, D12, D13, D16, D18, D20.
 
 ### E · Social, Mental e Antecedentes
 
@@ -355,12 +354,11 @@ Fechados (12): D1, D2, D4, D7, D8, D9, D10, D12, D13, D16, D18, D20.
 |---|---|---|---|
 | E2 | aberto | FAZER | Portar `Ataques_Mentais.md` ao site. |
 | E4 | aberto | FAZER | A jornada "Neutro → +2 Apreço" do ritmo da régua não se reconstrói pela fórmula. |
-| E5 | aberto | AUTOR-REGRA | ⚑ O que a leitura revela no modo devagar. |
 | E6 | aberto | AUTOR-REGRA | ⚑ O preço de um gesto em moeda. |
 | E7 | aberto | FAZER | A Dama Vesna tem três estados diferentes no mesmo capítulo. |
 | E12 | aberto | FAZER | Documentos de trabalho fora do site ainda dizem que Antecedente custa XP (T24, 26/11/2026). |
 
-Fechados (6): E1, E3, E8, E9, E10, E11.
+Fechados (7): E1, E3, E8, E5, E9, E10, E11.
 
 ### F · Lore
 

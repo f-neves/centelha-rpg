@@ -1143,7 +1143,7 @@
       "primeira-impressao"
     ],
     "aliases": [],
-    "texto": "Baixa um grau a hostilidade de alguém (ou grupo) ainda não violento.",
+    "texto": "Por uma cena, baixa um nível a hostilidade de alguém (ou grupo) ainda não violento: ele age como se a relação estivesse um nível acima, sem passar do Neutro. A régua fica onde estava.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -1234,7 +1234,7 @@
       "encantamento"
     ],
     "aliases": [],
-    "texto": "Altera de forma duradoura a disposição e a lealdade de alguém.",
+    "texto": "Altera a disposição e a lealdade de alguém: Ataque Social contra a Defesa Social do alvo e, se passar, vale como o ato de +3 na relação, uma vez por alvo.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -7771,7 +7771,7 @@
       "primeira-impressao"
     ],
     "aliases": [],
-    "texto": "Baixa a hostilidade de uma pessoa ou grupo ainda não violento; suspende o conflito do momento.",
+    "texto": "Por uma cena, baixa um nível a hostilidade de uma pessoa ou grupo ainda não violento: ele age como se a relação estivesse um nível acima, sem passar do Neutro; suspende o conflito do momento. A régua fica onde estava.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"

@@ -93,7 +93,7 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   não permitem mais: Fogo 3 "sustentar uma parede baixa de chamas", Fogo 4 "parede de chamas
   fechando um corredor" e "explosão que pega quatro inimigos juntos". Os seis níveis de cada Arte
   deixaram de ser regra e passaram a ser **exemplo de alocação típica**, e o texto ainda não sabe
-  disso.
+  disso. **Da T64 (D-430, 03/12/2026):** nas universais, Fascinação 4 "calar uma multidão" (exemplo) e Proteção 3 "campo protetor contra ataques" (efeito) ainda leem como área, e entram nesta revisão (a Revisora os achou depois da T64).
 - [x] **A17 · [DECIDIDO 2026-08-15] O chão se compra por MOLDE, e cada molde tem régua.** Detalhe
   em `Arcano_revisao.md` §5.3. O problema era que uma régua métrica solta mais liberdade de moldar
   deixa o jogador **lavar matéria em alcance**: 1 m³ vira 127 m de cilindro fino, e a laje

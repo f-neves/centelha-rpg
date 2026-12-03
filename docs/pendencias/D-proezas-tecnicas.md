@@ -24,7 +24,8 @@ Detalhe em `Proezas_revisao.md`.
   que se marca. O Arcano também está tagueado, com 15 Efeitos citando Defesa Mental. Sobra só um
   detalhe cosmético, registrado e não corrigido: 17 Técnicas sociais marcam o alvo padrão e 15
   vizinhas, de mesmo efeito, não marcam.
-- [ ] **D5 · [AUTOR-REGRA] Reorg de conteúdo.** As árvores novas do doc (Atlas reorganizado, Força de
+- [x] **D5 · [DECIDIDO 2026-12-03] Reorg de conteúdo (T68, D-434: entram, nesta ordem, as três de Perspicácia, Arremesso e Vigarista e Confessor, cada árvore como proposta Técnica por Técnica que o autor aprova antes (como na T18), com o número de `escalasProeza.trilhas` e o "aumenta ou substitui" da T2; Força de Guerra não entra (Punho de Ferro segue Caminho, T61); Presença Aterradora e Salto ficam como referência; Confidente e Confessor seguem a T67; o custo em XP segue a T25). As árvores voltam ao autor uma a uma; a decisão fecha aqui.**
+  Histórico: As árvores novas do doc (Atlas reorganizado, Força de
   Guerra, Presença Aterradora, Arremesso, Salto, Vigarista/Confessor, as novas de Perspicácia) ainda
   não entraram na data viva.
 - [ ] **D6 · [ADIADO] [DECIDIR] Custo de Técnica e de Arte em ×10.** Ficou de fora da recalibração de XP de

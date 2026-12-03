@@ -1885,6 +1885,27 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T65; prompt 164-decisoes; pergunta 36, lote 04.
 - Estado: aplicada no ramo `decisoes-artes`. A N34 fecha.
 
+### D-432 · T66: no cortejo, a folga da leitura diz até onde o olho alcança, em intervalos [tags: social, cortejo, leitura, e5, t66]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 08:51, pelo site do GitLab) "recomendado".
+- Contexto: E5. No capítulo de Relações sociais (a leitura, em "Influência Estendida") e na folha de referência: "No sucesso você sabe se o passo já caiu. Com 6 de folga, o Mestre diz também se o passo fecha no próximo intervalo, com o gesto que você disser que vai dar; a cada 6 a mais, o olho alcança um intervalo mais longe (com 12, se fecha em até dois; com 18, em até três)." Da proposta da pergunta (implicações): se o jogador der um gesto diferente do anunciado, a resposta deixa de valer, dito no capítulo; a folha traz o resumo da regra.
+- Origem: DECISOES-AUTOR.md, T66; prompt 165-decisoes; pergunta 37, lote 04.
+- Estado: aplicada no ramo `decisoes-social`. A E5 fecha.
+
+### D-433 · T67: Voz de Mel: Coração nas Mãos vale como o ato de +3, uma vez por alvo; as Palavras valem por uma cena [tags: social, voz-de-mel, tecnicas, regua, atos, t67]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 08:53, pelo site do GitLab) "recomendado".
+- Contexto: Coração nas Mãos entra na tabela de atos com +3, jogada contra a Defesa Social, uma vez por alvo, e "de forma duradoura" sai da Técnica (`tecnicas.json`: "Altera a disposição e a lealdade de alguém: Ataque Social contra a Defesa Social do alvo e, se passar, vale como o ato de +3 na relação, uma vez por alvo."); o capítulo ganha a linha na tabela de atos e um parágrafo que diz que essa jogada move a régua. Palavra Calmante e Palavra que Acalma: "Por uma cena, baixa um nível a hostilidade de alguém (ou grupo) ainda não violento: ele age como se a relação estivesse um nível acima, sem passar do Neutro"; a régua fica onde estava. Desarmar, Encantamento e Voz que Move Multidões não mudam. A relação esfria como qualquer outra (T32). Da proposta da pergunta: o "uma vez por alvo" não volta depois de uma traição, e o "ter sido controlado e perceber" (−2) não vale quando o alvo descobre, porque a jogada passa pelo juízo dele. As frases que diziam em categórico que a conversa e a cena com dados não movem a régua ganharam a oração "(a única exceção é o Coração nas Mãos, da Voz de Mel...)": `relacoes-sociais.md` (o resumo, a abertura, "Conversa compra a cena", o subtítulo da Influência Estendida e a folha de referência), `qual-sistema.md` (duas), `regras.json` (`social`) e a página do Mestre. É consequência editorial da T67, pela proposta da própria pergunta 38 ("o capítulo ganha uma linha ... dizendo isso"; a pergunta avisa que a jogada contradiz a A-001), para o autor ver; nenhum número muda. A Técnica mantém "Altera a disposição e a lealdade de alguém" e só perde "de forma duradoura". A V-1e-D53 (item dos documentos da Veterana, sem linha no `docs/pendencias`) fecha.
+- Origem: DECISOES-AUTOR.md, T67; prompt 166-decisoes; pergunta 38, lote 04.
+- Estado: aplicada no ramo `decisoes-social`.
+
+### D-434 · T68: as árvores novas de Proezas entram pelos buracos, uma por vez, e o que repete fica de fora [tags: proezas, tecnicas, arvores, d5, t68]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 09:01, pelo site do GitLab) "recomendado".
+- Contexto: só registro, sem árvore agora. Entram, nesta ordem, como proposta Técnica por Técnica que o autor aprova antes (como na T18), com o número de `escalasProeza.trilhas` e o "aumenta ou substitui" da T2: as três de Perspicácia, Arremesso, Vigarista e Confessor. Força de Guerra não entra (Punho de Ferro continua Caminho, T61; Técnica que faltar vai para Punho de Ferro). Presença Aterradora e Salto ficam como referência. Confidente e Confessor esbarram na régua de Relação e seguem a T67 (Voz de Mel). O custo em XP segue a revisão da T25. As árvores voltam ao autor uma a uma.
+- Origem: DECISOES-AUTOR.md, T68; prompt 167-decisoes; pergunta 40, lote 05.
+- Estado: registrada no ramo `decisoes-social`. A D5 fecha como decisão.
+
 ### D-435 · T63: o par de punhos com a Técnica Punho como Arma Média: os dois ficam médios e fazem par, no ciclo 7 [tags: combate, punhos, par, tecnicas, d13, t63]
 - Data: 2026-12-02
 - Decisão (autor): (02/12/2026, 15:43, pelo site do GitLab) "opção 2" (contra a recomendada, sabendo do contra escrito na pergunta: o desarmado com a Técnica vira a melhor dupla do jogo, de graça).
