@@ -631,8 +631,8 @@ const opcoesEditor = {
     for (const c of cards) {
       const caminhos = (c.dataset.caminhos || '').split(' ').filter(Boolean);
       const artes = (c.dataset.artes || '').split(' ').filter(Boolean);
-      const cTerr = (c.dataset.terreno || '').split(' ').filter(Boolean);
-      const cClima = (c.dataset.clima || '').split(' ').filter(Boolean);
+      const cTerr = (c.dataset.terreno || '').split('|').filter(Boolean);
+      const cClima = (c.dataset.clima || '').split('|').filter(Boolean);
       const ok = (!tipos.length || tipos.includes(c.dataset.tipo!)) &&
         (!portes.length || portes.includes(c.dataset.porte!)) &&
         (!centelha || c.dataset.centelha === centelha) &&
