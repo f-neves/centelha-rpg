@@ -1833,6 +1833,14 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: `../tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`, T57; prompt 151-decisoes.
 - Estado: aplicada no ramo `decisoes-t57-t58`. A A13 fecha. Pendência para a frente Rust (T53): N41, a figura de Onda, Maremoto e Tromba no Grid novo.
 
+### D-425 · T58: as zonas usam a Explosão e as auras a Aura, no mesmo grau do Efeito; o livro passa a dizer 3,5 m no grau 3 [tags: arcano, efeitos, moldes, zona, aura, n33, a24, t58]
+- Data: 2026-12-02
+- Decisão (autor): (02/12/2026, 14:02, pelo site do GitLab) "recomendado".
+- Contexto: N33 e A24 (a mesma decisão). As zonas usam a Explosão ("0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m" de diâmetro) e as auras a Aura ("0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m" de raio), no mesmo grau do Efeito; Terremoto e Fenda vão para a Explosão, com a Linha como opção escrita no verbete ("um Efeito, um molde", T20). Aplicado a 26 Efeitos em `efeitos.json` (mesmo formato da D-424: Área `padrao` com `molde` e `nota`): 17 zonas (Chão Traiçoeiro, Brasa Retardada, Mordaça, Semente Adormecida, Mortalha, Pavor, Ver o Fio, Bolha Temporal, Círculo, Chuva de Fogo, Tempestade, Mãos sobre a Multidão, Coração Verde, Santuário, Imagem Viva, Praga, Barreira), a Fenda (com a Linha escrita na nota) e 8 auras (Facho Revelador, Campo de Alívio, Vendaval, Dia, Noite, Ninguém Passou por Aqui, A Mata Levanta, Devorar a Luz). Custo em pontos não muda. A nota da régua de Área em `/artes/regras` passa a dizer que só os sete sem forma e os dois de arena inteira (Inverno e Semear o Ermo) ainda a usam, e a caixa "Em revisão" diminuiu para isso.
+- Fica de fora: o **Terremoto**. O dado dele tem escala própria em m × m, que o Grid desenha (nível 6 cobre 25 m²) e que o `scripts/test-artes-grid.mjs` fixa; passar o dado para a Explosão faria o Grid desenhar 50,3 m² no nível 6 e deixaria esse teste vermelho. Pela T21 isso espera: N42. O Inverno e o Semear o Ermo (arena inteira) e os sete sem forma (N34) também ficam como estavam.
+- Origem: DECISOES-AUTOR.md, T58; prompt 152-decisoes.
+- Estado: aplicada no ramo `decisoes-t57-t58`, menos o Terremoto. N33 e A24 fecham.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

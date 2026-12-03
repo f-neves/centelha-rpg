@@ -72,7 +72,8 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   capítulo cresceu por acréscimo em várias conversas seguidas (grau 0, as três travas do improviso,
   Área ou Volume, estado da matéria) e precisa de uma passada de edição: ordem das seções, o que
   ficou repetido e o que ficou sem explicação de por quê.
-- [ ] **A24 · [AUTOR] [LIVRO-NO-GRID] Dar um molde a cada Efeito que ainda declara `zona`.** Aberta em 2026-08-18,
+- [x] **A24 · [DECIDIDO 2026-12-02] Dar um molde a cada Efeito que ainda declara `zona` (T58, D-425).** Decidido: zonas na Explosão e auras na Aura, no mesmo grau; o Terremoto fica em N42. O texto abaixo é o histórico.
+  Histórico: Dar um molde a cada Efeito que ainda declara `zona`. Aberta em 2026-08-18,
   quando o Grid passou a ler as réguas da **§5.3** e da **§5.4**. A forma declarada por um Efeito já
   escolhe o molde dele (`cone` é o Leque, `muro` é a Muralha, `aura` é a Aura), e isso resolveu 12 dos
   48 sozinho. Sobram os **23 que declaram `zona`**, a genérica que engordou: hoje todos caem na
