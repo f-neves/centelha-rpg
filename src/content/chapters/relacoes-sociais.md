@@ -2,7 +2,7 @@
 ordem: 18
 numeral: "X"
 titulo: "Relações Sociais"
-resumo: "O lado social do jogo em três marchas: a régua de disposição do dia a dia, o duelo de vontade quando a aposta é alta (Combate Social), e o cortejo com calma (Influência Estendida), que é o único lugar onde a conversa move a régua."
+resumo: "O lado social do jogo em três marchas: a régua de disposição do dia a dia, o duelo de vontade quando a aposta é alta (Combate Social), e o cortejo com calma (Influência Estendida), que é o único lugar onde a conversa move a régua (fora o Coração nas Mãos, da Voz de Mel)."
 ---
 
 O lado social do jogo tem **três marchas**, da mais leve à mais pesada:
@@ -13,7 +13,7 @@ O lado social do jogo tem **três marchas**, da mais leve à mais pesada:
 
 Comece pela régua; as outras duas são escaladas dela.
 
-E há uma divisão que atravessa o capítulo inteiro, melhor dita de uma vez: **a cena com dados na mesa não move a régua.** Ela compra o que se consegue naquela cena, e nada além.
+E há uma divisão que atravessa o capítulo inteiro, melhor dita de uma vez: **a cena com dados na mesa não move a régua** (a única exceção é o Coração nas Mãos, da Voz de Mel, adiante). Ela compra o que se consegue naquela cena, e nada além.
 
 Quem move a régua são os **atos** e o **cortejo com calma**; para baixo, mexem nela também, e só nos casos escritos mais adiante, cobrar favor, vencer feio (Ameaça e Chantagem), o boato e, no cortejo, a Firula Infeliz.
 
@@ -88,7 +88,7 @@ Presentinhos repetidos e baratos **valem cada vez menos**: não dá para comprar
 
 ### Conversa compra a cena, não o vínculo
 
-Uma boa conversa **não move a régua**. Ela usa a jogada de influência (o seu **Ataque Social** contra a **Defesa Social** da pessoa), e o que ela rende é **alcance do pedido**: a cada **6 pontos de folga** na jogada, o pedido pode chegar **um nível acima** da relação de hoje, na tabela de "Pedir as coisas", e só naquela cena. Um sucesso apertado rende o favor **no nível em que a relação já está**.
+Uma boa conversa **não move a régua** (a única exceção é o Coração nas Mãos, da Voz de Mel, adiante). Ela usa a jogada de influência (o seu **Ataque Social** contra a **Defesa Social** da pessoa), e o que ela rende é **alcance do pedido**: a cada **6 pontos de folga** na jogada, o pedido pode chegar **um nível acima** da relação de hoje, na tabela de "Pedir as coisas", e só naquela cena. Um sucesso apertado rende o favor **no nível em que a relação já está**.
 
 Amanhã a régua está onde estava. Não é que a conversa não valha: é que ela ganha a cena, e vínculo se constrói com **tempo** (o cortejo) ou com **feito** (os atos).
 
@@ -222,7 +222,7 @@ Plantar boato é Longa (Influência + Manha, intervalo de dia; Cap. VIII, Social
 
 ## Cortejo com calma: a Influência Estendida
 
-*(o modo devagar, e o único lugar do jogo onde conversa move a régua)*
+*(o modo devagar, e o único lugar do jogo onde conversa move a régua, fora o Coração nas Mãos)*
 
 Quando não há pressa nem plateia (um cortejo de meses, uma amizade cultivada, um vassalo trabalhado com paciência), **não se rola nada**. Troca-se **tempo** por régua: cada passo custa um número de **intervalos**, e o que encurta esse número é o seu carisma e os seus **gestos**. Numa cena tensa ao vivo, volta o Combate Social com dados, e ali a régua para de andar.
 
@@ -326,7 +326,7 @@ O cortejo não concede pedido: o que ele faz é **andar a régua**, um passo por
 
 - **Régua** −6 a +6, meio Neutro largo. O nível diz o que a pessoa faz por (ou contra) você. Pedido dentro do nível: de graça; acima: mova a régua até lá, ou compre **alcance** na cena.
 - **Move por:** atos (saltos fixos: +2 e +3 a seu favor, de −2 a −5 contra você) e gestos (só no cortejo, um por intervalo; a Firula Infeliz pode derrubar um passo). Cobrar favor grande desce 1 passo. Sair do Neutro = 3 passos; **teto de vidro ±2** para tudo o que acumula, e só ato atravessa. Esfria 1 passo por estação, rumo ao Neutro.
-- **Cena com dado NÃO move a régua**, nem conversa nem duelo: rende **alcance do pedido**, +1 nível por 6 de folga, só naquela cena. Para baixo, só vencer feio (Ameaça e Chantagem) desce 1 passo; no cortejo, a Firula Infeliz também pode.
+- **Cena com dado NÃO move a régua**, nem conversa nem duelo (a única exceção é o Coração nas Mãos, da Voz de Mel): rende **alcance do pedido**, +1 nível por 6 de folga, só naquela cena. Para baixo, só vencer feio (Ameaça e Chantagem) desce 1 passo; no cortejo, a Firula Infeliz também pode.
 - **A história pesa:** remar contra o que o alvo já sente soma o nível à Defesa Social dele; remar a favor subtrai. ×1, sem teto (o próprio ±6 já é o limite). Zera no Neutro.
 - **Combate Social:** Ataque = [(Influência+Habilidade)/2]d6 (+2 ímpar) + Acerto da Abordagem + 2 × mín(Centelha, Habilidade), contra a Defesa Social (o número da ficha, mais o termo da história somado na hora, acima); quando a aparência importa, some o modificador da Aparência; **Margem** = [(atk−def)/6]. Iniciativa = 1d6 + Perspicácia + Sociabilidade, sem Centelha.
 - **Resistir:** para não ceder, gaste **1 + Margem** de Força de Vontade no lance (**teto 4**; é um pagamento, fora do limite de 1 ponto por ação); se não pagar, cede o ponto e o pedido chega **Margem** níveis acima. Não vale contra leitura (o +4 antes do teste vale).

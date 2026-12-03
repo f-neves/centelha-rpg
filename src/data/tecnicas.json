@@ -1234,7 +1234,7 @@
       "encantamento"
     ],
     "aliases": [],
-    "texto": "Ataque Social contra a Defesa Social do alvo; se passar, vale como o ato de +3 na relação, uma vez por alvo.",
+    "texto": "Altera a disposição e a lealdade de alguém: Ataque Social contra a Defesa Social do alvo e, se passar, vale como o ato de +3 na relação, uma vez por alvo.",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
