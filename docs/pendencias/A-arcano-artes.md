@@ -158,10 +158,10 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   verdade, **+2 por ter identificado o efeito** (+4 com Margem), e **ficar parado de propósito pede
   Bravura ou Temperança** contra a Dificuldade da linha "metade": passando, aguenta no lugar e ainda
   come o dano inteiro; falhando, vira desvio de emergência. Sobra: (1) essa calibragem inteira **não
-  passou por mesa**; (2) **metade por cobertura vertical e metade por desvio não deveriam se
-  multiplicar** (provavelmente vale a melhor das duas); (3) a **Dificuldade da identificação**
-  (Inteligência + Ocultismo) e o quanto ela cai a cada Tick de preparo, sendo `5 + 2 × Ticks restantes`
-  a proposta em pé; (4) os números do teste de Bravura/Temperança para ficar parado. Junto vai a
+  passou por mesa**; (2) ~~metade por cobertura vertical e metade por desvio não deveriam se
+  multiplicar~~ (decidido em 01/12/2026, T51, D-421: se multiplicam, um quarto do dano); (3) ~~a
+  **Dificuldade da identificação**~~ (decidido em 01/12/2026, T52, D-422: `5 + 2 × os Ticks que faltam
+  para o Golpe`); (4) os números do teste de Bravura/Temperança para ficar parado. Junto vai a
   promoção da pendência 14 do doc: a Dificuldade do teste de concentração virou central, porque
   quebrar a conjuração nos 5 a 7 Ticks de preparo é a contrajogada do corpo a corpo, e falta dizer se
   ela vale para o preparo e se o Mana volta.

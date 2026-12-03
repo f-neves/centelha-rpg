@@ -1523,6 +1523,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Estado: em vigor. Lista única: docs/pendencias/N-grid-pendencias.md. Vale para toda rodada daqui em diante: o que tocar o Grid se aplica só fora dele e se anota na lista.
 - **Exceção escrita pela L17** (autor, 06/11/2026; D-354): as duas frases do Correndo no Grid ("até a sua próxima ação começar", em `combate-tempo.ts` e `grid.astro`) e o comentário do `mesa-core.ts` (Retardado e Acelerado ±1) entram num commit só, por serem texto, sem número do motor. O resto do N23 fica para a passada única do Grid.
 
+- Nota de 02/12/2026 (T53, D-423): o Grid só será refeito no site em Rust, junto com o resto; o Grid do site atual não é remontado.
 ### D-055 · Dúvida 1 (A): o teto 3 da Centelha cai na criação [tags: criacao, centelha, teto, mestre]
 - Data: 2026-10-04
 - Decisão: "Cai. A ficha básica não tem restrição; quem informa as restrições da campanha aos jogadores é o Mestre. Deixe isso dito no texto da Criação."
@@ -1795,6 +1796,27 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: T49 em `tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`; prompts 137 e 139-decisoes; plano em `tmp/executora/plano-t49.md`.
 - Estado: aplicada no ramo `decisoes-t49` (`combate.md`, `condicoes.md`, `artes/regras.astro`); a K5 passa a parcial (fase 4 fechada; resta o código do Grid).
 - Nota (01/12/2026): a frase visível de `regras.json` `arcano.tempoDaArte.ultimoTick.regra` passou a "versão simplificada"; as notas internas do bloco `combate` ficam com o nome antigo até o Grid refeito (T21).
+
+### D-421 · T51: cobertura e desvio de área se multiplicam, um quarto do dano [tags: arcano, area, desvio, cobertura, a23, t51]
+- Data: 2026-12-01
+- Decisão (autor): (01/12/2026, 21:39), entre valer a melhor das duas (metade), multiplicar (um quarto), ou quem está meio coberto não rolar o desvio: "opção 2".
+- Contexto: A23, ponta (a). Quem está parcialmente coberto (metade do dano) e passa no desvio sofre metade da metade: um quarto do dano. Em `/artes/regras`, depois da tabela do desvio, uma frase com a regra e o exemplo (fogo de 12, só as pernas na faixa: 6 pela cobertura, 3 passando no desvio); dado novo `arcano.tempoDaArte.area.desvio.coberturaEDesvio` em `regras.json` (só texto; o Grid e a mesa leem `desvio.numeros`, que não muda). A linha do `aRevisar` que sugeria "valer a melhor das duas" saiu, e com ela o item da caixa "Em revisão" (a caixa lê o `aRevisar`). A A23 segue com a ponta (c) em aberto no que resta.
+- Origem: `../tmp/bestiarista-fichas/estudo-regras/DECISOES-AUTOR.md`, T51; prompt 144-decisoes.
+- Estado: aplicada no ramo `decisoes-t51-t53`. O Grid não calcula cobertura (nenhuma ocorrência em `artes-grid.ts` nem em `artes-grid-mesa.ts`): nenhuma pendência do Grid nova.
+
+### D-422 · T52: Dificuldade de identificar um feitiço = 5 + 2 × os Ticks que faltam para o Golpe [tags: arcano, identificar, dificuldade, a23, t52]
+- Data: 2026-12-01
+- Decisão (autor): (01/12/2026, 23:31), entre 5 + 2 × Ticks que faltam, três degraus (15/10/5), ou a Dificuldade do Efeito menos 2 por Tick: "recomendado".
+- Contexto: A23, ponta (b). Em "Ler o sinal: identificar o que está sendo conjurado" (`regras.json`, `arcano.tempoDaArte.identificar`), a Dificuldade passa de "uma Dificuldade que CAI a cada Tick" para `5 + 2 × os Ticks que faltam para o Golpe` (cai a cada Tick, por consequência), com o exemplo em `identificar.exemplo`: Arte de Velocidade 6, Golpe no Tick 5: 15 ao declarar, 11 no meio, 7 no último Tick antes do Golpe. Vale também para a conjuração esticada, que começa mais difícil. "Um teste por efeito" e a leitura grátis para quem conhece a Arte ficam. A linha do `aRevisar` sobre a Dificuldade da identificação saiu, e com ela o item da caixa "Em revisão".
+- Origem: DECISOES-AUTOR.md, T52; prompt 145-decisoes.
+- Estado: aplicada no ramo `decisoes-t51-t53`. Nada do Grid lê `identificar`. A A23 fica com só o que resta da ponta (c).
+
+### D-423 · T53: o Grid só é remontado junto com o site em Rust [tags: grid, rust, t53, t21]
+- Data: 2026-12-02
+- Decisão (autor): (02/12/2026, 01:08) "só vamos remontar o Grid quando formos fazer tudo com o Rust".
+- Contexto: o Grid do site atual não é refeito. As pendências do Grid e da mesa (o que o livro diz e o tabuleiro ainda não faz, as regras do Simultâneo, a mesa em tempo real) passam a ser da frente Rust e entram no pacote que vai para lá quando as decisões terminarem. Até lá, nada de código do Grid (T21 e D-054 continuam). A D-054, que registra o congelamento, ganha a nota. Como marcar as pendências: proposta em consulta, esperando o OK (nada marcado ainda).
+- Origem: DECISOES-AUTOR.md, T53; prompt 146-decisoes.
+- Estado: registrada; a marcação das pendências espera o OK das Decisões.
 
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
