@@ -81,7 +81,8 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   **Explosão**, e o mestre pode trocar na caixa, mas vários pedem outra coisa (a Chuva de Fogo é
   Explosão mesmo, o Vendaval não). Cada um é um julgamento, não é mecânica. Junto vem o resto da
   **A13**: doze deles nem chão medem, medem corpo, e deveriam usar Volume.
-- [ ] **A25 · [DECIDIR] [LIVRO-NO-GRID] A geometria das Artes que não manifestam elemento.** Cura, Fascinação,
+- [x] **A25 · [DECIDIDO 2026-12-03] A geometria das Artes que não manifestam elemento (T64, D-430: as dezesseis universais não têm chão; o improviso age por Alvos e Alcance, e o que pega um pedaço de chão é Efeito Especial). O texto abaixo é o histórico.**
+  Histórico: Cura, Fascinação,
   Adivinhação, Conjuração e Metamorfose não põem elemento no mundo, e a fatia da §5.4 não quer dizer
   nada nelas. No tabuleiro isso agora está dito em voz alta (a caixa avisa e o improviso delas vira
   Dardo, que gruda num alvo), mas o que **deveria** acontecer não está decidido: a §5 já promete

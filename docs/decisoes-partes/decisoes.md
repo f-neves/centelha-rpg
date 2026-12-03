@@ -1871,6 +1871,20 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: prompt 161-decisoes, ponto 2; consulta 054.
 - Estado: aplicada no ramo `decisoes-frente-rust`.
 
+### D-430 · T64: o improviso das Artes universais não tem chão; age por Alvos e Alcance [tags: arcano, improviso, universais, area, a25, t64]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 08:47, pelo site do GitLab) "recomendado".
+- Contexto: A25. A regra que a Cura já tem vale para as dezesseis universais: o improviso vai a alvos escolhidos, dentro do Alcance, e o que pega "todos que estiverem num pedaço de chão" é Efeito Especial. Sentir à distância é lido pelo Alcance (uma frase no livro). Aplicado em `regras.json` (`combinacoes.escopo`, `manifestacao.escopo`, a frase da tabela dos graus: "as universais", não mais as cinco; `notaArea`), em `/artes/regras` (a frase da tabela dos parâmetros e a caixa "Em revisão") e nas descrições de nível das universais que falavam em área no improviso, relidas (da pergunta: "exemplos e descrições de nível das universais que falem em área no improviso precisam ser relidos"), em `artes.json`: Morte 5 (efeito e exemplo), Fascinação 3 (exemplo), Forças 5 (exemplo), Matéria 6 (exemplo), Tempo 4 (efeito), Proteção 4 (efeito), trocando "numa área" por "nos alvos escolhidos" ou equivalente; as de Natureza que dizem "região" (sentido de lugar, não geometria) ficaram. A Área fica na tabela dos parâmetros enquanto o Inverno e o Semear o Ermo a usarem (N44, pergunta 91).
+- Origem: DECISOES-AUTOR.md, T64; prompt 163-decisoes; pergunta 35, lote 04.
+- Estado: aplicada no ramo `decisoes-artes`. A A25 fecha.
+
+### D-431 · T65: os sete Efeitos sem forma: Explosão onde o Efeito é uma região; a Área sai onde o Alvos já conta [tags: arcano, efeitos, moldes, area, alvos, n34, t65]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 08:48, pelo site do GitLab) "recomendado".
+- Contexto: N34. Onde É Embaixo, Hoste e Eco do Lugar usam a Explosão no mesmo grau, custo igual (mesmo formato da D-424: Área `padrao` com `molde` e `nota`). Sentir o Ermo perde a Área e o Alcance, que era fixo "em você", passa a ser comprado (até onde a região responde), custo igual. Empurrão, Dissipar e Legião perdem a Área; o Alvos conta corpos, feitiços (um por grau da régua de Alvos) e cadáveres (3 por grau), e o custo cai pelo grau que iria na Área. O Dissipar apaga pelo maior grau investido (D-060; da pergunta, o texto passa a dizer "ao maior grau que você investiu"); o texto da Legião passa a dizer "os cadáveres dentro do Alcance, até 3 por grau de Alvos". `escala`, `substitui` e o bloco `grid` não mudam (T21); o que o Grid lê diferente do livro é a N45.
+- Origem: DECISOES-AUTOR.md, T65; prompt 164-decisoes; pergunta 36, lote 04.
+- Estado: aplicada no ramo `decisoes-artes`. A N34 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
