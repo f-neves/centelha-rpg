@@ -478,7 +478,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -732,7 +734,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -1304,7 +1308,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "aura",
+        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -1500,7 +1506,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -1589,7 +1597,8 @@
       {
         "nome": "Área",
         "tipo": "padrao",
-        "nota": "ou segue em linha, de pelo menos 1 metro de largura, até o alvo"
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito; a Linha, de pelo menos 1 metro de largura, até o alvo, é a opção escrita aqui"
       },
       {
         "nome": "Profundidade",
@@ -1823,7 +1832,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "aura",
+        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -1969,7 +1980,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -2192,7 +2205,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -2438,7 +2453,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -2554,7 +2571,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -3587,7 +3606,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Efeito",
@@ -3926,7 +3947,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -4476,7 +4499,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -4574,7 +4599,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -4691,7 +4718,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "aura",
+        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -4795,7 +4824,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "aura",
+        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -4840,7 +4871,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "aura",
+        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -4884,7 +4917,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Cura",
@@ -4932,7 +4967,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -5431,7 +5468,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -5477,7 +5516,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "aura",
+        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
       },
       {
         "nome": "Alvos",
@@ -5521,7 +5562,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "aura",
+        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -5996,7 +6039,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "aura",
+        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -6185,7 +6230,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -6413,7 +6460,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -7006,7 +7055,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Absorção",
