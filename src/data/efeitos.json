@@ -862,7 +862,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       }
     ],
     "efeito": "Arrasta para longe todos que estiverem na área. Exige um corpo de água por perto: rio, lago, chuva forte, cisterna.",
@@ -1204,7 +1206,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "leque",
+        "nota": "molde Leque: 1 m · 2 m · 3 m · 4 m · 5 m · 6 m · 8 m (de raio, em leque de 60°), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -1248,7 +1252,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "aura",
+        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -1342,7 +1348,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -1910,7 +1918,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -4623,7 +4633,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -4657,7 +4669,8 @@
       "fere": true,
       "cura": false,
       "teste": true
-    }
+    },
+    "notas": "Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre."
   },
   {
     "id": "vendaval",
@@ -4733,7 +4746,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -4758,7 +4773,8 @@
       "fere": false,
       "cura": false,
       "teste": false
-    }
+    },
+    "notas": "Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre."
   },
   {
     "id": "dia",
@@ -5649,7 +5665,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "leque",
+        "nota": "molde Leque: 1 m · 2 m · 3 m · 4 m · 5 m · 6 m · 8 m (de raio, em leque de 60°), no mesmo grau do Efeito"
       },
       {
         "nome": "Dano",
@@ -5816,7 +5834,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -5851,7 +5871,8 @@
       "fere": false,
       "cura": false,
       "teste": true
-    }
+    },
+    "notas": "Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre."
   },
   {
     "id": "engolir",
@@ -6721,7 +6742,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "muralha",
+        "nota": "molde Muralha: 1 m · 2 m · 3 m · 5 m · 8 m · 12 m · 20 m (de comprimento), no mesmo grau do Efeito"
       },
       {
         "nome": "Resistência",
@@ -6734,7 +6757,7 @@
         "regua": "breve"
       }
     ],
-    "efeito": "Uma parede de força pura, do tamanho da Área, que não deixa passar nada físico nos dois sentidos. Aguenta o dano marcado e depois estoura. Ar passa; flecha, lâmina e corpo, não.",
+    "efeito": "Uma parede de força pura, do comprimento da Muralha do grau, que não deixa passar nada físico nos dois sentidos. Aguenta o dano marcado e depois estoura. Ar passa; flecha, lâmina e corpo, não.",
     "grid": {
       "forma": "muro",
       "ancora": "ponto",
