@@ -381,7 +381,7 @@ Fechados (2): F3, F9.
 |---|---|---|---|
 | G2 | aberto, ADIADO | DECIDIR | Reequilibrar a Especialidade. |
 | G12 | aberto | AUTOR-REGRA | Desgaste e ferimento não se conhecem. |
-| G13 | aberto | AUTOR-REGRA | As sobras das duas famílias escritas. |
+| G13 | aberto | AUTOR-REGRA | As sobras das duas famílias escritas (a colheita e a extração fecharam na T109, D-469; os venenos seguem na … |
 | G11 | aberto | FAZER | `regras.json → acoes`. |
 | G15 | aberto | FAZER | Como o bônus fixo de Proeza entra na Longa. |
 | G16 | aberto | FAZER | Alcance da regra da maior e da menor. |

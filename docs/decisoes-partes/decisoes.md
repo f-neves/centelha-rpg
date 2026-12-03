@@ -2095,6 +2095,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T107; prompt 200-decisoes; pergunta 67, lote 08.
 - Estado: aplicada no ramo `decisoes-precos-armaduras`, só no livro. A G38 fecha.
 
+### D-469 · T109: colheita e extração: tirar o material do mundo é trabalho como outro qualquer [tags: oficios, extracao, colheita, material, t109, g13]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:55, pelo site do GitLab) "recomendado".
+- Contexto: em "Oficina, material e ajuda" de `acoes-oficio-e-mundo.md`, sem tabela nova: "Tirar o material do mundo (caçar e abater, cortar lenha, colher erva, minerar) é trabalho como outro: para vender, é Ganhar a vida com a Habilidade que cobre o trabalho (Sobrevivência, Herbologia, Agricultura, Couraria para curtir; quem minera sem ofício trabalha na faixa de serviço simples); para usar na própria peça, o que se tira vale o preço da mercadoria e substitui o material. O Mestre põe Requisito e Dificuldade pela linha da tabela que mais se parecer. Exemplo: uma semana de caça rende as peles que o curtidor transforma em couro, e o couro vale o preço do catálogo." Minerar fica sem Habilidade própria. A parte de venenos do G13 segue na pergunta 69c e o catálogo de venenos não foi tocado.
+- Origem: DECISOES-AUTOR.md, T109; prompt 201-decisoes; pergunta 69a, lote 08.
+- Estado: aplicada no ramo `decisoes-precos-armaduras`. A G13 segue aberta (só a colheita e a extração fecham).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

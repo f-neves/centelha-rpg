@@ -128,7 +128,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   `2b08d7a` (22/09/2026), `vida-ferimentos-cura.md` diz que ferimento e Desgaste cortam do MESMO
   pool, somando direto, com o piso comum em 1d6: os dois já se conhecem, e o Mestre não arbitra a
   soma. **Aberto de verdade está só se o teto 4 do Desgaste vale para a soma dos dois.**
-- [ ] **G13 · [AUTOR-REGRA] As sobras das duas famílias escritas.** Sete assuntos que as fichas
+- [ ] **G13 · [AUTOR-REGRA] As sobras das duas famílias escritas (a colheita e a extração fecharam na T109, D-469; os venenos seguem na pergunta 69c).** Sete assuntos que as fichas
   encostaram e não cobriram. Do ofício (§7.10): **preço da peça pronta** (o `precos.json` não cobre
   arma, armadura nem obra), **material sobrenatural** como ponte com Artes e bestiário, **a oficina
   como traço** do personagem em vez de modificador de circunstância, e **colheita e extração**
