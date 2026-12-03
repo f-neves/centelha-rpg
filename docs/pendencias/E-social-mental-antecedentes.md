@@ -48,7 +48,8 @@
   O dente some (o passo de 15 e o de 14, com +4, fecham ambos em 3). A Firula Infeliz que deixa o saldo abaixo de zero derruba um passo
   (o de baixo recomeça em zero; no máximo um passo por gesto; vale o teto de vidro). Os números do Nêmesis: 81 e 42 ficam, o 25 vira 19.
   Capítulo `relacoes-sociais.md`, seção "Os gestos são a moeda"; dado `regras.json` `modoDevagar.nota`.
-- [ ] **E5 · [AUTOR-REGRA] ⚑ O que a leitura revela no modo devagar.** O capítulo dizia "a cada 6 de
+- [x] **E5 · [DECIDIDO 2026-12-03] O que a leitura revela no modo devagar (T66, D-432: a folga diz até onde o olho alcança, em intervalos: com 6, se o passo fecha no próximo intervalo; a cada 6 a mais, um intervalo mais longe; gesto diferente do anunciado, a resposta deixa de valer).** O texto abaixo é o histórico.
+  Histórico: O capítulo dizia "a cada 6 de
   folga, descobre +1 **ponto** do que ainda falta", e ponto era o que faltava para furar a Defesa.
   No modelo novo não há furo: o passo custa **intervalos**. A rodada 85 escreveu "um intervalo do
   que ainda falta", que é a tradução mínima da mesma forma, **e é redação da Executora, não
