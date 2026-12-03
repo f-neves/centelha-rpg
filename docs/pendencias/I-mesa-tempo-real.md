@@ -73,7 +73,7 @@ Medido: 1,1 s do dedo sair do mouse até a peça aparecer na outra tela, uma con
   dele**, a **caixa de acerto vem vazia** do lado dele, o **número de dano só aparece para quem
   enxerga o número**, e o adaptador `sbDoJogador` conhece cinco formas de escrita (nota de
   manutenção, para quando o módulo das Artes ganhar outra).
-- [~] **I11 · [DECIDIR] [GRID-CÓDIGO] A Arte sai no ÚLTIMO Tick, no tabuleiro. PARCIAL em 2026-08-21.** O que entrou
+- [~] **I11 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] A Arte sai no ÚLTIMO Tick, no tabuleiro. PARCIAL em 2026-08-21.** O que entrou
   (§15.6 do `Combate_Tempo.md`): conjurar declara a ação com a anatomia da Arte (Preparo = ciclo − 1,
   Golpe no último Tick), o relógio anda a Velocidade inteira, e o efeito **nasce no Tick do Golpe**
   em vez de na hora do clique; enquanto o relógio não o alcança ele não queima ninguém e não é
@@ -97,7 +97,10 @@ Medido: 1,1 s do dedo sair do mouse até a peça aparecer na outra tela, uma con
   mira e a forma travadas cedo, quem se move durante o Preparo escapa; travadas tarde, não escapa.
   **A marca `[DECIDIR]` entrou em 24/09/2026**: o item carregava a pergunta sem marca, e o contador
   da lista não o via.
-- [~] **I12 · [DECIDIR] [GRID-CÓDIGO] O Grid como copiloto: menos toque, mais escolha. FEITO em 21/08, menos uma decisão de regra.** Medido
+
+  **A parte da Arte está decidida no livro (03/12/2026, prompt 203; D-084):** `regras.json`, `arcano.tempoDaArte`: "Na declaração se compra o tamanho, no Tick do Golpe se dá a forma e a mira. O feiticeiro não fica preso à posição que o inimigo tinha na declaração", no ar desde 86fb96d9. Pela T49, só o Grid diverge (trava a figura na declaração): o que falta é código do Grid refeito, e o item leva a etiqueta [FRENTE RUST]. **A parte do golpe de arma** (acompanhar o alvo que se moveu) foi ao autor com o K27 (pergunta 96) e não se mexe aqui.
+
+- [~] **I12 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Grid como copiloto: menos toque, mais escolha. FEITO em 21/08; a decisão de regra que faltava (a fonte do alcance máximo do arremesso) está tomada na D-072.** Medido
   antes: **um ataque custava seis toques e um número digitado, e só três dos sete eram escolha**; o
   resto era o mestre transcrevendo para o Grid um número que o Grid já tinha. O documento é o
   `Grid_Automacao.md`: a conta do atrito, o princípio (nunca perguntar o que dá para calcular · todo
@@ -160,6 +163,9 @@ Medido: 1,1 s do dedo sair do mouse até a peça aparecer na outra tela, uma con
   Rodada 103 (`docs/simulacao/caixa/103-despacho.md`). A escolha entre as três opções (o `distMax` do
   catálogo, a Força de Arremesso de quem joga com o `RESUMO` carregando, ou calar de vez) continua do
   humano; calar agora só tira da tela o que ninguém escolheu pôr lá.
+
+  **A fonte do alcance máximo do arremesso está decidida (03/12/2026, prompt 203; D-072):** "a distância do catálogo passa a ser a Efetiva por arma, e a Máxima do arremesso vem do FAA e do peso (D-074)"; `/regras/acoes-corpo-e-movimento`: a Máxima é 7 × FAA^0,7 ÷ peso^0,4 metros. O que sobra é dado e Grid: o `distMax` das armas de arremesso em `armas.json` e `combate.alcance.faixas` em `regras.json` (o modelo antigo dos "quartos"). **O dado não se mexeu, porque a mesa o lê:** `src/pages/mesa/grid.astro` importa `src/lib/alcance.ts`, que lê o `distMax` do catálogo e as faixas de `combate.alcance`; mudar um número do dado muda o que a mesa mostra (T21). Por isso a parte do dado e do código leva a etiqueta [FRENTE RUST], e o `distMax` dos arcos e bestas, que a mesa também usa, continua como está.
+
 - [x] **I13 · O Grid no telefone. FEITO em 2026-08-21**, nas sete fases. O tabuleiro cresceu inteiro numa tela de notebook, e as
   oito emendas do I12 foram desenhadas com mouse na mão. Medido na bancada em 21/08, num viewport de
   390×844 com dedo: **456px de mobília antes do tabuleiro (54% da tela)**, a barra da arena quebrando

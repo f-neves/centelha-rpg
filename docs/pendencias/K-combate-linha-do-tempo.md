@@ -536,15 +536,8 @@ revistos por ela.
   (`docs/calibracao/discussao/inventario-limites.md`, grupo a). Não escrever a regra aqui:
   aguardar o texto do autor.
   Fechado em 26/11/2026 (varredura): `combate.md:213-245`: "**Agarrar.** Jogada de ataque: Força ou Destreza + Briga ... contra a Defesa de agarrão"; "**Manter.** A cada 6 Ticks ..."; "Dano do agarrão. 2 × Força + Centelha"; D-019 "Manobra: o modelo novo (agarrar, manter, dano, estados)", D-048, D-081, D-327 (Engolir), D-333. Também `acoes-corpo-e-movimento.md:271` remete para lá, e agora o alvo existe
-- [ ] **K36 · [DECIDIR] [GRID-CÓDIGO] Dano fenômeno (armadura não absorve, só Centelha) não alcança
-  ataque normal de criatura.** Registrado em 29/09/2026, B14 Fase 4, item 7 (Fantasma e
-  Sombra deveriam causar dano fenômeno pelo toque). O mecanismo existe só dentro do motor
-  de Artes do Grid (`danoNoAlvo()`, `src/lib/artes-grid.ts`, parâmetro `materia: null`);
-  não há campo no `ataqueSchema` (`scripts/criatura-schema.mjs`) nem caminho em
-  `combate-resumo.ts`/`lance.ts` (a resolução de ataque NORMAL de criatura, fora do motor
-  de Artes) para um ataque carregar essa marca. Não inventei campo novo. Decidir: criar um
-  campo tipo `fenomeno: true` no ataque e fiar até `resolverGolpe`, ou aceitar que
-  Fantasma/Sombra ficam com o dano físico comum (armadura absorve normal) até essa decisão.
+- [ ] **K36 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Dano fenômeno (armadura não absorve, só Centelha) nas fichas de criatura: o campo existe, falta o Grid ler.**
+  Registrado em 29/09/2026, B14 Fase 4, item 7 (Fantasma e Sombra deveriam causar dano fenômeno pelo toque). **Decidido (C-041, R21):** "Fantasma e Sombra: o dano é fenômeno (armadura não absorve, só a Centelha), como a regra das Artes já prevê"; `/regras/poderes-das-criaturas`: "Incorpóreo. Resiste ao dano físico [...], mas não é imune a ele". **O campo já existe:** `"tipoDano": "fenomeno"` está nas fichas de Fantasma, Sombra, Espectro e Assombração e no schema (`scripts/criatura-schema.mjs`, linha 44). O texto antigo deste item dizia que não havia campo no `ataqueSchema`: estava velho. **O que falta é só o Grid (e a mesa) tratarem o valor `fenomeno`**: o mecanismo existe no motor de Artes do Grid (`danoNoAlvo()`, `src/lib/artes-grid.ts`, parâmetro `materia: null`) e a resolução de ataque normal de criatura (`lance.ts`) carrega o `tipoDano`; ligar uma coisa à outra é código do Grid refeito, para a frente Rust (T53). Corrigido em 03/12/2026, prompt 203.
 - [ ] **K37 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra
   também o FEITO.** Registrado em 01/10/2026, B14 Fase 5b, Adendo 2, rodando a bancada de
   desafio. A Guarda sob pressão escrita diz "cada ataque que você FAZ OU RECEBE reduz sua

@@ -2123,6 +2123,12 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T104; prompt 197-decisoes; pergunta 63b, lote 07.
 - Estado: aplicada no ramo `decisoes-quase-acerto-armas`. Com a T103, a B25 fecha.
 
+### D-471 · Prompt 203: I11 (a parte da Arte), I12 e K36 já estavam decididos; saem como frente Rust, e duas pontas de texto viram pergunta [tags: pendencias, grid, rust, i11, i12, k36, d-072, d-084, c-041]
+- Data: 2026-12-03
+- Decisão: registro, sem decisão nova do autor (prompt 203 das Decisões). I11, a parte da Arte: decidida no livro (`regras.json`, `arcano.tempoDaArte`, D-084: "Na declaração se compra o tamanho, no Tick do Golpe se dá a forma e a mira"); só o Grid diverge, e o item leva `[FRENTE RUST]`; a parte do golpe de arma foi ao autor com o K27 (pergunta 96). I12: decidido na D-072 (a Máxima do arremesso vem do FAA e do peso); o dado (`distMax` das armas de arremesso em `armas.json`, `combate.alcance.faixas` em `regras.json`) NÃO foi mexido, porque a mesa o lê (`grid.astro` importa `src/lib/alcance.ts`): a parte do dado e do código leva `[FRENTE RUST]`. K36: decidido (C-041, R21); o campo `tipoDano: "fenomeno"` já existe nas fichas de Fantasma, Sombra, Espectro e Assombração e no schema; o texto da K36, que dizia que não havia campo, foi corrigido, e falta o Grid ler o valor (`[FRENTE RUST]`). Duas pendências [DECIDIR] novas, sem mudar texto: D22 (a Fortaleza Mental não diz quanto dura) e D23 (a última frase da Imortalidade Tênue pode valer também depois do uso do dia).
+- Origem: prompt 203-decisoes.
+- Estado: aplicada no ramo `decisoes-frente-rust-2`.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
