@@ -71,12 +71,14 @@ O que mais move uma relação são **feitos**, não conversa. Cada um empurra um
 | Um serviço grande, defender você em público | +2 | Um insulto público, um prejuízo | −2 |
 | | | Ter sido controlado e perceber | −2 |
 | Salvar a vida, um sacrifício pesado | +3 | Uma traição | −3 |
-| | | Uma traição grave | −4 |
+| Coração nas Mãos (Técnica da Voz de Mel), uma vez por alvo | +3 | Uma traição grave | −4 |
 | | | O imperdoável (matar quem ele ama, arruiná-lo) | −5 |
 
 **Ter sido controlado e perceber** conta quando um efeito contra a Defesa Mental (uma ordem obedecida sem querer, uma emoção plantada; Cap. XI) é percebido pelo alvo: quando o efeito acaba e ele se lembra, ou quando alguém lhe conta, e o Mestre decide.
 
 Vale uma vez por controle, e vale para quem controlou, não para quem só convenceu: persuasão e sedução que passaram pelo juízo do alvo não contam, porque ali ele continuou dono da decisão. É ato: salta na hora, sem rolar, e atravessa o teto de vidro.
+
+**O Coração nas Mãos** (Técnica de nível 5 da Voz de Mel) é a jogada que move a régua: um Ataque Social contra a Defesa Social do alvo e, passando, vale como o ato de **+3**, uma vez por alvo, e o "uma vez" não volta depois de uma traição. Como a jogada passa pelo juízo do alvo, o "ter sido controlado e perceber" (−2) não vale quando ele descobre. A relação esfria como qualquer outra.
 
 A fronteira entre **ato** e **gesto** é uma pergunta só: *"este feito muda como ela te vê, sozinho?"*. Se muda, é ato, e vale o salto da tabela, na hora, sem rolar nada. Se apenas **ajuda** a mudar, é gesto: um presente, um favor pequeno, uma cortesia, uma desfeita, uma grosseria.
 
@@ -312,7 +314,7 @@ Quantos intervalos a Força de Vontade do alvo compra, com o pretendente empilha
 
 Leia a tabela de baixo para cima: contra alvo forte a resistência **empata em todas as colunas**, porque o excedente nunca chega a 6 e o custo nunca sai de 1. Quem resiste por muita Compostura já resistia pelo Tempo do passo; segurar com Força de Vontade é o que salva quem era fácil.
 
-**A leitura** ("já é o suficiente?") continua rolando dado, e **exige acesso ao alvo**: você rola **Perspicácia + Empatia** contra a Defesa Social dele: a **com dado**, e **sem o termo da história**, porque ler não aquece nem esfria o vínculo, e o termo só existe em cima de um ataque que rema contra ou a favor do que o alvo já sente. No sucesso você sabe **se o passo já caiu**; a cada **6 de folga**, o Mestre te diz **um intervalo** do que ainda falta. O cortejo é confiável e a leitura não é: ler mal faz parar cedo, ou gastar gesto à toa.
+**A leitura** ("já é o suficiente?") continua rolando dado, e **exige acesso ao alvo**: você rola **Perspicácia + Empatia** contra a Defesa Social dele: a **com dado**, e **sem o termo da história**, porque ler não aquece nem esfria o vínculo, e o termo só existe em cima de um ataque que rema contra ou a favor do que o alvo já sente. No sucesso você sabe se o passo já caiu. Com 6 de folga, o Mestre diz também se o passo fecha no próximo intervalo, com o gesto que você disser que vai dar; a cada 6 a mais, o olho alcança um intervalo mais longe (com 12, se fecha em até dois; com 18, em até três). Se você der um gesto diferente do anunciado, a resposta deixa de valer. O cortejo é confiável e a leitura não é: ler mal faz parar cedo, ou gastar gesto à toa.
 
 O cortejo não concede pedido: o que ele faz é **andar a régua**, um passo por vez, respeitando o **teto de vidro** (±2 para o que acumula) e o **favor alugado**. Pedido é a régua que responde, e ela responde depois.
 
@@ -328,6 +330,6 @@ O cortejo não concede pedido: o que ele faz é **andar a régua**, um passo por
 - **A história pesa:** remar contra o que o alvo já sente soma o nível à Defesa Social dele; remar a favor subtrai. ×1, sem teto (o próprio ±6 já é o limite). Zera no Neutro.
 - **Combate Social:** Ataque = [(Influência+Habilidade)/2]d6 (+2 ímpar) + Acerto da Abordagem + 2 × mín(Centelha, Habilidade), contra a Defesa Social (o número da ficha, mais o termo da história somado na hora, acima); quando a aparência importa, some o modificador da Aparência; **Margem** = [(atk−def)/6]. Iniciativa = 1d6 + Perspicácia + Sociabilidade, sem Centelha.
 - **Resistir:** para não ceder, gaste **1 + Margem** de Força de Vontade no lance (**teto 4**; é um pagamento, fora do limite de 1 ponto por ação); se não pagar, cede o ponto e o pedido chega **Margem** níveis acima. Não vale contra leitura (o +4 antes do teste vale).
-- **Influência Estendida** (o modo devagar, sem dado): Ataque parado = Influência + Habilidade; Defesa parada = Compostura + Sociabilidade + 2 × mín(Centelha, Sociabilidade) + termo da régua; **Tempo do passo = máx(1, ⌈(defesa − ataque) ÷ (1 + gesto)⌉)**, em intervalos de **8 dias ×½ ×1 ×2 ×4** pela longevidade de quem corteja. Gestos 0/+1/+2/+4, **um por intervalo**. Quem resiste paga **1 + [máx(0, ataque + gesto do intervalo − defesa) ÷ 6]** de Força de Vontade por intervalo (teto 4 por intervalo), e essa Força de Vontade fica **presa** até o cortejo acabar. Leitura vs Defesa Social (a com dado) para saber quanto falta.
+- **Influência Estendida** (o modo devagar, sem dado): Ataque parado = Influência + Habilidade; Defesa parada = Compostura + Sociabilidade + 2 × mín(Centelha, Sociabilidade) + termo da régua; **Tempo do passo = máx(1, ⌈(defesa − ataque) ÷ (1 + gesto)⌉)**, em intervalos de **8 dias ×½ ×1 ×2 ×4** pela longevidade de quem corteja. Gestos 0/+1/+2/+4, **um por intervalo**. Quem resiste paga **1 + [máx(0, ataque + gesto do intervalo − defesa) ÷ 6]** de Força de Vontade por intervalo (teto 4 por intervalo), e essa Força de Vontade fica **presa** até o cortejo acabar. Leitura vs Defesa Social (a com dado): no sucesso você sabe se o passo já caiu; com 6 de folga, se fecha no próximo intervalo, com o gesto que você disser que vai dar; a cada 6 a mais, o olho alcança um intervalo mais longe (com 12, até dois; com 18, até três). Gesto diferente do anunciado: a resposta deixa de valer.
 - **Ameaça, Chantagem, Ruptura, Rumor:** Ataque Social ou Longa como os outros. A Chantagem exige um Segredo e o gasta; vencer feio e o boato descem 1 passo e param em −2.
 - **Interrogar:** Ataque Social, Influência + Interrogatório, contra a Defesa Social; a pergunta é o pedido, medido a partir da relação, e segurar a língua é o Resistir (1 + Margem de Força de Vontade, teto 4). O prisioneiro hostil só fala sob tortura, por ato ou diante de interrogador muito forte. Tortura: só os testes de corpo e de Convicção de quem a sofre.
