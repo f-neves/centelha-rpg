@@ -463,7 +463,8 @@ limitações conhecidas, que são as três de baixo.
     armas do catálogo no Tamanho, as 6 rochas, tridente, florete, forcado e a Besta Média do merfolk. Falta o preço, na revisão econômica.
   - **12/11/2026 (I2, D-372):** a Glaive Serrilhada virou a Glaive (`glaive`), sem Sangramento; o preço fica o da Alabarda
     (280 pc) até a revisão econômica.
-- [ ] **B25 · [AUTOR-REGRA] Quem empunha arma de outro tamanho: a regra por peso e Força (G4, D-366).** Registrado em 07/11/2026.
+- [x] **B25 · [DECIDIDO 2026-12-03] Quem empunha arma de outro tamanho: a regra por peso e Força (T103 e T104, D-464 e D-465: até P ÷ 20 com duas mãos e P ÷ 40 com uma; o peso da arma de outro tamanho, ×2 por categoria acima de Médio e metade abaixo).** O texto abaixo é o histórico.
+  Histórico: **Quem empunha arma de outro tamanho: a regra por peso e Força (G4, D-366).** Registrado em 07/11/2026.
   A regra por peso e Força para empunhar arma de outro tamanho: a faixa de peso que cada Força consegue usar, sobre o peso que o
   catálogo já tem (D-366). Por ora o livro diz "Quem empunha" (Cap. XIII): a arma fica um degrau mais leve para quem é uma
   categoria maior, e um mais pesada para quem é uma menor; além da Pesada, o Mestre julga.

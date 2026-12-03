@@ -2116,6 +2116,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T103; prompt 196-decisoes; pergunta 63a, lote 07.
 - Estado: aplicada no ramo `decisoes-quase-acerto-armas`. Com a T104, a B25 fecha.
 
+### D-465 · T104: o peso da arma de outro tamanho: o dobro por categoria acima de Médio, a metade por categoria abaixo [tags: armas, tamanho, peso, t104, b25]
+- Data: 2026-12-03
+- Decisão (autor): (03/12/2026, 16:21, pelo site do GitLab) "recomendado".
+- Contexto: em "Armas de outro tamanho" (`armas-e-armaduras.md`): "O peso também muda: o dobro por categoria acima de Médio e a metade por categoria abaixo. O montante de um Grande pesa 5,6 kg; o de um Enorme, 11,2 kg." (o montante do catálogo pesa 2,8 kg). Uma arma Enorme pesa ×4, e uma Colossal ×16 (da pergunta). O peso da arma da criatura sai do catálogo, sem campo novo.
+- Origem: DECISOES-AUTOR.md, T104; prompt 197-decisoes; pergunta 63b, lote 07.
+- Estado: aplicada no ramo `decisoes-quase-acerto-armas`. Com a T103, a B25 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
