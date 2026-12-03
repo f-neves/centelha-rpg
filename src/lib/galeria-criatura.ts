@@ -15,6 +15,23 @@
 
 export const MAX_NO_CARROSSEL = 8;
 
+/** Rola até o elemento na hora, sem a rolagem suave do `html { scroll-behavior: smooth }` (global.css), que deixaria a página andando
+    sob o ponteiro e faria o clique seguinte cair em outro lugar. O CSS global não muda: o modo vai no próprio pedido de rolagem. */
+export function rolarJa(el: HTMLElement) {
+  try { el.scrollIntoView({ block: 'nearest', behavior: 'instant' as ScrollBehavior }); }
+  catch { // navegador que não aceita 'instant': desliga o suave só durante este salto
+    const html = document.documentElement; const antes = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto'; el.scrollIntoView({ block: 'nearest' }); html.style.scrollBehavior = antes;
+  }
+}
+
+/** Devolve o foco ao elemento (a lupa da criatura em que se fechou) com a página já no lugar, sem rolagem suave. */
+export function devolverFocoJa(el: HTMLElement | null | undefined) {
+  if (!el) return;
+  rolarJa(el);
+  el.focus({ preventScroll: true });
+}
+
 /** [arquivo, mini, legenda, sexo], como o card grava em `data-galeria`. A legenda é só o `alt` (D-400): nunca aparece escrita. */
 type ItemCard = [string, string, string, string | null];
 export interface DadosGaleria { base: string; total: number; itens: ItemCard[]; }
@@ -147,7 +164,7 @@ export function criarGaleria(deps: DepsGaleria) {
     minis.textContent = '';
     grade.textContent = '';
     if (!deps.telaCheiaAberta()) document.body.style.overflow = '';
-    if (!semFoco) abridor?.focus?.();
+    if (!semFoco) devolverFocoJa(abridor);
   }
 
   // Setas da tela e das miniaturas

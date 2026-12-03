@@ -506,6 +506,8 @@ const opcoesEditor = {
   .gal-caixa { width: min(980px, 100%); max-height: calc(100vh - 2rem); overflow: auto; background: var(--panel); border: 1px solid var(--panel-border); border-radius: var(--r-lg); padding: .8rem 1rem 1rem; box-shadow: 0 18px 50px rgba(0,0,0,.5); }
   .gal-topo { display: flex; align-items: center; gap: .8rem; margin-bottom: .6rem; }
   /* Trocar de criatura dentro do visor (carrossel e tela cheia): dois botões lado a lado, alvo de toque de 2,75 rem. */
+  /* Ao devolver o foco à lupa, a rolagem 'nearest' a deixava rente à borda: no alto, sob a barra fixa do celular (o clique caía no botão de busca); embaixo, sob o botão flutuante de voltar ao topo. */
+  .arte-lupa { scroll-margin: 4rem 0 5.5rem; }
   .crt-nav { display: flex; gap: .5rem; width: 100%; margin: 0 0 .6rem; }
   .crt-btn { flex: 1 1 0; min-width: 0; min-height: 2.75rem; display: flex; flex-direction: column; justify-content: center; gap: .05rem; padding: .25rem .7rem; border: 1px solid var(--panel-border); background: var(--bg); color: var(--ink); border-radius: var(--r-sm); cursor: pointer; font: inherit; }
   .crt-ant { align-items: flex-start; text-align: left; } .crt-prox { align-items: flex-end; text-align: right; }
@@ -1080,7 +1082,7 @@ const opcoesEditor = {
     const c = cardDoVisor;
     if (!c || galeria.aberta()) return;
     const lupa = c.querySelector<HTMLElement>('.arte-lupa');
-    if (lupa) lupa.focus(); else c.scrollIntoView({ block: 'nearest' });
+    if (lupa) devolverFocoJa(lupa); else rolarJa(c);
   }
   NAV.gal.ant.addEventListener('click', () => navegar(-1));
   NAV.gal.prox.addEventListener('click', () => navegar(1));
@@ -1093,5 +1095,5 @@ const opcoesEditor = {
     else if (e.key === 'ArrowRight') { e.preventDefault(); navegar(1); }
   });
   import { escolhaDe, alternarImagem } from '../lib/imagem-escolhida';
-  import { criarGaleria } from '../lib/galeria-criatura';
+  import { criarGaleria, devolverFocoJa, rolarJa } from '../lib/galeria-criatura';
 </script>

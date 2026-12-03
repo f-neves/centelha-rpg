@@ -283,6 +283,50 @@ try {
     check(filtrada.antDesabNaPrimeira && filtrada.proxDesabNaUltima && filtrada.volta === filtrada.total - 1, 'com o filtro, o primeiro e o último da lista filtrada travam os botões, e dá para voltar');
     await pn.screenshot({ path: path.join(SHOTS, `navegar-${rotulo}-filtrada.png`) });
     await pn.keyboard.press('Escape'); await esperar(150);
+
+    // 7) fechar o visor NÃO rola a página de forma suave. O `html` tem scroll-behavior: smooth, e o foco devolvido à lupa da
+    // criatura em que se fechou rolava a página, por centenas ou milhares de pixels, sob o ponteiro: o clique seguinte caía em
+    // outro lugar. Aqui o visor é aberto longe e navegado até uma ficha com carrossel (a rolagem de volta é grande), fecha-se
+    // com Esc e clica-se na lupa dessa ficha 0 ms e 250 ms depois: tem de abrir ESSA criatura, e a rolagem já tem de estar no
+    // lugar final logo depois do Esc.
+    await pn.evaluate(() => { const q = document.querySelector('[data-bf="q"]'); q.value = ''; q.dispatchEvent(new Event('input', { bubbles: true })); });
+    await esperar(200);
+    let ciclos = 0, abriuCerta = 0, abriuOutra = 0, naoAbriu = 0, rolouDepoisDoEsc = 0, distanciaMax = 0;
+    for (let n = 0; n < 8; n++) {
+      const atraso = n % 2 === 0 ? 0 : 250;
+      const dir = n % 4 < 2 ? 'ant' : 'prox';              // para trás até a primeira ficha com carrossel, ou para a frente até a seguinte
+      const k = dir === 'ant' ? 70 + n * 9 : 60 + n * 9;
+      await pn.evaluate((k) => { document.documentElement.style.scrollBehavior = 'auto'; const c = window.__vis()[k]; c.scrollIntoView({ block: 'center' }); document.documentElement.style.scrollBehavior = ''; window.__k = k; }, k);
+      await esperar(150);
+      await pn.evaluate(() => { const c = window.__vis()[window.__k]; (c.querySelector('.arte-lupa') || c.querySelector('.arte img[data-full]')).click(); });  // abrir não é o que se testa
+      await esperar(250);
+      const comecou = await pn.evaluate(() => window.__tit().d !== null);
+      if (!comecou) continue;                               // ficha de duas imagens antigas: o clique troca a imagem em vez de abrir o visor
+      const yAbertura = await pn.evaluate(() => window.scrollY);
+      const chegou = await pn.evaluate((dir) => { let i = 0; while (window.__tit().d !== 'gal' && !window.__btn(dir).disabled && i++ < 400) window.__btn(dir).click(); return { d: window.__tit().d, t: window.__tit().t }; }, dir);
+      if (chegou.d !== 'gal') { await pn.keyboard.press('Escape'); await esperar(300); continue; }
+      await pn.keyboard.press('Escape');
+      const y0 = await pn.evaluate(() => window.scrollY);
+      const alvo = await pn.evaluate((nome) => {
+        const c = [...document.querySelectorAll('.besta')].find((x) => x.dataset.nome === nome);
+        const l = c?.querySelector('.arte-lupa'); if (!l) return null;
+        const r = l.getBoundingClientRect();
+        return { x: r.left + r.width / 2, y: r.top + r.height / 2, dentro: r.top >= -2 && r.bottom <= window.innerHeight + 2 && r.left >= 0 && r.right <= window.innerWidth };  // a lupa fica rente à borda ('nearest'): 2 px de folga para a fração
+      }, chegou.t);
+      if (!alvo || !alvo.dentro) { naoAbriu++; ciclos++; await esperar(300); continue; }
+      if (atraso) await esperar(atraso);
+      const y1 = await pn.evaluate(() => window.scrollY);
+      distanciaMax = Math.max(distanciaMax, Math.abs(y0 - yAbertura));
+      if (Math.abs(y1 - y0) > 1) rolouDepoisDoEsc++;
+      await pn.mouse.click(alvo.x, alvo.y); await esperar(450);
+      const r = await pn.evaluate(() => (document.getElementById('galeria').hidden ? null : document.getElementById('gal-nome').textContent));
+      ciclos++;
+      if (!r) naoAbriu++; else if (r === chegou.t) abriuCerta++; else abriuOutra++;
+      await pn.keyboard.press('Escape'); await esperar(200);
+    }
+    check(ciclos >= 4, `o roteiro do Esc rodou ${ciclos} ciclos válidos (a página voltou a andar até ${distanciaMax} px entre a abertura e o Esc)`);
+    check(rolouDepoisDoEsc === 0, `a rolagem já estava no lugar final logo depois do Esc, sem rolagem suave (${rolouDepoisDoEsc} de ${ciclos} andaram depois)`);
+    check(abriuOutra === 0 && naoAbriu === 0 && abriuCerta === ciclos, `o clique logo depois do Esc (0 ms e 250 ms) abriu a criatura clicada em ${abriuCerta} de ${ciclos}, nunca outra (${abriuOutra}) nem nenhuma (${naoAbriu})`);
     await pn.close();
   }
 } catch (e) {
