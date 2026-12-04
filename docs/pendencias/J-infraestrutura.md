@@ -25,7 +25,7 @@
   (Resend/Brevo têm faixa grátis), que **exige domínio próprio** para publicar SPF, DKIM e
   DMARC. Detalhe em `Dominio.md` seção 12.1. É o único ganho técnico da compra que se paga
   sozinho, e conserta um defeito que já existe hoje.
-- [ ] **J2 · [AUTOR-REGRA] Qual hospedeiro.** `Migracao_Astro7.md` seção 4 e `Migracao_Dominio.md`
+- [ ] **J2 · [DECIDIR] [ESPERA: a fase final do Rust (R7), quando tudo estiver pronto; quem move: o autor] Qual hospedeiro.** Decidido em 03/12/2026 (T118, D-483): a escolha do domínio e do hospedeiro fica para quando tudo estiver pronto, e o site que vai ser hospedado é o feito em Rust (o em React não precisa de hospedeiro próprio). Autor: "dominio e hospedagem que vamos escolher quando tudo estiver pronto, o site que vai ser hospedado é o feito em Rust, então não temos que nos preocupar com o feito em REact". A pergunta volta na fase final do Rust (a do aceite e do domínio, R7), com os planos dos hospedeiros conferidos naquele dia; nada de configuração, DNS ou hospedagem agora. Texto anterior: `Migracao_Astro7.md` seção 4 e `Migracao_Dominio.md`
   seção 2.1. Com J1 decidido, a sugestão é **Cloudflare Pages com a zona na Cloudflare**
   (`centelha.rec.br` é ápice, e ápice não aceita CNAME · a Cloudflare resolve com *flattening*;
   o domínio segue comprado no Registro.br, só o DNS muda de casa). Netlify serve com a zona
@@ -88,7 +88,7 @@
   existe, esta família volta na próxima renomeação.
   Fechado em 26/11/2026 (varredura): A-029 (24/09/2026): "o termo do verbete `perfuracao` passa a 'Nível de Perfuração' e a palavra solta 'Perfuração' deixa de casar o autolink". `dist\ref-index.json` (26/11, 11:00): `perfuracao` com termo "nível de perfuração". Resta a pergunta "existe portão para link automático?": não existe (`test-links-base.mjs` só confere prefixo de base). Melhoria opcional, vira parte do J12
 
-- [ ] **J12 · [AUTOR-REGRA] Os apelidos ambíguos do glossário: 99 links errados em oito linhas, depois
+- [x] **~~J12 · [AUTOR-REGRA] Os apelidos ambíguos do glossário: 99 links errados em oito linhas, depois~~ DECIDIDA (T119, D-484), em 2026-12-04, só no que a T119 trata: "esquiva" saiu dos apelidos da Defesa; os outros apelidos seguem na J20:**
   do conserto da Compostura e do "alvo", depois de tirar o "Nível" (J16), e depois da correção da
   página `artes` (109).** Levantado em 25/09/2026, na rodada 108, recontado em 25/09/2026 (o
   "Nível" saiu para a J16) e de novo na rodada 109: a Revisora achou que `dist/artes/index.html` é
@@ -138,7 +138,7 @@
   cheia; ela percorre o `main` inteiro de novo, só evita duplicata). Decidir se e onde chamar essa
   2ª passada semeada (candidato: fim de `montarAosPoucos`, quando `restam` chega a zero).
 
-- [ ] **J14 · [AUTOR-REGRA] "Margem" nomeia duas grandezas: a Margem do verbete e a Margem de
+- [x] **~~J14 · [AUTOR-REGRA] "Margem" nomeia duas grandezas: a Margem do verbete e a Margem de~~ DECIDIDA (T119, D-484), em 2026-12-04: a Margem de Quase-Acerto ganhou verbete próprio:**
   Quase-Acerto.** Levantado em 25/09/2026, na medição da J12 (`108-revisora.md` §6). Dos 20 links
   errados da linha Margem ← "Margem", 15 são "Margem de Quase-Acerto" (`regras/quase-acerto`,
   `mesa/referencia`, `armas-e-armaduras`: "Margem de QA = Bônus QA da arma + Bônus QA da
@@ -146,7 +146,7 @@
   108), não entra na conta da J12**: essa família (palavra com dois donos no GLOSSÁRIO) não cobre o
   caso de uma palavra que nomeia duas grandezas do SISTEMA. Decidir se a Margem de Quase-Acerto
   ganha entidade própria no glossário, ou outra saída.
-- [ ] **J15 · [AUTOR-REGRA] "nível" no sentido da Arte: 202 links, fora da conta da J12.** Levantado em
+- [x] **~~J15 · [AUTOR-REGRA] "nível" no sentido da Arte: 202 links, fora da conta da J12.~~ DECIDIDA (T120, D-485), em 2026-12-04: o verbete virou "Nível de Técnica" e a palavra solta deixou de ser link:** Levantado em
   25/09/2026, na medição da J12 (`108-revisora.md` §6, "à parte"), recontado na 109 (227 → 202,
   mesma correção da página `artes` contada duas vezes desde a 104, `109-revisora.md` §2). O verbete
   Nível descreve a Técnica ("faixa de poder de uma Técnica, 1 a 6, o nível N exige Centelha ≥ N"); a
@@ -155,7 +155,7 @@
   de personagem. Pelo texto de hoje do verbete, estão fora do que ele cobre; o caso é "misto", como
   na 104, e quem decide se o verbete deve passar a cobrir a Arte também é o humano. **Por decisão do
   humano (rodada 108), fica fora de toda soma da J12** até essa decisão.
-- [ ] **J16 · [AUTOR-REGRA] "Nível" é o nome do próprio verbete, usado como palavra comum em todo o
+- [x] **~~J16 · [AUTOR-REGRA] "Nível" é o nome do próprio verbete, usado como palavra comum em todo o~~ DECIDIDA (T120, D-485), em 2026-12-04: o verbete virou "Nível de Técnica" e a palavra solta deixou de ser link:**
   sistema: 125 links errados, fora da conta da J12.** Levantado em 25/09/2026, na medição da J12
   (`108-revisora.md` §6), reclassificado a pedido do humano na mesma sessão. **Diferença para a J14
   e a J15:** a Margem de QA e o "nível" da Arte são cada um UMA grandeza específica que rivaliza
@@ -215,3 +215,4 @@
 
 ---
 
+- [ ] **J20 · [AUTOR-REGRA] Os apelidos do glossário que ainda ligam ao verbete errado (T119, D-484, 04/12/2026).** Depois de "esquiva" sair da Defesa, restam Ticks ← "velocidade", Valor Passivo ← "passiva", Técnica ← "poder" e Firula ← "manobra", sem forma comum; a T119 deixou esses quatro para outra pergunta.

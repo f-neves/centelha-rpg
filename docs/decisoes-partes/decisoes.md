@@ -2192,6 +2192,34 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T144 (e T117); prompt 236-decisoes; pergunta 77b, lote 13.
 - Estado: aplicada no ramo `decisoes-armas-precos`. A H3 fecha.
 
+### D-483 · T118: domínio e hospedagem escolhidos só quando tudo estiver pronto; o site hospedado é o do Rust [tags: hospedagem, dominio, rust, j2, t118]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:23, pelo site do GitLab) "dominio e hospedagem que vamos escolher quando tudo estiver pronto, o site que vai ser hospedado é o feito em Rust, então não temos que nos preocupar com o feito em REact".
+- Contexto: a opção 3 da pergunta ("Escolher só quando o Rust estiver pronto"): a pergunta volta na fase final do Rust (a do aceite e do domínio, R7), com os planos dos hospedeiros conferidos naquele dia. O J2 passa a ESPERA, ligado ao R7. Só registro: nada de configuração, DNS ou hospedagem agora.
+- Origem: DECISOES-AUTOR.md, T118; prompt 210-decisoes; pergunta 79, lote 09.
+- Estado: aplicada no ramo `decisoes-glossario-nomes`. O J2 segue aberto, como ESPERA.
+
+### D-484 · T119: "esquiva" sai dos apelidos da Defesa no glossário, e a Margem de Quase-Acerto ganha verbete [tags: glossario, autolink, esquiva, quase-acerto, t119, j12, j14]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:24, pelo site do GitLab) "recomendado".
+- Contexto: "bloqueio" fica como apelido da Defesa; "esquiva" sai (os links errados caem, e os 8 certos, onde ela é a Defesa, deixam de existir). O verbete novo "Margem de Quase-Acerto" (id `margem-qa`) liga só pelo nome inteiro e por "Margem de QA"; a definição vem do capítulo do Quase-Acerto (Bônus QA da arma + Bônus QA da armadura do alvo; erro menor ou igual a ela é raspão; regra opcional, D-463). Os outros apelidos que erram (Ticks por "velocidade", Valor Passivo por "passiva", Técnica por "poder", Firula por "manobra") ficam para outra pergunta (J20).
+- Origem: DECISOES-AUTOR.md, T119; prompt 211-decisoes; pergunta 80a, lote 09.
+- Estado: aplicada no ramo `decisoes-glossario-nomes`. J12 e J14 fecham.
+
+### D-485 · T120: o verbete "Nível" do glossário vira "Nível de Técnica" [tags: glossario, autolink, nivel, t120, j15, j16]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:24, pelo site do GitLab) "recomendado".
+- Contexto: o verbete `banda` passa a ter o termo "Nível de Técnica" e liga só pelo nome inteiro, como o "Nível de Perfuração" da A-029; a palavra "nível" solta deixa de ser link (os 125 links errados do J16 e os 202 do J15 caem de uma vez). O "nível da Arte" fica sem link. Os apelidos antigos do verbete ("faixa de poder", "banda") não foram tocados. Conferi os capítulos, as páginas e os dados em busca de texto que cite "Nível" como termo do glossário: não há.
+- Origem: DECISOES-AUTOR.md, T120; prompt 212-decisoes; pergunta 80b, lote 09.
+- Estado: aplicada no ramo `decisoes-glossario-nomes`. J15 e J16 fecham.
+
+### D-486 · T122: os nomes dos degraus 7 a 12 da Centelha: Ascendido, Patrono, Potestade, Titã, Divindade, Primordial [tags: centelha, degraus, nomes, t122, m-08b]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:27, pelo site do GitLab) "7 Ascendido,8 Patrono,9 Potestade,10 Titã,11 Divindade,12 Primordial.".
+- Contexto: os nomes do autor trocam o "Divino · a nomear" em `regras.json` (`escalaCentelha`, e a marca `provisorio` dos seis degraus sai, e a nota `notaEscalaCentelha` deixa de dizer que são provisórios) e em `/regras/centelha` (o quadro "O teto do jogador é 6": a frase "ainda não foram escolhidos" diz os seis nomes). A mesa (`/mesa/referencia`) lê o mesmo `rotulo` e mostra os nomes novos sozinha. Conferi onde mais o degrau aparece: a ficha e o bestiário não gravam o rótulo.
+- Origem: DECISOES-AUTOR.md, T122; prompt 214-decisoes; pergunta 83, lote 10.
+- Estado: aplicada no ramo `decisoes-glossario-nomes`. A M-08b (item dos documentos do Jogador novo, sem linha em `docs/pendencias`) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
