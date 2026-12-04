@@ -18,7 +18,7 @@
     {
       "id": "imobilizado", "nome": "Imobilizado", "icone": "⛓", "grupo": "posicao", "cor": "perigo",
       "defesa": -4, "zeraDefesa": true,
-      "nota": "Imobilizar, amarrado, preso em gelo: não age, nem com Firula; Esquiva e Bloqueio 0 (livro, Combate Físico; não a Defesa de agarrão). O Grid e a aba Combate ainda aplicam −4, até lerem a marca de Defesa zerada.",
+      "nota": "Chave de Braço, amarrado, preso em gelo: não age, nem com Firula; Esquiva e Bloqueio 0 (livro, Combate Físico; não a Defesa de agarrão). O Grid e a aba Combate ainda aplicam −4, até lerem a marca de Defesa zerada.",
       "fonte": "combateTatico · surpreso, cego ou imobilizado"
     },
     {

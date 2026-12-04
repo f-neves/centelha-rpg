@@ -2263,6 +2263,41 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T122; prompt 214-decisoes; pergunta 83, lote 10.
 - Estado: aplicada no ramo `decisoes-glossario-nomes`. A M-08b (item dos documentos do Jogador novo, sem linha em `docs/pendencias`) fecha.
 
+### D-487 · T123: três Técnicas com nome de termo do livro: Centelha vira Fole, Proeza do Destino vira Tente novamente, Porte vira Envergadura [tags: tecnicas, nomes, t123, v-1e-d19]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 09:09, pelo site do GitLab) "Centelha -> Fole Proeza do Destino -> Tente novamente Porte -> Envergadura".
+- Contexto: em `tecnicas.json`, o `nome` da Técnica Centelha (Brasa 1) passa a Fole; o de Proeza do Destino (Presságio 5), a Tente novamente (grafia do autor, com n minúsculo); o de Porte (Semblante 1), a Envergadura. Os `id` ficam (`centelha`, `caminho-do-destino`, `porte`), e por isso o "Requer" das Técnicas que as exigem (Incitar, Inflamar, Discurso Ardente e Atear o Ânimo; Olho do Oráculo; Olhar Severo, Imponência, Aura de Comando e Olhar que Cala) se atualiza sozinho, pelo nome. Frases à mão: "Soma com a Proeza do Destino" (Reflexos Premonitórios e Olho do Oráculo) passa a "Soma com Tente novamente". Conferi os capítulos, as páginas e os dados: nenhum outro texto cita essas Técnicas pelo nome velho.
+- Origem: DECISOES-AUTOR.md, T123; prompt 215-decisoes; pergunta 84a, lote 10.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`. V-1e-D19 (com D40 e D46 da Veterana, sem linha em `docs/pendencias`) fecha.
+
+### D-488 · T124: as três Técnicas de nome repetido da proposta 1: Leitor de Almas vira Conhecer por Inteiro, Disfarce vira Caracterização, Imobilizar vira Chave de Braço [tags: tecnicas, nomes, t124, v-1e-d15]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 09:16, pelo site do GitLab) "opção 2" (contra a recomendada).
+- Contexto: a opção 2 inclui as três da proposta 1 e as sete com o nome da própria Proeza; este registro aplica **só as três** (as sete são a T145, D-491). Em `tecnicas.json`, o `nome` de Leitor de Almas (Leitura Fria 6) passa a Conhecer por Inteiro, o de Disfarce (Camaleão 1), a Caracterização, e o de Imobilizar (Agarrão do Urso 1), a Chave de Braço; os `id` ficam, e o "Requer" (Identidade Falsa não, que exige Disfarce Rápido; Mudar de Cara, Misturar-se, Segunda Pele e Sumir na Multidão; Escudo de Carne e Dominar) se atualiza pelo nome. Frases à mão em `combate.md` ("a Técnica Chave de Braço e as parecidas", "A Chave de Braço cobra a manutenção"). A Habilidade Disfarce, a Proeza Leitor de Almas (Perspicácia) e o estado Imobilizado não mudam. Correção da Revisora (d7758b29): a nota do estado Imobilizado em `condicoes.json` citava a Técnica pelo nome velho e passou a "Chave de Braço, amarrado, preso em gelo: ..." (só o texto). Os pares quase iguais ficam.
+- Origem: DECISOES-AUTOR.md, T124; prompt 216-decisoes; pergunta 84b, lote 10.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`. A V-1e-D15 fecha com a T145. Os nomes dos poderes de criatura que citam a Técnica Imobilizar (Besta Deslocadora, Corujurso, Salamandra) trocam no mesmo commit, pelo editor B3.
+
+### D-489 · T128: a Técnica do punho médio se chama Punhos Temperados [tags: tecnicas, nomes, t128, t61]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:55, pelo site do GitLab) "recomendado".
+- Contexto: a Técnica "Punho como Arma Média" (Punho de Ferro 1, T61) passa a Punhos Temperados (o plural da proposta, porque são as duas mãos). O `id` fica (`punho-como-arma-media`); as duas frases de `combate.md` que a citam (a linha "Par de médias" da tabela e o parágrafo do par) trocam à mão; a mensagem de um teste que citava o nome velho também.
+- Origem: DECISOES-AUTOR.md, T128; prompt 220-decisoes; pergunta 92, lote 11.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`. O item T61 (dos documentos da Veterana, sem linha em `docs/pendencias`) fecha. O prompt 225 (ramo 18) usa o nome novo.
+
+### D-490 · T129: oito Técnicas e três Efeitos fortes entram na lista da recalibração das Proezas, e nada muda no livro agora [tags: recalibracao, proezas, tecnicas, efeitos, t129, d22, d23]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:58, pelo site do GitLab) "recomendado".
+- Contexto: a opção 1 da pergunta 93: as oito Técnicas (Escudo de Carne, Aperto Esmagador, Velocidade Divina, Ataque Relâmpago sem Preparo, Disparo Múltiplo, Fortaleza Mental, Recusa à Morte, Imortalidade Tênue) entram na lista da recalibração das Proezas, cada uma com a linha da pergunta, e Empurrão, Dissipar e Legião entram na mesma etapa numa linha à parte; a recalibração previa só as Proezas, e os Efeitos ganham a etapa. A lista está na pendência D24. As duas pontas de texto (a Fortaleza Mental sem duração, D22; a frase da Imortalidade Tênue, D23) ficam [DECIDIR] e vão junto; até lá o Mestre as lê (D-087).
+- Origem: DECISOES-AUTOR.md, T129; prompt 221-decisoes; pergunta 93, lote 12.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`, só em pendências. Os itens T71, T65, T75, T76, T79 e T86 (dos documentos da Veterana, sem linha em `docs/pendencias`) fecham.
+
+### D-491 · T145: os sete nomes novos: Céu nas Costas, Bastidores, Fantoche, Derrubar Torres, Voz dos Espíritos, Casca Grossa, Indireta [tags: tecnicas, nomes, t145, v-1e-d15]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 14:16, pelo site do GitLab) "recomendado".
+- Contexto: completa a T124 (D-488). Em `tecnicas.json`, o `nome` de Atlas (Atlas 6) passa a Céu nas Costas; Teia (Teia 6), a Bastidores; Marionete (Marionete 6), a Fantoche; Quebra-Muralhas (Quebra-Muralhas 6), a Derrubar Torres; Comunhão (Comunhão 4), a Voz dos Espíritos; Pele de Pedra (Pele de Pedra 3), a Casca Grossa; Sussurro (Sussurro 1), a Indireta. Os `id` ficam, e o "Requer" se atualiza pelo nome (Carne de Granito exige Casca Grossa; Semear Dúvida, Inquietar, Paranoia e Semear Suspeita exigem Indireta; Olhar Além exige Voz dos Espíritos). Frases à mão: nas Técnicas Carne de Granito e Pele Adamantina (três citações da Pele de Pedra) e a nota da Proeza Quebra-Muralhas em `caminhos.json` ("Derrubar Torres somam um bônus ao Romper"); o poder "Pele de Pedra" do Elemental da Terra (Grande) troca de nome pelo editor B3. Os Caminhos (Proezas) Atlas, Teia, Marionete, Quebra-Muralhas, Comunhão, Pele de Pedra e Sussurro **não mudam de nome**. A Técnica Romper não entrou na troca (o autor não a pôs): fica.
+- Origem: DECISOES-AUTOR.md, T145; prompt 237-decisoes; pergunta 84c, lote 13.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`. A V-1e-D15 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

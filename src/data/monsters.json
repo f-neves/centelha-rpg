@@ -16544,7 +16544,7 @@
      "regra": "agarrar"
     },
     {
-     "nome": "Imobilizar",
+     "nome": "Chave de Braço",
      "formas": "todas",
      "classe": "livro",
      "tecnica": {
@@ -16807,7 +16807,7 @@
     "regra": "agarrar"
    },
    {
-    "nome": "Imobilizar",
+    "nome": "Chave de Braço",
     "descricao": "Técnica do livro, nível 1",
     "classe": "livro"
    },
@@ -36092,7 +36092,7 @@
      "texto": "o abraço só vem depois que as duas garras acertam o mesmo alvo"
     },
     {
-     "nome": "Imobilizar",
+     "nome": "Chave de Braço",
      "formas": "todas",
      "classe": "livro",
      "tecnica": {
@@ -36377,7 +36377,7 @@
     "regra": "agarrar"
    },
    {
-    "nome": "Imobilizar",
+    "nome": "Chave de Braço",
     "descricao": "Técnica do livro, nível 1",
     "classe": "livro"
    },
@@ -63679,7 +63679,7 @@
      "limiteDeUso": "um por golpe. Sem custo"
     },
     {
-     "nome": "Pele de Pedra",
+     "nome": "Casca Grossa",
      "formas": "todas",
      "classe": "livro",
      "tecnica": {
@@ -63978,7 +63978,7 @@
     ]
    },
    {
-    "nome": "Pele de Pedra",
+    "nome": "Casca Grossa",
     "descricao": "Técnica do livro, nível 3",
     "classe": "livro"
    },
@@ -155549,7 +155549,7 @@
      "texto": "aperta a presa com o corpo"
     },
     {
-     "nome": "Imobilizar",
+     "nome": "Chave de Braço",
      "formas": "todas",
      "classe": "livro",
      "tecnica": {
@@ -155877,7 +155877,7 @@
     "regra": "agarrar"
    },
    {
-    "nome": "Imobilizar",
+    "nome": "Chave de Braço",
     "descricao": "Técnica do livro, nível 1",
     "classe": "livro"
    },

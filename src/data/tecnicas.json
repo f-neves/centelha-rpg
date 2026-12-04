@@ -234,7 +234,7 @@
   },
   {
     "id": "punho-como-arma-media",
-    "nome": "Punho como Arma Média",
+    "nome": "Punhos Temperados",
     "caminho": "punho-de-ferro",
     "atributo": "forca",
     "tipo": "passiva",
@@ -701,7 +701,7 @@
       "instinto-de-sobrevivencia"
     ],
     "aliases": [],
-    "texto": "**+6 na Iniciativa**; 1×/cena, obrigue o atacante a refazer o acerto contra você. Soma com a Proeza do Destino.",
+    "texto": "**+6 na Iniciativa**; 1×/cena, obrigue o atacante a refazer o acerto contra você. Soma com Tente novamente.",
     "pendente": false,
     "nivel": 3,
     "efeito": "bonus"
@@ -781,7 +781,7 @@
   },
   {
     "id": "caminho-do-destino",
-    "nome": "Proeza do Destino",
+    "nome": "Tente novamente",
     "caminho": "pressagio",
     "atributo": "raciocinio",
     "tipo": "ativa",
@@ -831,7 +831,7 @@
       "ler-o-fio"
     ],
     "aliases": [],
-    "texto": "Verdadeira precognição: faça ao Mestre uma pergunta significativa sobre o futuro e receba uma resposta enigmática, porém verdadeira, ou reescreva um resultado uma vez. Soma com a Proeza do Destino (reescrever um resultado não é refazer a rolagem).",
+    "texto": "Verdadeira precognição: faça ao Mestre uma pergunta significativa sobre o futuro e receba uma resposta enigmática, porém verdadeira, ou reescreva um resultado uma vez. Soma com Tente novamente (reescrever um resultado não é refazer a rolagem).",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -886,7 +886,7 @@
   },
   {
     "id": "pele-de-pedra",
-    "nome": "Pele de Pedra",
+    "nome": "Casca Grossa",
     "caminho": "pele-de-pedra",
     "atributo": "vigor",
     "tipo": "ativa",
@@ -931,7 +931,7 @@
       "pele-de-pedra"
     ],
     "aliases": [],
-    "texto": "+6 de Absorção contra Cortante e Perfurante (golpes mundanos). Enquanto ativa, substitui a Pele de Pedra nesses dois tipos: a Absorção não soma.",
+    "texto": "+6 de Absorção contra Cortante e Perfurante (golpes mundanos). Enquanto ativa, substitui a Casca Grossa nesses dois tipos: a Absorção não soma.",
     "pendente": false,
     "nivel": 4,
     "efeito": "soak"
@@ -969,7 +969,7 @@
       "fortaleza-viva"
     ],
     "aliases": [],
-    "texto": "Quase indestrutível: +12 de Absorção (todos os tipos) e ignora ambientes mortais. Enquanto ativa, substitui as Técnicas Pele de Pedra, Pele Curtida, Tensionar e Couro Endurecido no que dão de Absorção: a Absorção não soma. A redução de um degrau nas penalidades de ferimento da Pele de Pedra continua.",
+    "texto": "Quase indestrutível: +12 de Absorção (todos os tipos) e ignora ambientes mortais. Enquanto ativa, substitui as Técnicas Casca Grossa, Pele Curtida, Tensionar e Couro Endurecido no que dão de Absorção: a Absorção não soma. A redução de um degrau nas penalidades de ferimento da Casca Grossa continua.",
     "pendente": false,
     "nivel": 6,
     "efeito": "soak"
@@ -2656,7 +2656,7 @@
   },
   {
     "id": "atlas",
-    "nome": "Atlas",
+    "nome": "Céu nas Costas",
     "caminho": "atlas",
     "atributo": "forca",
     "tipo": "ativa",
@@ -2799,7 +2799,7 @@
   },
   {
     "id": "quebra-muralhas",
-    "nome": "Quebra-Muralhas",
+    "nome": "Derrubar Torres",
     "caminho": "quebra-muralhas",
     "atributo": "forca",
     "tipo": "ativa",
@@ -2832,7 +2832,7 @@
   },
   {
     "id": "imobilizar",
-    "nome": "Imobilizar",
+    "nome": "Chave de Braço",
     "caminho": "agarrao-do-urso",
     "atributo": "forca",
     "tipo": "ativa",
@@ -3972,7 +3972,7 @@
   },
   {
     "id": "centelha",
-    "nome": "Centelha",
+    "nome": "Fole",
     "caminho": "brasa",
     "atributo": "influencia",
     "tipo": "passiva",
@@ -4239,7 +4239,7 @@
   },
   {
     "id": "teia",
-    "nome": "Teia",
+    "nome": "Bastidores",
     "caminho": "teia",
     "atributo": "influencia",
     "tipo": "ativa",
@@ -4401,7 +4401,7 @@
   },
   {
     "id": "sussurro",
-    "nome": "Sussurro",
+    "nome": "Indireta",
     "caminho": "sussurro",
     "atributo": "influencia",
     "tipo": "passiva",
@@ -4668,7 +4668,7 @@
   },
   {
     "id": "marionete",
-    "nome": "Marionete",
+    "nome": "Fantoche",
     "caminho": "marionete",
     "atributo": "influencia",
     "tipo": "ativa",
@@ -4830,7 +4830,7 @@
   },
   {
     "id": "porte",
-    "nome": "Porte",
+    "nome": "Envergadura",
     "caminho": "semblante",
     "atributo": "compostura",
     "tipo": "passiva",
@@ -4973,7 +4973,7 @@
   },
   {
     "id": "disfarce",
-    "nome": "Disfarce",
+    "nome": "Caracterização",
     "caminho": "camaleao",
     "atributo": "compostura",
     "tipo": "passiva",
@@ -5913,7 +5913,7 @@
   },
   {
     "id": "comunhao",
-    "nome": "Comunhão",
+    "nome": "Voz dos Espíritos",
     "caminho": "comunhao",
     "atributo": "percepcao",
     "tipo": "ativa",
@@ -6948,7 +6948,7 @@
   },
   {
     "id": "leitor-de-almas",
-    "nome": "Leitor de Almas",
+    "nome": "Conhecer por Inteiro",
     "caminho": "leitura-fria",
     "atributo": "raciocinio",
     "tipo": "ativa",

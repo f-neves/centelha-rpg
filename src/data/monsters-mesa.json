@@ -4075,7 +4075,7 @@
   "tecnicas": [
    {
     "id": "imobilizar",
-    "nome": "Imobilizar",
+    "nome": "Chave de Braço",
     "caminho": "agarrao-do-urso"
    }
   ],
@@ -9057,7 +9057,7 @@
   "tecnicas": [
    {
     "id": "imobilizar",
-    "nome": "Imobilizar",
+    "nome": "Chave de Braço",
     "caminho": "agarrao-do-urso"
    }
   ],
@@ -14968,7 +14968,7 @@
   "tecnicas": [
    {
     "id": "pele-de-pedra",
-    "nome": "Pele de Pedra",
+    "nome": "Casca Grossa",
     "caminho": "pele-de-pedra"
    }
   ],
@@ -36701,7 +36701,7 @@
   "tecnicas": [
    {
     "id": "imobilizar",
-    "nome": "Imobilizar",
+    "nome": "Chave de Braço",
     "caminho": "agarrao-do-urso"
    }
   ],
