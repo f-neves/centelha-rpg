@@ -309,7 +309,7 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
 - [ ] **N43 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Cego da mesa ainda aplica −1d6 (T59, D-426, 02/12/2026).**
   - O livro diz: Cego dá −2d6 no ataque e em toda ação que dependa da visão, com o piso de 1d6 (`condicoes.md`, T59).
   - A mesa faz: soma o campo `dados` da condição (`mesa-core.ts`, `t.dados += c.dados`), e o Cego tem `dados: -1` em `condicoes.json`. Não mudei o campo (T21): trocar para −2 muda o que a mesa e o Grid aplicam. Ao refazer o Grid (T53), o campo vira −2 e a trava de 1d6 entra no cálculo.
-- [ ] **N44 · [DECIDIR] Inverno e Semear o Ermo: Explosão como as outras zonas, ou arena inteira com regra própria? (T58, 02/12/2026).**
+- [x] **~~N44 · [DECIDIR] Inverno e Semear o Ermo: Explosão como as outras zonas, ou arena inteira com regra própria? (T58, 02/12/2026).~~ DECIDIDA (T127, D-495), em 2026-12-04: Inverno e Semear o Ermo passam à Explosão no mesmo grau, com a frase do Mestre; a Área saiu da tabela. O que o Grid faz diferente do livro está na N52:**
   - O livro diz: os dois Efeitos ainda declaram a Área velha (`Área` `padrao` sem molde), fora da T58 (D-425), que moveu as demais zonas para a Explosão.
   - O Grid faz: os dois têm `grid.arenaInteira: true` e a figura é a arena inteira; o Semear o Ermo tem partida na Explosão grau 3 e nota própria, e o Inverno cobre a arena ("Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre").
   - Pergunta ao autor: os dois seguem a Explosão como as outras zonas (e a frase do Mestre cobre a região maior), ou ficam como Efeitos de arena inteira, com regra de tamanho própria? Base: `grid.arenaInteira: true`. Nada foi mudado.
@@ -334,3 +334,8 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
 - [ ] **N51 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O estado Em pânico no painel e no Grid (T116, D-481, 04/12/2026).**
   - O livro diz (`condicoes.md`): Em pânico, −4 em todas as jogadas (não nas Defesas), e só age para fugir.
   - O painel lê `condicoes.json` (`acao: -4`, igual ao livro); o que o Grid faz com o estado (a ação restrita a fugir) não foi conferido, e fica para o Grid refeito em Rust (T53). Nada foi mexido no código (T21).
+- [ ] **N52 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Grid novo lê o teto da Explosão e as regiões que o livro moveu (T125, T126, T127, 04/12/2026).**
+  - **Teto (T125, D-493):** a Barreira vai até o grau 3 (3,5 m) e Aurora, Bolha Temporal, Mortalha, Círculo e Fenda até o grau 4 (5 m; na Fenda o teto vale também para a Linha); o Grid de hoje desenha a Explosão do grau comprado, sem teto.
+  - **Quatro de aura que viraram zona (T126, D-494):** Dia, Noite, Devorar a Luz e A Mata Levanta declaram `forma: aura` no bloco `grid` e o Grid de hoje os desenha como aura que anda com o corpo; o livro diz Explosão nascida onde quem conjura está e parada ali.
+  - **Arena inteira (T127, D-495):** Inverno e Semear o Ermo têm `grid.arenaInteira` verdadeiro; o livro diz Explosão do grau (8 m no grau 6) e o tamanho de paisagem com o Mestre.
+  - Nada foi mexido no Grid (T21). O livro manda (T49).

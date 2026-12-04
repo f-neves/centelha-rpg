@@ -47,24 +47,24 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 15 | 0 | 23 | 7 | 6 | 2 | 0 | 0 | 0 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 16 | 0 | 24 | 7 | 7 | 2 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 40 | 23 | 0 | 17 | 5 | 12 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 24 | 11 | 0 | 13 | 3 | 0 | 1 | 0 | 0 | 7 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 6 | 0 | 8 | 2 | 4 | 0 | 0 | 0 | 0 |
-| F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 8 | 0 | 2 | 0 | 0 | 8 | 0 | 0 | 0 |
+| F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
 | G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 87 | 34 | 1 | 52 | 7 | 23 | 1 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 21 | 12 | 0 | 9 | 1 | 7 | 1 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 47 | 18 | 1 | 28 | 8 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 50 | 43 | 0 | 7 | 1 | 37 | 0 | 5 | 0 | 0 |
-| | **Total** | | **464** | **227** | **4** | **233** | **36** | **119** | **17** | **6** | **28** | **25** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 51 | 43 | 0 | 8 | 0 | 38 | 0 | 5 | 0 | 0 |
+| | **Total** | | **467** | **227** | **4** | **236** | **35** | **121** | **16** | **6** | **28** | **25** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 77 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 41). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 78 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 42). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -285,15 +285,16 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A8 | aberto | FAZER | Revisar em mesa a primeira leva |
 | A10 | aberto | FAZER | Abertura do capítulo para iniciante. |
 | A14 | aberto | FAZER | Revisar os textos de Regras das Artes |
-| A15 | aberto | FAZER | Revisar as descrições de nível das Artes |
 | A19 | aberto | DECIDIR | O que a matéria dentro da fatia faz em número. |
 | A16 | aberto | DECIDIR | A Fonte do Elemento: os elementos que faltam. |
 | A30 | aberto | DECIDIR | Cura, Acerto Arcano e Energia Espiritual: comparar por pacote na etapa das Artes. |
 | A31 | aberto | DECIDIR | Energia/Mana fora da Reforma da Centelha, avaliar com as Artes. |
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
+| A38 | aberto | FAZER | O que sobrou da revisão das descrições de nível das Artes (da A15, T130, D-496, 04/12/2026). |
+| A39 | aberto | FAZER | O Volume ainda diz "começa um nível acima da Área" (T127, D-495, 04/12/2026). |
 
-Fechados (23): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35.
+Fechados (24): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35.
 
 ### B · Bestiário
 
@@ -376,9 +377,8 @@ Fechados (8): E1, E3, E8, E5, E6, E9, E10, E11.
 | F6 | aberto | AUTOR | Deuses locais e espíritos de lugar |
 | F7 | aberto | AUTOR-ESCRITA | Travar a §7 (o panteão). |
 | F8 | aberto | AUTOR | Os nomes do calendário. |
-| F10 | aberto | AUTOR-REGRA | A moeda mecânica das datas afinadas. |
 
-Fechados (2): F3, F9.
+Fechados (3): F3, F9, F10.
 
 ### G · Ações & Sistema
 
@@ -584,7 +584,6 @@ Fechados (64): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, 
 | N41 | aberto, FRENTE RUST | FAZER | Onda, Maremoto e Tromba sem figura no Grid (T57, D-424, 02/12/2026). |
 | N42 | aberto, FRENTE RUST | FAZER | Terremoto: o livro está na Explosão (T58), o Grid segue desenhando a escala própria (02/12/2026). |
 | N43 | aberto, FRENTE RUST | FAZER | O Cego da mesa ainda aplica −1d6 (T59, D-426, 02/12/2026). |
-| N44 | aberto | DECIDIR | Inverno e Semear o Ermo: Explosão como as outras zonas, ou arena inteira com regra própria? (T58, 02/12/2026). |
 | N45 | aberto, FRENTE RUST | FAZER | O que o Grid lê diferente do livro depois da T64 e da T65 (D-430, D-431, 03/12/2026). |
 | N46 | aberto, FRENTE RUST | FAZER | O que o Grid faz diferente do livro depois da T88 a T96 (D-450 a D-458, 03/12/2026). |
 | N47 | aberto, FRENTE RUST | FAZER | O Kite e o Scutum contra projétil rápido: o livro diz +1 e +2, o dado diz 0 (T107, D-468, 03/12/2026). |
@@ -592,7 +591,8 @@ Fechados (64): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, 
 | N49 | aberto, FRENTE RUST | FAZER | O que o Grid faz diferente do livro depois da T131 e da T132 (D-473 e D-474, 04/12/2026). |
 | N50 | aberto, FRENTE RUST | FAZER | A Brigandina sem malha no dado: o livro tem a peça, o `armaduras.json` não (T112, D-475, 04/12/2026). |
 | N51 | aberto, FRENTE RUST | FAZER | O estado Em pânico no painel e no Grid (T116, D-481, 04/12/2026). |
+| N52 | aberto, FRENTE RUST | FAZER | O Grid novo lê o teto da Explosão e as regiões que o livro moveu (T125, T126, T127, 04/12/2026). |
 
-Fechados (7): N9, N11, N12, N15, N26, N33, N34.
+Fechados (8): N9, N11, N12, N15, N26, N33, N34, N44.
 
 <!-- /gen:pendencias-itens -->

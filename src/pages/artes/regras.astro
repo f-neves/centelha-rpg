@@ -11,12 +11,11 @@ const G = (regras as any).arcano.improviso.graus;
 const ESTICAR = (regras as any).arcano.esticar;
 // Linhas da tabela de graus (0 a 6), na ordem em que aparecem na página. O Volume tem
 // duas réguas, como a Duração: a da manifestação é a do improviso, a da matéria é a do
-// Efeito que cria elemento que fica. A Área é só dos Efeitos, e está de saída (virou molde).
+// Efeito que cria elemento que fica. A Área saiu da tabela: nenhum Efeito a declara mais (virou molde, T127).
 const LINHAS_GRAU: [string, string[], string][] = [
   ['Alcance', G.alcance, ''],
   ['Volume · manifestação', G.volumeImproviso, 'lado da base, no improviso'],
   ['Volume · matéria', G.volume, 'lado, no Efeito Especial'],
-  ['Área', G.area, 'diâmetro, no Efeito Especial'],
   ['Alvos', G.alvos, ''],
   ['Dano', G.dano, ''],
   ['Duração breve', G.duracaoBreve, ''],
@@ -102,7 +101,7 @@ const EX_CONTA: [string, string, number][] = [
     <p>Você não decora feitiços prontos: você <strong>monta</strong> cada conjuração investindo pontos nos parâmetros. Cada grau custa <strong>1 ponto</strong>, e nenhum parâmetro passa do <strong>nível da Arte</strong> que você tem.</p>
     <p>Nível da Arte e grau investido não são a mesma coisa. O nível da Arte é o que você comprou com XP, e limita os parâmetros: nenhum passa dele. O grau investido é o que você paga em pontos naquela conjuração. Quando um verbete diz "por nível", o sentido é um destes, e o próprio verbete deixa claro qual. Num parâmetro que você compra, é o grau que você comprou naquele parâmetro, até o nível da Arte (acima disso é esticar): o Dano da Arma Elemental é assim. Quando um Efeito tira a Dificuldade ou a Cura do "nível", a conta usa o maior grau investido naquela conjuração, e não o nível da Arte de quem conjura; com todos os graus no piso o Efeito não produz nada, então também não há o que resistir. O que se mede pelo nível da Arte de quem conjura (a Penalidade, a Resistência, o peso e a distância) diz "nível da Arte" no próprio verbete. E parâmetro fixo não tem nível: é um valor pronto, como o toque do Alcance ou a cura lenta e constante da Mão Firme.</p>
     <p><strong>O grau 0 é o piso de tudo, e é grátis.</strong> Toque, uma manifestação mínima do elemento, nenhum alvo escolhido, nenhum dano, instantâneo. Um feitiço inteiro no grau 0 custa zero pontos, e é assim que se acende uma vela.</p>
-    <p class="muted">A tabela abaixo vale para as <strong>Artes elementais</strong> e, até cada uma ganhar régua própria, também para as universais (que não têm chão: o improviso delas vai a alvos escolhidos, dentro do Alcance): Alcance, Alvos e as duas Durações saem daqui, e a Área só segue por causa do Inverno e do Semear o Ermo, e os parâmetros de efeito (Dano, Cura, Bônus, Absorção) estão em cada Efeito. A Cura é a exceção: tem régua própria (<a href="#cura">A economia da Cura</a>).</p>
+    <p class="muted">A tabela abaixo vale para as <strong>Artes elementais</strong> e, até cada uma ganhar régua própria, também para as universais (que não têm chão: o improviso delas vai a alvos escolhidos, dentro do Alcance): Alcance, Alvos e as duas Durações saem daqui, e os parâmetros de efeito (Dano, Cura, Bônus, Absorção) estão em cada Efeito. A Cura é a exceção: tem régua própria (<a href="#cura">A economia da Cura</a>).</p>
     <div class="table-wrap">
       <table class="graus-tab">
         <thead><tr><th>Parâmetro</th>{GRAU_COLS.map((g) => <th>{g}</th>)}</tr></thead>
@@ -442,6 +441,9 @@ const EX_CONTA: [string, string, number][] = [
       {FONTE.condicaoEspecial.texto} {FONTE.condicaoEspecial.crivo}
     </div>
     <p><strong>A estação.</strong> {FONTE.condicaoEspecial.estacao} (Ver <a href={url('regras/habilidades')}>Firulas</a>.)</p>
+    <div class="callout regra"><span class="lbl">Noite fina e véu grosso</span>
+      Nas noites marcadas do céu (o compasso de 48 dias, as soleiras e as oito noites), cada região tem um sinal. Onde a noite é fina, toda conjuração ganha <strong>+1</strong> de desconto, somado à sua Centelha; onde é grossa, o desconto cai 1 (a conjuração custa 1 a mais). Numa data de cicatriz, as Artes do tema dela ganham mais <strong>+1</strong>. O pulso do mês (cheia e nova) fica só na ficção. Vale em conjuração rolada ou não, e só toca quem conjura: Proezas e criaturas ficam de fora. O Mestre carrega uma linha por região, e não um cálculo por cena. A noite da soleira é do calendário, e a estação é da Firula (acima): a mesma noite não paga duas vezes.
+    </div>
     <p><strong>A fonte se gasta.</strong> {FONTE.consumo}</p>
     <p><strong>O que fica no mundo.</strong> {FONTE.permanencia.comMateria} {FONTE.permanencia.semMateria}</p>
     <p class="muted">{FONTE.permanencia.excecao}</p>
@@ -585,7 +587,7 @@ const EX_CONTA: [string, string, number][] = [
         <li><strong>Moldes:</strong> {MOLDES.aRevisar}</li>
         <li>A <strong>Fonte do Elemento</strong> tem uma escada por elemental e nenhuma para <strong>Areia</strong>, <strong>Som</strong> e o que mais vier. Hoje um deserto cai perto do fundo da régua da Terra, que trata material solto como fraco.</li>
         <li>Uma <strong>régua de luz</strong> (escuro, penumbra, tocha, dia): o que cada degrau faz nas rolagens e o que cada raça enxerga. Dela depende o <strong>halo</strong> de Luz e Sombra, que vaza para fora do volume comprado e muda a luz do lugar sem causar o efeito.</li>
-        <li><strong>Dois Efeitos ainda declaram Área.</strong> O Inverno e o Semear o Ermo cobrem a arena inteira e esperam decisão própria; a Área só segue na tabela acima por causa deles. A Aura chama de <strong>Volume</strong> um parâmetro que é raio, e a escala própria da <strong>Neblina</strong> (125 m³ no topo) precisa ser reconciliada com o gás da tabela acima (64 m³).</li>
+        <li>A Aura chama de <strong>Volume</strong> um parâmetro que é raio, e a escala própria da <strong>Neblina</strong> (125 m³ no topo) precisa ser reconciliada com o gás da tabela acima (64 m³).</li>
       </ul>
     </div>
   </section>

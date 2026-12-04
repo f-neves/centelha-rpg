@@ -1061,7 +1061,7 @@
         },
         "exemplos": [
           "uma ordem que só a Defesa Mental e a Força de Vontade seguram",
-          "calar uma multidão"
+          "calar os que escolher numa discussão"
         ]
       },
       {
@@ -1727,7 +1727,7 @@
       {
         "nivel": 3,
         "nome": "Barreira",
-        "efeito": "campo protetor contra ataques",
+        "efeito": "campo protetor contra ataques (o Efeito Barreira); no improviso, protege os alvos escolhidos",
         "custo": {
           "mana": 3
         },

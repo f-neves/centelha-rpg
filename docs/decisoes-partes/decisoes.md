@@ -2298,6 +2298,42 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T145; prompt 237-decisoes; pergunta 84c, lote 13.
 - Estado: aplicada no ramo `decisoes-tecnicas-nomes`. A V-1e-D15 fecha.
 
+### D-492 · T121: a data afinada vale +1 de desconto de Mana na noite fina, −1 no véu grosso, +1 a mais na cicatriz do tema [tags: arcano, calendario, mana, datas, t121, f10]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:25, pelo site do GitLab) "recomendado".
+- Contexto: a opção 1 da pergunta 81. Em `/artes/regras` (`src/pages/artes/regras.astro`), depois da condição especial e da estação da fonte do elemento, o quadro "Noite fina e véu grosso": nas noites marcadas do céu (o compasso de 48 dias, as soleiras e as oito noites) cada região tem um sinal; onde a noite é fina, toda conjuração ganha +1 de desconto, somado à Centelha; onde é grossa, o desconto cai 1; numa data de cicatriz, as Artes do tema dela ganham mais +1; o pulso do mês fica na ficção. Da pergunta entram também, como a opção as traz: vale em conjuração rolada ou não, Proezas e criaturas ficam de fora, uma linha por região, e a frase que separa "a noite da soleira" (calendário) de "a estação" (Firula), para a mesma noite não pagar duas vezes (a proposta das implicações). **Não escrevi nada sobre o teto +2 da fonte do elemento (T26):** o desconto do calendário está dito só como "somado à Centelha"; se ele divide o teto +2 com a fonte e a condição especial, ou tem teto próprio (sem teto comum a conta chega a +3 numa conjuração de fonte, condição e cicatriz), é pergunta ao autor. Os +2 nas oito noites (o "pico do ano") não foram pedidos e não entram. Os nomes das datas (pergunta 86) ficam com o lore.
+- Origem: DECISOES-AUTOR.md, T121; prompt 213-decisoes; pergunta 81, lote 09.
+- Estado: aplicada no ramo `decisoes-artes-2`. A parte mecânica do F10 fecha; o lore (`lore/Lore_Centelha.md`, §9) não foi tocado.
+
+### D-493 · T125: seis Efeitos de zona ganham teto: a Explosão vai até o grau igual ao nível do Efeito [tags: arcano, efeitos, moldes, explosao, teto, t125, t58]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:38, pelo site do GitLab) "recomendado".
+- Contexto: em `efeitos.json`, o verbete da Barreira passa a dizer "A Explosão vai até o grau 3 (3,5 m)"; os de Aurora, Bolha Temporal, Mortalha, Círculo e Fenda, "A Explosão vai até o grau 4 (5 m)", na forma de frase que o Parar já usa na Duração (a frase entra no texto do Efeito e na nota da Área, que é o que a página dos Efeitos e a ficha mostram). Na Fenda o teto vale também para a Linha (grau 4 = 12 m). Os outros parâmetros continuam indo até o nível da Arte; o custo por grau não muda; a lista, e não uma regra geral, porque a mesma frase prenderia o Chão Traiçoeiro (nível 1) a 1 m e o Sarçal (nível 2) a 2 m. O bloco `grid` não foi tocado: o Grid de hoje desenha a Explosão do grau comprado, sem o teto, e o Grid do Rust precisa ler o teto (T53): N52.
+- Origem: DECISOES-AUTOR.md, T125; prompt 217-decisoes; pergunta 90a, lote 11.
+- Estado: aplicada no ramo `decisoes-artes-2`. O item T58 ("Se algum Efeito de zona ficar forte demais pelo nível, ele vira pergunta própria", dos documentos, sem linha em `docs/pendencias`) fecha.
+
+### D-494 · T126: Dia, Noite, Devorar a Luz e A Mata Levanta passam à Explosão, nascida onde quem conjura está [tags: arcano, efeitos, moldes, explosao, aura, t126, t58, t57]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:54, pelo site do GitLab) "recomendado".
+- Contexto: em `efeitos.json`, a Área dos quatro passa de `molde: aura` a `molde: explosao`, no mesmo grau do Efeito, como o Parar: a região nasce onde você está ao conjurar e fica parada ali (a frase entra no texto do Efeito e na nota da Área; 8 m no grau 6). A Mata Levanta ganha a frase do Mestre das regiões grandes ("Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre."). Vendaval e as outras auras ficam na Aura. Os quatro saem da regra da T57 ("o molde da forma que declaram"): declaram aura e passam a se comportar como zona. O bloco `grid` deles (forma `aura`, âncora no conjurador) não foi tocado: o Grid de hoje os desenha como aura que anda com o corpo, e o do Rust desenha uma zona ancorada no ponto de quem conjura (T53): N52.
+- Origem: DECISOES-AUTOR.md, T126; prompt 218-decisoes; pergunta 90b, lote 11.
+- Estado: aplicada no ramo `decisoes-artes-2`. O item T58 (a lista da Executora, a parte dos que parecem fracos; dos documentos, sem linha em `docs/pendencias`) fecha.
+
+### D-495 · T127: Inverno e Semear o Ermo passam à Explosão no mesmo grau, com a frase do Mestre; a Área sai da tabela dos parâmetros [tags: arcano, efeitos, moldes, explosao, area, t127, n44, t64]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:55, pelo site do GitLab) "recomendado".
+- Contexto: em `efeitos.json`, a Área do Inverno e a do Semear o Ermo ganham `molde: explosao` e a nota da régua da Explosão, no mesmo grau do Efeito; o Inverno mantém a frase do Mestre que já tinha (`notas`); o Semear o Ermo ganha "Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre." e perde a nota "um nível acima da Área". Nenhum Efeito usa mais a Área: a linha dela sai da tabela dos graus em `/artes/regras` (o que a T64 deixou esperando a N44), a `notaArea` em `regras.json` diz isso, e a caixa "Em revisão" perde o item "Dois Efeitos ainda declaram Área" (a pergunta dizia "nove"; no site eram dois, depois da T65). A régua `improviso.graus.area` ficou nos dados, sem Efeito que a declare. O bloco `grid` não foi tocado (`arenaInteira` segue verdadeiro): o Grid de hoje cobre a arena inteira e o livro manda (T49); o Grid do Rust desenha a Explosão (T53): N52. No grau 1 o Semear o Ermo fica um pouco menor que a régua velha (1 m contra 1,5 m).
+- Correção da Revisora (8cfe60c8): o parágrafo da tabela dos graus em `/artes/regras` ainda dizia que a Área seguia por causa do Inverno e do Semear o Ermo; o trecho saiu.
+- Origem: DECISOES-AUTOR.md, T127; prompt 219-decisoes; pergunta 91, lote 11.
+- Estado: aplicada no ramo `decisoes-artes-2`. A N44 fecha.
+
+### D-496 · T130: Proteção 3 aponta o Efeito Barreira, e o exemplo da Fascinação 4 vai aos alvos escolhidos [tags: arcano, artes, texto, a15, t130]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 12:02, pelo site do GitLab) "recomendado".
+- Contexto: dois textos em `artes.json`, nenhum número. Proteção 3 (Barreira), efeito: "campo protetor contra ataques (o Efeito Barreira); no improviso, protege os alvos escolhidos". Fascinação 4 (Comando), o exemplo "calar uma multidão" vira "calar os que escolher numa discussão" (a pergunta dizia "algo como", no molde do "acalmar as pessoas que escolher na sala" da Fascinação 3). Os outros textos parecidos que a pergunta aponta (Proteção 2 "dissipa magia de baixo nível ao redor", Fascinação 6 "virar uma cidade a seu favor") **não foram trocados**: o prompt aplica os dois textos, e esses dois dependem de redação que a decisão não escreveu; ficam na A38.
+- Origem: DECISOES-AUTOR.md, T130; prompt 222-decisoes; pergunta 94, lote 12.
+- Estado: aplicada no ramo `decisoes-artes-2`. A parte do A15 que a T64 pôs nesta decisão (Fascinação 4 e Proteção 3) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

@@ -88,7 +88,7 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   Dardo, que gruda num alvo), mas o que **deveria** acontecer não está decidido: a §5 já promete
   parâmetros próprios por Arte (Gravidade na Cura, Plateia na Fascinação, Porte na Conjuração) e
   nenhum deles tem forma no chão.
-- [ ] **A15 · [FAZER] Revisar as descrições de nível das Artes** em `artes.json`, conforme os
+- [x] **~~A15 · [FAZER] Revisar as descrições de nível das Artes~~ DECIDIDA (T130, D-496), em 2026-12-04, na parte da T64 (Fascinação 4 e Proteção 3); o que sobra está na A38:** em `artes.json`, conforme os
   Efeitos Especiais e os Parâmetros de hoje. Vários níveis ainda descrevem improvisos que as travas
   não permitem mais: Fogo 3 "sustentar uma parede baixa de chamas", Fogo 4 "parede de chamas
   fechando um corredor" e "explosão que pega quatro inimigos juntos". Os seis níveis de cada Arte
@@ -315,3 +315,5 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
     basta. Em `tecnicas.json`, o Soco Trovejante atordoa pela R11 (Vigor + Resistência contra 10 + 5 × Margem do golpe, atraso
     pela tabela). O `grid.condicao` dos nove não muda agora: a lista do que muda em cada um está na N23 de
     `N-grid-pendencias.md`, para a passada única do Grid (D-054).
+- [ ] **A38 · [FAZER] O que sobrou da revisão das descrições de nível das Artes (da A15, T130, D-496, 04/12/2026).** `artes.json` ainda tem níveis que descrevem improvisos que as travas não permitem: Fogo 3 "sustentar uma parede baixa de chamas", Fogo 4 "parede de chamas fechando um corredor" e "explosão que pega quatro inimigos juntos"; e, pela mesma leitura da T130, Proteção 2 "dissipa magia de baixo nível ao redor" (ao redor é chão) e Fascinação 6 "virar uma cidade a seu favor" (dez alvos no grau 6; uma cidade é Ritual ou cena com o Mestre). Os seis níveis são exemplo de alocação típica, não regra. Falta escrever os textos novos.
+- [ ] **A39 · [FAZER] O Volume ainda diz "começa um nível acima da Área" (T127, D-495, 04/12/2026).** Em `efeitos.json` (o parâmetro Volume, por volta da linha 44) a frase antiga aponta para uma linha que a tabela dos graus já não mostra. Texto não mudado; entra na revisão Área × Volume.
