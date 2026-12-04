@@ -2262,6 +2262,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T138; prompt 229-decisoes; pergunta 44f, lote 11.
 - Estado: aplicada no ramo `decisoes-proezas-6`, que se apoia nos ramos `decisoes-proezas-5` e `decisoes-tecnicas-nomes`. Com a T139, a V-1e-D44 (dos documentos, sem linha em `docs/pendencias`) fecha.
 
+### D-502 · T139: duas passivas novas na Sentinela contra o contrapé: um degrau a menos no nível 2, nenhum no nível 4 [tags: tecnicas, sentinela, contrape, aprumo, prumo-perfeito, t139, t77, d44]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:44, pelo site do GitLab) "recomendado".
+- Contexto: completa a T77. Em `tecnicas.json`, duas Técnicas novas da Sentinela (Percepção), passivas e sem custo: **Aprumo** (nível 2, Requer Vigilância): "Você sofre um degrau de contrapé a menos: quem entraria no Tick 2 com −1d6 entra inteiro, e no Tick 3, com −1d6. O Tick de entrada não muda."; **Prumo Perfeito** (nível 4, Requer Aprumo): "Você não sofre contrapé, entre no Tick que entrar. Substitui a Técnica Aprumo." **Os nomes são PROVISÓRIOS** (a decisão diz que ficam assim até o autor dizer outro). Não são bônus de Iniciativa, e a trava da T138 não as alcança. A proposta das implicações de que as duas valham só no combate (a Iniciativa social não fala em contrapé) não entrou no texto. Efeito `estado` (sem selo na página); a Sentinela passa de 9 para 11 Técnicas.
+- Origem: DECISOES-AUTOR.md, T139; prompt 230-decisoes; pergunta 44g, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-6`. A V-1e-D44 fecha com a T138. Nomes provisórios na pendência D27.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

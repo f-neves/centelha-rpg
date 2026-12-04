@@ -5465,6 +5465,22 @@
     "efeito": "estado"
   },
   {
+    "id": "prumo-perfeito",
+    "nome": "Prumo Perfeito",
+    "caminho": "sentinela",
+    "atributo": "percepcao",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "aprumo"
+    ],
+    "aliases": [],
+    "texto": "Você não sofre contrapé, entre no Tick que entrar. Substitui a Técnica Aprumo.",
+    "pendente": false,
+    "nivel": 4,
+    "efeito": "estado"
+  },
+  {
     "id": "varredura",
     "nome": "Varredura",
     "caminho": "sentinela",
@@ -8172,6 +8188,22 @@
     ],
     "aliases": [],
     "texto": "Não é pego de surpresa: sente o perigo antes de vê-lo e reage a tempo de não ser flanqueado.",
+    "pendente": false,
+    "nivel": 2,
+    "efeito": "estado"
+  },
+  {
+    "id": "aprumo",
+    "nome": "Aprumo",
+    "caminho": "sentinela",
+    "atributo": "percepcao",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "vigilancia"
+    ],
+    "aliases": [],
+    "texto": "Você sofre um degrau de contrapé a menos: quem entraria no Tick 2 com −1d6 entra inteiro, e no Tick 3, com −1d6. O Tick de entrada não muda.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
