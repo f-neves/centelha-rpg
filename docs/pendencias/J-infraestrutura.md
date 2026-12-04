@@ -88,7 +88,7 @@
   existe, esta família volta na próxima renomeação.
   Fechado em 26/11/2026 (varredura): A-029 (24/09/2026): "o termo do verbete `perfuracao` passa a 'Nível de Perfuração' e a palavra solta 'Perfuração' deixa de casar o autolink". `dist\ref-index.json` (26/11, 11:00): `perfuracao` com termo "nível de perfuração". Resta a pergunta "existe portão para link automático?": não existe (`test-links-base.mjs` só confere prefixo de base). Melhoria opcional, vira parte do J12
 
-- [ ] **J12 · [AUTOR-REGRA] Os apelidos ambíguos do glossário: 99 links errados em oito linhas, depois
+- [x] **~~J12 · [AUTOR-REGRA] Os apelidos ambíguos do glossário: 99 links errados em oito linhas, depois~~ DECIDIDA (T119, D-484), em 2026-12-04, só no que a T119 trata: "esquiva" saiu dos apelidos da Defesa; os outros apelidos seguem na J20:**
   do conserto da Compostura e do "alvo", depois de tirar o "Nível" (J16), e depois da correção da
   página `artes` (109).** Levantado em 25/09/2026, na rodada 108, recontado em 25/09/2026 (o
   "Nível" saiu para a J16) e de novo na rodada 109: a Revisora achou que `dist/artes/index.html` é
@@ -138,7 +138,7 @@
   cheia; ela percorre o `main` inteiro de novo, só evita duplicata). Decidir se e onde chamar essa
   2ª passada semeada (candidato: fim de `montarAosPoucos`, quando `restam` chega a zero).
 
-- [ ] **J14 · [AUTOR-REGRA] "Margem" nomeia duas grandezas: a Margem do verbete e a Margem de
+- [x] **~~J14 · [AUTOR-REGRA] "Margem" nomeia duas grandezas: a Margem do verbete e a Margem de~~ DECIDIDA (T119, D-484), em 2026-12-04: a Margem de Quase-Acerto ganhou verbete próprio:**
   Quase-Acerto.** Levantado em 25/09/2026, na medição da J12 (`108-revisora.md` §6). Dos 20 links
   errados da linha Margem ← "Margem", 15 são "Margem de Quase-Acerto" (`regras/quase-acerto`,
   `mesa/referencia`, `armas-e-armaduras`: "Margem de QA = Bônus QA da arma + Bônus QA da
@@ -215,3 +215,4 @@
 
 ---
 
+- [ ] **J20 · [AUTOR-REGRA] Os apelidos do glossário que ainda ligam ao verbete errado (T119, D-484, 04/12/2026).** Depois de "esquiva" sair da Defesa, restam Ticks ← "velocidade", Valor Passivo ← "passiva", Técnica ← "poder" e Firula ← "manobra", sem forma comum; a T119 deixou esses quatro para outra pergunta.

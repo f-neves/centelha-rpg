@@ -2199,6 +2199,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T118; prompt 210-decisoes; pergunta 79, lote 09.
 - Estado: aplicada no ramo `decisoes-glossario-nomes`. O J2 segue aberto, como ESPERA.
 
+### D-484 · T119: "esquiva" sai dos apelidos da Defesa no glossário, e a Margem de Quase-Acerto ganha verbete [tags: glossario, autolink, esquiva, quase-acerto, t119, j12, j14]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:24, pelo site do GitLab) "recomendado".
+- Contexto: "bloqueio" fica como apelido da Defesa; "esquiva" sai (os links errados caem, e os 8 certos, onde ela é a Defesa, deixam de existir). O verbete novo "Margem de Quase-Acerto" (id `margem-qa`) liga só pelo nome inteiro e por "Margem de QA"; a definição vem do capítulo do Quase-Acerto (Bônus QA da arma + Bônus QA da armadura do alvo; erro menor ou igual a ela é raspão; regra opcional, D-463). Os outros apelidos que erram (Ticks por "velocidade", Valor Passivo por "passiva", Técnica por "poder", Firula por "manobra") ficam para outra pergunta (J20).
+- Origem: DECISOES-AUTOR.md, T119; prompt 211-decisoes; pergunta 80a, lote 09.
+- Estado: aplicada no ramo `decisoes-glossario-nomes`. J12 e J14 fecham.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
