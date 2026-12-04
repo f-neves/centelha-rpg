@@ -1023,6 +1023,22 @@
     "efeito": "estado"
   },
   {
+    "id": "disparo-penetrante",
+    "nome": "Disparo Penetrante",
+    "caminho": "olho-de-aguia",
+    "atributo": "percepcao",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "mira-firme"
+    ],
+    "aliases": [],
+    "texto": "Seus disparos Perfurantes têm +1 de Nível de Perfuração (até 3).",
+    "pendente": false,
+    "nivel": 2,
+    "efeito": "estado"
+  },
+  {
     "id": "tiro-perfurante",
     "nome": "Tiro Perfurante",
     "caminho": "olho-de-aguia",
@@ -1039,6 +1055,24 @@
     "pendente": false,
     "nivel": 3,
     "efeito": "penetracao"
+  },
+  {
+    "id": "disparo-rompe-placa",
+    "nome": "Disparo Rompe-Placa",
+    "caminho": "olho-de-aguia",
+    "atributo": "percepcao",
+    "tipo": "ativa",
+    "custo": {
+      "energia": 4
+    },
+    "prereq": [
+      "disparo-penetrante"
+    ],
+    "aliases": [],
+    "texto": "Num disparo, +2 de Nível de Perfuração (até 3). Substitui a Técnica Disparo Penetrante nesse disparo.",
+    "pendente": false,
+    "nivel": 4,
+    "efeito": "estado"
   },
   {
     "id": "disparo-multiplo",
@@ -1817,7 +1851,7 @@
       "mil-cortes"
     ],
     "aliases": [],
-    "texto": "Cada ataque acha um ponto vital: ignora a armadura e a Absorção natural do alvo (Penetração). Cada defesa é impecável.",
+    "texto": "Cada ataque acha um ponto vital: ignora a armadura (o Nível de Perfuração dela também) e a Absorção natural do alvo (Penetração). Cada defesa é impecável.",
     "pendente": false,
     "nivel": 6,
     "efeito": "penetracao"
@@ -7524,6 +7558,40 @@
     "texto": "Suas duas mãos golpeiam como uma só. Golpeando com as duas armas, a Defesa no Tick do Golpe fica em −2, e não em −4: o mesmo alívio que quem golpeia com uma só já tem.",
     "pendente": false,
     "nivel": 2,
+    "efeito": "estado"
+  },
+  {
+    "id": "estocada-penetrante",
+    "nome": "Estocada Penetrante",
+    "caminho": "danca-da-lamina",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "postura-fluida"
+    ],
+    "aliases": [],
+    "texto": "Seus golpes Perfurantes corpo a corpo (a estocada do florete, da lança, da adaga, o modo Perfurante das espadas) têm +1 de Nível de Perfuração (até 3).",
+    "pendente": false,
+    "nivel": 2,
+    "efeito": "estado"
+  },
+  {
+    "id": "estocada-rompe-placa",
+    "nome": "Estocada Rompe-Placa",
+    "caminho": "danca-da-lamina",
+    "atributo": "destreza",
+    "tipo": "ativa",
+    "custo": {
+      "energia": 4
+    },
+    "prereq": [
+      "estocada-penetrante"
+    ],
+    "aliases": [],
+    "texto": "Num golpe Perfurante corpo a corpo, +2 de Nível de Perfuração (até 3). Substitui a Técnica Estocada Penetrante nesse golpe.",
+    "pendente": false,
+    "nivel": 4,
     "efeito": "estado"
   },
   {

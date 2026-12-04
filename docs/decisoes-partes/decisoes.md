@@ -2276,6 +2276,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T140; prompt 231-decisoes; pergunta 44h, lote 11.
 - Estado: aplicada no ramo `decisoes-proezas-6`. A V-1e-D45 (dos documentos, sem linha em `docs/pendencias`) fecha.
 
+### D-504 · T141: Técnicas sobem o Nível de Perfuração: +1 no nível 2 e +2 no nível 4, teto 3, em Olho de Águia e Dança da Lâmina [tags: tecnicas, perfuracao, gate, olho-de-aguia, danca-da-lamina, t141, t84, d33]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:45, pelo site do GitLab) "recomendado".
+- Contexto: completa a T84. Em `tecnicas.json`, quatro Técnicas novas, **com nome PROVISÓRIO** (a decisão diz "nomes a escolher"): em Olho de Águia, **Disparo Penetrante** (nível 2, passiva, Requer Mira Firme: "Seus disparos Perfurantes têm +1 de Nível de Perfuração (até 3).") e **Disparo Rompe-Placa** (nível 4, ativa, 4 de Energia, Requer a de nível 2: "Num disparo, +2 de Nível de Perfuração (até 3). Substitui a Técnica Disparo Penetrante nesse disparo."); em Dança da Lâmina, **Estocada Penetrante** e **Estocada Rompe-Placa**, as mesmas para golpes Perfurantes corpo a corpo (a estocada do florete, da lança, da adaga, o modo Perfurante das espadas), Requer Postura Fluida. A Lâmina Perfeita passa a "ignora a armadura (o Nível de Perfuração dela também) e a Absorção natural do alvo (Penetração)". Em `combate.md` (Cap. IX), "é à prova de qualquer golpe Perfurante" ganha "sem Técnica"; no glossário (`perfuracao`), o Nível "sobe só por Técnica que diga isso". A Penetração segue sem mexer no gate. Efeito `estado` (sem selo). A picareta, a Técnica de Arremesso e a gêmea de Quebra-Muralhas, que a pergunta cita nas implicações, não foram escritas.
+- Origem: DECISOES-AUTOR.md, T141; prompt 232-decisoes; pergunta 47d, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-6`. A V-1e-D33 (dos documentos, sem linha em `docs/pendencias`) fecha. Nomes provisórios na pendência D27.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
