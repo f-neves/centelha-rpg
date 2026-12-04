@@ -48,7 +48,7 @@ está na seção 3.
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 15 | 0 | 23 | 7 | 6 | 2 | 0 | 0 | 0 |
-| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 39 | 22 | 0 | 17 | 4 | 12 | 3 | 0 | 1 | 2 |
+| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 40 | 23 | 0 | 17 | 5 | 12 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 23 | 10 | 0 | 13 | 3 | 0 | 1 | 0 | 0 | 6 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 13 | 5 | 0 | 8 | 0 | 5 | 0 | 0 | 0 | 0 |
@@ -60,7 +60,7 @@ está na seção 3.
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 15 | 1 | 27 | 5 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 1 | 63 | 0 | 12 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 47 | 40 | 0 | 7 | 1 | 34 | 0 | 5 | 0 | 0 |
-| | **Total** | | **449** | **220** | **5** | **224** | **25** | **118** | **24** | **6** | **28** | **24** |
+| | **Total** | | **450** | **221** | **5** | **224** | **26** | **118** | **24** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -321,6 +321,7 @@ Fechados (23): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A17, A18, A22, A23,
 | B36 | aberto | AUTOR-REGRA | Fichas provisórias do íncubo e do sereiano (D-420, 02/12/2026). |
 | B37 | aberto | BESTIARIO | A lupa do visor pode ficar fora da tela depois do Esc, quando a página mudou de altura. |
 | B38 | aberto | FAZER | O Desafio das sete fichas que baixaram a Integridade (T115, D-480, 04/12/2026). |
+| B39 | aberto | DECIDIR | O Tosco do "Machado (base 160 pc)" sai "por até 55 pc", e a Tosca da tabela de Qualidade diz "até ⅓×" … |
 
 Fechados (17): B12, B1, B1b, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B34.
 
