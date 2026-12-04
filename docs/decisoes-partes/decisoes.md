@@ -2171,6 +2171,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T62; prompt 204-decisoes.
 - Estado: aplicada no ramo `decisoes-combate-t62`. A A23 fecha de vez (pontas a, b e c: T51, T52, T54 a T56, T62).
 
+### D-473 · T131: o Tick é um instante só: o que nasce num Tick só vale do Tick seguinte em diante [tags: combate, pgr, tick, simultaneo, t131, l1]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 12:05, pelo site do GitLab) "recomendado".
+- Contexto: três frases em "Golpes no mesmo instante" de `combate.md`: tudo o que sai no mesmo Tick é lido como o mundo estava quando as declarações terminaram; ferimento, condição, queda, posição e Guarda sob pressão que nascem no Tick só valem do Tick seguinte; quem é derrubado ou morto num Tick ainda dá o golpe que saía naquele Tick (a morte dos dois é possível), e o que estava agendado para depois morre com ele. Exceções que o livro já tem: a interposição e o desvio de área no Tick do Golpe. Das implicações, adotadas: a versão simplificada não muda; o teste de quem sofre dano no Preparo (T62) rola sem a penalidade do ferimento que aquele mesmo golpe abriu.
+- Origem: DECISOES-AUTOR.md, T131; prompt 223-decisoes; pergunta 95, lote 12.
+- Estado: aplicada no ramo `decisoes-combate-t62`. A L1 fecha pelo livro (a parte do Grid é frente Rust: N49).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

@@ -607,6 +607,8 @@ Quando dois golpes caem no **mesmo Tick**, os dois atacantes estão abertos ao m
 
 <p class="muted">Vale a pena dizer por que a regra é essa: se a guarda de quem ainda não narrou a jogada contasse como inteira, a jogada certa seria sempre <em>deixar o outro atacar primeiro</em>, e a vantagem de ter rolado bem na Iniciativa se voltaria contra quem a ganhou.</p>
 
+O Tick é um instante só. Tudo o que sai no mesmo Tick é lido como o mundo estava quando as declarações terminaram: o ferimento, a condição, a queda, a posição e a Guarda sob pressão que nascem no Tick só valem do Tick seguinte em diante. Quem é derrubado ou morto num Tick ainda dá o golpe que saía naquele Tick (a morte dos dois é possível), e o que estava agendado para depois morre com ele. As exceções são as que o capítulo já escreve: a interposição e o desvio de área no Tick do Golpe, em que a dependência vence a ordem. A versão simplificada não muda, porque nela tudo resolve na declaração.
+
 ### Tamanho: o grande é fácil de acertar, o pequeno é difícil
 
 O tamanho conta na **jogada de acerto** dos **ataques físicos**: cada **categoria de tamanho** de diferença (Minúsculo · Miúdo · Pequeno · Médio · Grande · Enorme · Imenso · Colossal) soma **+3**, **sem teto**. O corpo a corpo e a distância fazem a conta de jeitos diferentes:

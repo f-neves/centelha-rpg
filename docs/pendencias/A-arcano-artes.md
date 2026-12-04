@@ -150,7 +150,7 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   primeiro molde do jogo que não caiba num passo grátis. Se o Volume tem de valer contra quem pode se
   mexer, o modelo da altura é o único dos dois que entrega isso.
   **Fechado na revisão da rodada 94 (23/09/2026), com prova:** esta é a entrada de ANTES da decisão, que ficou aberta. A decisão está no próprio arquivo, na outra A22 (AS DUAS, 19/08/2026), fechada.
-- [x] **A23 · [DECIDIDO 2026-08-18] O desvio da área: metade e dano nenhum.** Detalhe na **§5.5** do
+- [x] **A23 · [DECIDIDO 2026-08-18; as pontas a, b e c fecham de vez em 04/12/2026: T51, T52, T54 a T56 e T62, D-421, D-422 e D-472] O desvio da área: metade e dano nenhum.** Detalhe na **§5.5** do
   `Arcano_revisao.md`. A Dificuldade é da **tarefa, não de quem conjurou** (mesmo Efeito, mesma área,
   Arte 3 ou Arte 6, mesma Dificuldade: o nível da Arte compra tamanho, não uma dificuldade extra
   escondida, e um incêndio natural usa a mesma régua, sem "nível de magia equivalente"). Uma jogada só,
