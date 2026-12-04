@@ -2832,7 +2832,7 @@
   },
   {
     "id": "imobilizar",
-    "nome": "Imobilizar",
+    "nome": "Chave de Braço",
     "caminho": "agarrao-do-urso",
     "atributo": "forca",
     "tipo": "ativa",
@@ -4973,7 +4973,7 @@
   },
   {
     "id": "disfarce",
-    "nome": "Disfarce",
+    "nome": "Caracterização",
     "caminho": "camaleao",
     "atributo": "compostura",
     "tipo": "passiva",
@@ -6948,7 +6948,7 @@
   },
   {
     "id": "leitor-de-almas",
-    "nome": "Leitor de Almas",
+    "nome": "Conhecer por Inteiro",
     "caminho": "leitura-fria",
     "atributo": "raciocinio",
     "tipo": "ativa",

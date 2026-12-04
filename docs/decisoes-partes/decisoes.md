@@ -2199,6 +2199,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T123; prompt 215-decisoes; pergunta 84a, lote 10.
 - Estado: aplicada no ramo `decisoes-tecnicas-nomes`. V-1e-D19 (com D40 e D46 da Veterana, sem linha em `docs/pendencias`) fecha.
 
+### D-488 · T124: as três Técnicas de nome repetido da proposta 1: Leitor de Almas vira Conhecer por Inteiro, Disfarce vira Caracterização, Imobilizar vira Chave de Braço [tags: tecnicas, nomes, t124, v-1e-d15]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 09:16, pelo site do GitLab) "opção 2" (contra a recomendada).
+- Contexto: a opção 2 inclui as três da proposta 1 e as sete com o nome da própria Proeza; este registro aplica **só as três** (as sete são a T145, D-491). Em `tecnicas.json`, o `nome` de Leitor de Almas (Leitura Fria 6) passa a Conhecer por Inteiro, o de Disfarce (Camaleão 1), a Caracterização, e o de Imobilizar (Agarrão do Urso 1), a Chave de Braço; os `id` ficam, e o "Requer" (Identidade Falsa não, que exige Disfarce Rápido; Mudar de Cara, Misturar-se, Segunda Pele e Sumir na Multidão; Escudo de Carne e Dominar) se atualiza pelo nome. Frases à mão em `combate.md` ("a Técnica Chave de Braço e as parecidas", "A Chave de Braço cobra a manutenção"). A Habilidade Disfarce, a Proeza Leitor de Almas (Perspicácia) e o estado Imobilizado não mudam. Os pares quase iguais ficam.
+- Origem: DECISOES-AUTOR.md, T124; prompt 216-decisoes; pergunta 84b, lote 10.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`. A V-1e-D15 fecha com a T145. Os nomes dos poderes de criatura que citam a Técnica Imobilizar (Besta Deslocadora, Corujurso, Salamandra) trocam no mesmo commit, pelo editor B3.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
