@@ -63,6 +63,19 @@ A bebida forte é a exceção declarada: tem pool 0, nada a drenar, e o Desgaste
 | Peçonha de aranha gigante | 18 | Tick (sangue) | 1 minuto | 4 (Destreza) | atributo | Desgaste 1 |
 | Hálito de basilisco | 22 | minuto (inalado) | 1 minuto | 48 (PV) | pv | Desgaste 1 |
 
+**Onde se acha cada veneno.** O catálogo ganha, em cada veneno, a origem da base, onde ela se acha, o custo na origem e as duas Dificuldades de obtenção.
+
+| Veneno | Base | Onde se acha a base (perto) | Custo na origem | Dif perto | Dif longe |
+|---|---|---|:-:|:-:|:-:|
+| Bebida forte do senhor local | grão ou fruta, destilado | em toda terra; cada lugar tem a sua | 7 pc | sem jogada | sem jogada |
+| Cicuta | planta | beira de estrada, pasto úmido, margem de rio | 15 pc | 5 | 10 |
+| Peçonha de víbora | bicho comum (jararaca) | zona rural e periferia de cidade | 30 pc | 10 | 15 |
+| Curare | planta (cipó, cozido) | mata quente e fechada | 30 pc | 10 | 20 |
+| Peçonha de aranha gigante | criatura (aranha-gigante) | chão alagado da mata | 170 pc | 15 | 20 |
+| Hálito de basilisco | criatura (basilisco) | ruínas, cavernas e minas | 4.300 pc | 20 | 25 |
+
+**Obter um veneno.** Achar quem venda é Manha, com o Atributo que a descrição pedir (em geral Influência ou Raciocínio); quem tem Submundo soma pela regra da maior e da menor. Uma jogada por lugar e por semana. **Perto** é a região de onde a base sai, e as vilas e cidades que vivem dela; **longe** é fora dela, em outra região ou outro reino, onde o veneno só chega trazido por alguém. Perto, quem prefere tirar a base com a própria mão rola a mesma Dificuldade com Herbologia (planta) ou Sobrevivência (cobra) e prepara a dose pela linha "Emplastro, tintura, tinta"; a peçonha da aranha e o hálito do basilisco saem da caçada. O custo é o da origem; o preço, e se o vendedor aceita, o Mestre decide. A lei de cada lugar, o Mestre diz.
+
 **Quatro vias de entrada: toque, sangue, inalado, ingerido.** Cada veneno tem a via em que costuma chegar (a coluna Início já reflete isso: picada ou lâmina é sangue, hálito é inalado, bebida é ingerido).
 
 **Toque em pele intacta abate 4 da Potência** antes de calcular a Potência efetiva, o mesmo peso que a Circunstância abaixo dá à dose dobrada ou direto no sangue (+4). **Se o ponto de contato tem ferimento aberto ou mucosa exposta, o abatimento não se aplica**: o toque passa a valer como via sangue.

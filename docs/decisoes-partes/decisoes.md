@@ -2178,6 +2178,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T142; prompt 233-decisoes; pergunta 68b, lote 12.
 - Estado: aplicada no ramo `decisoes-armas-precos`. A G39 fecha.
 
+### D-477 · T143: venenos: tabela completa, veneno por veneno, com custo na origem e Dificuldade perto e longe; a lei com o Mestre [tags: venenos, precos, obtencao, t143, t110, g13]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:46, pelo site do GitLab) "recomendado".
+- Contexto: completa a T110 ("o mais completo possível, vamos colocar o custo, dificuldade de obtenção perto de onde é extraído a base do veneno e a dificuldade quando é longe"). Em `venenos.json`, cada veneno ganha `base`, `ondeSeAcha`, `custoNaOrigem` (pc) e `dificuldadeObter` (perto e longe); em `acoes-resistir.md`, depois da tabela de venenos, a tabela e o texto "Obter um veneno" da opção 1, palavra por palavra; em `custo-de-servico-e-itens.md`, a frase que deixa "a diferença de preço entre regiões" para depois ganha a exceção dos venenos. Os números são os da tabela da pergunta (7, 15, 30, 30, 170 e 4.300 pc; Dificuldades 5 a 20 perto, 10 a 25 longe). **Provisórios, como a própria pergunta diz:** as doses por caçada (a jararaca rende 2 doses por dia de caça, o pote de curare 4 doses em 2 dias, a aranha gigante 4 doses no corpo, o basilisco 2) e o custo do basilisco (Ameaça 4 provisória, tabela de desafio do desafio 4 provisória, e o preço do sobre-humano adiado, G73); não vão para o livro, só para a pendência G85. A ficha do basilisco não tem hálito: anotado, não criei. O catálogo de venenos não é o catálogo gerado de equipamento (esse não foi tocado).
+- Origem: DECISOES-AUTOR.md, T143; prompt 234-decisoes; pergunta 69c, lote 12.
+- Estado: aplicada no ramo `decisoes-armas-precos`. A G13 fecha (com a T109).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
