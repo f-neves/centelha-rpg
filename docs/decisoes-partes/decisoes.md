@@ -2185,6 +2185,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T143; prompt 234-decisoes; pergunta 69c, lote 12.
 - Estado: aplicada no ramo `decisoes-armas-precos`. A G13 fecha (com a T109).
 
+### D-478 · T144: arremesso com uma ou duas mãos: exemplos em três famílias, P/8 pede as duas, e duas mãos no que sai de uma vão à metade [tags: arremesso, maos, faa, t144, t117, h3]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 14:15, pelo site do GitLab) "recomendado".
+- Contexto: completa a T117 (o autor recusou a pegada de 13 cm: "tanto o formato quanto o peso influenciam se vai ser jogado com uma ou duas mãos... vamos dar alguns exemplos de formatos que são jogados com uma mão, outros que são jogados com duas mãos. Vamos deixar claro que a Firula (descrição do jogador) pode mudar como um objeto é lançado, mas a palavra final é do Mestre"). Em `acoes-corpo-e-movimento.md`, depois do FAA e da tabela da Máxima: o quadro da opção 1, palavra por palavra (o que sai de uma mão, o que sai com as duas, o peso depois do formato, a descrição que muda a mão, lançar com as duas o que sairia de uma vai à metade da Máxima). Das implicações, adotada: quem lança com as duas não segura escudo nem arma naquele golpe. O dano do objeto lançado fica na B26; a telecinese fica fora.
+- Origem: DECISOES-AUTOR.md, T144 (e T117); prompt 236-decisoes; pergunta 77b, lote 13.
+- Estado: aplicada no ramo `decisoes-armas-precos`. A H3 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

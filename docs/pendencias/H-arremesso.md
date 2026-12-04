@@ -15,7 +15,7 @@ está no ar, e `Arremesso_Regra.md` é a **proposta nova**, em três regimes. A 
   consciente**, e então apagar a nota de "proposta" e deixar só o valor final.
 - [x] **H2 · [FEITO] Portado.** Os campos antigos (`arremessoMassaBraco`, `arremessoParedeExp`,
   `arremessoR0`) não existem mais em `regras.json` (conferido em 08/09): só sobrou a régua nova.
-- [ ] **H3 · [AUTOR-REGRA] Os quatro assuntos que a proposta levanta e não fecha** (§7). **Funda e
+- [x] **H3 · [DECIDIDO 2026-12-04 (T117 e T144, D-478: o quadro de uma mão ou duas, P/8 e a metade da Máxima com as duas mãos)] Os quatro assuntos que a proposta levanta e não fecha** (§7). **Funda e
   ferramentas que estendem o braço**: medido +30% a +70% na funda, +58% na correia grega, +81% no
   cabo do martelo, e a funda existe como arma do jogo sem número próprio (proposta: ×1,5, ao lado
   do fator de forma). **A energia que chega**: uma pedrinha de 2 g voa 94 m e entrega 2 J, que não
