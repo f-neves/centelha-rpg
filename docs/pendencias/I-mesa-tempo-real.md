@@ -98,7 +98,7 @@ Medido: 1,1 s do dedo sair do mouse até a peça aparecer na outra tela, uma con
   **A marca `[DECIDIR]` entrou em 24/09/2026**: o item carregava a pergunta sem marca, e o contador
   da lista não o via.
 
-  **A parte da Arte está decidida no livro (03/12/2026, prompt 203; D-084):** `regras.json`, `arcano.tempoDaArte`: "Na declaração se compra o tamanho, no Tick do Golpe se dá a forma e a mira. O feiticeiro não fica preso à posição que o inimigo tinha na declaração", no ar desde 86fb96d9. Pela T49, só o Grid diverge (trava a figura na declaração): o que falta é código do Grid refeito, e o item leva a etiqueta [FRENTE RUST]. **A parte do golpe de arma** (acompanhar o alvo que se moveu) foi ao autor com o K27 (pergunta 96) e não se mexe aqui.
+  **A parte da Arte está decidida no livro (03/12/2026, prompt 203; D-084):** `regras.json`, `arcano.tempoDaArte`: "Na declaração se compra o tamanho, no Tick do Golpe se dá a forma e a mira. O feiticeiro não fica preso à posição que o inimigo tinha na declaração", no ar desde 86fb96d9. Pela T49, só o Grid diverge (trava a figura na declaração): o que falta é código do Grid refeito, e o item leva a etiqueta [FRENTE RUST]. **A parte do golpe de arma** (acompanhar o alvo que se moveu) foi decidida na T132 (D-474, 04/12/2026): o golpe acompanha andando no Preparo; o que falta é só o Grid.
 
 - [~] **I12 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Grid como copiloto: menos toque, mais escolha. FEITO em 21/08; a decisão de regra que faltava (a fonte do alcance máximo do arremesso) está tomada na D-072.** Medido
   antes: **um ataque custava seis toques e um número digitado, e só três dos sete eram escolha**; o

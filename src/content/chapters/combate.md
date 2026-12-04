@@ -412,7 +412,7 @@ O jogo tem **um só número de andar em combate**, e ele serve para duas coisas:
 
 <p class="formula">Deslocamento de Batalha (m por Tick) = 2 + (Destreza + Atletismo) ÷ 4</p>
 
-- **O primeiro Tick é de graça durante outra ação** (atacar, conjurar), em qualquer direção e sem gastar a vez. É o arqueiro que recua e dispara, o duelista que circula enquanto golpeia.
+- **O primeiro Tick é de graça durante outra ação** (atacar, conjurar), em qualquer direção e sem gastar a vez. É o arqueiro que recua e dispara, o duelista que circula enquanto golpeia. É a regra da versão simplificada e das ações sem Preparo: no P/G/R, o Preparo pode ser andado inteiro (ver *Investida*, o Preparo andando), e quem ataca acompanha o alvo que se afastou.
 - **Para ir além, cada Tick a mais rende outro tanto.** Não há ação separada nem tabela: andar cobra Tick como qualquer outra coisa, e você para quando quiser.
 
 O Centelha **não tem ataque de oportunidade nem zona de controle**, de propósito: sair do alcance já custa Ticks e deixa o atacante com o golpe no ar.
@@ -460,6 +460,8 @@ Investir é **gastar o Preparo correndo** em vez de andando. Não é ação nova
 | **Preparo investindo** | velocidade atual da Corrida por Tick (Arranque nos 3 primeiros Ticks, Corrida depois, como no Salto correndo) | −2 **a mais** | a Força **mais uma vez**, sem dado a mais |
 
 **A Força a mais é da ação de Investida, e não do golpe.** Quem investe soma a Força **mais uma vez** no dano do golpe que fecha a corrida, e nenhum dado a mais: com uma mão ou com o corpo, a Força vai de **× 1 para × 2**; com arma de duas mãos (o montante, o martelo de guerra, a versátil empunhada com as duas), de **× 2 para × 3**. O mesmo golpe, dado parado ou andando, soma a Força como sempre. Vale para o personagem e para a criatura: a marrada do touro, o pisão do elefante e o mergulho da águia somam a Força uma vez no golpe comum e duas quando ele vem numa Investida.
+
+**Acompanhar o alvo que se afastou.** Nos Ticks de Preparo que faltam, quem ataca anda atrás do alvo um Deslocamento de Batalha por Tick, sem custo novo: é o Preparo andando (correndo, é a própria Investida, com o −2 a mais). No Tick do Golpe, o golpe cai no alvo declarado se ele estiver ao alcance; se não, em outro que esteja (corpo a corpo, junto de você; arremesso e tiro, qualquer um no alcance da arma), como a Rajada já faz; sem ninguém, sai no ar e a Recuperação vem inteira. A posição que vale no próprio Tick do Golpe é a do começo dele. Contra alguém surpreso ou distraído, o Mestre diz se a surpresa vale para o novo alvo.
 
 Como toda arma tem ao menos 1 Tick de Preparo, **toda arma investe**, a leve também, com a Força mais uma vez. O que se cobre depende do Preparo, e a Sora (4 m por Tick andando, 7 m por Tick no Arranque) mostra a escala:
 

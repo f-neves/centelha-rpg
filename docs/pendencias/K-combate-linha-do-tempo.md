@@ -244,7 +244,7 @@ revistos por ela.
   telas; no rastreador, só quando a cena está começando (a caixa "Reiniciar" com "zerar os Ticks"),
   porque rolar iniciativa no meio de uma luta é outra coisa.
 
-- [ ] **K27 · [DECIDIR] [GRID-CÓDIGO] O Golpe sai depois, e a mesa ainda resolve na declaração.** Estudo completo
+- [x] **K27 · [DECIDIDO 2026-12-04 (T132, D-474: o golpe acompanha o alvo andando no Preparo; quem não alcança troca de alvo ou perde o golpe; a parte do Grid é a N49)] O Golpe sai depois, e a mesa ainda resolve na declaração.** Estudo completo
   em **`Golpe_Tardio.md`** (21/08), sem nenhuma mudança feita. O buraco: a régua diz que o golpe cai
   em `T + Preparo`, a tela desenha isso (fita, anel de Golpe, linha do tempo), e o motor resolve
   tudo no Tick da declaração: rolagem, dano e morte. O Preparo cobra Defesa e não adia nada.

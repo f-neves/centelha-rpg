@@ -2178,6 +2178,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T131; prompt 223-decisoes; pergunta 95, lote 12.
 - Estado: aplicada no ramo `decisoes-combate-t62`. A L1 fecha pelo livro (a parte do Grid é frente Rust: N49).
 
+### D-474 · T132: o golpe acompanha o alvo que se afastou: anda no Preparo; quem não alcança troca de alvo ou perde o golpe [tags: combate, pgr, movimento, preparo, investida, t132, k27, i11]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 12:06, pelo site do GitLab) "recomendado".
+- Contexto: nos Ticks de Preparo que faltam, quem ataca anda atrás do alvo um Deslocamento de Batalha por Tick, sem custo novo (o "Preparo andando" da Investida; correndo, é a própria Investida). No Tick do Golpe o golpe cai no alvo declarado se ele estiver ao alcance; se não, em outro ao alcance (corpo a corpo, junto de você; arremesso e tiro, no alcance da arma), como na Rajada; sem ninguém, sai no ar e a Recuperação vem inteira. Em `combate.md`: o parágrafo "Acompanhar o alvo que se afastou", antes de "Como toda arma tem ao menos 1 Tick de Preparo", e a frase do Movimento ("O primeiro Tick é de graça") ganha a ressalva de que no P/G/R o Preparo pode ser andado inteiro, com a Investida como remissão: é a ressalva da opção que casa as duas frases do livro. Das implicações, adotadas: a posição que vale no Tick do Golpe é a do começo dele (T131), e o Mestre diz se a surpresa vale para o novo alvo.
+- Origem: DECISOES-AUTOR.md, T132; prompt 224-decisoes; pergunta 96, lote 12.
+- Estado: aplicada no ramo `decisoes-combate-t62`. A K27 fecha, com a metade de golpe de arma do I11.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
