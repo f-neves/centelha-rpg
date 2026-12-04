@@ -701,7 +701,7 @@
       "instinto-de-sobrevivencia"
     ],
     "aliases": [],
-    "texto": "**+6 na Iniciativa**; 1×/cena, obrigue o atacante a refazer o acerto contra você. Soma com a Proeza do Destino.",
+    "texto": "**+6 na Iniciativa**; 1×/cena, obrigue o atacante a refazer o acerto contra você. Soma com Tente novamente.",
     "pendente": false,
     "nivel": 3,
     "efeito": "bonus"
@@ -781,7 +781,7 @@
   },
   {
     "id": "caminho-do-destino",
-    "nome": "Proeza do Destino",
+    "nome": "Tente novamente",
     "caminho": "pressagio",
     "atributo": "raciocinio",
     "tipo": "ativa",
@@ -831,7 +831,7 @@
       "ler-o-fio"
     ],
     "aliases": [],
-    "texto": "Verdadeira precognição: faça ao Mestre uma pergunta significativa sobre o futuro e receba uma resposta enigmática, porém verdadeira, ou reescreva um resultado uma vez. Soma com a Proeza do Destino (reescrever um resultado não é refazer a rolagem).",
+    "texto": "Verdadeira precognição: faça ao Mestre uma pergunta significativa sobre o futuro e receba uma resposta enigmática, porém verdadeira, ou reescreva um resultado uma vez. Soma com Tente novamente (reescrever um resultado não é refazer a rolagem).",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -3972,7 +3972,7 @@
   },
   {
     "id": "centelha",
-    "nome": "Centelha",
+    "nome": "Fole",
     "caminho": "brasa",
     "atributo": "influencia",
     "tipo": "passiva",
@@ -4830,7 +4830,7 @@
   },
   {
     "id": "porte",
-    "nome": "Porte",
+    "nome": "Envergadura",
     "caminho": "semblante",
     "atributo": "compostura",
     "tipo": "passiva",

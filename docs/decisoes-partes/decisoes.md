@@ -2192,6 +2192,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T144 (e T117); prompt 236-decisoes; pergunta 77b, lote 13.
 - Estado: aplicada no ramo `decisoes-armas-precos`. A H3 fecha.
 
+### D-487 · T123: três Técnicas com nome de termo do livro: Centelha vira Fole, Proeza do Destino vira Tente novamente, Porte vira Envergadura [tags: tecnicas, nomes, t123, v-1e-d19]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 09:09, pelo site do GitLab) "Centelha -> Fole Proeza do Destino -> Tente novamente Porte -> Envergadura".
+- Contexto: em `tecnicas.json`, o `nome` da Técnica Centelha (Brasa 1) passa a Fole; o de Proeza do Destino (Presságio 5), a Tente novamente (grafia do autor, com n minúsculo); o de Porte (Semblante 1), a Envergadura. Os `id` ficam (`centelha`, `caminho-do-destino`, `porte`), e por isso o "Requer" das Técnicas que as exigem (Incitar, Inflamar, Discurso Ardente e Atear o Ânimo; Olho do Oráculo; Olhar Severo, Imponência, Aura de Comando e Olhar que Cala) se atualiza sozinho, pelo nome. Frases à mão: "Soma com a Proeza do Destino" (Reflexos Premonitórios e Olho do Oráculo) passa a "Soma com Tente novamente". Conferi os capítulos, as páginas e os dados: nenhum outro texto cita essas Técnicas pelo nome velho.
+- Origem: DECISOES-AUTOR.md, T123; prompt 215-decisoes; pergunta 84a, lote 10.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`. V-1e-D19 (com D40 e D46 da Veterana, sem linha em `docs/pendencias`) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
