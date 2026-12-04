@@ -2164,6 +2164,34 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: prompt 203-decisoes.
 - Estado: aplicada no ramo `decisoes-frente-rust-2`.
 
+### D-475 · T112: a Brigandina sem malha: peça leve nova; sobre a camisa, vale a linha do conjunto [tags: armaduras, brigandina, precos, t112, t105, g36]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:29, pelo site do GitLab) "recomendado".
+- Contexto: o catálogo passa a ter duas peças: a **Brigandina sobre malha** (a da T105, mesmo id `brigandina`, 1.600 pc, 16 kg, classe média; o nome em `armaduras.json` passa a "Brigandina sobre malha / coat of plates") e a **Brigandina sem malha**, nova: classe leve (Bônus QA +1, Redução 1), Impacto 4, Corte 5, Perfuração 2 com N0, Penalidade −1, 9 kg, 680 pc, acesso 6. No livro (`armas-e-armaduras.md`): a linha nova na tabela de armaduras, a descrição ("Placas pequenas rebitadas em tecido. Ponto fraco nas frestas: a ponta fina acha o vão") e a frase "A Brigandina sem malha vestida sobre a Camisa de malha é a Brigandina sobre malha: use a linha dela, e não a conta do Empilhar. A malha fecha as frestas das placas." **Número de combate de peça nova: no livro agora, no `armaduras.json` só com o site em Rust (T21, como na T107)**: por isso o catálogo de preços gerado (`gen-cap-itens.mjs`) ainda não lista a peça nova (N50). Das implicações da pergunta, adotadas só no que o prompt manda: o "Melhor custo-benefício do período" já tinha saído na T105 e não voltou. Sobre a Cota de malha e sobre o gambeson a pergunta deixa ao Mestre (D-087): não escrevi nada. Fichas salvas guardam cópia da peça (`src/lib/equip.ts`): nada foi migrado. A G81 (a linha de ofício da Brigandina) segue [DECIDIR] e não foi tocada.
+- Origem: DECISOES-AUTOR.md, T112; prompt 205-decisoes; pergunta 65b, lote 12.
+- Estado: aplicada no ramo `decisoes-armas-precos`. Completa a T105 (a G36 já estava fechada).
+
+### D-476 · T142: o preço dos machados: o menor perto de 50% da espada, o maior a 75%; hastes fora [tags: armas, machado, precos, t142, t108, g39]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:46, pelo site do GitLab) "recomendado".
+- Contexto: completa a T108 (o autor: "vamos colocar de 50% a 75% do valor da espada, dependendo do tamanho do machado"): leve 50%, média 62,5%, pesada 75%. Em `armas.json`: Machadinha 80 para 75 pc, Machado de Arremesso 80 para 75 pc, Machado 300 para 160 pc, Machado Pesado 650 para 530 pc. Alabarda e Glaive ficam. O catálogo do capítulo de custo e o `combate-tempo-bench.html` são gerados e acompanharam. A frase entra no capítulo de custo, junto do preço base do catálogo: "O machado custa de metade a três quartos da espada do mesmo tamanho: a espada pede mais técnica, mais trabalho e metal melhor. Quanto menor o machado, mais perto da metade." O exemplo de qualidade foi refeito com a base 160 (Sucata 25, Tosco 55, Bom 800, Ótimo 4.800, Excelente 11.200, Relíquia 16.000, da pergunta). Da pergunta, não aplicado: a linha do Machado na escala de dias do Ofício (11 dias, o tempo da espada) pede uma frase ou sai, e isso mexe na D-393; nada foi mudado lá. O Machado de lenhador (35 pc) e a Machadinha de ferramenta (25 pc) das mercadorias ficam fora (ferramentas). Fichas salvas guardam cópia da peça: nada migrado.
+- Origem: DECISOES-AUTOR.md, T142; prompt 233-decisoes; pergunta 68b, lote 12.
+- Estado: aplicada no ramo `decisoes-armas-precos`. A G39 fecha.
+
+### D-477 · T143: venenos: tabela completa, veneno por veneno, com custo na origem e Dificuldade perto e longe; a lei com o Mestre [tags: venenos, precos, obtencao, t143, t110, g13]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:46, pelo site do GitLab) "recomendado".
+- Contexto: completa a T110 ("o mais completo possível, vamos colocar o custo, dificuldade de obtenção perto de onde é extraído a base do veneno e a dificuldade quando é longe"). Em `venenos.json`, cada veneno ganha `base`, `ondeSeAcha`, `custoNaOrigem` (pc) e `dificuldadeObter` (perto e longe); em `acoes-resistir.md`, depois da tabela de venenos, a tabela e o texto "Obter um veneno" da opção 1, palavra por palavra; em `custo-de-servico-e-itens.md`, a frase que deixa "a diferença de preço entre regiões" para depois ganha a exceção dos venenos. Os números são os da tabela da pergunta (7, 15, 30, 30, 170 e 4.300 pc; Dificuldades 5 a 20 perto, 10 a 25 longe). **Provisórios, como a própria pergunta diz:** as doses por caçada (a jararaca rende 2 doses por dia de caça, o pote de curare 4 doses em 2 dias, a aranha gigante 4 doses no corpo, o basilisco 2) e o custo do basilisco (Ameaça 4 provisória, tabela de desafio do desafio 4 provisória, e o preço do sobre-humano adiado, G73); não vão para o livro, só para a pendência G85. A ficha do basilisco não tem hálito: anotado, não criei. O catálogo de venenos não é o catálogo gerado de equipamento (esse não foi tocado).
+- Origem: DECISOES-AUTOR.md, T143; prompt 234-decisoes; pergunta 69c, lote 12.
+- Estado: aplicada no ramo `decisoes-armas-precos`. A G13 fecha (com a T109).
+
+### D-478 · T144: arremesso com uma ou duas mãos: exemplos em três famílias, P/8 pede as duas, e duas mãos no que sai de uma vão à metade [tags: arremesso, maos, faa, t144, t117, h3]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 14:15, pelo site do GitLab) "recomendado".
+- Contexto: completa a T117 (o autor recusou a pegada de 13 cm: "tanto o formato quanto o peso influenciam se vai ser jogado com uma ou duas mãos... vamos dar alguns exemplos de formatos que são jogados com uma mão, outros que são jogados com duas mãos. Vamos deixar claro que a Firula (descrição do jogador) pode mudar como um objeto é lançado, mas a palavra final é do Mestre"). Em `acoes-corpo-e-movimento.md`, depois do FAA e da tabela da Máxima: o quadro da opção 1, palavra por palavra (o que sai de uma mão, o que sai com as duas, o peso depois do formato, a descrição que muda a mão, lançar com as duas o que sairia de uma vai à metade da Máxima). Das implicações, adotada: quem lança com as duas não segura escudo nem arma naquele golpe. O dano do objeto lançado fica na B26; a telecinese fica fora.
+- Origem: DECISOES-AUTOR.md, T144 (e T117); prompt 236-decisoes; pergunta 77b, lote 13.
+- Estado: aplicada no ramo `decisoes-armas-precos`. A H3 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

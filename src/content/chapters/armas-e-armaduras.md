@@ -208,7 +208,8 @@ A **Penalidade** incide nas ações físicas. O efeito da armadura no **Quase-Ac
 | Peitoral | leve | 3 | 3 | 1 / N 1 | −1 |
 | Camisa de malha | leve | 1 | 5 | 1 / N 1 | −1 |
 | Cota de malha | média | 1 | 6 | 1 / N 1 | −2 |
-| Brigandina | média | 4 | 6 | 3 / N 1 | −2 |
+| Brigandina sobre malha | média | 4 | 6 | 3 / N 1 | −2 |
+| Brigandina sem malha | leve | 4 | 5 | 2 / N 0 | −1 |
 | Lamelar | média | 3 | 6 | 3 / N 1 | −2 |
 | Peitoral reforçado | pesada | 4 | 7 | 2 / N 1 | −2 |
 | Placa articulada | pesada | 4 | 8 | 3 / N 2 | −2 |
@@ -222,6 +223,8 @@ A **Penalidade** incide nas ações físicas. O efeito da armadura no **Quase-Ac
 <p class="muted"><strong>Penalidade:</strong> incide em qualquer ação física, incluindo <strong>Ataque, Esquiva, Bloqueio, Deslocamento e Salto</strong> (no Deslocamento, na Corrida e nos Saltos, só a metade dela, arredondada para baixo: −1 m a cada 2 pontos nas medidas horizontais; no <a href="/centelha-rpg/regras/combate#salto-velocidade-3">Salto Vertical</a>, −10 cm a cada 2 pontos, até o mínimo de 0); para <strong>Furtividade e atividades delicadas, dobra</strong> (na Furtividade, esse dobro é a própria Circunstância da armadura na Dificuldade, +4 nas de −2 e +6 nas de −3, e é uma cobrança só: não se tira também do total). Na natação, a Circunstância da armadura (Cap. VIII, Nadar) também substitui a Penalidade.</p>
 
 <p class="muted"><strong>Empilhar:</strong> dá para vestir mais de uma peça (gambeson sob malha, p.ex.): vale a <strong>maior Absorção de cada categoria</strong>, o <strong>maior Nível</strong> (a Resistência à Perfuração NUNCA soma) e a <strong>soma das Penalidades</strong>. A placa te torna um tanque, mas mais fácil de acertar e furtivo péssimo. Armadura não reduz o Bloqueio diretamente, mas a Penalidade dela, sim.</p>
+
+<p class="muted"><strong>Brigandina sem malha.</strong> Placas pequenas rebitadas em tecido. Ponto fraco nas frestas: a ponta fina acha o vão. Pesa 9 kg, custa 680 pc, tem acesso 6 e é peça leve (Bônus de Quase-Acerto +1, Redução 1). A <strong>Brigandina sobre malha</strong>, a do catálogo de preços (1.600 pc, 16 kg, classe média), já vem com a camisa de malha por baixo. A Brigandina sem malha vestida sobre a Camisa de malha é a Brigandina sobre malha: use a linha dela, e não a conta do Empilhar. A malha fecha as frestas das placas.</p>
 
 ## Escudos
 

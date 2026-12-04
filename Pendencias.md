@@ -53,18 +53,18 @@ está na seção 3.
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 23 | 10 | 0 | 13 | 3 | 0 | 1 | 0 | 0 | 6 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 13 | 5 | 0 | 8 | 0 | 5 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 8 | 0 | 2 | 0 | 0 | 8 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 83 | 32 | 1 | 50 | 3 | 23 | 3 | 0 | 0 | 4 |
-| H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 85 | 32 | 1 | 52 | 5 | 23 | 1 | 0 | 0 | 4 |
+| H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 15 | 1 | 27 | 5 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 1 | 63 | 0 | 12 | 0 | 0 | 26 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 46 | 39 | 0 | 7 | 1 | 33 | 0 | 5 | 0 | 0 |
-| | **Total** | | **447** | **218** | **5** | **224** | **25** | **116** | **24** | **6** | **28** | **24** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 47 | 40 | 0 | 7 | 1 | 34 | 0 | 5 | 0 | 0 |
+| | **Total** | | **450** | **218** | **5** | **227** | **27** | **117** | **21** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 73 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 37). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 74 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 38). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -381,7 +381,6 @@ Fechados (2): F3, F9.
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
 | G2 | aberto, ADIADO | DECIDIR | Reequilibrar a Especialidade. |
-| G13 | aberto | AUTOR-REGRA | As sobras das duas famílias escritas (a colheita e a extração fecharam na T109, D-469; os venenos seguem na … |
 | G11 | aberto | FAZER | `regras.json → acoes`. |
 | G15 | aberto | FAZER | Como o bônus fixo de Proeza entra na Longa. |
 | G16 | aberto | FAZER | Alcance da regra da maior e da menor. |
@@ -394,7 +393,6 @@ Fechados (2): F3, F9.
 | G31 | aberto | FAZER | A cerca é obra? |
 | G34 | aberto | FAZER | "Apoio numa jogada única" e "jogada estendida" no mesmo parágrafo. |
 | G35 | aberto | FAZER | O catálogo de ações ainda cita o apoio antigo. |
-| G39 | aberto | AUTOR-REGRA | O Machado custa mais que a Espada Longa. |
 | G40 | aberto | FAZER | Preços provisórios de baixa confiança, sem linha de fabricação. |
 | G42 | aberto | FAZER | O preço unitário dos Dardos lido como preço de maço. |
 | G43 | aberto | FAZER | Dois nomes de armadura ainda de trabalho. |
@@ -413,19 +411,20 @@ Fechados (2): F3, F9.
 | G78 | aberto | FAZER | Catálogo de armas: o campo de estilo e as imagens por raça (I1, D-371). |
 | G80 | parcial | AUTOR-REGRA | TETO em Livre (Veterana), a Forma 2 do modelo de economia e a tabela `custo_qualidade` do lore (Forma 1, … |
 | G81 | aberto | DECIDIR | A linha de ofício da Brigandina muda, agora que a peça é o conjunto sobre a malha? (03/12/2026, observação da … |
+| G84 | aberto | DECIDIR | A linha do Machado na escala de dias do Ofício, agora que o preço é 62,5% da espada (T142) (04/12/2026). |
+| G85 | aberto | DECIDIR | Venenos: as doses por caçada e o custo do basilisco são provisórios; a ficha do basilisco não tem hálito … |
 
-Fechados (50): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G14, G17, G18, G19, G20, G22, G24, G28, G29, G32, G33, G36, G37, G38, G41, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79.
+Fechados (52): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G17, G18, G19, G20, G22, G24, G28, G29, G32, G33, G36, G37, G38, G39, G41, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79.
 
 ### H · Arremesso
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
-| H3 | aberto | AUTOR-REGRA | Os quatro assuntos que a proposta levanta e não fecha |
 | H4 | aberto, ADIADO | DECIDIR | O degrau de baixo do fator de forma: ÷2 ou ÷3? |
 | H5 | aberto | FAZER | O Arco de Guerra não existe no catálogo. |
 | H7 | aberto, FRENTE RUST | DECIDIR | A bancada de calibração não modela alcance. |
 
-Fechados (3): H1, H2, H6.
+Fechados (4): H1, H2, H3, H6.
 
 ### I · Mesa virtual · tempo real
 
@@ -584,6 +583,7 @@ Fechados (63): L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16,
 | N45 | aberto, FRENTE RUST | FAZER | O que o Grid lê diferente do livro depois da T64 e da T65 (D-430, D-431, 03/12/2026). |
 | N46 | aberto, FRENTE RUST | FAZER | O que o Grid faz diferente do livro depois da T88 a T96 (D-450 a D-458, 03/12/2026). |
 | N47 | aberto, FRENTE RUST | FAZER | O Kite e o Scutum contra projétil rápido: o livro diz +1 e +2, o dado diz 0 (T107, D-468, 03/12/2026). |
+| N50 | aberto, FRENTE RUST | FAZER | A Brigandina sem malha no dado: o livro tem a peça, o `armaduras.json` não (T112, D-475, 04/12/2026). |
 
 Fechados (7): N9, N11, N12, N15, N26, N33, N34.
 

@@ -81,11 +81,13 @@ Cada ponto compra um efeito. A soma dos modificadores tem de **fechar no orçame
 
 <p class="muted">Não há como deixar a arma <strong>mais rápida</strong> (−1 de Velocidade) só com melhoria de qualidade. O peso e o alcance já estão na tabela, como qualquer outra linha. Outras melhorias do mesmo tipo, que a tabela não lista, ficam a critério do Mestre, a +1 cada.</p>
 
-<div class="callout exemplo"><span class="lbl">Machado (base 300 pc)</span>Um <strong>Machado Sucata</strong> sai por até <strong>50 pc</strong>; <strong>Tosco</strong> por até <strong>100 pc</strong>; <strong>Bom</strong> por <strong>1.500 pc</strong>; <strong>Ótimo</strong> por <strong>9.000 pc</strong>; <strong>Excelente</strong> por <strong>21.000 pc</strong>; uma <strong>Relíquia</strong> a partir de <strong>30.000 pc</strong>. Cada preço é a base vezes o multiplicador da tabela de Qualidade (a Relíquia, pelo piso). Um Machado <strong>Bom</strong> (+1) pode vir com <strong>+1 de Dano</strong> ou <strong>+2 de Acerto</strong>; um <em>Ótimo</em> (+2) com <strong>+1 de Dano</strong> e <strong>+2 de Acerto</strong> ou <strong>+1 de Bloqueio</strong>.</div>
+<div class="callout exemplo"><span class="lbl">Machado (base 160 pc)</span>Um <strong>Machado Sucata</strong> sai por até <strong>25 pc</strong>; <strong>Tosco</strong> por até <strong>55 pc</strong>; <strong>Bom</strong> por <strong>800 pc</strong>; <strong>Ótimo</strong> por <strong>4.800 pc</strong>; <strong>Excelente</strong> por <strong>11.200 pc</strong>; uma <strong>Relíquia</strong> a partir de <strong>16.000 pc</strong>. Cada preço é a base vezes o multiplicador da tabela de Qualidade (a Relíquia, pelo piso). Um Machado <strong>Bom</strong> (+1) pode vir com <strong>+1 de Dano</strong> ou <strong>+2 de Acerto</strong>; um <em>Ótimo</em> (+2) com <strong>+1 de Dano</strong> e <strong>+2 de Acerto</strong> ou <strong>+1 de Bloqueio</strong>.</div>
 
 ## Catálogo de Equipamento
 
 <p class="muted">Preço <strong>base</strong> (qualidade Comum). Munição vendida em maços. Clique no cabeçalho <strong>Preço</strong> para ordenar.</p>
+
+O machado custa de metade a três quartos da espada do mesmo tamanho: a espada pede mais técnica, mais trabalho e metal melhor. Quanto menor o machado, mais perto da metade.
 
 <!-- gen:catalogo-equipamento -->
 
@@ -103,16 +105,16 @@ Cada ponto compra um efeito. A soma dos modificadores tem de **fechar no orçame
 | Bastão | 40 pc |
 | Chicote | 20 pc |
 | Espada Curta | 150 pc |
-| Machadinha | 80 pc |
+| Machadinha | 75 pc |
 | Sabre | 170 pc |
 | Espada Longa | 250 pc |
 | Espada Serrilhada | 250 pc |
 | Maça | 250 pc |
 | Maça Estrela | 320 pc |
-| Machado | 300 pc |
+| Machado | 160 pc |
 | Martelo | 250 pc |
 | Picareta de Guerra | 240 pc |
-| Machado Pesado | 650 pc |
+| Machado Pesado | 530 pc |
 | Martelo de Guerra | 600 pc |
 | Montante | 700 pc |
 | Alabarda | 280 pc |
@@ -131,7 +133,7 @@ Cada ponto compra um efeito. A soma dos modificadores tem de **fechar no orçame
 | Azagaia | 65 pc |
 | Bumerangue de retorno | 30 pc |
 | Funda | 10 pc |
-| Machado de Arremesso | 80 pc |
+| Machado de Arremesso | 75 pc |
 | Pilum | 50 pc |
 | Plumbata | 35 pc |
 | Rede | 30 pc |
@@ -154,7 +156,7 @@ Cada ponto compra um efeito. A soma dos modificadores tem de **fechar no orçame
 | Couro endurecido | Leve | 130 pc |
 | Gambeson (acolchoado) | Leve | 140 pc |
 | Peitoral | Leve | 280 pc |
-| Brigandina / coat of plates | Média | 1.600 pc |
+| Brigandina sobre malha / coat of plates | Média | 1.600 pc |
 | Cota de malha | Média | 1.300 pc |
 | Lamelar | Média | 700 pc |
 | Malha completa | Pesada | 1.800 pc |

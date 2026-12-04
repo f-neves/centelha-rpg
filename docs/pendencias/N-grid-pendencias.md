@@ -322,3 +322,6 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
 - [ ] **N47 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Kite e o Scutum contra projétil rápido: o livro diz +1 e +2, o dado diz 0 (T107, D-468, 03/12/2026).**
   - O livro diz (`armas-e-armaduras.md`, escudos): contra projéteis rápidos o Heater soma 0, o Kite +1, o Scutum +2 e o Pavês +3.
   - O motor e a mesa leem `src/data/escudos.json`, `escudo.vsProjetilRapido.bonus`: Pavês 3, Kite 0 e Scutum 0. Não foi mexido (T21, como na T47). Passar o Kite a 1 e o Scutum a 2 no dado vai com o site em Rust.
+- [ ] **N50 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] A Brigandina sem malha no dado: o livro tem a peça, o `armaduras.json` não (T112, D-475, 04/12/2026).**
+  - O livro diz (`armas-e-armaduras.md`): a Brigandina sem malha é leve (Impacto 4, Corte 5, Perfuração 2 / N0, Penalidade −1, 9 kg, 680 pc, acesso 6; Bônus QA +1, Redução 1).
+  - O motor, a ficha e a mesa leem `src/data/armaduras.json`, que só tem a Brigandina sobre malha. Peça nova com número de combate entra no dado com o site em Rust (T21, como na T107). Depois disso, o catálogo gerado a lista sozinho.
