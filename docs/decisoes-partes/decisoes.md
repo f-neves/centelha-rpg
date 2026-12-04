@@ -2213,6 +2213,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T128; prompt 220-decisoes; pergunta 92, lote 11.
 - Estado: aplicada no ramo `decisoes-tecnicas-nomes`. O item T61 (dos documentos da Veterana, sem linha em `docs/pendencias`) fecha. O prompt 225 (ramo 18) usa o nome novo.
 
+### D-490 · T129: oito Técnicas e três Efeitos fortes entram na lista da recalibração das Proezas, e nada muda no livro agora [tags: recalibracao, proezas, tecnicas, efeitos, t129, d22, d23]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:58, pelo site do GitLab) "recomendado".
+- Contexto: a opção 1 da pergunta 93: as oito Técnicas (Escudo de Carne, Aperto Esmagador, Velocidade Divina, Ataque Relâmpago sem Preparo, Disparo Múltiplo, Fortaleza Mental, Recusa à Morte, Imortalidade Tênue) entram na lista da recalibração das Proezas, cada uma com a linha da pergunta, e Empurrão, Dissipar e Legião entram na mesma etapa numa linha à parte; a recalibração previa só as Proezas, e os Efeitos ganham a etapa. A lista está na pendência D24. As duas pontas de texto (a Fortaleza Mental sem duração, D22; a frase da Imortalidade Tênue, D23) ficam [DECIDIR] e vão junto; até lá o Mestre as lê (D-087).
+- Origem: DECISOES-AUTOR.md, T129; prompt 221-decisoes; pergunta 93, lote 12.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`, só em pendências. Os itens T71, T65, T75, T76, T79 e T86 (dos documentos da Veterana, sem linha em `docs/pendencias`) fecham.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
