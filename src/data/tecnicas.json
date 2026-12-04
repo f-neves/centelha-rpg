@@ -7511,6 +7511,22 @@
     "efeito": "estado"
   },
   {
+    "id": "guarda-fechada",
+    "nome": "Guarda Fechada",
+    "caminho": "danca-da-lamina",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "postura-fluida"
+    ],
+    "aliases": [],
+    "texto": "Raspões contra você não causam dano, salvo os de quem tem Técnica de raspão de nível maior que 4.",
+    "pendente": false,
+    "nivel": 4,
+    "efeito": "estado"
+  },
+  {
     "id": "corpo-de-gato",
     "nome": "Corpo de Gato",
     "caminho": "gato",
@@ -8194,6 +8210,180 @@
     "texto": "Uma ação para sentir as tensões, alianças e o humor dominante de um ambiente social.",
     "pendente": false,
     "nivel": 2,
+    "efeito": "estado"
+  },
+  {
+    "id": "folga-no-erro",
+    "nome": "Folga no Erro",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [],
+    "aliases": [],
+    "texto": "Sua Margem de Quase-Acerto soma +3. Vale em qualquer ataque seu que raspe: corpo a corpo, tiro, arremesso e Punhos.",
+    "pendente": false,
+    "nivel": 1,
+    "efeito": "estado"
+  },
+  {
+    "id": "folga-larga",
+    "nome": "Folga Larga",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "folga-no-erro"
+    ],
+    "aliases": [],
+    "texto": "Sua Margem de Quase-Acerto soma +6. Substitui a Técnica Folga no Erro.",
+    "pendente": false,
+    "nivel": 3,
+    "efeito": "estado"
+  },
+  {
+    "id": "folga-total",
+    "nome": "Folga Total",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "folga-larga"
+    ],
+    "aliases": [],
+    "texto": "Sua Margem de Quase-Acerto soma +9. Substitui a Técnica Folga Larga.",
+    "pendente": false,
+    "nivel": 4,
+    "efeito": "estado"
+  },
+  {
+    "id": "arranhao",
+    "nome": "Arranhão",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [],
+    "aliases": [],
+    "texto": "Seu raspão soma +2. Vale em qualquer ataque seu que raspe: corpo a corpo, tiro, arremesso e Punhos.",
+    "pendente": false,
+    "nivel": 1,
+    "efeito": "estado"
+  },
+  {
+    "id": "arranhao-fundo",
+    "nome": "Arranhão Fundo",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "arranhao"
+    ],
+    "aliases": [],
+    "texto": "Seu raspão soma +3. Substitui a Técnica Arranhão.",
+    "pendente": false,
+    "nivel": 2,
+    "efeito": "estado"
+  },
+  {
+    "id": "arranhao-cruel",
+    "nome": "Arranhão Cruel",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "arranhao-fundo"
+    ],
+    "aliases": [],
+    "texto": "Seu raspão soma +4. Substitui a Técnica Arranhão Fundo.",
+    "pendente": false,
+    "nivel": 3,
+    "efeito": "estado"
+  },
+  {
+    "id": "arranhao-duro",
+    "nome": "Arranhão Duro",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "arranhao-cruel"
+    ],
+    "aliases": [],
+    "texto": "Seu raspão soma +6. Substitui a Técnica Arranhão Cruel.",
+    "pendente": false,
+    "nivel": 4,
+    "efeito": "estado"
+  },
+  {
+    "id": "arranhao-brutal",
+    "nome": "Arranhão Brutal",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "arranhao-duro"
+    ],
+    "aliases": [],
+    "texto": "Seu raspão soma +9. Substitui a Técnica Arranhão Duro.",
+    "pendente": false,
+    "nivel": 5,
+    "efeito": "estado"
+  },
+  {
+    "id": "arranhao-mortal",
+    "nome": "Arranhão Mortal",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "arranhao-brutal"
+    ],
+    "aliases": [],
+    "texto": "Seu raspão soma +12. Substitui a Técnica Arranhão Brutal.",
+    "pendente": false,
+    "nivel": 6,
+    "efeito": "estado"
+  },
+  {
+    "id": "arranhao-que-sangra",
+    "nome": "Arranhão que Sangra",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "arranhao"
+    ],
+    "aliases": [],
+    "texto": "Seu raspão de Corte ou Perfuração abre Sangramento 1 no alvo. Raspões seus no mesmo alvo não somam entre si.",
+    "pendente": false,
+    "nivel": 3,
+    "efeito": "estado"
+  },
+  {
+    "id": "arranhao-que-conta",
+    "nome": "Arranhão que Conta",
+    "caminho": "fio-da-navalha",
+    "atributo": "destreza",
+    "tipo": "reflexiva",
+    "custo": {
+      "energia": 5
+    },
+    "prereq": [
+      "arranhao-duro"
+    ],
+    "aliases": [],
+    "texto": "Quando você raspa, o raspão vira acerto de Margem 0: vale o maior entre o dano do golpe e o raspão, e dispara o que pede acerto.",
+    "pendente": false,
+    "nivel": 5,
     "efeito": "estado"
   }
 ]

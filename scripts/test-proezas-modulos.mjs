@@ -11,7 +11,7 @@ const tecnicas = JSON.parse(fs.readFileSync(new URL('../src/data/tecnicas.json',
 const armas = JSON.parse(fs.readFileSync(new URL('../src/data/armas.json', import.meta.url), 'utf8'));
 const caminhos = JSON.parse(fs.readFileSync(new URL('../src/data/caminhos.json', import.meta.url), 'utf8'));
 const ids = new Set(tecnicas.map((t) => t.id));
-assert.equal(tecnicas.length, 462, '452 Técnicas depois do D16 mais as nove novas da Coração Incansável, mais os Punhos Temperados (T61)');
+assert.equal(tecnicas.length, 474, '452 Técnicas depois do D16 mais as nove novas da Coração Incansável, mais os Punhos Temperados (T61), mais as onze do Caminho do raspão e a Guarda Fechada (T134)');
 assert.ok(!tecnicas.some((t) => 'modulo' in t), 'nenhuma Técnica traz o campo modulo');
 for (const t of tecnicas) for (const p of t.prereq || []) assert.ok(ids.has(p), `pré-requisito que não existe: ${t.id} pede ${p}`);
 for (const id of ['segundo-folego', 'corpo-inospito', 'aclimatacao', 'caca-implacavel']) assert.ok(ids.has(id), `atividade física preservada: ${id}`);

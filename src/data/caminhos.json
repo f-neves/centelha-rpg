@@ -401,5 +401,13 @@
     "atributo": "compostura",
     "habilidade_ancora": "Sociabilidade",
     "descricao": "a calma que nada atravessa nem revela"
+  },
+  {
+    "id": "fio-da-navalha",
+    "nome": "Fio da Navalha",
+    "trilha": "corpo",
+    "atributo": "destreza",
+    "habilidade_ancora": "Armas / Atirador",
+    "descricao": "o raspão que vira arma (nome provisório)"
   }
 ]

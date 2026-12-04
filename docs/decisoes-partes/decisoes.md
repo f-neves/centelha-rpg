@@ -2227,6 +2227,27 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T145; prompt 237-decisoes; pergunta 84c, lote 13.
 - Estado: aplicada no ramo `decisoes-tecnicas-nomes`. A V-1e-D15 fecha.
 
+### D-497 · T133: com a Técnica, os Punhos médios usam o tempo da média em tudo: Rajada 6, 8 e 10, par em 2 | 2 | 3 [tags: combate, punhos, tecnicas, t133, t63, d13]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:40, pelo site do GitLab) "recomendado".
+- Contexto: seguimento da T63 (D-435). Em `combate.md`, o parágrafo dos Punhos diz agora, depois de "o da classe leve", "(com a Técnica Punhos Temperados, o da classe média: 6, 8 e 10)" (o nome novo da T128, D-489). O par de médias fica como estava (Preparo 2, Golpes 2, Recuperação 3). O Golpe Pesado soma em cada golpe da Rajada e do par, como já soma na Espada Longa: nada muda aí. Nenhum número novo: o Punho médio fica igual à Espada Longa em tudo. A frase na própria Técnica, que a pergunta oferecia "se quiser", não foi escrita.
+- Origem: DECISOES-AUTOR.md, T133; prompt 225-decisoes; pergunta 34b, lote 12.
+- Estado: aplicada no ramo `decisoes-proezas-5`, que se apoia no ramo `decisoes-tecnicas-nomes` (o nome Punhos Temperados). A D13 (já fechada, com o seguimento escrito nela) fecha de vez.
+
+### D-498 · T134: as Técnicas de Quase-Acerto num Caminho próprio, com o raspão que sangra e o que conta como acerto; a defesa vai para Dança da Lâmina [tags: tecnicas, quase-acerto, caminho, danca-da-lamina, t134, t69, d11]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:40, pelo site do GitLab) "recomendado".
+- Contexto: completa a T69 com a T135 (D-499). Um Caminho novo de Destreza, âncora Armas / Atirador, `fio-da-navalha`: **o nome, o id e as onze Técnicas têm nome PROVISÓRIO** (a decisão diz "nome a escolher"; o texto de `caminhos.json` diz "nome provisório"). Duas raízes que não pedem uma à outra: a linha da Margem (níveis 1, 3 e 4: Folga no Erro, Folga Larga, Folga Total) e a do raspão (níveis 1 a 6: Arranhão, Arranhão Fundo, Cruel, Duro, Brutal, Mortal); no nível 3, a passiva que faz o raspão sangrar (Arranhão que Sangra: raspão de Corte ou Perfuração abre Sangramento 1, e raspões seus no mesmo alvo não somam); no nível 5, a reflexiva de 5 de Energia que faz o raspão contar como acerto (Arranhão que Conta: acerto de Margem 0, vale o maior entre o dano do golpe e o raspão, dispara o que pede acerto). Em Dança da Lâmina entra a passiva de nível 4, **Guarda Fechada** (nome provisório), "Raspões contra você não causam dano, salvo os de quem tem Técnica de raspão de nível maior que 4", com Requer Postura Fluida (a decisão não diz o Requer; escolhi a raiz, como a Ambidestria). O capítulo do Quase-Acerto ganha a seção "O Caminho do raspão" e a ressalva da nota do fim ("salvo as Técnicas do Caminho Fio da Navalha"); o capítulo de Vida ganha a exceção do raspão na frase do Sangramento por Técnica. O Quase-Acerto é regra opcional (T102): o Caminho vale quando a mesa usa a regra. Lore do Caminho: só a linha da descrição. Todas as Técnicas novas com `efeito: estado` (sem selo numérico na página: a trilha de Absorção mostraria um selo errado). A ficha não calcula Técnicas (T38): entram como texto.
+- Origem: DECISOES-AUTOR.md, T134; prompt 226-decisoes; pergunta 41b, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-5`. A pergunta que a decisão deixa, se o raspão inocula veneno (a lâmina envenenada inocula "quando o golpe causa pelo menos 1 PV depois da Absorção", e o raspão ignora a Absorção), ficou como pendência D26, sem decidir.
+
+### D-499 · T135: a Margem em três degraus (+3, +6, +9) e o raspão em seis pela trilha de Absorção (+2, +3, +4, +6, +9, +12) [tags: tecnicas, quase-acerto, margem, raspao, t135, d11]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:40, pelo site do GitLab) "recomendado".
+- Contexto: os números das Técnicas da D-498. A Margem usa a trilha de Bônus e para no +9: +3 no nível 1, +6 no 3, +9 no 4 (pula o 2, como o Romper do Quebra-Muralhas). O raspão tem um degrau por nível, "Seu raspão soma +N": +2, +3, +4, +6, +9, +12, e cada degrau substitui o anterior (T14). O raspão ignora a Absorção, inclusive a de Proeza (um raspão de 21 passa inteiro pela Pele Adamantina), e o capítulo só dá Redução do raspão à armadura vestida (um dragão sem armadura sofre o raspão inteiro, menos a Centelha dele): as duas implicações da pergunta não mudam o texto.
+- Origem: DECISOES-AUTOR.md, T135; prompt 227-decisoes; pergunta 41c, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-5`. Com a T134, a D11 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
