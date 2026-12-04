@@ -2241,6 +2241,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T126; prompt 218-decisoes; pergunta 90b, lote 11.
 - Estado: aplicada no ramo `decisoes-artes-2`. O item T58 (a lista da Executora, a parte dos que parecem fracos; dos documentos, sem linha em `docs/pendencias`) fecha.
 
+### D-495 · T127: Inverno e Semear o Ermo passam à Explosão no mesmo grau, com a frase do Mestre; a Área sai da tabela dos parâmetros [tags: arcano, efeitos, moldes, explosao, area, t127, n44, t64]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:55, pelo site do GitLab) "recomendado".
+- Contexto: em `efeitos.json`, a Área do Inverno e a do Semear o Ermo ganham `molde: explosao` e a nota da régua da Explosão, no mesmo grau do Efeito; o Inverno mantém a frase do Mestre que já tinha (`notas`); o Semear o Ermo ganha "Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre." e perde a nota "um nível acima da Área". Nenhum Efeito usa mais a Área: a linha dela sai da tabela dos graus em `/artes/regras` (o que a T64 deixou esperando a N44), a `notaArea` em `regras.json` diz isso, e a caixa "Em revisão" perde o item "Dois Efeitos ainda declaram Área" (a pergunta dizia "nove"; no site eram dois, depois da T65). A régua `improviso.graus.area` ficou nos dados, sem Efeito que a declare. O bloco `grid` não foi tocado (`arenaInteira` segue verdadeiro): o Grid de hoje cobre a arena inteira e o livro manda (T49); o Grid do Rust desenha a Explosão (T53): N52. No grau 1 o Semear o Ermo fica um pouco menor que a régua velha (1 m contra 1,5 m).
+- Origem: DECISOES-AUTOR.md, T127; prompt 219-decisoes; pergunta 91, lote 11.
+- Estado: aplicada no ramo `decisoes-artes-2`. A N44 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

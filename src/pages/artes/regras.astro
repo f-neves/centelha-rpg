@@ -11,12 +11,11 @@ const G = (regras as any).arcano.improviso.graus;
 const ESTICAR = (regras as any).arcano.esticar;
 // Linhas da tabela de graus (0 a 6), na ordem em que aparecem na página. O Volume tem
 // duas réguas, como a Duração: a da manifestação é a do improviso, a da matéria é a do
-// Efeito que cria elemento que fica. A Área é só dos Efeitos, e está de saída (virou molde).
+// Efeito que cria elemento que fica. A Área saiu da tabela: nenhum Efeito a declara mais (virou molde, T127).
 const LINHAS_GRAU: [string, string[], string][] = [
   ['Alcance', G.alcance, ''],
   ['Volume · manifestação', G.volumeImproviso, 'lado da base, no improviso'],
   ['Volume · matéria', G.volume, 'lado, no Efeito Especial'],
-  ['Área', G.area, 'diâmetro, no Efeito Especial'],
   ['Alvos', G.alvos, ''],
   ['Dano', G.dano, ''],
   ['Duração breve', G.duracaoBreve, ''],
@@ -588,7 +587,7 @@ const EX_CONTA: [string, string, number][] = [
         <li><strong>Moldes:</strong> {MOLDES.aRevisar}</li>
         <li>A <strong>Fonte do Elemento</strong> tem uma escada por elemental e nenhuma para <strong>Areia</strong>, <strong>Som</strong> e o que mais vier. Hoje um deserto cai perto do fundo da régua da Terra, que trata material solto como fraco.</li>
         <li>Uma <strong>régua de luz</strong> (escuro, penumbra, tocha, dia): o que cada degrau faz nas rolagens e o que cada raça enxerga. Dela depende o <strong>halo</strong> de Luz e Sombra, que vaza para fora do volume comprado e muda a luz do lugar sem causar o efeito.</li>
-        <li><strong>Dois Efeitos ainda declaram Área.</strong> O Inverno e o Semear o Ermo cobrem a arena inteira e esperam decisão própria; a Área só segue na tabela acima por causa deles. A Aura chama de <strong>Volume</strong> um parâmetro que é raio, e a escala própria da <strong>Neblina</strong> (125 m³ no topo) precisa ser reconciliada com o gás da tabela acima (64 m³).</li>
+        <li>A Aura chama de <strong>Volume</strong> um parâmetro que é raio, e a escala própria da <strong>Neblina</strong> (125 m³ no topo) precisa ser reconciliada com o gás da tabela acima (64 m³).</li>
       </ul>
     </div>
   </section>

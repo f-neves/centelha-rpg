@@ -4543,7 +4543,9 @@
       },
       {
         "nome": "Área",
-        "tipo": "padrao"
+        "tipo": "padrao",
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -7316,7 +7318,8 @@
       {
         "nome": "Área",
         "tipo": "padrao",
-        "nota": "um nível acima da Área, porque é terreno e não alvo"
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito"
       },
       {
         "nome": "Duração",
@@ -7326,7 +7329,7 @@
       }
     ],
     "efeito": "Transforma um ermo em mata: capim onde havia areia, árvore onde havia pedra, água onde o chão estava seco. Leva dias para fechar, não um instante, e fica. O que nasce dali em diante é vida comum, e morre se ninguém cuidar.",
-    "notas": "É o Efeito que muda um lugar no mapa, não uma cena. O Mestre decide quanto tempo a mata leva para valer como mata.",
+    "notas": "É o Efeito que muda um lugar no mapa, não uma cena. O Mestre decide quanto tempo a mata leva para valer como mata. Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre.",
     "grid": {
       "forma": "zona",
       "ancora": "ponto",
