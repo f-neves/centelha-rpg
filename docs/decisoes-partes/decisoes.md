@@ -2164,6 +2164,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: prompt 203-decisoes.
 - Estado: aplicada no ramo `decisoes-frente-rust-2`.
 
+### D-475 · T112: a Brigandina sem malha: peça leve nova; sobre a camisa, vale a linha do conjunto [tags: armaduras, brigandina, precos, t112, t105, g36]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:29, pelo site do GitLab) "recomendado".
+- Contexto: o catálogo passa a ter duas peças: a **Brigandina sobre malha** (a da T105, mesmo id `brigandina`, 1.600 pc, 16 kg, classe média; o nome em `armaduras.json` passa a "Brigandina sobre malha / coat of plates") e a **Brigandina sem malha**, nova: classe leve (Bônus QA +1, Redução 1), Impacto 4, Corte 5, Perfuração 2 com N0, Penalidade −1, 9 kg, 680 pc, acesso 6. No livro (`armas-e-armaduras.md`): a linha nova na tabela de armaduras, a descrição ("Placas pequenas rebitadas em tecido. Ponto fraco nas frestas: a ponta fina acha o vão") e a frase "A Brigandina sem malha vestida sobre a Camisa de malha é a Brigandina sobre malha: use a linha dela, e não a conta do Empilhar. A malha fecha as frestas das placas." **Número de combate de peça nova: no livro agora, no `armaduras.json` só com o site em Rust (T21, como na T107)**: por isso o catálogo de preços gerado (`gen-cap-itens.mjs`) ainda não lista a peça nova (N50). Das implicações da pergunta, adotadas só no que o prompt manda: o "Melhor custo-benefício do período" já tinha saído na T105 e não voltou. Sobre a Cota de malha e sobre o gambeson a pergunta deixa ao Mestre (D-087): não escrevi nada. Fichas salvas guardam cópia da peça (`src/lib/equip.ts`): nada foi migrado. A G81 (a linha de ofício da Brigandina) segue [DECIDIR] e não foi tocada.
+- Origem: DECISOES-AUTOR.md, T112; prompt 205-decisoes; pergunta 65b, lote 12.
+- Estado: aplicada no ramo `decisoes-armas-precos`. Completa a T105 (a G36 já estava fechada).
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

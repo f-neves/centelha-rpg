@@ -154,7 +154,7 @@ Cada ponto compra um efeito. A soma dos modificadores tem de **fechar no orçame
 | Couro endurecido | Leve | 130 pc |
 | Gambeson (acolchoado) | Leve | 140 pc |
 | Peitoral | Leve | 280 pc |
-| Brigandina / coat of plates | Média | 1.600 pc |
+| Brigandina sobre malha / coat of plates | Média | 1.600 pc |
 | Cota de malha | Média | 1.300 pc |
 | Lamelar | Média | 700 pc |
 | Malha completa | Pesada | 1.800 pc |
