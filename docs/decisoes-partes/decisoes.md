@@ -2248,6 +2248,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T127; prompt 219-decisoes; pergunta 91, lote 11.
 - Estado: aplicada no ramo `decisoes-artes-2`. A N44 fecha.
 
+### D-496 · T130: Proteção 3 aponta o Efeito Barreira, e o exemplo da Fascinação 4 vai aos alvos escolhidos [tags: arcano, artes, texto, a15, t130]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 12:02, pelo site do GitLab) "recomendado".
+- Contexto: dois textos em `artes.json`, nenhum número. Proteção 3 (Barreira), efeito: "campo protetor contra ataques (o Efeito Barreira); no improviso, protege os alvos escolhidos". Fascinação 4 (Comando), o exemplo "calar uma multidão" vira "calar os que escolher numa discussão" (a pergunta dizia "algo como", no molde do "acalmar as pessoas que escolher na sala" da Fascinação 3). Os outros textos parecidos que a pergunta aponta (Proteção 2 "dissipa magia de baixo nível ao redor", Fascinação 6 "virar uma cidade a seu favor") **não foram trocados**: o prompt aplica os dois textos, e esses dois dependem de redação que a decisão não escreveu; ficam na A38.
+- Origem: DECISOES-AUTOR.md, T130; prompt 222-decisoes; pergunta 94, lote 12.
+- Estado: aplicada no ramo `decisoes-artes-2`. A parte do A15 que a T64 pôs nesta decisão (Fascinação 4 e Proteção 3) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
