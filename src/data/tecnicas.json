@@ -1023,6 +1023,22 @@
     "efeito": "estado"
   },
   {
+    "id": "disparo-penetrante",
+    "nome": "Disparo Penetrante",
+    "caminho": "olho-de-aguia",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "mira-firme"
+    ],
+    "aliases": [],
+    "texto": "Seus disparos Perfurantes têm +1 de Nível de Perfuração (até 3).",
+    "pendente": false,
+    "nivel": 2,
+    "efeito": "estado"
+  },
+  {
     "id": "tiro-perfurante",
     "nome": "Tiro Perfurante",
     "caminho": "olho-de-aguia",
@@ -1039,6 +1055,24 @@
     "pendente": false,
     "nivel": 3,
     "efeito": "penetracao"
+  },
+  {
+    "id": "disparo-rompe-placa",
+    "nome": "Disparo Rompe-Placa",
+    "caminho": "olho-de-aguia",
+    "atributo": "destreza",
+    "tipo": "ativa",
+    "custo": {
+      "energia": 4
+    },
+    "prereq": [
+      "disparo-penetrante"
+    ],
+    "aliases": [],
+    "texto": "Num disparo, +2 de Nível de Perfuração (até 3). Substitui a Técnica Disparo Penetrante nesse disparo.",
+    "pendente": false,
+    "nivel": 4,
+    "efeito": "estado"
   },
   {
     "id": "disparo-multiplo",
@@ -1817,7 +1851,7 @@
       "mil-cortes"
     ],
     "aliases": [],
-    "texto": "Cada ataque acha um ponto vital: ignora a armadura e a Absorção natural do alvo (Penetração). Cada defesa é impecável.",
+    "texto": "Cada ataque acha um ponto vital: ignora a armadura (o Nível de Perfuração dela também) e a Absorção natural do alvo (Penetração). Cada defesa é impecável.",
     "pendente": false,
     "nivel": 6,
     "efeito": "penetracao"
@@ -1833,7 +1867,7 @@
     },
     "prereq": [],
     "aliases": [],
-    "texto": "Entra em fúria: +1d6 de dano corpo-a-corpo, −1 na Defesa enquanto durar.",
+    "texto": "Entra em fúria: +1d6 de dano corpo a corpo e −1 em Esquiva e em Bloqueio. A fúria dura pela cena enquanto for alimentada, pela regra do Frenesi (Raças, Quanto dura): a janela de (Força de Vontade) Ticks, os três gatilhos e o teste de manutenção (Vigor + Resistência contra 5, 10, 15, 20). Falhar encerra a fúria. Sair por vontade própria é de graça. Entrar de novo na mesma cena custa a Energia de novo, e o teste seguinte continua na banda em que o último parou.",
     "pendente": false,
     "nivel": 1,
     "efeito": "dano"
@@ -1883,7 +1917,7 @@
       "furia"
     ],
     "aliases": [],
-    "texto": "Cada inimigo derrubado prolonga a fúria e devolve um pouco de Energia.",
+    "texto": "Cada inimigo que você leva a 0 PV em fúria devolve 1 de Energia, a queda dele não obriga ao teste de manutenção, e o próximo teste desce uma banda (mínimo 5).",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -5465,6 +5499,22 @@
     "efeito": "estado"
   },
   {
+    "id": "prumo-perfeito",
+    "nome": "Prumo Perfeito",
+    "caminho": "sentinela",
+    "atributo": "percepcao",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "aprumo"
+    ],
+    "aliases": [],
+    "texto": "Você não sofre contrapé, entre no Tick que entrar. Substitui a Técnica Aprumo.",
+    "pendente": false,
+    "nivel": 4,
+    "efeito": "estado"
+  },
+  {
     "id": "varredura",
     "nome": "Varredura",
     "caminho": "sentinela",
@@ -6599,7 +6649,7 @@
       "mente-rapida"
     ],
     "aliases": [],
-    "texto": "Age sempre entre os primeiros. Substitui a Técnica Mente Rápida na Iniciativa (agir entre os primeiros já inclui o +3).",
+    "texto": "**+6 na Iniciativa**; pensa e reage antes dos outros. Substitui a Técnica Mente Rápida (os +6 não somam com o +3).",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -7511,6 +7561,40 @@
     "efeito": "estado"
   },
   {
+    "id": "estocada-penetrante",
+    "nome": "Estocada Penetrante",
+    "caminho": "danca-da-lamina",
+    "atributo": "destreza",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "postura-fluida"
+    ],
+    "aliases": [],
+    "texto": "Seus golpes Perfurantes corpo a corpo (a estocada do florete, da lança, da adaga, o modo Perfurante das espadas) têm +1 de Nível de Perfuração (até 3).",
+    "pendente": false,
+    "nivel": 2,
+    "efeito": "estado"
+  },
+  {
+    "id": "estocada-rompe-placa",
+    "nome": "Estocada Rompe-Placa",
+    "caminho": "danca-da-lamina",
+    "atributo": "destreza",
+    "tipo": "ativa",
+    "custo": {
+      "energia": 4
+    },
+    "prereq": [
+      "estocada-penetrante"
+    ],
+    "aliases": [],
+    "texto": "Num golpe Perfurante corpo a corpo, +2 de Nível de Perfuração (até 3). Substitui a Técnica Estocada Penetrante nesse golpe.",
+    "pendente": false,
+    "nivel": 4,
+    "efeito": "estado"
+  },
+  {
     "id": "guarda-fechada",
     "nome": "Guarda Fechada",
     "caminho": "danca-da-lamina",
@@ -8172,6 +8256,22 @@
     ],
     "aliases": [],
     "texto": "Não é pego de surpresa: sente o perigo antes de vê-lo e reage a tempo de não ser flanqueado.",
+    "pendente": false,
+    "nivel": 2,
+    "efeito": "estado"
+  },
+  {
+    "id": "aprumo",
+    "nome": "Aprumo",
+    "caminho": "sentinela",
+    "atributo": "percepcao",
+    "tipo": "passiva",
+    "custo": {},
+    "prereq": [
+      "vigilancia"
+    ],
+    "aliases": [],
+    "texto": "Você sofre um degrau de contrapé a menos: quem entraria no Tick 2 com −1d6 entra inteiro, e no Tick 3, com −1d6. O Tick de entrada não muda.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"

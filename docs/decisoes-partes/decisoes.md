@@ -2363,6 +2363,35 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T136; prompt 228-decisoes; pergunta 42b, lote 11.
 - Estado: aplicada no ramo `decisoes-proezas-5`. Os itens V-1e-C9c e V-1e-D52 (dos documentos da Veterana, sem linha em `docs/pendencias`) fecham.
 
+### D-501 · T138: Reflexos de Raio dá +6 na Iniciativa, e bônus de Iniciativa de Proezas diferentes não somam: vale o maior [tags: tecnicas, iniciativa, reflexos-de-raio, empilhar, t138, t77, d44]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:44, pelo site do GitLab) "recomendado".
+- Contexto: completa a T77 com a T139 (D-502). Em `tecnicas.json`, Reflexos de Raio (Reflexo Mental 3): "**+6 na Iniciativa**; pensa e reage antes dos outros. Substitui a Técnica Mente Rápida (os +6 não somam com o +3)." Em `combate.md`, "Empilhar Proezas" passa de quatro a cinco travas, a quinta "**Iniciativa** de Proeza não soma entre Técnicas: vale o **maior** bônus." Em `centelha.md` (Cap. V), a frase do bônus de Iniciativa por Proeza diz que soma na rolagem e que, havendo dois, vale o maior; a lista da frase ganha Reflexos de Raio. Muda um caso de hoje: Mente Rápida (+3) e Reflexos Premonitórios (+6) somavam +9 e passam a valer +6. Vigilância (Sentinela 1, "+3 em Prontidão") não nomeia a Iniciativa e segue fora dela. A proposta das implicações (o +6 vale só na Iniciativa física, como o Premonitórios, que também não fala da social) não entrou no texto: a frase do Cap. V já é da Iniciativa de combate.
+- Origem: DECISOES-AUTOR.md, T138; prompt 229-decisoes; pergunta 44f, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-6`, que se apoia nos ramos `decisoes-proezas-5` e `decisoes-tecnicas-nomes`. Com a T139, a V-1e-D44 (dos documentos, sem linha em `docs/pendencias`) fecha.
+
+### D-502 · T139: duas passivas novas na Sentinela contra o contrapé: um degrau a menos no nível 2, nenhum no nível 4 [tags: tecnicas, sentinela, contrape, aprumo, prumo-perfeito, t139, t77, d44]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:44, pelo site do GitLab) "recomendado".
+- Contexto: completa a T77. Em `tecnicas.json`, duas Técnicas novas da Sentinela (Percepção), passivas e sem custo: **Aprumo** (nível 2, Requer Vigilância): "Você sofre um degrau de contrapé a menos: quem entraria no Tick 2 com −1d6 entra inteiro, e no Tick 3, com −1d6. O Tick de entrada não muda."; **Prumo Perfeito** (nível 4, Requer Aprumo): "Você não sofre contrapé, entre no Tick que entrar. Substitui a Técnica Aprumo." **Os nomes são PROVISÓRIOS** (a decisão diz que ficam assim até o autor dizer outro). Não são bônus de Iniciativa, e a trava da T138 não as alcança. A proposta das implicações de que as duas valham só no combate (a Iniciativa social não fala em contrapé) não entrou no texto. Efeito `estado` (sem selo na página); a Sentinela passa de 9 para 11 Técnicas.
+- Origem: DECISOES-AUTOR.md, T139; prompt 230-decisoes; pergunta 44g, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-6`. A V-1e-D44 fecha com a T138. Nomes provisórios na pendência D27.
+
+### D-503 · T140: a Fúria copia só a duração e o fim da fúria do orc; a Sede de Sangue tira o teste da queda e desce uma banda [tags: tecnicas, furia, sede-de-sangue, frenesi, t140, t78, d45]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:44, pelo site do GitLab) "recomendado".
+- Contexto: completa a T78. Em `tecnicas.json`, a Fúria e a Sede de Sangue levam os textos da opção 1, palavra por palavra (a Fúria: +1d6 de dano corpo a corpo e −1 em Esquiva e em Bloqueio, a cena enquanto alimentada, pela regra do Frenesi em Raças "Quanto dura"; a Sede de Sangue: 1 de Energia por inimigo levado a 0 PV em fúria, a queda não obriga ao teste, o próximo teste desce uma banda, mínimo 5). Em `racas.md`, depois do parágrafo "O Frenesi racial não é a fúria do Caminho Sangue Fervente", o orc com a Técnica pode estar nas duas fúrias ao mesmo tempo: os efeitos somam (−3 em Esquiva e em Bloqueio), um teste só serve às duas, na banda mais alta, falhar encerra as duas, e a ressaca é só a do Frenesi. As implicações da pergunta (a fúria não ocupa vaga de postura, Não Sentir Dor depende da fúria, Ignorar Ferimentos e Fúria Redobrada não acrescentam ao orc em Frenesi) não pedem texto e não foram escritas.
+- Origem: DECISOES-AUTOR.md, T140; prompt 231-decisoes; pergunta 44h, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-6`. A V-1e-D45 (dos documentos, sem linha em `docs/pendencias`) fecha.
+
+### D-504 · T141: Técnicas sobem o Nível de Perfuração: +1 no nível 2 e +2 no nível 4, teto 3, em Olho de Águia e Dança da Lâmina [tags: tecnicas, perfuracao, gate, olho-de-aguia, danca-da-lamina, t141, t84, d33]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:45, pelo site do GitLab) "recomendado".
+- Contexto: completa a T84. Em `tecnicas.json`, quatro Técnicas novas, **com nome PROVISÓRIO** (a decisão diz "nomes a escolher"): em Olho de Águia, **Disparo Penetrante** (nível 2, passiva, Requer Mira Firme: "Seus disparos Perfurantes têm +1 de Nível de Perfuração (até 3).") e **Disparo Rompe-Placa** (nível 4, ativa, 4 de Energia, Requer a de nível 2: "Num disparo, +2 de Nível de Perfuração (até 3). Substitui a Técnica Disparo Penetrante nesse disparo."); em Dança da Lâmina, **Estocada Penetrante** e **Estocada Rompe-Placa**, as mesmas para golpes Perfurantes corpo a corpo (a estocada do florete, da lança, da adaga, o modo Perfurante das espadas), Requer Postura Fluida. A Lâmina Perfeita passa a "ignora a armadura (o Nível de Perfuração dela também) e a Absorção natural do alvo (Penetração)". Em `combate.md` (Cap. IX), "é à prova de qualquer golpe Perfurante" ganha "sem Técnica"; no glossário (`perfuracao`), o Nível "sobe só por Técnica que diga isso". A Penetração segue sem mexer no gate. Efeito `estado` (sem selo). A picareta, a Técnica de Arremesso e a gêmea de Quebra-Muralhas, que a pergunta cita nas implicações, não foram escritas.
+- Correção da Revisora (8b6892f8): Disparo Penetrante e Disparo Rompe-Placa foram gravados com atributo percepcao; passaram a destreza, como o Caminho Olho de Águia (só o dado).
+- Origem: DECISOES-AUTOR.md, T141; prompt 232-decisoes; pergunta 47d, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-6`. A V-1e-D33 (dos documentos, sem linha em `docs/pendencias`) fecha. Nomes provisórios na pendência D27.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
