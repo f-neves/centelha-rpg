@@ -1518,8 +1518,8 @@
           "acao": "gasta a ação do lance",
           "posicao": "o conjurador não sai do lugar",
           "defesa": "defender-se é permitido, porque proibir defesa faria de sustentar um suicídio",
-          "aoSofrerDano": "teste de Compostura + Concentração contra Dificuldade 10 para segurar (a Força de Vontade entra só como +1d6 antes da jogada, 1 ponto por ação); falhando, o efeito cai",
-          "aRevisar": "a dificuldade do teste (fixa ou crescendo com o tamanho do golpe), e a Habilidade definitiva da concentração, a rever junto com o papel da Tradição (T31)"
+          "aoSofrerDano": "vale a regra geral do golpe no Preparo, em Combate (Três fases): dano até o limiar não pede teste, e acima dele o teste do par (o maior entre Vigor, Compostura e Raciocínio mais o maior entre Resistência e Concentração) contra Dificuldade igual ao dano sofrido, com a Força de Vontade como +1d6 antes da jogada; falhando, o efeito cai e nada volta",
+          "aRevisar": "a Habilidade definitiva da concentração, a rever junto com o papel da Tradição (T31, ADIADO)"
         },
         "consequencias": [
           "O improviso não tem bola de fogo: pôr uma explosão num ponto escolhido só sai com Efeito Especial comprado.",
@@ -2116,7 +2116,6 @@
       },
       "aRevisar": [
         "A calibragem de 5 + 5 × metros no desvio precisa de mesa: a forma está decidida e os números são provisórios. Os dois botões são o 5 (que move todo mundo) e o 5 por metro (que move só quem está fundo).",
-        "Se o teste de concentração (O que o improviso pode combinar) vale também para o PREPARO, e se o Mana volta quando o feitiço cai.",
         "Os números de ficar parado (o teste de Bravura ou Temperança) ainda não passaram por mesa.",
         "Proezas de Destreza são o lugar da exceção, e não como \"rolar para desviar\": como SAIR MAIS BARATO, com menos Ticks por metro, um Deslocamento de Batalha maior contra área ou o direito comprado de se mover fora da vez sem teste."
       ]
