@@ -4818,8 +4818,8 @@
       {
         "nome": "Área",
         "tipo": "padrao",
-        "molde": "aura",
-        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito, nascida onde você está ao conjurar e parada ali"
       },
       {
         "nome": "Duração",
@@ -4827,7 +4827,7 @@
         "regua": "breve"
       }
     ],
-    "efeito": "Faz o meio-dia dentro da área, seja qual for a hora. Não existe sombra ali, nada se esconde e nenhuma treva conjurada resiste. Quem tem fraqueza a luz ou ao sagrado queima como se estivesse a céu aberto.",
+    "efeito": "Faz o meio-dia dentro da área, seja qual for a hora. Não existe sombra ali, nada se esconde e nenhuma treva conjurada resiste. Quem tem fraqueza a luz ou ao sagrado queima como se estivesse a céu aberto. A área nasce onde você está ao conjurar e fica parada ali.",
     "grid": {
       "forma": "aura",
       "ancora": "conjurador",
@@ -4865,8 +4865,8 @@
       {
         "nome": "Área",
         "tipo": "padrao",
-        "molde": "aura",
-        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito, nascida onde você está ao conjurar e parada ali"
       },
       {
         "nome": "Duração",
@@ -4874,7 +4874,7 @@
         "regua": "breve"
       }
     ],
-    "efeito": "Apaga toda a luz da área, mágica ou não: tocha, sol, feitiço. Ninguém enxerga nada lá dentro, exceto você e quem você escolher ao conjurar. Quem está dentro e não enxerga fica Cego.",
+    "efeito": "Apaga toda a luz da área, mágica ou não: tocha, sol, feitiço. Ninguém enxerga nada lá dentro, exceto você e quem você escolher ao conjurar. Quem está dentro e não enxerga fica Cego. A área nasce onde você está ao conjurar e fica parada ali.",
     "grid": {
       "forma": "aura",
       "ancora": "conjurador",
@@ -5556,8 +5556,8 @@
       {
         "nome": "Área",
         "tipo": "padrao",
-        "molde": "aura",
-        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito, nascida onde você está ao conjurar e parada ali"
       },
       {
         "nome": "Duração",
@@ -5565,7 +5565,8 @@
         "regua": "breve"
       }
     ],
-    "efeito": "A região se volta contra quem você apontar: bicho ataca, cipó prende, o caminho se fecha, o rio muda de humor. Não é comando, é a mata concordando com você.",
+    "efeito": "A região se volta contra quem você apontar: bicho ataca, cipó prende, o caminho se fecha, o rio muda de humor. Não é comando, é a mata concordando com você. A área nasce onde você está ao conjurar e fica parada ali.",
+    "notas": "Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre.",
     "grid": {
       "forma": "aura",
       "ancora": "conjurador",
@@ -6033,8 +6034,8 @@
       {
         "nome": "Área",
         "tipo": "padrao",
-        "molde": "aura",
-        "nota": "molde Aura: 0,25 m · 0,5 m · 1 m · 1,5 m · 2 m · 2,5 m · 3 m (de raio), no mesmo grau do Efeito"
+        "molde": "explosao",
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito, nascida onde você está ao conjurar e parada ali"
       },
       {
         "nome": "Duração",
@@ -6042,7 +6043,7 @@
         "regua": "breve"
       }
     ],
-    "efeito": "A sombra engole toda a luz que entrar na área: tocha apaga, feitiço de luz se desfaz, e o dia lá dentro vira crepúsculo. Só se enxerga o que estiver encostado. No escuro total, quem está dentro fica Cego; onde sobra penumbra, Ofuscado, a critério do Mestre.",
+    "efeito": "A sombra engole toda a luz que entrar na área: tocha apaga, feitiço de luz se desfaz, e o dia lá dentro vira crepúsculo. Só se enxerga o que estiver encostado. No escuro total, quem está dentro fica Cego; onde sobra penumbra, Ofuscado, a critério do Mestre. A área nasce onde você está ao conjurar e fica parada ali.",
     "grid": {
       "forma": "aura",
       "ancora": "conjurador",

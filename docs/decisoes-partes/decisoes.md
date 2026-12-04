@@ -2234,6 +2234,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T125; prompt 217-decisoes; pergunta 90a, lote 11.
 - Estado: aplicada no ramo `decisoes-artes-2`. O item T58 ("Se algum Efeito de zona ficar forte demais pelo nível, ele vira pergunta própria", dos documentos, sem linha em `docs/pendencias`) fecha.
 
+### D-494 · T126: Dia, Noite, Devorar a Luz e A Mata Levanta passam à Explosão, nascida onde quem conjura está [tags: arcano, efeitos, moldes, explosao, aura, t126, t58, t57]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:54, pelo site do GitLab) "recomendado".
+- Contexto: em `efeitos.json`, a Área dos quatro passa de `molde: aura` a `molde: explosao`, no mesmo grau do Efeito, como o Parar: a região nasce onde você está ao conjurar e fica parada ali (a frase entra no texto do Efeito e na nota da Área; 8 m no grau 6). A Mata Levanta ganha a frase do Mestre das regiões grandes ("Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre."). Vendaval e as outras auras ficam na Aura. Os quatro saem da regra da T57 ("o molde da forma que declaram"): declaram aura e passam a se comportar como zona. O bloco `grid` deles (forma `aura`, âncora no conjurador) não foi tocado: o Grid de hoje os desenha como aura que anda com o corpo, e o do Rust desenha uma zona ancorada no ponto de quem conjura (T53): N52.
+- Origem: DECISOES-AUTOR.md, T126; prompt 218-decisoes; pergunta 90b, lote 11.
+- Estado: aplicada no ramo `decisoes-artes-2`. O item T58 (a lista da Executora, a parte dos que parecem fracos; dos documentos, sem linha em `docs/pendencias`) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
