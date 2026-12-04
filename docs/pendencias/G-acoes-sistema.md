@@ -326,7 +326,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   bloqueia, −2, `armas-e-armaduras.md:146-147`), e o Kite custa 2,5 vezes o Heater (25 pp contra
   1 po, `custo-de-servico-e-itens.md:213` e `:215`). O Scutum (acesso 3, `src/data/escudos.json:145`)
   custa menos que o Pavês (acesso 5, `:168`): 35 pp contra 45 pp (`custo-de-servico-e-itens.md:216-217`).
-- [ ] **G39 · [AUTOR-REGRA] O Machado custa mais que a Espada Longa.** Levantado em 24/09/2026, na
+- [x] **G39 · [DECIDIDO 2026-12-04] O Machado custa mais que a Espada Longa (T108 e T142, D-476: leve 50%, média 62,5% e pesada 75% do preço da espada: Machadinha e Machado de Arremesso 75 pc, Machado 160 pc, Machado Pesado 530 pc).** O texto abaixo é o histórico.
+  Histórico: **O Machado custa mais que a Espada Longa.** Levantado em 24/09/2026, na
   revisão econômica, proposta de preços das Fases 1 a 3. Machado 3 po, Espada Longa 25 pp
   (`custo-de-servico-e-itens.md:148` e `:152`), com o machado mais leve (1,2 kg contra 1,4 kg,
   `src/data/armas.json`) e, pela proposta, da mesma linha de fabricação. A linha em que o machado
@@ -610,3 +611,4 @@ texto do livro, do JSON ou do `Acoes_Sistema.md`); G61 a G70 são as decisões n
   - Forma 2 (o pacote da Veterana inteiro: 11 serviços, 5 aulas, 1 recompensa, até −20%): passo seguinte possível, sem data; o delta já está medido em `tmp/arquiteto/economia/conta-media3.md`, cenário 2.
   - Achado: a tabela `custo_qualidade` do lore (`tab_qualidade.md`, `tab_qualidade_v2.md`, não publicada) muda com a média a 3 (Faca 55 para 70 pc, Placa completa 3.600 para 5.200 pc). NÃO se usa antes de conferir contra `armas.json` e `armaduras.json`.
 - [ ] **G81 · [DECIDIR] A linha de ofício da Brigandina muda, agora que a peça é o conjunto sobre a malha? (03/12/2026, observação da Revisora sobre a T105.)** A tabela "Escala de semanas" de `acoes-oficio-e-mundo.md` traz "Brigandina | Ferreiro | 2 | 6 | 3 | 10 | 2 | 4 semanas", e não foi tocada. Com a T105 (D-466), a Brigandina do catálogo vale 1.600 pc e 16 kg e já vem com a camisa de malha por baixo (680 + 900 da Camisa): se o tempo de fabricação (4 semanas) e a linha do ofício seguem sendo os da placa sozinha, o preço do catálogo (a conta da A-034: tempo × salário × 1,2) não sai mais da tabela. Pergunta à Veterana ou ao autor: a linha passa a somar a Camisa de malha (e vira outro número de semanas), ou a Brigandina da tabela de ofício fica sendo a placa, e o catálogo a vende com a camisa. Sem mexer na tabela.
+- [ ] **G84 · [DECIDIR] A linha do Machado na escala de dias do Ofício, agora que o preço é 62,5% da espada (T142) (04/12/2026).** A escala de dias dá ao Machado o tempo da espada (11 dias); com o preço a 160 pc, o ferreiro trabalha o tempo de uma espada por 62,5% do preço. A pergunta 68b diz que a linha pede uma frase ("o machado de guerra leva de metade a três quartos do tempo da espada") ou o Machado sai dela, e isso mexe na D-393. Nada foi mudado.

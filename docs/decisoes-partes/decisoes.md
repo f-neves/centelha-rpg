@@ -2171,6 +2171,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T112; prompt 205-decisoes; pergunta 65b, lote 12.
 - Estado: aplicada no ramo `decisoes-armas-precos`. Completa a T105 (a G36 já estava fechada).
 
+### D-476 · T142: o preço dos machados: o menor perto de 50% da espada, o maior a 75%; hastes fora [tags: armas, machado, precos, t142, t108, g39]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:46, pelo site do GitLab) "recomendado".
+- Contexto: completa a T108 (o autor: "vamos colocar de 50% a 75% do valor da espada, dependendo do tamanho do machado"): leve 50%, média 62,5%, pesada 75%. Em `armas.json`: Machadinha 80 para 75 pc, Machado de Arremesso 80 para 75 pc, Machado 300 para 160 pc, Machado Pesado 650 para 530 pc. Alabarda e Glaive ficam. O catálogo do capítulo de custo e o `combate-tempo-bench.html` são gerados e acompanharam. A frase entra no capítulo de custo, junto do preço base do catálogo: "O machado custa de metade a três quartos da espada do mesmo tamanho: a espada pede mais técnica, mais trabalho e metal melhor. Quanto menor o machado, mais perto da metade." O exemplo de qualidade foi refeito com a base 160 (Sucata 25, Tosco 55, Bom 800, Ótimo 4.800, Excelente 11.200, Relíquia 16.000, da pergunta). Da pergunta, não aplicado: a linha do Machado na escala de dias do Ofício (11 dias, o tempo da espada) pede uma frase ou sai, e isso mexe na D-393; nada foi mudado lá. O Machado de lenhador (35 pc) e a Machadinha de ferramenta (25 pc) das mercadorias ficam fora (ferramentas). Fichas salvas guardam cópia da peça: nada migrado.
+- Origem: DECISOES-AUTOR.md, T142; prompt 233-decisoes; pergunta 68b, lote 12.
+- Estado: aplicada no ramo `decisoes-armas-precos`. A G39 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
