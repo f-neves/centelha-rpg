@@ -8063,7 +8063,7 @@
      "duracao": "permanente",
      "alcance": "o corpo da vítima",
      "area": "um corpo",
-     "efeito": "a alma se ergue como assombração no fim da cena, sob o comando dela, até ela ser destruída; então fica livre",
+     "efeito": "a alma se ergue como assombração no fim da cena, sob o comando dela, até ela ser destruída; então fica livre. O criador comanda no máximo 3 crias, tantas quanto a Centelha dela; passado o teto, a vítima não se ergue.",
      "dano": "nenhum",
      "resistencia": "nenhum",
      "limiteDeUso": "um por vítima. Sem custo"
@@ -8402,9 +8402,9 @@
    },
    {
     "nome": "Cria súditos",
-    "descricao": "a alma se ergue como assombração no fim da cena, sob o comando dela, até ela ser destruída; então fica livre. Ativação: a vítima morre com o PV máximo reduzido pelo Dreno de vida. Duração: permanente. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum. Resistência: nenhum. Limite de uso: um por vítima. Sem custo",
+    "descricao": "a alma se ergue como assombração no fim da cena, sob o comando dela, até ela ser destruída; então fica livre. O criador comanda no máximo 3 crias, tantas quanto a Centelha dela; passado o teto, a vítima não se ergue. Ativação: a vítima morre com o PV máximo reduzido pelo Dreno de vida. Duração: permanente. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum. Resistência: nenhum. Limite de uso: um por vítima. Sem custo",
     "classe": "regra da ficha",
-    "texto": "a alma se ergue como assombração no fim da cena, sob o comando dela, até ela ser destruída; então fica livre",
+    "texto": "a alma se ergue como assombração no fim da cena, sob o comando dela, até ela ser destruída; então fica livre. O criador comanda no máximo 3 crias, tantas quanto a Centelha dela; passado o teto, a vítima não se ergue",
     "campos": [
      {
       "rotulo": "Ativação",
@@ -44056,7 +44056,7 @@
     "esquiva": 2,
     "atletismo": 3,
     "furtividade": 0,
-    "integridade": 7,
+    "integridade": 6,
     "prontidao": 3,
     "resistencia": 4,
     "sociabilidade": 2,
@@ -44365,7 +44365,7 @@
    "bloqueio": 2,
    "esquiva": 2,
    "atletismo": 3,
-   "integridade": 7,
+   "integridade": 6,
    "resistencia": 4,
    "sociabilidade": 2,
    "ocultismo": 3
@@ -44391,7 +44391,7 @@
    "energia": 28,
    "defesa": 24,
    "defesaSocial": 22,
-   "defesaMental": 35,
+   "defesaMental": 34,
    "absorcao": {
     "impacto": 18,
     "corte": 9,
@@ -71671,7 +71671,7 @@
      "duracao": "permanente",
      "alcance": "o corpo da vítima",
      "area": "um corpo",
-     "efeito": "a alma se ergue como espectro no fim da cena, sob o comando dele, até ele ser destruído; então fica livre",
+     "efeito": "a alma se ergue como espectro no fim da cena, sob o comando dele, até ele ser destruído; então fica livre. O criador comanda no máximo 4 crias, tantas quanto a Centelha dele; passado o teto, a vítima não se ergue.",
      "dano": "nenhum",
      "resistencia": "nenhum",
      "limiteDeUso": "um por vítima. Sem custo"
@@ -72044,9 +72044,9 @@
    },
    {
     "nome": "Cria espectros",
-    "descricao": "a alma se ergue como espectro no fim da cena, sob o comando dele, até ele ser destruído; então fica livre. Ativação: a vítima morre com pelo menos um dreno de nível. Duração: permanente. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum. Resistência: nenhum. Limite de uso: um por vítima. Sem custo",
+    "descricao": "a alma se ergue como espectro no fim da cena, sob o comando dele, até ele ser destruído; então fica livre. O criador comanda no máximo 4 crias, tantas quanto a Centelha dele; passado o teto, a vítima não se ergue. Ativação: a vítima morre com pelo menos um dreno de nível. Duração: permanente. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum. Resistência: nenhum. Limite de uso: um por vítima. Sem custo",
     "classe": "regra da ficha",
-    "texto": "a alma se ergue como espectro no fim da cena, sob o comando dele, até ele ser destruído; então fica livre",
+    "texto": "a alma se ergue como espectro no fim da cena, sob o comando dele, até ele ser destruído; então fica livre. O criador comanda no máximo 4 crias, tantas quanto a Centelha dele; passado o teto, a vítima não se ergue",
     "campos": [
      {
       "rotulo": "Ativação",
@@ -76426,7 +76426,7 @@
     "esquiva": 2,
     "atletismo": 3,
     "furtividade": 1,
-    "integridade": 7,
+    "integridade": 6,
     "prontidao": 3,
     "resistencia": 4,
     "empatia": 4,
@@ -76831,7 +76831,7 @@
    "bloqueio": 0,
    "esquiva": 2,
    "atletismo": 3,
-   "integridade": 7,
+   "integridade": 6,
    "resistencia": 4,
    "empatia": 4,
    "conhecimentos": 4,
@@ -76858,7 +76858,7 @@
    "energia": 29,
    "defesa": 24,
    "defesaSocial": 14,
-   "defesaMental": 37,
+   "defesaMental": 36,
    "absorcao": {
     "impacto": 16,
     "corte": 7,
@@ -81588,7 +81588,7 @@
     "bloqueio": 3,
     "esquiva": 2,
     "prontidao": 4,
-    "integridade": 7,
+    "integridade": 6,
     "sobrevivencia": 0,
     "sociabilidade": 3,
     "atirador": 4,
@@ -82032,7 +82032,7 @@
    "briga": 0,
    "bloqueio": 3,
    "esquiva": 2,
-   "integridade": 7,
+   "integridade": 6,
    "sobrevivencia": 0,
    "sociabilidade": 3,
    "atirador": 4,
@@ -82058,7 +82058,7 @@
    "energia": 26,
    "defesa": 25,
    "defesaSocial": 26,
-   "defesaMental": 36,
+   "defesaMental": 35,
    "absorcao": {
     "impacto": 11,
     "corte": 6,
@@ -82464,7 +82464,7 @@
       "briga": 0,
       "bloqueio": 3,
       "esquiva": 2,
-      "integridade": 7,
+      "integridade": 6,
       "sobrevivencia": 0,
       "sociabilidade": 3,
       "atirador": 4,
@@ -82490,7 +82490,7 @@
       "energia": 26,
       "defesa": 24,
       "defesaSocial": 26,
-      "defesaMental": 36,
+      "defesaMental": 35,
       "absorcao": {
        "impacto": 11,
        "corte": 6,
@@ -112541,7 +112541,7 @@
     "bloqueio": 0,
     "esquiva": 2,
     "atletismo": 2,
-    "integridade": 7,
+    "integridade": 6,
     "prontidao": 3,
     "atirador": 4
    },
@@ -112898,7 +112898,7 @@
    "bloqueio": 0,
    "esquiva": 2,
    "atletismo": 2,
-   "integridade": 7,
+   "integridade": 6,
    "atirador": 4
   },
   "habilidadesSec": {
@@ -112920,7 +112920,7 @@
    "energia": 29,
    "defesa": 22,
    "defesaSocial": 14,
-   "defesaMental": 33,
+   "defesaMental": 32,
    "absorcao": {
     "impacto": 24,
     "corte": 16,
@@ -113300,7 +113300,7 @@
     "bloqueio": 0,
     "esquiva": 2,
     "atletismo": 2,
-    "integridade": 8,
+    "integridade": 6,
     "prontidao": 4,
     "atirador": 5
    },
@@ -113737,7 +113737,7 @@
    "bloqueio": 0,
    "esquiva": 2,
    "atletismo": 2,
-   "integridade": 8,
+   "integridade": 6,
    "atirador": 5
   },
   "habilidadesSec": {
@@ -113758,7 +113758,7 @@
    "energia": 31,
    "defesa": 24,
    "defesaSocial": 16,
-   "defesaMental": 36,
+   "defesaMental": 34,
    "absorcao": {
     "impacto": 26,
     "corte": 17,
@@ -127730,7 +127730,7 @@
      "duracao": "o servo, permanente; o fôlego dele, 6 Ticks",
      "alcance": "o corpo da vítima",
      "area": "um corpo",
-     "efeito": "a vítima se ergue na hora como um morto-vivo rápido sob o comando dele, e a explosão de energia negra o fecha e o acelera por um instante",
+     "efeito": "a vítima se ergue na hora como um morto-vivo rápido sob o comando dele, e a explosão de energia negra o fecha e o acelera por um instante. O criador comanda no máximo 4 crias, tantas quanto a Centelha dele; passado o teto, a vítima não se ergue.",
      "dano": "nenhum; ele recupera 1d6 + Centelha PV e fica Acelerado por 6 Ticks",
      "resistencia": "nenhum",
      "limiteDeUso": "Usos grátis: 1 por cena. Cada uso extra custa 1 de Energia"
@@ -127994,14 +127994,14 @@
    },
    {
     "nome": "Cria servos ao matar",
-    "descricao": "a vítima se ergue na hora como um morto-vivo rápido sob o comando dele, e a explosão de energia negra o fecha e o acelera por um instante. Ativação: um humanoide morre pelos golpes dele, em ação de Velocidade 6. O efeito sai no Tick do Golpe. Duração: o servo, permanente; o fôlego dele, 6 Ticks. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum; ele recupera 1d6 + Centelha PV e fica Acelerado por 6 Ticks. Resistência: nenhum. Limite de uso: Usos grátis: 1 por cena. Cada uso extra custa 1 de Energia",
+    "descricao": "a vítima se ergue na hora como um morto-vivo rápido sob o comando dele, e a explosão de energia negra o fecha e o acelera por um instante. O criador comanda no máximo 4 crias, tantas quanto a Centelha dele; passado o teto, a vítima não se ergue. Ativação: um humanoide morre pelos golpes dele, em ação de Velocidade 6. O efeito sai no Tick do Golpe. Duração: o servo, permanente; o fôlego dele, 6 Ticks. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum; ele recupera 1d6 + Centelha PV e fica Acelerado por 6 Ticks. Resistência: nenhum. Limite de uso: Usos grátis: 1 por cena. Cada uso extra custa 1 de Energia",
     "classe": "regra da ficha",
     "base": {
      "arte": "morte",
      "nivel": 4,
      "efeito": "servo-de-ossos"
     },
-    "texto": "a vítima se ergue na hora como um morto-vivo rápido sob o comando dele, e a explosão de energia negra o fecha e o acelera por um instante",
+    "texto": "a vítima se ergue na hora como um morto-vivo rápido sob o comando dele, e a explosão de energia negra o fecha e o acelera por um instante. O criador comanda no máximo 4 crias, tantas quanto a Centelha dele; passado o teto, a vítima não se ergue",
     "campos": [
      {
       "rotulo": "Ativação",
@@ -144048,7 +144048,7 @@
     "bloqueio": 3,
     "esquiva": 1,
     "prontidao": 5,
-    "integridade": 8,
+    "integridade": 7,
     "sobrevivencia": 0,
     "sociabilidade": 4,
     "armas": 5,
@@ -144377,7 +144377,7 @@
    "briga": 3,
    "bloqueio": 3,
    "esquiva": 1,
-   "integridade": 8,
+   "integridade": 7,
    "sobrevivencia": 0,
    "sociabilidade": 4,
    "armas": 5,
@@ -144401,7 +144401,7 @@
    "energia": 31,
    "defesa": 20,
    "defesaSocial": 32,
-   "defesaMental": 41,
+   "defesaMental": 40,
    "absorcao": {
     "impacto": 15,
     "corte": 7,
@@ -161252,7 +161252,7 @@
      "duracao": "permanente",
      "alcance": "o corpo da vítima",
      "area": "um corpo",
-     "efeito": "a alma se ergue como sombra no fim da cena, presa ao mesmo destino",
+     "efeito": "a alma se ergue como sombra no fim da cena, presa ao mesmo destino. A sombra mantém no máximo 2 crias, tantas quanto a Centelha dela; passado o teto, a vítima não se ergue.",
      "dano": "nenhum",
      "resistencia": "nenhum",
      "limiteDeUso": "um por vítima. Sem custo"
@@ -161574,9 +161574,9 @@
    },
    {
     "nome": "Cria sombras",
-    "descricao": "a alma se ergue como sombra no fim da cena, presa ao mesmo destino. Ativação: a vítima morre com a Força reduzida pelo Dreno de Força, ou cai a Força 0 por ele. Duração: permanente. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum. Resistência: nenhum. Limite de uso: um por vítima. Sem custo",
+    "descricao": "a alma se ergue como sombra no fim da cena, presa ao mesmo destino. A sombra mantém no máximo 2 crias, tantas quanto a Centelha dela; passado o teto, a vítima não se ergue. Ativação: a vítima morre com a Força reduzida pelo Dreno de Força, ou cai a Força 0 por ele. Duração: permanente. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum. Resistência: nenhum. Limite de uso: um por vítima. Sem custo",
     "classe": "regra da ficha",
-    "texto": "a alma se ergue como sombra no fim da cena, presa ao mesmo destino",
+    "texto": "a alma se ergue como sombra no fim da cena, presa ao mesmo destino. A sombra mantém no máximo 2 crias, tantas quanto a Centelha dela; passado o teto, a vítima não se ergue",
     "campos": [
      {
       "rotulo": "Ativação",
@@ -169198,7 +169198,7 @@
     "esquiva": 1,
     "atletismo": 3,
     "furtividade": 1,
-    "integridade": 7,
+    "integridade": 6,
     "prontidao": 3,
     "resistencia": 3,
     "empatia": 4,
@@ -169525,7 +169525,7 @@
    "bloqueio": 1,
    "esquiva": 1,
    "atletismo": 3,
-   "integridade": 7,
+   "integridade": 6,
    "resistencia": 3,
    "empatia": 4,
    "sociabilidade": 0,
@@ -169549,7 +169549,7 @@
    "energia": 21,
    "defesa": 15,
    "defesaSocial": 14,
-   "defesaMental": 29,
+   "defesaMental": 28,
    "absorcao": {
     "impacto": 11,
     "corte": 5,
@@ -176363,7 +176363,7 @@
      "duracao": "permanente",
      "alcance": "o corpo da vítima",
      "area": "um corpo",
-     "efeito": "a vítima se ergue como wight na cena seguinte, sob o comando dele, até ele ser destruído; então fica livre",
+     "efeito": "a vítima se ergue como wight na cena seguinte, sob o comando dele, até ele ser destruído; então fica livre. O criador comanda no máximo 2 crias, tantas quanto a Centelha dele; passado o teto, a vítima não se ergue.",
      "dano": "nenhum",
      "resistencia": "nenhum",
      "limiteDeUso": "um por vítima. Sem custo"
@@ -176623,9 +176623,9 @@
    },
    {
     "nome": "Cria servos",
-    "descricao": "a vítima se ergue como wight na cena seguinte, sob o comando dele, até ele ser destruído; então fica livre. Ativação: um humanoide morre com o PV máximo reduzido pelo Dreno de vida. Duração: permanente. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum. Resistência: nenhum. Limite de uso: um por vítima. Sem custo",
+    "descricao": "a vítima se ergue como wight na cena seguinte, sob o comando dele, até ele ser destruído; então fica livre. O criador comanda no máximo 2 crias, tantas quanto a Centelha dele; passado o teto, a vítima não se ergue. Ativação: um humanoide morre com o PV máximo reduzido pelo Dreno de vida. Duração: permanente. Alcance: o corpo da vítima. Área: um corpo. Dano: nenhum. Resistência: nenhum. Limite de uso: um por vítima. Sem custo",
     "classe": "regra da ficha",
-    "texto": "a vítima se ergue como wight na cena seguinte, sob o comando dele, até ele ser destruído; então fica livre",
+    "texto": "a vítima se ergue como wight na cena seguinte, sob o comando dele, até ele ser destruído; então fica livre. O criador comanda no máximo 2 crias, tantas quanto a Centelha dele; passado o teto, a vítima não se ergue",
     "campos": [
      {
       "rotulo": "Ativação",

@@ -2214,6 +2214,27 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T144 (e T117); prompt 236-decisoes; pergunta 77b, lote 13.
 - Estado: aplicada no ramo `decisoes-armas-precos`. A H3 fecha.
 
+### D-479 · T114: o morto-vivo que cria outro: o criador comanda no máximo tantas crias quanto a sua Centelha [tags: bestiario, mortos-vivos, crias, centelha, t114, rp-24]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:07, pelo site do GitLab) "recomendado".
+- Contexto: as fichas ficam como estão (a cria serve até o criador ser destruído e depois fica livre), com uma frase a mais, pelo editor B3 (com o "antes" e o dry-run; mudança de texto, nenhum número calculado): o criador comanda no máximo tantas crias quanto a Centelha dele, e passado o teto a vítima não se ergue. Sombra (Centelha 2) e wight (2): 2; assombração (3): 3; espectro (4) e mohrg (4): 4. **A sombra** diz "presa ao mesmo destino", sem dizer que obedece; entrou no teto como as outras crias, pela leitura da opção (a frase dela diz "A sombra mantém no máximo 2 crias"); a fonte não diz que ela não obedece. O servo do mohrg ("sob o comando dele", sem "até ser destruído") ficou como estava: a opção só sugere alinhá-lo à base (Servo de Ossos), e isso não foi decidido.
+- Origem: DECISOES-AUTOR.md, T114; prompt 207-decisoes; pergunta 74, lote 09.
+- Estado: aplicada no ramo `decisoes-bestiario-regras`. A RP-24 (item dos documentos de poderes, sem linha em `docs/pendencias`) fecha.
+
+### D-480 · T115: a Habilidade de criatura acima de 6: uma Habilidade por ponto de Centelha acima de 6, até a Centelha [tags: bestiario, habilidade, centelha, teto, t115, c10]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:13, pelo site do GitLab) "não entendi porque o teto de habilidade das criaturas está 5 e não 6. no momento podemos considerar que as habilidades são limitadas pela Centelha. Então quem tem Centelha acima de 6 pode ter habilidades acima de 6. vamos considerar que para cada ponto acima de 6 a criatura pode ter 1 habilidade até o nível da Centelha. então com Centelha 7, 1 habilidade, até nível 7. Centelha 8, até duas habilidades nível 8. centelha 9, até 3 habilidades nível 9. Etc."
+- Contexto: o autor não escolheu opção; a regra é a frase dele. Em `centelha.md` (o quadro "O teto do jogador é 6") e em `regras.json` (`notaEscalaCentelha`), a frase "Do 7 para cima ela só engorda ataque, as Defesas, Energia e Mana" passa a dizer que vale também nas Habilidades que passam de 6 pela regra do bestiário, e a regra entra por extenso; o personagem segue com o teto 6. **Conferi as 326 fichas** (as `habilidades` e as `habilidadesSec`; uma Habilidade acima de 6 só vale se não passa da Centelha, e não pode haver mais delas que a Centelha menos 6): só sete passavam, todas na Integridade, e baixaram ao teto, pelo editor B3 (com o "antes" e o dry-run): **Diabo Chifrudo 7 para 6, Fênix 7 para 6, Ghaele Azata 7 para 6, Linnorm do Gelo 7 para 6, Linnorm dos Lagos 8 para 6, Unicórnio 7 para 6 e Planetar 8 para 7**. Número calculado que muda (o motor): a Defesa Mental cai 1 em cada uma (35 para 34, 37 para 36, 36 para 35, 33 para 32, 29 para 28 e 41 para 40) e 2 no Linnorm dos Lagos (36 para 34); nenhum outro derivado muda. **`scripts/fixtures/criaturas-esperado.json`**: a entrada das sete segue o site, e o `--atualiza-esperado` regravou o esperado inteiro (entraram também as três `jogada` acrescentadas ao fixture: Diabo Chifrudo 25, Ghaele Azata 21, Planetar 24); esperado conferido por a Revisora (b10fea1d). O Desafio das fichas que mudaram fica para a recalibração do bestiário: anotado na pendência B38, não medido. Correção da Revisora: as frases de crias da D-479 foram separadas com ". " pelo editor B3.
+- Origem: DECISOES-AUTOR.md, T115; prompt 208-decisoes; pergunta 75, lote 09.
+- Estado: aplicada no ramo `decisoes-bestiario-regras`. A V-1e-C10 (item dos documentos da Veterana, sem linha em `docs/pendencias`) fecha.
+
+### D-481 · T116: "Em pânico" vira estado completo: −4 em todas as jogadas (não nas Defesas), e só age para fugir [tags: condicoes, panico, t116, rp-60]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:14, pelo site do GitLab) "opção 2", contra a recomendada.
+- Contexto: uma entrada em `/regras/condicoes`, depois do Amedrontado: "**Em pânico.** −4 em todas as jogadas (não nas Defesas), e só age para fugir." A nota da condição em `condicoes.json` deixa de dizer "sem regra no livro" e diz a regra; o campo `acao: -4` (que o painel lê) já era −4 e **não mudou**. O painel da mesa e o Grid conferem com o livro quando forem refeitos no Rust (T53): N51.
+- Origem: DECISOES-AUTOR.md, T116; prompt 209-decisoes; pergunta 76, lote 09.
+- Estado: aplicada no ramo `decisoes-bestiario-regras`. A RP-60 (item dos documentos de poderes, sem linha em `docs/pendencias`) fecha.
+
 ### D-483 · T118: domínio e hospedagem escolhidos só quando tudo estiver pronto; o site hospedado é o do Rust [tags: hospedagem, dominio, rust, j2, t118]
 - Data: 2026-12-04
 - Decisão (autor): (03/12/2026, 17:23, pelo site do GitLab) "dominio e hospedagem que vamos escolher quando tudo estiver pronto, o site que vai ser hospedado é o feito em Rust, então não temos que nos preocupar com o feito em REact".

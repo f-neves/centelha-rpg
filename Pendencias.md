@@ -48,7 +48,7 @@ está na seção 3.
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 38 | 15 | 0 | 23 | 7 | 6 | 2 | 0 | 0 | 0 |
-| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 38 | 21 | 0 | 17 | 4 | 11 | 3 | 0 | 1 | 2 |
+| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 40 | 23 | 0 | 17 | 5 | 12 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 23 | 10 | 0 | 13 | 3 | 0 | 1 | 0 | 0 | 6 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 6 | 0 | 8 | 2 | 4 | 0 | 0 | 0 | 0 |
@@ -59,12 +59,12 @@ está na seção 3.
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 21 | 12 | 0 | 9 | 1 | 7 | 1 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 47 | 18 | 1 | 28 | 8 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 49 | 42 | 0 | 7 | 1 | 36 | 0 | 5 | 0 | 0 |
-| | **Total** | | **460** | **223** | **4** | **233** | **35** | **117** | **17** | **6** | **28** | **24** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 50 | 43 | 0 | 7 | 1 | 37 | 0 | 5 | 0 | 0 |
+| | **Total** | | **463** | **226** | **4** | **233** | **36** | **119** | **17** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 76 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 40). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 77 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 41). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -320,6 +320,8 @@ Fechados (23): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A17, A18, A22, A23,
 | B35 | aberto | FAZER | `cao-de-guerra-nessiano` sem imagem; `ninfa_verde-mar_pantano.png` fora de 3:2. |
 | B36 | aberto | AUTOR-REGRA | Fichas provisórias do íncubo e do sereiano (D-420, 02/12/2026). |
 | B37 | aberto | BESTIARIO | A lupa do visor pode ficar fora da tela depois do Esc, quando a página mudou de altura. |
+| B38 | aberto | FAZER | O Desafio das sete fichas que baixaram a Integridade (T115, D-480, 04/12/2026). |
+| B39 | aberto | DECIDIR | O Tosco do "Machado (base 160 pc)" sai "por até 55 pc", e a Tosca da tabela de Qualidade diz "até ⅓×" … |
 
 Fechados (17): B12, B1, B1b, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B34.
 
@@ -588,6 +590,7 @@ Fechados (64): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, 
 | N48 | aberto, FRENTE RUST | FAZER | O golpe no Preparo (T62): o limiar na ficha e o teste no Grid (D-472, 04/12/2026). |
 | N49 | aberto, FRENTE RUST | FAZER | O que o Grid faz diferente do livro depois da T131 e da T132 (D-473 e D-474, 04/12/2026). |
 | N50 | aberto, FRENTE RUST | FAZER | A Brigandina sem malha no dado: o livro tem a peça, o `armaduras.json` não (T112, D-475, 04/12/2026). |
+| N51 | aberto, FRENTE RUST | FAZER | O estado Em pânico no painel e no Grid (T116, D-481, 04/12/2026). |
 
 Fechados (7): N9, N11, N12, N15, N26, N33, N34.
 

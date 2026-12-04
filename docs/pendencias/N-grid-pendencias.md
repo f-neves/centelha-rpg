@@ -331,3 +331,6 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
 - [ ] **N50 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] A Brigandina sem malha no dado: o livro tem a peça, o `armaduras.json` não (T112, D-475, 04/12/2026).**
   - O livro diz (`armas-e-armaduras.md`): a Brigandina sem malha é leve (Impacto 4, Corte 5, Perfuração 2 / N0, Penalidade −1, 9 kg, 680 pc, acesso 6; Bônus QA +1, Redução 1).
   - O motor, a ficha e a mesa leem `src/data/armaduras.json`, que só tem a Brigandina sobre malha. Peça nova com número de combate entra no dado com o site em Rust (T21, como na T107). Depois disso, o catálogo gerado a lista sozinho.
+- [ ] **N51 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O estado Em pânico no painel e no Grid (T116, D-481, 04/12/2026).**
+  - O livro diz (`condicoes.md`): Em pânico, −4 em todas as jogadas (não nas Defesas), e só age para fugir.
+  - O painel lê `condicoes.json` (`acao: -4`, igual ao livro); o que o Grid faz com o estado (a ação restrita a fugir) não foi conferido, e fica para o Grid refeito em Rust (T53). Nada foi mexido no código (T21).
