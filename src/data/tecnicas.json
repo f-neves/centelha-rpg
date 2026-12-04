@@ -1833,7 +1833,7 @@
     },
     "prereq": [],
     "aliases": [],
-    "texto": "Entra em fúria: +1d6 de dano corpo-a-corpo, −1 na Defesa enquanto durar.",
+    "texto": "Entra em fúria: +1d6 de dano corpo a corpo e −1 em Esquiva e em Bloqueio. A fúria dura pela cena enquanto for alimentada, pela regra do Frenesi (Raças, Quanto dura): a janela de (Força de Vontade) Ticks, os três gatilhos e o teste de manutenção (Vigor + Resistência contra 5, 10, 15, 20). Falhar encerra a fúria. Sair por vontade própria é de graça. Entrar de novo na mesma cena custa a Energia de novo, e o teste seguinte continua na banda em que o último parou.",
     "pendente": false,
     "nivel": 1,
     "efeito": "dano"
@@ -1883,7 +1883,7 @@
       "furia"
     ],
     "aliases": [],
-    "texto": "Cada inimigo derrubado prolonga a fúria e devolve um pouco de Energia.",
+    "texto": "Cada inimigo que você leva a 0 PV em fúria devolve 1 de Energia, a queda dele não obriga ao teste de manutenção, e o próximo teste desce uma banda (mínimo 5).",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"

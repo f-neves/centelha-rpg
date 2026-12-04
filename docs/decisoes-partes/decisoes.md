@@ -2269,6 +2269,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T139; prompt 230-decisoes; pergunta 44g, lote 11.
 - Estado: aplicada no ramo `decisoes-proezas-6`. A V-1e-D44 fecha com a T138. Nomes provisórios na pendência D27.
 
+### D-503 · T140: a Fúria copia só a duração e o fim da fúria do orc; a Sede de Sangue tira o teste da queda e desce uma banda [tags: tecnicas, furia, sede-de-sangue, frenesi, t140, t78, d45]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:44, pelo site do GitLab) "recomendado".
+- Contexto: completa a T78. Em `tecnicas.json`, a Fúria e a Sede de Sangue levam os textos da opção 1, palavra por palavra (a Fúria: +1d6 de dano corpo a corpo e −1 em Esquiva e em Bloqueio, a cena enquanto alimentada, pela regra do Frenesi em Raças "Quanto dura"; a Sede de Sangue: 1 de Energia por inimigo levado a 0 PV em fúria, a queda não obriga ao teste, o próximo teste desce uma banda, mínimo 5). Em `racas.md`, depois do parágrafo "O Frenesi racial não é a fúria do Caminho Sangue Fervente", o orc com a Técnica pode estar nas duas fúrias ao mesmo tempo: os efeitos somam (−3 em Esquiva e em Bloqueio), um teste só serve às duas, na banda mais alta, falhar encerra as duas, e a ressaca é só a do Frenesi. As implicações da pergunta (a fúria não ocupa vaga de postura, Não Sentir Dor depende da fúria, Ignorar Ferimentos e Fúria Redobrada não acrescentam ao orc em Frenesi) não pedem texto e não foram escritas.
+- Origem: DECISOES-AUTOR.md, T140; prompt 231-decisoes; pergunta 44h, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-6`. A V-1e-D45 (dos documentos, sem linha em `docs/pendencias`) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
