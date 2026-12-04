@@ -51,16 +51,16 @@ está na seção 3.
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 38 | 21 | 0 | 17 | 4 | 11 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 23 | 10 | 0 | 13 | 3 | 0 | 1 | 0 | 0 | 6 |
-| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 13 | 5 | 0 | 8 | 0 | 5 | 0 | 0 | 0 | 0 |
+| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 6 | 0 | 8 | 2 | 4 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 8 | 0 | 2 | 0 | 0 | 8 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 83 | 32 | 1 | 50 | 3 | 23 | 3 | 0 | 0 | 4 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 85 | 34 | 1 | 50 | 5 | 23 | 3 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 4 | 0 | 3 | 1 | 1 | 1 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 20 | 15 | 0 | 5 | 0 | 7 | 5 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 43 | 14 | 1 | 28 | 4 | 9 | 1 | 0 | 0 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 47 | 18 | 1 | 28 | 8 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 48 | 41 | 0 | 7 | 1 | 35 | 0 | 5 | 0 | 0 |
-| | **Total** | | **449** | **219** | **4** | **226** | **24** | **117** | **24** | **6** | **28** | **24** |
+| | **Total** | | **456** | **226** | **4** | **226** | **32** | **116** | **24** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -357,7 +357,8 @@ Fechados (13): D1, D2, D4, D5, D7, D8, D9, D10, D12, D13, D16, D18, D20.
 | E4 | aberto | FAZER | A jornada "Neutro → +2 Apreço" do ritmo da régua não se reconstrói pela fórmula. |
 | E7 | aberto | FAZER | A Dama Vesna tem três estados diferentes no mesmo capítulo. |
 | E12 | aberto | FAZER | Documentos de trabalho fora do site ainda dizem que Antecedente custa XP (T24, 26/11/2026). |
-| E13 | aberto | FAZER | O nível de vida do alvo nas fichas de NPC (T111, D-470, 03/12/2026). |
+| E13 | aberto | DECIDIR | O nível de vida do alvo nas fichas de NPC (T111, D-470, 03/12/2026; prompt 235: ficou com o autor). |
+| E14 | aberto | DECIDIR | A nobreza fica cara de cortejar: 750 pc por intervalo no nível 3 (T111) (04/12/2026, prompt 235). |
 
 Fechados (8): E1, E3, E8, E5, E6, E9, E10, E11.
 
@@ -413,6 +414,8 @@ Fechados (2): F3, F9.
 | G78 | aberto | FAZER | Catálogo de armas: o campo de estilo e as imagens por raça (I1, D-371). |
 | G80 | parcial | AUTOR-REGRA | TETO em Livre (Veterana), a Forma 2 do modelo de economia e a tabela `custo_qualidade` do lore (Forma 1, … |
 | G81 | aberto | DECIDIR | A linha de ofício da Brigandina muda, agora que a peça é o conjunto sobre a malha? (03/12/2026, observação da … |
+| G82 | aberto | DECIDIR | A frase da arma leve (T101): "Acerto +2, +1 no Bloqueio" não vale para três armas (04/12/2026, prompt 235). |
+| G83 | aberto | DECIDIR | O Scutum chega a +5 contra flecha com −3, perto do Pavês (T107) (04/12/2026, prompt 235). |
 
 Fechados (50): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G14, G17, G18, G19, G20, G22, G24, G28, G29, G32, G33, G36, G37, G38, G41, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79.
 
@@ -486,6 +489,10 @@ Fechados (5): J1, J11, J10, J4, J5.
 | K36 | aberto, FRENTE RUST | FAZER | Dano fenômeno (armadura não absorve, só Centelha) nas fichas de criatura: o campo existe, falta o Grid ler. |
 | K37 | aberto, FRENTE RUST | FAZER | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
+| K43 | aberto | DECIDIR | O Interpor de quem está livre não foi escrito (T92) (04/12/2026, prompt 235). |
+| K44 | aberto | DECIDIR | O Interpor sem teste e sem escudo é forte (T92) (04/12/2026, prompt 235). |
+| K45 | aberto | DECIDIR | Os Efeitos de Arte que empurram seguem no interino (T94) (04/12/2026, prompt 235). |
+| K46 | aberto | DECIDIR | O espelho somado ao teste do golpe no Preparo pesa contra conjurador cercado (T89 e T62) (04/12/2026, prompt … |
 
 Fechados (28): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K33, K34, K36.
 
