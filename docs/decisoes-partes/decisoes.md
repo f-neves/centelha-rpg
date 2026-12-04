@@ -2164,6 +2164,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: prompt 203-decisoes.
 - Estado: aplicada no ramo `decisoes-frente-rust-2`.
 
+### D-479 · T114: o morto-vivo que cria outro: o criador comanda no máximo tantas crias quanto a sua Centelha [tags: bestiario, mortos-vivos, crias, centelha, t114, rp-24]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:07, pelo site do GitLab) "recomendado".
+- Contexto: as fichas ficam como estão (a cria serve até o criador ser destruído e depois fica livre), com uma frase a mais, pelo editor B3 (com o "antes" e o dry-run; mudança de texto, nenhum número calculado): o criador comanda no máximo tantas crias quanto a Centelha dele, e passado o teto a vítima não se ergue. Sombra (Centelha 2) e wight (2): 2; assombração (3): 3; espectro (4) e mohrg (4): 4. **A sombra** diz "presa ao mesmo destino", sem dizer que obedece; entrou no teto como as outras crias, pela leitura da opção (a frase dela diz "A sombra mantém no máximo 2 crias"); a fonte não diz que ela não obedece. O servo do mohrg ("sob o comando dele", sem "até ser destruído") ficou como estava: a opção só sugere alinhá-lo à base (Servo de Ossos), e isso não foi decidido.
+- Origem: DECISOES-AUTOR.md, T114; prompt 207-decisoes; pergunta 74, lote 09.
+- Estado: aplicada no ramo `decisoes-bestiario-regras`. A RP-24 (item dos documentos de poderes, sem linha em `docs/pendencias`) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
