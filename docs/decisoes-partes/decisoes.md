@@ -2175,6 +2175,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Data: 2026-12-04
 - Decisão (autor): (04/12/2026, 12:05, pelo site do GitLab) "recomendado".
 - Contexto: três frases em "Golpes no mesmo instante" de `combate.md`: tudo o que sai no mesmo Tick é lido como o mundo estava quando as declarações terminaram; ferimento, condição, queda, posição e Guarda sob pressão que nascem no Tick só valem do Tick seguinte; quem é derrubado ou morto num Tick ainda dá o golpe que saía naquele Tick (a morte dos dois é possível), e o que estava agendado para depois morre com ele. Exceções que o livro já tem: a interposição e o desvio de área no Tick do Golpe. Das implicações, adotadas: a versão simplificada não muda; o teste de quem sofre dano no Preparo (T62) rola sem a penalidade do ferimento que aquele mesmo golpe abriu.
+- Correção da Revisora (26b2e6c1): a frase "o segundo já pega −2" do quadro "Guarda sob pressão" em `combate.md` ganhou a ressalva da pergunta: desde que não caia no mesmo Tick, porque a Guarda sob pressão que nasce num Tick só vale do Tick seguinte.
 - Origem: DECISOES-AUTOR.md, T131; prompt 223-decisoes; pergunta 95, lote 12.
 - Estado: aplicada no ramo `decisoes-combate-t62`. A L1 fecha pelo livro (a parte do Grid é frente Rust: N49).
 
