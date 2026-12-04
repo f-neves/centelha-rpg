@@ -6599,7 +6599,7 @@
       "mente-rapida"
     ],
     "aliases": [],
-    "texto": "Age sempre entre os primeiros. Substitui a Técnica Mente Rápida na Iniciativa (agir entre os primeiros já inclui o +3).",
+    "texto": "**+6 na Iniciativa**; pensa e reage antes dos outros. Substitui a Técnica Mente Rápida (os +6 não somam com o +3).",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"

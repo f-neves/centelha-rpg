@@ -2255,6 +2255,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T136; prompt 228-decisoes; pergunta 42b, lote 11.
 - Estado: aplicada no ramo `decisoes-proezas-5`. Os itens V-1e-C9c e V-1e-D52 (dos documentos da Veterana, sem linha em `docs/pendencias`) fecham.
 
+### D-501 · T138: Reflexos de Raio dá +6 na Iniciativa, e bônus de Iniciativa de Proezas diferentes não somam: vale o maior [tags: tecnicas, iniciativa, reflexos-de-raio, empilhar, t138, t77, d44]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:44, pelo site do GitLab) "recomendado".
+- Contexto: completa a T77 com a T139 (D-502). Em `tecnicas.json`, Reflexos de Raio (Reflexo Mental 3): "**+6 na Iniciativa**; pensa e reage antes dos outros. Substitui a Técnica Mente Rápida (os +6 não somam com o +3)." Em `combate.md`, "Empilhar Proezas" passa de quatro a cinco travas, a quinta "**Iniciativa** de Proeza não soma entre Técnicas: vale o **maior** bônus." Em `centelha.md` (Cap. V), a frase do bônus de Iniciativa por Proeza diz que soma na rolagem e que, havendo dois, vale o maior; a lista da frase ganha Reflexos de Raio. Muda um caso de hoje: Mente Rápida (+3) e Reflexos Premonitórios (+6) somavam +9 e passam a valer +6. Vigilância (Sentinela 1, "+3 em Prontidão") não nomeia a Iniciativa e segue fora dela. A proposta das implicações (o +6 vale só na Iniciativa física, como o Premonitórios, que também não fala da social) não entrou no texto: a frase do Cap. V já é da Iniciativa de combate.
+- Origem: DECISOES-AUTOR.md, T138; prompt 229-decisoes; pergunta 44f, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-6`, que se apoia nos ramos `decisoes-proezas-5` e `decisoes-tecnicas-nomes`. Com a T139, a V-1e-D44 (dos documentos, sem linha em `docs/pendencias`) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
