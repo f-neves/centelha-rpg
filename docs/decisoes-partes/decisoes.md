@@ -2248,6 +2248,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T135; prompt 227-decisoes; pergunta 41c, lote 11.
 - Estado: aplicada no ramo `decisoes-proezas-5`. Com a T134, a D11 fecha.
 
+### D-500 · T136: o Companheiro imbui o Aliado Animal de Centelha pela cena; a obediência vai para o Antecedente; a Matilha imbui um bando [tags: tecnicas, companheiro, matilha, aliado-animal, antecedente, t136, t70]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 13:41, pelo site do GitLab) "recomendado".
+- Contexto: seguimento da T70. Em `tecnicas.json`, o Companheiro (Vínculo Animal 3, ativa, 3 de Energia) passa a dizer "Imbui o seu Aliado Animal de Centelha até o fim da cena: ele tem a sua Centelha em tudo que a Centelha soma (ataque, Defesas, dano, Absorção, raspão, massa)", vale no animal do seu Aliado Animal a até 8 m, dura a cena sem sustentar, e quem tem mais de uma instância do Antecedente escolhe uma por uso (a Velocidade 5 é a regra geral das ativas de nível 1 a 3). O "obedece comandos simples" sai da Técnica e vai para o Antecedente Aliado Animal (`antecedentes.json`, e o capítulo de Antecedentes, gerado): "O animal vinculado obedece comandos simples como um animal adestrado; truque novo se ensina com Adestramento." A Matilha (nível 4, 4 de Energia, Velocidade 6 pela regra geral): "Imbui de Centelha até 10 animais de Ameaça até 2 que estejam com você (os do Chamado, os que você acalmou), até o fim da cena; eles lutam como um esquadrão, pela Regra de Horda." Que animal cabe em cada nível do Aliado Animal segue aberto (T137, pergunta 42d): a tabela de níveis do Antecedente não foi tocada.
+- Origem: DECISOES-AUTOR.md, T136; prompt 228-decisoes; pergunta 42b, lote 11.
+- Estado: aplicada no ramo `decisoes-proezas-5`. Os itens V-1e-C9c e V-1e-D52 (dos documentos da Veterana, sem linha em `docs/pendencias`) fecham.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

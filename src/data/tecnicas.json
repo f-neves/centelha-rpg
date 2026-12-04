@@ -2309,7 +2309,7 @@
       "acalmar-fera"
     ],
     "aliases": [],
-    "texto": "Vincula-se a um animal que o acompanha e obedece comandos simples.",
+    "texto": "Imbui o seu Aliado Animal de Centelha até o fim da cena: ele tem a sua Centelha em tudo que a Centelha soma (ataque, Defesas, dano, Absorção, raspão, massa). Vale no animal do seu Aliado Animal, a até 8 m, e dura a cena sem sustentar; quem tem mais de uma instância do Antecedente escolhe uma por uso.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -2346,7 +2346,7 @@
       "falar-com-os-animais"
     ],
     "aliases": [],
-    "texto": "Comanda um grupo de animais como aliados coordenados.",
+    "texto": "Imbui de Centelha até 10 animais de Ameaça até 2 que estejam com você (os do Chamado, os que você acalmou), até o fim da cena; eles lutam como um esquadrão, pela Regra de Horda.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
