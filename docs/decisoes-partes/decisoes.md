@@ -2245,6 +2245,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Data: 2026-12-04
 - Decisão (autor): (04/12/2026, 11:55, pelo site do GitLab) "recomendado".
 - Contexto: em `efeitos.json`, a Área do Inverno e a do Semear o Ermo ganham `molde: explosao` e a nota da régua da Explosão, no mesmo grau do Efeito; o Inverno mantém a frase do Mestre que já tinha (`notas`); o Semear o Ermo ganha "Em região maior que a Explosão do grau 6, o tamanho fica com o Mestre." e perde a nota "um nível acima da Área". Nenhum Efeito usa mais a Área: a linha dela sai da tabela dos graus em `/artes/regras` (o que a T64 deixou esperando a N44), a `notaArea` em `regras.json` diz isso, e a caixa "Em revisão" perde o item "Dois Efeitos ainda declaram Área" (a pergunta dizia "nove"; no site eram dois, depois da T65). A régua `improviso.graus.area` ficou nos dados, sem Efeito que a declare. O bloco `grid` não foi tocado (`arenaInteira` segue verdadeiro): o Grid de hoje cobre a arena inteira e o livro manda (T49); o Grid do Rust desenha a Explosão (T53): N52. No grau 1 o Semear o Ermo fica um pouco menor que a régua velha (1 m contra 1,5 m).
+- Correção da Revisora (8cfe60c8): o parágrafo da tabela dos graus em `/artes/regras` ainda dizia que a Área seguia por causa do Inverno e do Semear o Ermo; o trecho saiu.
 - Origem: DECISOES-AUTOR.md, T127; prompt 219-decisoes; pergunta 91, lote 11.
 - Estado: aplicada no ramo `decisoes-artes-2`. A N44 fecha.
 
