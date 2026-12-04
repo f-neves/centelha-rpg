@@ -221,7 +221,7 @@
     {
       "id": "em-panico", "nome": "Em pânico", "icone": "😱", "grupo": "mente", "cor": "perigo",
       "acao": -4,
-      "nota": "Lembrete de mesa, sem regra no livro. Foge pelo caminho mais curto. Só age para se afastar."
+      "nota": "−4 em todas as jogadas (não nas Defesas), e só age para fugir (T116, D-481, em Condições). O campo `acao` não mudou: o painel e o Grid conferem com o livro quando forem refeitos (N51)."
     },
     {
       "id": "dominado", "nome": "Dominado", "icone": "🕸", "grupo": "mente", "cor": "arcano",

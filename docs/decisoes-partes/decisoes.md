@@ -2178,6 +2178,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T115; prompt 208-decisoes; pergunta 75, lote 09.
 - Estado: aplicada no ramo `decisoes-bestiario-regras`. A V-1e-C10 (item dos documentos da Veterana, sem linha em `docs/pendencias`) fecha.
 
+### D-481 · T116: "Em pânico" vira estado completo: −4 em todas as jogadas (não nas Defesas), e só age para fugir [tags: condicoes, panico, t116, rp-60]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:14, pelo site do GitLab) "opção 2", contra a recomendada.
+- Contexto: uma entrada em `/regras/condicoes`, depois do Amedrontado: "**Em pânico.** −4 em todas as jogadas (não nas Defesas), e só age para fugir." A nota da condição em `condicoes.json` deixa de dizer "sem regra no livro" e diz a regra; o campo `acao: -4` (que o painel lê) já era −4 e **não mudou**. O painel da mesa e o Grid conferem com o livro quando forem refeitos no Rust (T53): N51.
+- Origem: DECISOES-AUTOR.md, T116; prompt 209-decisoes; pergunta 76, lote 09.
+- Estado: aplicada no ramo `decisoes-bestiario-regras`. A RP-60 (item dos documentos de poderes, sem linha em `docs/pendencias`) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
