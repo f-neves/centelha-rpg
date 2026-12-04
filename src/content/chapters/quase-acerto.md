@@ -101,4 +101,23 @@ A Margem e o dano do raspão são o ponto de partida; várias coisas os ajustam:
 - **Proezas**: Técnicas podem ampliar a Margem, transformar raspões em golpes de verdade, fazer o raspão sangrar, ou (na defesa) anular o Quase-Acerto contra o portador. São o caminho do herói para fazer da válvula uma arma.
 - **Magia (Feitiçaria)**: feitiços podem conceder os mesmos efeitos por uma cena (afiar, amaldiçoar a guarda do alvo, blindar contra raspões) ou criar raspões a partir de efeitos que normalmente nem rolam para acertar.
 
-<p class="muted">Em todos os casos, o raspão continua <strong>ignorando a Absorção normal</strong> e sendo um valor fixo: os modificadores mexem na Margem, no Dano do raspão ou na Redução, não na natureza do Quase-Acerto.</p>
+<p class="muted">Em todos os casos, o raspão continua <strong>ignorando a Absorção normal</strong> e sendo um valor fixo: os modificadores mexem na Margem, no Dano do raspão ou na Redução, não na natureza do Quase-Acerto, salvo as Técnicas do Caminho Fio da Navalha, que fazem o raspão sangrar e valer como acerto.</p>
+
+## O Caminho do raspão
+
+A Proeza **Fio da Navalha** (nome provisório), de Destreza e âncora Armas / Atirador, é para quem faz do raspão a arma. Vale em qualquer ataque que raspe: corpo a corpo, tiro, arremesso e Punhos, e só quando a mesa usa o Quase-Acerto. Tem duas raízes, que não pedem uma à outra: a **linha da Margem** e a **linha do raspão**. Cada degrau substitui o anterior.
+
+<div class="table-wrap">
+
+| Nível | Margem de QA | Raspão | Outros degraus |
+|:---:|:---:|:---:|---|
+| 1 | +3 | +2 | |
+| 2 | | +3 | |
+| 3 | +6 | +4 | **o raspão que sangra** (passiva): seu raspão de Corte ou Perfuração abre Sangramento 1; raspões seus no mesmo alvo não somam entre si |
+| 4 | +9 | +6 | |
+| 5 | | +9 | **o raspão que conta como acerto** (reflexiva, 5 de Energia): o raspão vira acerto de Margem 0; vale o maior entre o dano do golpe e o raspão, e dispara o que pede acerto |
+| 6 | | +12 | |
+
+</div>
+
+A coluna do raspão diz "seu raspão soma +N". O raspão continua ignorando a Absorção, inclusive a de Proeza. Em Dança da Lâmina há uma Técnica de nível 4 que se defende disso: **raspões contra você não causam dano, salvo os de quem tem Técnica de raspão de nível maior que 4**.

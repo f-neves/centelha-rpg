@@ -335,7 +335,7 @@ function conferir(cap, armas, regras, comb = COMB, acoes = ACOES) {
     if (/carga voluntária/i.test(comb)) f.push('Combate: sobrou a "carga voluntária" (a Investida vale para toda arma)');
     // D-068, os dois Punhos (cláusula da D-083) e a dupla mista: o texto do livro, sem regra nova
     if (!comb.includes('**Nada dá ataque extra sem dizer que dá.**') || !comb.includes('um gato pode atacar com qualquer das quatro patas ou com a mordida')) f.push('Combate: falta o parágrafo da D-068 (nada dá ataque extra sem dizer que dá, com o gato)');
-    if (!comb.includes('**Dois Punhos contam como duas armas leves**') || !comb.includes('(teto de 3 golpes, o da classe leve)') || !comb.includes('**Só as mãos fazem par**') || !comb.includes('Chute, mordida, cauda e patas de animal')) f.push('Combate: falta a cláusula dos dois Punhos (D-083): duas armas leves, Rajada com teto 3, só as mãos fazem par, chute e patas fora');
+    if (!comb.includes('**Dois Punhos contam como duas armas leves**') || !comb.includes('(teto de 3 golpes, o da classe leve') || !comb.includes('**Só as mãos fazem par**') || !comb.includes('Chute, mordida, cauda e patas de animal')) f.push('Combate: falta a cláusula dos dois Punhos (D-083): duas armas leves, Rajada com teto 3, só as mãos fazem par, chute e patas fora');
     if (!comb.includes('o ciclo é o da arma **mais lenta** das duas, em qualquer mão que ela esteja') || !comb.includes('têm o ciclo da dupla com a espada, 7 Ticks (a Velocidade 6 dela mais 1, como na tabela acima)')) f.push('Combate: falta a frase do Mestre para a dupla mista (ciclo da arma mais lenta, com o exemplo da adaga e da espada longa)');
     // D-088: o Bloqueio com a mão nua contra ataque armado (a Margem se perde, o dano da arma passa)
     if (!comb.includes('o dano da arma passa, a Margem não')) f.push('Combate, Esquivar ou Bloquear: falta a remissão da D-088 (o dano da arma passa, a Margem não)');
@@ -485,7 +485,7 @@ for (const [nome, estraga] of Object.entries(estragosCatalogo)) {
     'exemplo dos golpes no mesmo instante em Combate': (c, t) => [c.replace('Duas adagas (Preparo 1) declaradas no <strong>Tick 3</strong>', 'Duas adagas (Preparo 1) declaradas no <strong>Tick 2</strong>'), t],
     'parágrafo da D-068 em Combate': (c, t) => [c.replace('**Nada dá ataque extra sem dizer que dá.**', 'Ataque extra.'), t],
     'cláusula dos dois Punhos em Combate': (c, t) => [c.replace('**Dois Punhos contam como duas armas leves**', 'Dois Punhos contam como uma arma'), t],
-    'teto dos dois Punhos em Combate': (c, t) => [c.replace('(teto de 3 golpes, o da classe leve)', '(teto de 2 golpes)'), t],
+    'teto dos dois Punhos em Combate': (c, t) => [c.replace('(teto de 3 golpes, o da classe leve', '(teto de 2 golpes'), t],
     'frase da dupla mista em Combate': (c, t) => [c.replace('o ciclo é o da arma **mais lenta** das duas', 'o ciclo é o da arma mais rápida das duas'), t],
     'remissão da D-088 em Combate': (c, t) => [c.replace('o dano da arma passa, a Margem não', 'o corpo não segura'), t],
     'parágrafo da D-088 em Luta desarmada': (c, t) => [c, t.replace('**perde os dados de Margem**', 'perde o dano')],

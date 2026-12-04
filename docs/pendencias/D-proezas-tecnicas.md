@@ -58,7 +58,7 @@ Detalhe em `Proezas_revisao.md`.
   `src/content/chapters/acoes-sentidos-e-engano.md:87-94` e `habilidades-secundarias.md:107`, sem
   o reescopo.
   Fechado em 26/11/2026 (varredura): `habilidades.md:46`: "A mão que engana o olho, e o ofício do furto em volta dela: escamotear, sacar sem que se veja, bater uma carteira, cortar uma bolsa, plantar uma prova, trocar um dado viciado ... não é a velocidade, é a testemunha ... a tranca no meio do caminho é Abrir Mecanismos" (texto de 09/08, commit 7850c44c). `acoes-sentidos-e-engano.md` traz Roubar, Trapacear no jogo, Arrombar fechadura e Desarmar armadilha na mesma divisão. C-023(d) "(d) texto do livro por escrever" é anterior a esta conferência. Resíduo: a palavra "sabotagem discreta" não aparece; não muda a regra
-- [ ] **D11 · [AUTOR-REGRA] Proeza de Quase-acerto, com duas alavancas.** Registrado pelo autor em
+- [x] **~~D11 · [AUTOR-REGRA] Proeza de Quase-acerto, com duas alavancas.~~ DECIDIDA (T134 e T135, D-498 e D-499), em 2026-12-04: um Caminho próprio (nome provisório), com a linha da Margem (+3, +6, +9) e a do raspão (+2 a +12), o raspão que sangra e o que conta como acerto; a defesa em Dança da Lâmina:** Registrado pelo autor em
   27/09/2026 (item 7e do despacho da Regra do Quase-Acerto), sem resolver. Uma Proeza/Técnica que
   mexa no Quase-Acerto teria duas alavancas possíveis e independentes: o **dano do raspão** (a
   metade que a arma carrega) e a **Margem** (a metade que soma arma e armadura). Decidir se a
@@ -88,6 +88,7 @@ Detalhe em `Proezas_revisao.md`.
   médio 1,5) e na régua de dano (1d6−2). Uma Proeza/Técnica que fizesse o punho valer como arma
   **média** (Briga séria, estilo de combate desarmado avançado) foi cogitada e não implementada:
   decidir se existe, o que ela muda exatamente (classe de QA? dado de dano? as duas?) e o custo.
+  **Seguimento (T133, D-497, 04/12/2026):** com a Técnica Punhos Temperados (T128), os Punhos usam o tempo da média em tudo: a Rajada na linha da média (teto de 3 golpes, ciclos 6, 8 e 10) e o par de médias em Preparo 2, Golpes 2, Recuperação 3 (`combate.md`).
 
 - [ ] **D14 · [DECIDIR] [ESPERA: a D19 (o orçamento de XP; o custo de Habilidades anda com ele, T14); quem move: o autor] Custo de Habilidades a revisar depois da Parte B.** Registrado
   em 28/09/2026, no despacho da Reforma da Centelha ("Pendências a registrar"): a regra nova
@@ -198,3 +199,5 @@ Detalhe em `Proezas_revisao.md`.
   - **Imortalidade Tênue** (Cerne Vital, nível 6, 6 de Energia e 2 de Vontade): uma vez por dia, a morte vira uma hora de desmaio; a última frase pode ser lida como valendo também depois do uso do dia (D23).
   - **Os três Efeitos, numa linha à parte:** Empurrão, Dissipar e Legião: custo caiu até 6 pontos pela T65 (sem a Área, o custo cai 1 ponto por grau; no grau 6 a queda chega a 6).
   - D22 e D23 seguem [DECIDIR] e vão junto para a recalibração; até lá, o Mestre as lê (D-087). O `DEPOIS-DAS-PERGUNTAS.md` do autor ganha "e três Efeitos" no item da recalibração (fora do repositório).
+- [ ] **D25 · [DECIDIR] Os nomes provisórios do Caminho do Quase-Acerto e da Guarda Fechada (T134, D-498, 04/12/2026).** O Caminho `fio-da-navalha` ("Fio da Navalha") e as onze Técnicas dele (Folga no Erro, Folga Larga, Folga Total, Arranhão, Arranhão Fundo, Arranhão Cruel, Arranhão Duro, Arranhão Brutal, Arranhão Mortal, Arranhão que Sangra, Arranhão que Conta) e a Guarda Fechada de Dança da Lâmina foram escritos com nome provisório, porque a decisão diz "nome a escolher". Falta o autor dizer os nomes; o `id` interno fica. Os Requer do Caminho e da Guarda Fechada são PROPOSTOS e vão ao autor com os nomes (a decisão não os diz): a cadeia de cada linha, o Arranhão que Sangra (nível 3) exigindo o Arranhão (nível 1), o Arranhão que Conta (nível 5) exigindo o Arranhão Duro (nível 4), a Folga Larga exigindo a Folga no Erro e a Guarda Fechada exigindo Postura Fluida; o autor confirma ou diz outros.
+- [ ] **D26 · [DECIDIR] O raspão inocula veneno? (T134, D-498, 04/12/2026).** A R28 diz que a lâmina envenenada inocula "quando o golpe causa pelo menos 1 PV depois da Absorção", e o raspão ignora a Absorção. Com o Caminho do raspão quase todo ataque raspa; se o raspão inocula, a lâmina envenenada vira certeza. A decisão não responde: o texto de `venenos` e do Quase-Acerto não foi mudado.
