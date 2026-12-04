@@ -2213,6 +2213,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T120; prompt 212-decisoes; pergunta 80b, lote 09.
 - Estado: aplicada no ramo `decisoes-glossario-nomes`. J15 e J16 fecham.
 
+### D-486 · T122: os nomes dos degraus 7 a 12 da Centelha: Ascendido, Patrono, Potestade, Titã, Divindade, Primordial [tags: centelha, degraus, nomes, t122, m-08b]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:27, pelo site do GitLab) "7 Ascendido,8 Patrono,9 Potestade,10 Titã,11 Divindade,12 Primordial.".
+- Contexto: os nomes do autor trocam o "Divino · a nomear" em `regras.json` (`escalaCentelha`, e a marca `provisorio` dos seis degraus sai, e a nota `notaEscalaCentelha` deixa de dizer que são provisórios) e em `/regras/centelha` (o quadro "O teto do jogador é 6": a frase "ainda não foram escolhidos" diz os seis nomes). A mesa (`/mesa/referencia`) lê o mesmo `rotulo` e mostra os nomes novos sozinha. Conferi onde mais o degrau aparece: a ficha e o bestiário não gravam o rótulo.
+- Origem: DECISOES-AUTOR.md, T122; prompt 214-decisoes; pergunta 83, lote 10.
+- Estado: aplicada no ramo `decisoes-glossario-nomes`. A M-08b (item dos documentos do Jogador novo, sem linha em `docs/pendencias`) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
