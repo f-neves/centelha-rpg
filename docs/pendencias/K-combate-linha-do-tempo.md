@@ -244,7 +244,7 @@ revistos por ela.
   telas; no rastreador, só quando a cena está começando (a caixa "Reiniciar" com "zerar os Ticks"),
   porque rolar iniciativa no meio de uma luta é outra coisa.
 
-- [ ] **K27 · [DECIDIR] [GRID-CÓDIGO] O Golpe sai depois, e a mesa ainda resolve na declaração.** Estudo completo
+- [x] **K27 · [DECIDIDO 2026-12-04 (T132, D-474: o golpe acompanha o alvo andando no Preparo; quem não alcança troca de alvo ou perde o golpe; a parte do Grid é a N49)] O Golpe sai depois, e a mesa ainda resolve na declaração.** Estudo completo
   em **`Golpe_Tardio.md`** (21/08), sem nenhuma mudança feita. O buraco: a régua diz que o golpe cai
   em `T + Preparo`, a tela desenha isso (fita, anel de Golpe, linha do tempo), e o motor resolve
   tudo no Tick da declaração: rolagem, dano e morte. O Preparo cobra Defesa e não adia nada.
@@ -562,3 +562,7 @@ revistos por ela.
   pressão) não diz como a guarda se renova para quem não age (esperando a vez, atordoado, preso),
   nem o que conta como "agir". Relacionada à K37, à C-011 do registro de decisões e ao item 7 dos
   achados de duas leituras.
+- [ ] **K43 · [DECIDIR] O Interpor de quem está livre não foi escrito (T92) (04/12/2026, prompt 235).** A pergunta 53b deixou em aberto o caso de quem não está nem no Preparo nem na Recuperação e quer se interpor: o desenho só tem as duas portas, e pela régua de sair da área esse caso pagaria o próprio Deslocamento. O capítulo (D-454) não diz nada. Nada foi decidido.
+- [ ] **K44 · [DECIDIR] O Interpor sem teste e sem escudo é forte (T92) (04/12/2026, prompt 235).** Ponto forte apontado na T92 (D-454): quem se interpõe leva o golpe já resolvido sem teste, e o escudo dele não entra. Se o autor quiser, vai para a recalibração. Nada foi mudado.
+- [ ] **K45 · [DECIDIR] Os Efeitos de Arte que empurram seguem no interino (T94) (04/12/2026, prompt 235).** O Empurrão, a Onda, o Maremoto, a Tromba e outros não têm jogada de força de quem conjura: o corpo atirado bate e cai uma casa antes (D-456). Espera uma pergunta própria ao autor. Nada foi mudado.
+- [ ] **K46 · [DECIDIR] O espelho somado ao teste do golpe no Preparo pesa contra conjurador cercado (T89 e T62) (04/12/2026, prompt 235).** Ponto forte apontado na T89 (D-451); o limiar da T62 agora existe (D-472). Atrasar o gesto estica o Preparo, e o alvo fica mais Ticks exposto a outros golpes e a novos testes. Se o autor quiser, vai para a recalibração. Nada foi mudado.

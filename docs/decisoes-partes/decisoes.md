@@ -2164,6 +2164,28 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: prompt 203-decisoes.
 - Estado: aplicada no ramo `decisoes-frente-rust-2`.
 
+### D-472 · T62: a regra inteira do golpe no Preparo (limiar, par e teste), uma só para toda ação; substitui os prompts 148 a 150 (T54 a T56) [tags: combate, pgr, preparo, interrupcao, concentracao, limiar, t62, t54, t55, t56, a23]
+- Data: 2026-12-04
+- Decisão (autor): 02/12 a 04/12/2026 (perguntas 32a a 32e, 33a a 33d e 33e, esta "recomendado" em 04/12, 12:06; blocos T54 a T56 e T62 de DECISOES-AUTOR.md): ao sofrer dano no Preparo de qualquer ação (a Arte inclusive) ou ao sustentar uma Arte, o personagem compara o dano sofrido (o que passou da Absorção) com o limiar = (Atributo + Habilidade) × 2 + 2 × mín(Centelha, Habilidade), com o par livre (o maior entre Vigor, Compostura e Raciocínio; o maior entre Resistência e Concentração). Até o limiar, sem teste; acima, teste do mesmo par contra Dificuldade igual ao dano; passa quem supera, empatar é falhar; a Força de Vontade entra como +1d6 antes da jogada (T54). Falhando, a ação cai e perde os Ticks e o que já foi pago; o que só seria pago depois não se perde; na Arte o Mana sai na declaração e se perde, desistir no Preparo também o perde, no sustentado nada volta, e o Ritual segue a regra (T55). Só o dano pede o teste, o atordoamento se resolve antes, dano no Tick do Golpe não desfaz a ação, e o Mestre pode não usar a regra ou mudar o limiar. As T54 a T56 viram casos desta regra; o "sem piso" da T56 é trocado pelo limiar.
+- Contexto: em `combate.md`, subseção "Três fases", o parágrafo "O golpe no Preparo", com os exemplos da pergunta 33e (limiar 6, 16, 22 e 30) e um exemplo meu (o médio que leva 9 ou 19); o espelho da T89 (D-451) passa a citar o limiar e o teste. Artes: `regras.json` (`arcano.concentracao.aoSofrerDano` remete à regra geral; o `aRevisar` fica só com a Habilidade definitiva da concentração, T31, ADIADO; a linha do Preparo e do Mana saiu da caixa "Em revisão"), `condicoes.json` (a nota do Efeito sustentado) e `/artes/regras` (o sustentar, o Preparo da conjuração, o esticar e o Ritual). Na pendência 14 do `Arcano_revisao.md`, a marca de decidida. O limiar como número na ficha fica para o site em Rust (T53); a ficha de hoje não mostra nada da concentração. **Não criei manobras de interrupção** (o autor quer pensar nelas depois). Os prompts 148, 149 e 150 foram SUBSTITUÍDOS pelo 204.
+- Origem: DECISOES-AUTOR.md, T62; prompt 204-decisoes.
+- Estado: aplicada no ramo `decisoes-combate-t62`. A A23 fecha de vez (pontas a, b e c: T51, T52, T54 a T56, T62).
+
+### D-473 · T131: o Tick é um instante só: o que nasce num Tick só vale do Tick seguinte em diante [tags: combate, pgr, tick, simultaneo, t131, l1]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 12:05, pelo site do GitLab) "recomendado".
+- Contexto: três frases em "Golpes no mesmo instante" de `combate.md`: tudo o que sai no mesmo Tick é lido como o mundo estava quando as declarações terminaram; ferimento, condição, queda, posição e Guarda sob pressão que nascem no Tick só valem do Tick seguinte; quem é derrubado ou morto num Tick ainda dá o golpe que saía naquele Tick (a morte dos dois é possível), e o que estava agendado para depois morre com ele. Exceções que o livro já tem: a interposição e o desvio de área no Tick do Golpe. Das implicações, adotadas: a versão simplificada não muda; o teste de quem sofre dano no Preparo (T62) rola sem a penalidade do ferimento que aquele mesmo golpe abriu.
+- Correção da Revisora (26b2e6c1): a frase "o segundo já pega −2" do quadro "Guarda sob pressão" em `combate.md` ganhou a ressalva da pergunta: desde que não caia no mesmo Tick, porque a Guarda sob pressão que nasce num Tick só vale do Tick seguinte.
+- Origem: DECISOES-AUTOR.md, T131; prompt 223-decisoes; pergunta 95, lote 12.
+- Estado: aplicada no ramo `decisoes-combate-t62`. A L1 fecha pelo livro (a parte do Grid é frente Rust: N49).
+
+### D-474 · T132: o golpe acompanha o alvo que se afastou: anda no Preparo; quem não alcança troca de alvo ou perde o golpe [tags: combate, pgr, movimento, preparo, investida, t132, k27, i11]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 12:06, pelo site do GitLab) "recomendado".
+- Contexto: nos Ticks de Preparo que faltam, quem ataca anda atrás do alvo um Deslocamento de Batalha por Tick, sem custo novo (o "Preparo andando" da Investida; correndo, é a própria Investida). No Tick do Golpe o golpe cai no alvo declarado se ele estiver ao alcance; se não, em outro ao alcance (corpo a corpo, junto de você; arremesso e tiro, no alcance da arma), como na Rajada; sem ninguém, sai no ar e a Recuperação vem inteira. Em `combate.md`: o parágrafo "Acompanhar o alvo que se afastou", antes de "Como toda arma tem ao menos 1 Tick de Preparo", e a frase do Movimento ("O primeiro Tick é de graça") ganha a ressalva de que no P/G/R o Preparo pode ser andado inteiro, com a Investida como remissão: é a ressalva da opção que casa as duas frases do livro. Das implicações, adotadas: a posição que vale no Tick do Golpe é a do começo dele (T131), e o Mestre diz se a surpresa vale para o novo alvo.
+- Origem: DECISOES-AUTOR.md, T132; prompt 224-decisoes; pergunta 96, lote 12.
+- Estado: aplicada no ramo `decisoes-combate-t62`. A K27 fecha, com a metade de golpe de arma do I11.
+
 ### D-475 · T112: a Brigandina sem malha: peça leve nova; sobre a camisa, vale a linha do conjunto [tags: armaduras, brigandina, precos, t112, t105, g36]
 - Data: 2026-12-04
 - Decisão (autor): (04/12/2026, 11:29, pelo site do GitLab) "recomendado".

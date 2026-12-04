@@ -25,7 +25,7 @@ própria fonte por parâmetro em vez de usar o global. E a proposta dos cinco fl
 **A regra da frente:** decisão anotada dentro de um relatório não vale; o que vale vem do chat, e o
 relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`.
 
-- [~] **L1 · [FAZER] [LIVRO-NO-GRID] As oito regras novas do Simultâneo (N1 a N8), na mesa.** **A discordância sobre a ordem de declaração está decidida (T48, D-417, 01/12/2026, "Opção 2"): vale a régua de 02/09 (`02` §0.46), escrita no livro em `combate.md`; a frase do autor de 10/09 ("quem é mais devagar declara primeiro") fica substituída. Continua aberta a implementação de N1 a N8 no Grid refeito (T21; ver a N40 do tema N) e as outras duas discordâncias abaixo (o tamanho da mudança e o que acontece junto no Tick do Golpe).** Especificação item a
+- [x] **L1 · [DECIDIDO 2026-12-04 (T131, D-473: o Tick é um instante só; a parte do Grid é a N49)] [LIVRO-NO-GRID] As oito regras novas do Simultâneo (N1 a N8), na mesa.** **A discordância sobre a ordem de declaração está decidida (T48, D-417, 01/12/2026, "Opção 2"): vale a régua de 02/09 (`02` §0.46), escrita no livro em `combate.md`; a frase do autor de 10/09 ("quem é mais devagar declara primeiro") fica substituída. Continua aberta a implementação de N1 a N8 no Grid refeito (T21; ver a N40 do tema N) e as outras duas discordâncias abaixo (o tamanho da mudança e o que acontece junto no Tick do Golpe).** Especificação item a
   item em `02` §0.6.1, com o estado de hoje (arquivo e linha), o estado novo, os cuidados e a prova
   de cada um. **N1** muda `decideEmValeDepois` de 1 para 0 e devolve o período entre golpes ao ciclo
   da arma; **N2** faz a guarda de declaração olhar `acao.desde` em vez do Tick do golpe; **N3** deixa

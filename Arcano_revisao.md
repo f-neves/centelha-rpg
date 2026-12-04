@@ -1538,7 +1538,7 @@ padrão; e a escala própria da **Neblina** chega a 125 m³ no grau 6, contra os
 gás entrega, um privilégio de quinze vezes sobre a régua base que nunca foi decidido, foi herdado.
 Nenhuma dessas é mecânica: cada uma é um julgamento por Efeito.
 
-**14. A dificuldade do teste de concentração.** A seção 5.2 fechou que sustentar um improviso pede
+**14. A dificuldade do teste de concentração.** *(DECIDIDA em 04/12/2026, T62, D-472: uma regra geral do golpe no Preparo, com limiar e Dificuldade igual ao dano sofrido, em Combate; o texto abaixo é o histórico.)* A seção 5.2 fechou que sustentar um improviso pede
 **Vontade + Acerto Arcano** ao sofrer dano (é o que
 `regras.json → arcano.improviso.combinacoes.concentracao.aoSofrerDano` diz, e o texto daqui dizia
 "Ocultismo + Vontade" por engano até 17/08), e deixou a dificuldade em
