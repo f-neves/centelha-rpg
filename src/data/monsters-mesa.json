@@ -10865,7 +10865,7 @@
    "bloqueio": 2,
    "esquiva": 2,
    "atletismo": 3,
-   "integridade": 7,
+   "integridade": 6,
    "resistencia": 4,
    "sociabilidade": 2,
    "ocultismo": 3
@@ -10890,7 +10890,7 @@
    "energia": 28,
    "defesa": 24,
    "defesaSocial": 22,
-   "defesaMental": 35,
+   "defesaMental": 34,
    "absorcao": {
     "impacto": 18,
     "corte": 9,
@@ -18030,7 +18030,7 @@
    "bloqueio": 0,
    "esquiva": 2,
    "atletismo": 3,
-   "integridade": 7,
+   "integridade": 6,
    "resistencia": 4,
    "empatia": 4,
    "conhecimentos": 4,
@@ -18050,7 +18050,7 @@
    "energia": 29,
    "defesa": 24,
    "defesaSocial": 14,
-   "defesaMental": 37,
+   "defesaMental": 36,
    "absorcao": {
     "impacto": 16,
     "corte": 7,
@@ -19160,7 +19160,7 @@
    "briga": 0,
    "bloqueio": 3,
    "esquiva": 2,
-   "integridade": 7,
+   "integridade": 6,
    "sobrevivencia": 0,
    "sociabilidade": 3,
    "atirador": 4,
@@ -19200,7 +19200,7 @@
    "energia": 26,
    "defesa": 25,
    "defesaSocial": 26,
-   "defesaMental": 36,
+   "defesaMental": 35,
    "absorcao": {
     "impacto": 11,
     "corte": 6,
@@ -19295,7 +19295,7 @@
       "briga": 0,
       "bloqueio": 3,
       "esquiva": 2,
-      "integridade": 7,
+      "integridade": 6,
       "sobrevivencia": 0,
       "sociabilidade": 3,
       "atirador": 4,
@@ -19335,7 +19335,7 @@
       "energia": 26,
       "defesa": 24,
       "defesaSocial": 26,
-      "defesaMental": 36,
+      "defesaMental": 35,
       "absorcao": {
        "impacto": 11,
        "corte": 6,
@@ -26575,7 +26575,7 @@
    "bloqueio": 0,
    "esquiva": 2,
    "atletismo": 2,
-   "integridade": 7,
+   "integridade": 6,
    "atirador": 4
   },
   "habilidadesSec": {
@@ -26590,7 +26590,7 @@
    "energia": 29,
    "defesa": 22,
    "defesaSocial": 14,
-   "defesaMental": 33,
+   "defesaMental": 32,
    "absorcao": {
     "impacto": 24,
     "corte": 16,
@@ -26710,7 +26710,7 @@
    "bloqueio": 0,
    "esquiva": 2,
    "atletismo": 2,
-   "integridade": 8,
+   "integridade": 6,
    "atirador": 5
   },
   "habilidadesSec": {
@@ -26724,7 +26724,7 @@
    "energia": 31,
    "defesa": 24,
    "defesaSocial": 16,
-   "defesaMental": 36,
+   "defesaMental": 34,
    "absorcao": {
     "impacto": 26,
     "corte": 17,
@@ -33859,7 +33859,7 @@
    "briga": 3,
    "bloqueio": 3,
    "esquiva": 1,
-   "integridade": 8,
+   "integridade": 7,
    "sobrevivencia": 0,
    "sociabilidade": 4,
    "armas": 5,
@@ -33897,7 +33897,7 @@
    "energia": 31,
    "defesa": 20,
    "defesaSocial": 32,
-   "defesaMental": 41,
+   "defesaMental": 40,
    "absorcao": {
     "impacto": 15,
     "corte": 7,
@@ -40096,7 +40096,7 @@
    "bloqueio": 1,
    "esquiva": 1,
    "atletismo": 3,
-   "integridade": 7,
+   "integridade": 6,
    "resistencia": 3,
    "empatia": 4,
    "sociabilidade": 0,
@@ -40119,7 +40119,7 @@
    "energia": 21,
    "defesa": 15,
    "defesaSocial": 14,
-   "defesaMental": 29,
+   "defesaMental": 28,
    "absorcao": {
     "impacto": 11,
     "corte": 5,

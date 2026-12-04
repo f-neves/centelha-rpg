@@ -8707,7 +8707,7 @@
      "esquiva": 2,
      "atletismo": 3,
      "furtividade": 0,
-     "integridade": 7,
+     "integridade": 6,
      "prontidao": 3,
      "resistencia": 4,
      "sociabilidade": 2,
@@ -8733,7 +8733,6 @@
      "posturaDoTamanho": "silhueta de frente, de pé"
     },
     "couraca": 3,
-    "perfilCouraca": "couro",
     "artes": {},
     "equipamento": {
      "arsenal": [],
@@ -8779,7 +8778,8 @@
       "bloqueiaComoArma": null,
       "justificativa": "\"O golpe de sua cauda abre feridas que sangram\" (site): a cauda chicoteada com o quadril atrás, Média. A ferida vai nas Manobras. Jogada: Força 10 + Briga 5 + 2 × o menor entre Centelha 6 e Briga 5 (10)"
      }
-    ]
+    ],
+    "perfilCouraca": "couro"
    },
    "esperado": {
     "pv": 70,
@@ -8789,7 +8789,7 @@
     "esquiva": 24,
     "bloqueio": 24,
     "energia": 28,
-    "defesaMental": 35,
+    "defesaMental": 34,
     "defesaSocial": 22,
     "iniciativa": 8,
     "mana": null,
@@ -8802,7 +8802,8 @@
      {
       "nome": "Corrente farpada",
       "velocidade": 7,
-      "danoMedio": 29.5
+      "danoMedio": 29.5,
+      "jogada": 25
      },
      {
       "nome": "Mordida",
@@ -14818,7 +14819,7 @@
      "esquiva": 2,
      "atletismo": 3,
      "furtividade": 1,
-     "integridade": 7,
+     "integridade": 6,
      "prontidao": 3,
      "resistencia": 4,
      "empatia": 4,
@@ -14850,7 +14851,6 @@
      }
     },
     "couraca": 1,
-    "perfilCouraca": "couro",
     "artes": {},
     "equipamento": {
      "arsenal": [],
@@ -14908,7 +14908,8 @@
       "bloqueiaComoArma": null,
       "justificativa": "Golpe Pesado, com Força × 1 no golpe comum (D-266); na ação de Investida, soma mais uma Força, sem +1d6 (P20-b). Jogada: Força 11 + Briga 5 + 2 × o menor entre Centelha 6 e Briga 5 (10)"
      }
-    ]
+    ],
+    "perfilCouraca": "couro"
    },
    "esperado": {
     "pv": 66,
@@ -14919,7 +14920,7 @@
     "esquiva": 24,
     "bloqueio": 16,
     "energia": 29,
-    "defesaMental": 37,
+    "defesaMental": 36,
     "defesaSocial": 14,
     "iniciativa": 10,
     "mana": null,
@@ -15932,7 +15933,7 @@
      "bloqueio": 3,
      "esquiva": 2,
      "prontidao": 4,
-     "integridade": 7,
+     "integridade": 6,
      "sobrevivencia": 0,
      "sociabilidade": 3,
      "atirador": 4,
@@ -15984,7 +15985,7 @@
     "esquiva": 20,
     "bloqueio": 24,
     "energia": 26,
-    "defesaMental": 36,
+    "defesaMental": 35,
     "defesaSocial": 26,
     "iniciativa": 10,
     "mana": 23,
@@ -15997,7 +15998,8 @@
      {
       "nome": "Espada longa",
       "velocidade": 6,
-      "danoMedio": 15.5
+      "danoMedio": 15.5,
+      "jogada": 21
      }
     ]
    },
@@ -22307,7 +22309,7 @@
      "bloqueio": 0,
      "esquiva": 2,
      "atletismo": 2,
-     "integridade": 7,
+     "integridade": 6,
      "prontidao": 3,
      "atirador": 4
     },
@@ -22331,7 +22333,6 @@
      "linhaPVMotivo": "serpente maciça que fecha as feridas"
     },
     "couraca": 10,
-    "perfilCouraca": "rigida",
     "artes": {},
     "equipamento": {
      "arsenal": [],
@@ -22389,7 +22390,8 @@
       "bloqueiaComoArma": null,
       "justificativa": "Ataque natural a distância, Classe Distância (manual, Passo 10), como nos dragões. O site não dá dados; 9d6 é o degrau da Centelha 6 na escada do lote 23 (D-197), descrito na linha do sopro nas Manobras. Sem jogada de ataque."
      }
-    ]
+    ],
+    "perfilCouraca": "rigida"
    },
    "esperado": {
     "pv": 105,
@@ -22399,7 +22401,7 @@
     "esquiva": 22,
     "bloqueio": 14,
     "energia": 29,
-    "defesaMental": 33,
+    "defesaMental": 32,
     "defesaSocial": 14,
     "iniciativa": 6,
     "mana": null,
@@ -22450,7 +22452,7 @@
      "bloqueio": 0,
      "esquiva": 2,
      "atletismo": 2,
-     "integridade": 8,
+     "integridade": 6,
      "prontidao": 4,
      "atirador": 5
     },
@@ -22471,7 +22473,6 @@
      "posturaDoTamanho": "de lado, esticado ou com a frente erguida"
     },
     "couraca": 11,
-    "perfilCouraca": "rigida",
     "artes": {},
     "equipamento": {
      "arsenal": [],
@@ -22546,7 +22547,8 @@
       "bloqueiaComoArma": null,
       "justificativa": "Ataque natural a distância, Classe Distância (manual, Passo 10), como nos dragões. O site não dá dados; 9d6 é o degrau da Centelha 6 na escada do lote 23 (D-197), descrito na linha do sopro nas Manobras. Sem jogada de ataque."
      }
-    ]
+    ],
+    "perfilCouraca": "rigida"
    },
    "esperado": {
     "pv": 105,
@@ -22556,7 +22558,7 @@
     "esquiva": 24,
     "bloqueio": 16,
     "energia": 31,
-    "defesaMental": 36,
+    "defesaMental": 34,
     "defesaSocial": 16,
     "iniciativa": 9,
     "mana": null,
@@ -28550,7 +28552,7 @@
      "bloqueio": 3,
      "esquiva": 1,
      "prontidao": 5,
-     "integridade": 8,
+     "integridade": 7,
      "sobrevivencia": 0,
      "sociabilidade": 4,
      "armas": 5,
@@ -28605,7 +28607,7 @@
     "esquiva": 14,
     "bloqueio": 22,
     "energia": 31,
-    "defesaMental": 41,
+    "defesaMental": 40,
     "defesaSocial": 32,
     "iniciativa": 12,
     "mana": 26,
@@ -28618,7 +28620,8 @@
      {
       "nome": "Montante",
       "velocidade": 7,
-      "danoMedio": 32
+      "danoMedio": 32,
+      "jogada": 24
      }
     ]
    }
@@ -34061,7 +34064,7 @@
      "esquiva": 1,
      "atletismo": 3,
      "furtividade": 1,
-     "integridade": 7,
+     "integridade": 6,
      "prontidao": 3,
      "resistencia": 3,
      "empatia": 4,
@@ -34085,7 +34088,6 @@
      "posturaDoTamanho": "silhueta vista de lado"
     },
     "couraca": 1,
-    "perfilCouraca": "couro",
     "artes": {},
     "equipamento": {
      "arsenal": [],
@@ -34143,7 +34145,8 @@
       "bloqueiaComoArma": null,
       "justificativa": "Golpe Pesado, com Força × 1 no golpe comum (D-266); na ação de Investida, soma mais uma Força, sem +1d6 (P20-b). Jogada: Força 7 + Briga 4 + 2 × o menor entre Centelha 4 e Briga 4 (8)"
      }
-    ]
+    ],
+    "perfilCouraca": "couro"
    },
    "esperado": {
     "pv": 54,
@@ -34153,7 +34156,7 @@
     "esquiva": 14,
     "bloqueio": 14,
     "energia": 21,
-    "defesaMental": 29,
+    "defesaMental": 28,
     "defesaSocial": 14,
     "iniciativa": 8,
     "mana": null,
