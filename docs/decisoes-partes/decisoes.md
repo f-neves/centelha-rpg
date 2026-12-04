@@ -2206,6 +2206,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T124; prompt 216-decisoes; pergunta 84b, lote 10.
 - Estado: aplicada no ramo `decisoes-tecnicas-nomes`. A V-1e-D15 fecha com a T145. Os nomes dos poderes de criatura que citam a Técnica Imobilizar (Besta Deslocadora, Corujurso, Salamandra) trocam no mesmo commit, pelo editor B3.
 
+### D-489 · T128: a Técnica do punho médio se chama Punhos Temperados [tags: tecnicas, nomes, t128, t61]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:55, pelo site do GitLab) "recomendado".
+- Contexto: a Técnica "Punho como Arma Média" (Punho de Ferro 1, T61) passa a Punhos Temperados (o plural da proposta, porque são as duas mãos). O `id` fica (`punho-como-arma-media`); as duas frases de `combate.md` que a citam (a linha "Par de médias" da tabela e o parágrafo do par) trocam à mão; a mensagem de um teste que citava o nome velho também.
+- Origem: DECISOES-AUTOR.md, T128; prompt 220-decisoes; pergunta 92, lote 11.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`. O item T61 (dos documentos da Veterana, sem linha em `docs/pendencias`) fecha. O prompt 225 (ramo 18) usa o nome novo.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
