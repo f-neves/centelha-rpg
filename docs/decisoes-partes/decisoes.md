@@ -2220,6 +2220,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T122; prompt 214-decisoes; pergunta 83, lote 10.
 - Estado: aplicada no ramo `decisoes-glossario-nomes`. A M-08b (item dos documentos do Jogador novo, sem linha em `docs/pendencias`) fecha.
 
+### D-492 · T121: a data afinada vale +1 de desconto de Mana na noite fina, −1 no véu grosso, +1 a mais na cicatriz do tema [tags: arcano, calendario, mana, datas, t121, f10]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:25, pelo site do GitLab) "recomendado".
+- Contexto: a opção 1 da pergunta 81. Em `/artes/regras` (`src/pages/artes/regras.astro`), depois da condição especial e da estação da fonte do elemento, o quadro "Noite fina e véu grosso": nas noites marcadas do céu (o compasso de 48 dias, as soleiras e as oito noites) cada região tem um sinal; onde a noite é fina, toda conjuração ganha +1 de desconto, somado à Centelha; onde é grossa, o desconto cai 1; numa data de cicatriz, as Artes do tema dela ganham mais +1; o pulso do mês fica na ficção. Da pergunta entram também, como a opção as traz: vale em conjuração rolada ou não, Proezas e criaturas ficam de fora, uma linha por região, e a frase que separa "a noite da soleira" (calendário) de "a estação" (Firula), para a mesma noite não pagar duas vezes (a proposta das implicações). **Não escrevi nada sobre o teto +2 da fonte do elemento (T26):** o desconto do calendário está dito só como "somado à Centelha"; se ele divide o teto +2 com a fonte e a condição especial, ou tem teto próprio (sem teto comum a conta chega a +3 numa conjuração de fonte, condição e cicatriz), é pergunta ao autor. Os +2 nas oito noites (o "pico do ano") não foram pedidos e não entram. Os nomes das datas (pergunta 86) ficam com o lore.
+- Origem: DECISOES-AUTOR.md, T121; prompt 213-decisoes; pergunta 81, lote 09.
+- Estado: aplicada no ramo `decisoes-artes-2`. A parte mecânica do F10 fecha; o lore (`lore/Lore_Centelha.md`, §9) não foi tocado.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
