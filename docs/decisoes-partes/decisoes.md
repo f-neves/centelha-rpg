@@ -2192,6 +2192,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T144 (e T117); prompt 236-decisoes; pergunta 77b, lote 13.
 - Estado: aplicada no ramo `decisoes-armas-precos`. A H3 fecha.
 
+### D-483 · T118: domínio e hospedagem escolhidos só quando tudo estiver pronto; o site hospedado é o do Rust [tags: hospedagem, dominio, rust, j2, t118]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:23, pelo site do GitLab) "dominio e hospedagem que vamos escolher quando tudo estiver pronto, o site que vai ser hospedado é o feito em Rust, então não temos que nos preocupar com o feito em REact".
+- Contexto: a opção 3 da pergunta ("Escolher só quando o Rust estiver pronto"): a pergunta volta na fase final do Rust (a do aceite e do domínio, R7), com os planos dos hospedeiros conferidos naquele dia. O J2 passa a ESPERA, ligado ao R7. Só registro: nada de configuração, DNS ou hospedagem agora.
+- Origem: DECISOES-AUTOR.md, T118; prompt 210-decisoes; pergunta 79, lote 09.
+- Estado: aplicada no ramo `decisoes-glossario-nomes`. O J2 segue aberto, como ESPERA.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

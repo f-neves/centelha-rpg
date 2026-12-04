@@ -25,7 +25,7 @@
   (Resend/Brevo têm faixa grátis), que **exige domínio próprio** para publicar SPF, DKIM e
   DMARC. Detalhe em `Dominio.md` seção 12.1. É o único ganho técnico da compra que se paga
   sozinho, e conserta um defeito que já existe hoje.
-- [ ] **J2 · [AUTOR-REGRA] Qual hospedeiro.** `Migracao_Astro7.md` seção 4 e `Migracao_Dominio.md`
+- [ ] **J2 · [DECIDIR] [ESPERA: a fase final do Rust (R7), quando tudo estiver pronto; quem move: o autor] Qual hospedeiro.** Decidido em 03/12/2026 (T118, D-483): a escolha do domínio e do hospedeiro fica para quando tudo estiver pronto, e o site que vai ser hospedado é o feito em Rust (o em React não precisa de hospedeiro próprio). Autor: "dominio e hospedagem que vamos escolher quando tudo estiver pronto, o site que vai ser hospedado é o feito em Rust, então não temos que nos preocupar com o feito em REact". A pergunta volta na fase final do Rust (a do aceite e do domínio, R7), com os planos dos hospedeiros conferidos naquele dia; nada de configuração, DNS ou hospedagem agora. Texto anterior: `Migracao_Astro7.md` seção 4 e `Migracao_Dominio.md`
   seção 2.1. Com J1 decidido, a sugestão é **Cloudflare Pages com a zona na Cloudflare**
   (`centelha.rec.br` é ápice, e ápice não aceita CNAME · a Cloudflare resolve com *flattening*;
   o domínio segue comprado no Registro.br, só o DNS muda de casa). Netlify serve com a zona
