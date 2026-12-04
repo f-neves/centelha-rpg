@@ -2227,6 +2227,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T121; prompt 213-decisoes; pergunta 81, lote 09.
 - Estado: aplicada no ramo `decisoes-artes-2`. A parte mecânica do F10 fecha; o lore (`lore/Lore_Centelha.md`, §9) não foi tocado.
 
+### D-493 · T125: seis Efeitos de zona ganham teto: a Explosão vai até o grau igual ao nível do Efeito [tags: arcano, efeitos, moldes, explosao, teto, t125, t58]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 11:38, pelo site do GitLab) "recomendado".
+- Contexto: em `efeitos.json`, o verbete da Barreira passa a dizer "A Explosão vai até o grau 3 (3,5 m)"; os de Aurora, Bolha Temporal, Mortalha, Círculo e Fenda, "A Explosão vai até o grau 4 (5 m)", na forma de frase que o Parar já usa na Duração (a frase entra no texto do Efeito e na nota da Área, que é o que a página dos Efeitos e a ficha mostram). Na Fenda o teto vale também para a Linha (grau 4 = 12 m). Os outros parâmetros continuam indo até o nível da Arte; o custo por grau não muda; a lista, e não uma regra geral, porque a mesma frase prenderia o Chão Traiçoeiro (nível 1) a 1 m e o Sarçal (nível 2) a 2 m. O bloco `grid` não foi tocado: o Grid de hoje desenha a Explosão do grau comprado, sem o teto, e o Grid do Rust precisa ler o teto (T53): N52.
+- Origem: DECISOES-AUTOR.md, T125; prompt 217-decisoes; pergunta 90a, lote 11.
+- Estado: aplicada no ramo `decisoes-artes-2`. O item T58 ("Se algum Efeito de zona ficar forte demais pelo nível, ele vira pergunta própria", dos documentos, sem linha em `docs/pendencias`) fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
