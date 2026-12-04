@@ -2220,6 +2220,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T129; prompt 221-decisoes; pergunta 93, lote 12.
 - Estado: aplicada no ramo `decisoes-tecnicas-nomes`, só em pendências. Os itens T71, T65, T75, T76, T79 e T86 (dos documentos da Veterana, sem linha em `docs/pendencias`) fecham.
 
+### D-491 · T145: os sete nomes novos: Céu nas Costas, Bastidores, Fantoche, Derrubar Torres, Voz dos Espíritos, Casca Grossa, Indireta [tags: tecnicas, nomes, t145, v-1e-d15]
+- Data: 2026-12-04
+- Decisão (autor): (04/12/2026, 14:16, pelo site do GitLab) "recomendado".
+- Contexto: completa a T124 (D-488). Em `tecnicas.json`, o `nome` de Atlas (Atlas 6) passa a Céu nas Costas; Teia (Teia 6), a Bastidores; Marionete (Marionete 6), a Fantoche; Quebra-Muralhas (Quebra-Muralhas 6), a Derrubar Torres; Comunhão (Comunhão 4), a Voz dos Espíritos; Pele de Pedra (Pele de Pedra 3), a Casca Grossa; Sussurro (Sussurro 1), a Indireta. Os `id` ficam, e o "Requer" se atualiza pelo nome (Carne de Granito exige Casca Grossa; Semear Dúvida, Inquietar, Paranoia e Semear Suspeita exigem Indireta; Olhar Além exige Voz dos Espíritos). Frases à mão: nas Técnicas Carne de Granito e Pele Adamantina (três citações da Pele de Pedra) e a nota da Proeza Quebra-Muralhas em `caminhos.json` ("Derrubar Torres somam um bônus ao Romper"); o poder "Pele de Pedra" do Elemental da Terra (Grande) troca de nome pelo editor B3. Os Caminhos (Proezas) Atlas, Teia, Marionete, Quebra-Muralhas, Comunhão, Pele de Pedra e Sussurro **não mudam de nome**. A Técnica Romper não entrou na troca (o autor não a pôs): fica.
+- Origem: DECISOES-AUTOR.md, T145; prompt 237-decisoes; pergunta 84c, lote 13.
+- Estado: aplicada no ramo `decisoes-tecnicas-nomes`. A V-1e-D15 fecha.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

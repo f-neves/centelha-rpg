@@ -63679,7 +63679,7 @@
      "limiteDeUso": "um por golpe. Sem custo"
     },
     {
-     "nome": "Pele de Pedra",
+     "nome": "Casca Grossa",
      "formas": "todas",
      "classe": "livro",
      "tecnica": {
@@ -63978,7 +63978,7 @@
     ]
    },
    {
-    "nome": "Pele de Pedra",
+    "nome": "Casca Grossa",
     "descricao": "Técnica do livro, nível 3",
     "classe": "livro"
    },
