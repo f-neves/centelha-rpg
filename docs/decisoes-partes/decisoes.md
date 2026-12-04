@@ -2206,6 +2206,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T119; prompt 211-decisoes; pergunta 80a, lote 09.
 - Estado: aplicada no ramo `decisoes-glossario-nomes`. J12 e J14 fecham.
 
+### D-485 · T120: o verbete "Nível" do glossário vira "Nível de Técnica" [tags: glossario, autolink, nivel, t120, j15, j16]
+- Data: 2026-12-04
+- Decisão (autor): (03/12/2026, 17:24, pelo site do GitLab) "recomendado".
+- Contexto: o verbete `banda` passa a ter o termo "Nível de Técnica" e liga só pelo nome inteiro, como o "Nível de Perfuração" da A-029; a palavra "nível" solta deixa de ser link (os 125 links errados do J16 e os 202 do J15 caem de uma vez). O "nível da Arte" fica sem link. Os apelidos antigos do verbete ("faixa de poder", "banda") não foram tocados. Conferi os capítulos, as páginas e os dados em busca de texto que cite "Nível" como termo do glossário: não há.
+- Origem: DECISOES-AUTOR.md, T120; prompt 212-decisoes; pergunta 80b, lote 09.
+- Estado: aplicada no ramo `decisoes-glossario-nomes`. J15 e J16 fecham.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

@@ -146,7 +146,7 @@
   108), não entra na conta da J12**: essa família (palavra com dois donos no GLOSSÁRIO) não cobre o
   caso de uma palavra que nomeia duas grandezas do SISTEMA. Decidir se a Margem de Quase-Acerto
   ganha entidade própria no glossário, ou outra saída.
-- [ ] **J15 · [AUTOR-REGRA] "nível" no sentido da Arte: 202 links, fora da conta da J12.** Levantado em
+- [x] **~~J15 · [AUTOR-REGRA] "nível" no sentido da Arte: 202 links, fora da conta da J12.~~ DECIDIDA (T120, D-485), em 2026-12-04: o verbete virou "Nível de Técnica" e a palavra solta deixou de ser link:** Levantado em
   25/09/2026, na medição da J12 (`108-revisora.md` §6, "à parte"), recontado na 109 (227 → 202,
   mesma correção da página `artes` contada duas vezes desde a 104, `109-revisora.md` §2). O verbete
   Nível descreve a Técnica ("faixa de poder de uma Técnica, 1 a 6, o nível N exige Centelha ≥ N"); a
@@ -155,7 +155,7 @@
   de personagem. Pelo texto de hoje do verbete, estão fora do que ele cobre; o caso é "misto", como
   na 104, e quem decide se o verbete deve passar a cobrir a Arte também é o humano. **Por decisão do
   humano (rodada 108), fica fora de toda soma da J12** até essa decisão.
-- [ ] **J16 · [AUTOR-REGRA] "Nível" é o nome do próprio verbete, usado como palavra comum em todo o
+- [x] **~~J16 · [AUTOR-REGRA] "Nível" é o nome do próprio verbete, usado como palavra comum em todo o~~ DECIDIDA (T120, D-485), em 2026-12-04: o verbete virou "Nível de Técnica" e a palavra solta deixou de ser link:**
   sistema: 125 links errados, fora da conta da J12.** Levantado em 25/09/2026, na medição da J12
   (`108-revisora.md` §6), reclassificado a pedido do humano na mesma sessão. **Diferença para a J14
   e a J15:** a Margem de QA e o "nível" da Arte são cada um UMA grandeza específica que rivaliza
