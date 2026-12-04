@@ -1026,7 +1026,7 @@
     "id": "disparo-penetrante",
     "nome": "Disparo Penetrante",
     "caminho": "olho-de-aguia",
-    "atributo": "percepcao",
+    "atributo": "destreza",
     "tipo": "passiva",
     "custo": {},
     "prereq": [
@@ -1060,7 +1060,7 @@
     "id": "disparo-rompe-placa",
     "nome": "Disparo Rompe-Placa",
     "caminho": "olho-de-aguia",
-    "atributo": "percepcao",
+    "atributo": "destreza",
     "tipo": "ativa",
     "custo": {
       "energia": 4
