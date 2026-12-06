@@ -11,7 +11,7 @@
 //   - a regeneração (D-362), com a fraqueza do campo próprio (G5): marilith, Regeneração 9;
 //   - a arma do catálogo no Tamanho do gigante (G1, D-363): gigante-da-colina, o Martelo de Guerra Grande;
 //   - o arremesso pelo maior entre Força e Destreza (G2, D-364): gigante-da-colina, a rocha (Força 9 contra Destreza 2).
-// E: o recorte de combate que o laço lê é o do motor para as 326 criaturas; o `criaturaA2` (que o desafio-matriz e o
+// E: o recorte de combate que o laço lê é o do motor para as 333 criaturas; o `criaturaA2` (que o desafio-matriz e o
 // desafio-5b-bateria importam) também carrega.
 // O controle negativo roda o mesmo teste contra outro carregador (`CENTELHA_BANCADA_TESTE=<arquivo>`): o antigo, ou um
 // que lê o esquema de hoje e perde conteúdo.
@@ -73,7 +73,7 @@ const pool = (soma, flat) => `${Math.floor(soma / 2)}d6${soma % 2 ? '+2' : ''}${
   ok(!!rocha && rocha.pool === poolRocha && rocha.atrib === 'forca' && rocha.tamanho === 'grande',
     `rocha pela Força (${A.forca} contra Destreza ${A.destreza}): ${rocha ? `${rocha.pool}, ${rocha.atrib}` : 'ausente'} (a conta: ${poolRocha})`);
 }
-// o recorte de combate que o laço lê é o do motor, nas 326 criaturas
+// o recorte de combate que o laço lê é o do motor, nas 333 criaturas
 {
   const ids = fs.readdirSync('src/data/bestiario').map((x) => x.replace(/\.json$/, ''));
   const erradas = [];

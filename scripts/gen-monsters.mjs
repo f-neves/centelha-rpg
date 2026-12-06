@@ -1,4 +1,4 @@
-// Gera o card e a vista da mesa a partir das 326 fontes unificadas e dos derivados do motor.
+// Gera o card e a vista da mesa a partir das 333 fontes unificadas e dos derivados do motor.
 // O deslocamento e os elementos são declarados pela ficha.
 import { readFileSync, writeFileSync, statSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';

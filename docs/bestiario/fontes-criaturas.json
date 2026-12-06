@@ -2131,6 +2131,48 @@
     },
     "crConf": "confirmado"
   },
+  "elemental-da-agua-grande": {
+    "livro": "PF Bestiary 1 (SRD)",
+    "nome": "Large Water Elemental",
+    "cr": "5",
+    "tipo": "exterior Grande (agua)",
+    "tamanho": "grande",
+    "valores": {
+      "for": 20,
+      "des": 14,
+      "con": 17,
+      "int": 6,
+      "sab": 11,
+      "car": 11
+    },
+    "nota": "Interpolada a partir do Pequeno (D-511); o SRD só confere a ordem de grandeza (Str 20, Con 17).",
+    "deslocamento": {
+      "ft": 20,
+      "origem": "fonte"
+    },
+    "crConf": "conhecido"
+  },
+  "elemental-da-agua-medio": {
+    "livro": "PF Bestiary 1 (SRD)",
+    "nome": "Medium Water Elemental",
+    "cr": "3",
+    "tipo": "exterior Médio (agua)",
+    "tamanho": "medio",
+    "valores": {
+      "for": 16,
+      "des": 12,
+      "con": 15,
+      "int": 4,
+      "sab": 11,
+      "car": 11
+    },
+    "nota": "Interpolada a partir do Pequeno (D-511); o SRD só confere a ordem de grandeza (Str 16, Con 15).",
+    "deslocamento": {
+      "ft": 20,
+      "origem": "fonte"
+    },
+    "crConf": "conhecido"
+  },
   "elemental-da-agua-pequeno": {
     "livro": "PF Bestiary 1",
     "nome": "Small Water Elemental",
@@ -2159,9 +2201,9 @@
     "tipo": "exterior Grande (terra)",
     "tamanho": "grande",
     "valores": {
-      "for": 26,
+      "for": 24,
       "des": 8,
-      "con": 21,
+      "con": 17,
       "int": 6,
       "sab": 11,
       "car": 11
@@ -2169,12 +2211,33 @@
     "pericias": [
       "Atletismo 2"
     ],
-    "nota": "Ser de pura terra: Centelha 2.",
+    "nota": "Ser de pura terra: Centelha 2. Corrigido ao SRD do Pathfinder 1e em 06/12/2026 (D-511): Str 24 (era 26), Con 17 (era 21), 20 ft com escavação 20 ft (era 30 ft); AC 18, hp 68, 2 slams +14 (2d6+7), DR 5/—.",
     "deslocamento": {
-      "ft": 30,
-      "origem": "tabela"
+      "ft": 20,
+      "origem": "fonte"
     },
     "crConf": "confirmado"
+  },
+  "elemental-da-terra-medio": {
+    "livro": "PF Bestiary 1 (SRD)",
+    "nome": "Medium Earth Elemental",
+    "cr": "3",
+    "tipo": "exterior Médio (terra)",
+    "tamanho": "medio",
+    "valores": {
+      "for": 20,
+      "des": 8,
+      "con": 17,
+      "int": 4,
+      "sab": 11,
+      "car": 11
+    },
+    "nota": "Interpolada a partir do Pequeno (D-511); o SRD só confere a ordem de grandeza (Str 20, Con 17).",
+    "deslocamento": {
+      "ft": 20,
+      "origem": "fonte"
+    },
+    "crConf": "conhecido"
   },
   "elemental-da-terra-pequeno": {
     "livro": "PF Bestiary 1",
@@ -2193,6 +2256,48 @@
     "nota": "Importado do Bestiary 1 (PF). Poderes a mapear.",
     "deslocamento": {
       "ft": 20,
+      "origem": "fonte"
+    },
+    "crConf": "conhecido"
+  },
+  "elemental-do-ar-grande": {
+    "livro": "PF Bestiary 1 (SRD)",
+    "nome": "Large Air Elemental",
+    "cr": "5",
+    "tipo": "exterior Grande (ar)",
+    "tamanho": "grande",
+    "valores": {
+      "for": 18,
+      "des": 25,
+      "con": 16,
+      "int": 6,
+      "sab": 11,
+      "car": 11
+    },
+    "nota": "Interpolada a partir do Pequeno (D-511); o SRD só confere a ordem de grandeza (Str 18, Con 16).",
+    "deslocamento": {
+      "ft": 100,
+      "origem": "fonte"
+    },
+    "crConf": "conhecido"
+  },
+  "elemental-do-ar-medio": {
+    "livro": "PF Bestiary 1 (SRD)",
+    "nome": "Medium Air Elemental",
+    "cr": "3",
+    "tipo": "exterior Médio (ar)",
+    "tamanho": "medio",
+    "valores": {
+      "for": 14,
+      "des": 21,
+      "con": 14,
+      "int": 4,
+      "sab": 11,
+      "car": 11
+    },
+    "nota": "Interpolada a partir do Pequeno (D-511); o SRD só confere a ordem de grandeza (Str 14, Con 14).",
+    "deslocamento": {
+      "ft": 100,
       "origem": "fonte"
     },
     "crConf": "conhecido"
@@ -2216,6 +2321,48 @@
       "ft": 100,
       "origem": "fonte",
       "nota": "voo 100 (perfeito): o ar não tem pé"
+    },
+    "crConf": "conhecido"
+  },
+  "elemental-do-fogo-grande": {
+    "livro": "PF Bestiary 1 (SRD)",
+    "nome": "Large Fire Elemental",
+    "cr": "5",
+    "tipo": "exterior Grande (fogo)",
+    "tamanho": "grande",
+    "valores": {
+      "for": 14,
+      "des": 21,
+      "con": 14,
+      "int": 6,
+      "sab": 11,
+      "car": 11
+    },
+    "nota": "Interpolada a partir do Pequeno (D-511); o SRD só confere a ordem de grandeza (Str 14, Con 14).",
+    "deslocamento": {
+      "ft": 50,
+      "origem": "fonte"
+    },
+    "crConf": "conhecido"
+  },
+  "elemental-do-fogo-medio": {
+    "livro": "PF Bestiary 1 (SRD)",
+    "nome": "Medium Fire Elemental",
+    "cr": "3",
+    "tipo": "exterior Médio (fogo)",
+    "tamanho": "medio",
+    "valores": {
+      "for": 12,
+      "des": 17,
+      "con": 14,
+      "int": 4,
+      "sab": 11,
+      "car": 11
+    },
+    "nota": "Interpolada a partir do Pequeno (D-511); o SRD só confere a ordem de grandeza (Str 12, Con 14).",
+    "deslocamento": {
+      "ft": 50,
+      "origem": "fonte"
     },
     "crConf": "conhecido"
   },

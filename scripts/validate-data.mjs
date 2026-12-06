@@ -1035,7 +1035,7 @@ if(fs.existsSync(path.join(DIR,'inimigos-custom.json'))){
 
 // ------------------------------------------- B14 · a ficha de criatura
 //
-// As 326 fontes usam o contrato unificado e os catálogos vigentes.
+// As 333 fontes usam o contrato unificado e os catálogos vigentes.
 {
   const {criaturaParaLeituraSchema,HABILIDADES_DE_CRIATURA}=await import('./criatura-schema.mjs');
   const PASTA=path.join(DIR,'bestiario');
@@ -1071,7 +1071,7 @@ if(fs.existsSync(path.join(DIR,'inimigos-custom.json'))){
     for(const arm of c.equipamento.armaduras)if(!ARMD.has(arm.base))fail(onde+': armadura inexistente '+arm.base);
     for(const grupo of Object.values(c.elementos))for(const item of grupo)if(!ELEM_VOCAB.has(item.tipo))fail(onde+': elemento inexistente '+item.tipo);
   }
-  if(arqs.length!==326)fail('bestiário: esperado 326 fontes, vieram '+arqs.length);
+  if(arqs.length!==333)fail('bestiário: esperado 333 fontes, vieram '+arqs.length);
 }
 
 // ------------------------------------------- D-179 · a arte do bestiário existe
