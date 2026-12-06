@@ -224,7 +224,7 @@ A **Penalidade** incide nas ações físicas. O efeito da armadura no **Quase-Ac
 
 <p class="muted"><strong>Empilhar:</strong> dá para vestir mais de uma peça (gambeson sob malha, p.ex.): vale a <strong>maior Absorção de cada categoria</strong>, o <strong>maior Nível</strong> (a Resistência à Perfuração NUNCA soma) e a <strong>soma das Penalidades</strong>. A placa te torna um tanque, mas mais fácil de acertar e furtivo péssimo. Armadura não reduz o Bloqueio diretamente, mas a Penalidade dela, sim.</p>
 
-<p class="muted"><strong>Brigandina.</strong> Placas pequenas, sem malha por baixo rebitadas em tecido. Ponto fraco nas frestas: a ponta fina acha o vão. Pesa 9 kg, custa 680 pc, tem acesso 6 e é peça leve (Bônus de Quase-Acerto +1, Redução 1). A <strong>Brigandina sobre malha</strong>, a do catálogo de preços (1.600 pc, 16 kg, classe média), já vem com a camisa de malha por baixo. A Brigandina vestida sobre a Camisa de malha é a Brigandina sobre malha: use a linha dela, e não a conta do Empilhar. A malha fecha as frestas das placas.</p>
+<p class="muted"><strong>Brigandina.</strong> Placas pequenas, sem malha por baixo, rebitadas em tecido. Ponto fraco nas frestas: a ponta fina acha o vão. Pesa 9 kg, custa 680 pc, tem acesso 6 e é peça leve (Bônus de Quase-Acerto +1, Redução 1). A <strong>Brigandina sobre malha</strong>, a do catálogo de preços (1.600 pc, 16 kg, classe média), já vem com a camisa de malha por baixo. A Brigandina vestida sobre a Camisa de malha é a Brigandina sobre malha: use a linha dela, e não a conta do Empilhar. A malha fecha as frestas das placas.</p>
 
 ## Escudos
 
