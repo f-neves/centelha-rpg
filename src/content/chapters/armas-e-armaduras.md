@@ -140,7 +140,7 @@ A rocha que uma criatura arremessa (arma improvisada da ficha dela) segue a mesm
 | Arco Composto | Distância | ★P(N1) | 7 | 1d6+2 | +0 | 70 m | 2 | Munição, **caro**. Com **Força 4+**, soma **Força×2** e o `+2`; **abaixo disso rende como um Arco Longo** (Força×1, sem o `+2`). Resvala na placa |
 | Besta Pequena | Distância | ★P(N1) | 9 | 1d6+2 | +1 | 40 m | 2 | Munição, recarga **parado**. Não usa Força (mecanismo). Máxima 100 m |
 | Besta Média | Distância | ★P(N1) | 12 | 1d6+4 | +1 | 60 m | 2 | Munição, recarga **parado**. Não usa Força; o virote (N1) fura couro e malha, resvala na placa. Máxima 200 m |
-| Besta Grande | Distância | ★P(N2) | 15 | 1d6+8 | +1 | 80 m | 2 | Munição, recarga **parado**, pesada. Arbalesta; o virote pesado (N2) fura malha, brigandina e as placas de N 2; dano bruto altíssimo, mas resvala na placa completa (N 3). Máxima 300 m |
+| Besta Grande | Distância | ★P(N2) | 15 | 1d6+8 | +1 | 80 m | 2 | Munição, recarga **parado**, pesada. Arbalesta; o virote pesado (N2) fura malha, brigandina e as placas de N 2; dano bruto altíssimo, mas resvala na placa completa (N 3), salvo Técnica que suba o Nível. Máxima 300 m |
 
 </div>
 
@@ -269,7 +269,7 @@ O que uma criatura ou uma Arte estraga de propósito (a ferrugem, a corrosão, o
 A pedra-papel-tesoura sai dos números acima. **Os números desta lista são só os da ARMADURA**, direto da tabela: a [Absorção natural](/regras/combate) do defensor soma por cima, e ela não é igual nos três modos. Contra **Impacto** o corpo entra inteiro (**Vigor + Centelha**); contra **Corte** e **Perfuração** entra **só a Centelha**, porque a carne não para o fio nem a ponta.
 
 - **Placa completa × Corte** = **8** de Absorção: uma espada de topo abre poucos pontos; uma lâmina leve, quase nada. **Ninguém corta placa de leve**, mas um golpe forte ainda arranha.
-- **Placa × Perfurante nível 0–2** (flecha, arco, lança, adaga, qualquer besta, picareta) = **resvala**: o Nível 3 não é vencido. A placa completa é à prova de qualquer arma de mão ou de tiro perfurante.
+- **Placa × Perfurante nível 0–2** (flecha, arco, lança, adaga, qualquer besta, picareta) = **resvala**: o Nível 3 não é vencido. A placa completa é à prova de qualquer arma de mão ou de tiro perfurante, salvo Técnica que suba o Nível de Perfuração (as Penetrantes e as Rompe-Placa).
 - **Placa × Impacto** (maça, martelo) = **4** de Absorção, a menor das três (empatada com a Perfuração, também 4). **Mas é justamente aqui que o corpo devolve o que a placa não segura**, e a vantagem do malho é menor do que estes números sozinhos sugerem: ver o quadro abaixo.
 - **Placa × Perfuração nível 3+** (cerco, aríete, magia, armas épicas, Proeza) = o gate abre, e aí a placa só tem **4** de Absorção de Perfuração: dificílimo de furar, mas quando fura, fura fundo.
 - Sem armadura, o **corte** brilha; a **malha** mata o corte mas cede ao impacto; cada armadura tem seu furo.

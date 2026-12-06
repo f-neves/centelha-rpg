@@ -80,7 +80,7 @@ A bebida forte é a exceção declarada: tem pool 0, nada a drenar, e o Desgaste
 
 **Toque em pele intacta abate 4 da Potência** antes de calcular a Potência efetiva, o mesmo peso que a Circunstância abaixo dá à dose dobrada ou direto no sangue (+4). **Se o ponto de contato tem ferimento aberto ou mucosa exposta, o abatimento não se aplica**: o toque passa a valer como via sangue.
 
-**Quando o veneno entra.** Picada, ferrão ou lâmina envenenada inoculam quando o golpe causa pelo menos 1 PV depois da Absorção. Se a armadura segurou tudo, o veneno não entrou.
+**Quando o veneno entra.** Picada, ferrão ou lâmina envenenada inoculam quando o golpe causa pelo menos 1 PV depois da Absorção, e o raspão do Quase-Acerto inocula sempre, porque ele ignora a Absorção. Se a armadura segurou o golpe inteiro e não houve raspão, o veneno não entrou.
 
 **Envenenar uma arma** é uma ação de Velocidade 5. Quem tem Cura ou um Ofício ligado a venenos faz isso sem risco; quem não tem testa **Destreza contra 10** e, se falhar, é exposto ao próprio veneno. A dose vale até o primeiro golpe que inocula, ou até o fim da cena.
 
