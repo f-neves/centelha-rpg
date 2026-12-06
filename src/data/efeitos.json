@@ -1596,7 +1596,7 @@
         "nome": "Área",
         "tipo": "padrao",
         "molde": "explosao",
-        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito, até o grau 4 (5 m), e o teto vale também para a Linha; a Linha, de pelo menos 1 metro de largura, até o alvo, é a opção escrita aqui"
+        "nota": "molde Explosão: 0,5 m · 1 m · 2 m · 3,5 m · 5 m · 6,5 m · 8 m (de diâmetro), no mesmo grau do Efeito, até o grau 4 (5 m), e o teto vale também para a Linha; a Linha, de pelo menos 1 metro de largura, sai do ponto do toque e vai até o comprimento que o grau compra, é a opção escrita aqui"
       },
       {
         "nome": "Profundidade",
