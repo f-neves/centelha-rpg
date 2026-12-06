@@ -7,7 +7,7 @@ resumo: "O catálogo de armas, armaduras, escudos e munição, e como a qualidad
 
 <p class="muted">Parte do capítulo <strong>Custo de Serviço &amp; Itens</strong>. O conserto de armas, armaduras e escudos está em <a href="/centelha-rpg/regras/armas-e-armaduras#integridade-do-equipamento">Armas &amp; Armaduras</a> (Integridade); o reparo de outros objetos, em <a href="/centelha-rpg/regras/acoes-oficio-e-mundo">Ofício e Mundo</a>. A moeda, a renda e o custo de vida estão em <a href="/centelha-rpg/regras/custo-de-servico-e-itens">Moeda, Renda e Custo de Vida</a>.</p>
 
-<div class="callout"><span class="lbl">Provisório</span>Os nomes das armaduras já foram <strong>traduzidos</strong> e alinhados ao vocabulário de <a href="/centelha-rpg/regras/armas-e-armaduras">Armas &amp; Armaduras</a> (Cap. XIII): Couro, Camisa de malha, Peitoral, Cota de malha, Lamelar, Peitoral reforçado, Placa articulada, Malha completa, Placa completa. Duas ainda aparecem no catálogo com o nome de trabalho: Gambeson (acolchoado) e Brigandina / coat of plates. Quase toda arma e armadura de lá tem preço aqui (menos Punhos e Nenhuma); ainda sem preço: Shuriken, Mini-faca, Kunai, Boleadeira, o Bumerangue de caça e os bumerangues Cortantes. Também sem preço, e só no catálogo de Equipamentos: Florete, Forcado e Tridente. As <strong>listas</strong> também não batem por completo: o catálogo traz armas que o Cap. XIII não descreve (Machadinha, Machado Pesado, Martelo, Bastão, Lança Longa, Glaive, Sabre, Maça Estrela, Chicote, Corrente Farpada). O Bastão é a arma leve de madeira, e não o Bordão (o Cajado), que é da Haste média. Os <strong>preços</strong> são provisórios: use como referência de ordem de grandeza; a reconciliação final vem depois. O preço das três bestas (Pequena 300 pc, Média 550 pc e Grande 950 pc) é de catálogo, sem conta de fabricação: a tabela de fabricação tem uma linha só para "Arco longo, besta", e a Grande é peça de arsenal.</div>
+<div class="callout"><span class="lbl">Provisório</span>Os nomes das armaduras já foram <strong>traduzidos</strong> e alinhados ao vocabulário de <a href="/centelha-rpg/regras/armas-e-armaduras">Armas &amp; Armaduras</a> (Cap. XIII): Couro, Camisa de malha, Gibão acolchoado, Brigandina sobre malha, Peitoral, Cota de malha, Lamelar, Peitoral reforçado, Placa articulada, Malha completa, Placa completa. Quase toda arma e armadura de lá tem preço aqui (menos Punhos e Nenhuma); ainda sem preço: Shuriken, Mini-faca, Kunai, Boleadeira, o Bumerangue de caça e os bumerangues Cortantes. Também sem preço, e só no catálogo de Equipamentos: Florete, Forcado e Tridente. As <strong>listas</strong> também não batem por completo: o catálogo traz armas que o Cap. XIII não descreve (Machadinha, Machado Pesado, Martelo, Bastão, Lança Longa, Glaive, Sabre, Maça Estrela, Chicote, Corrente Farpada). O Bastão é a arma leve de madeira, e não o Bordão (o Cajado), que é da Haste média. Os <strong>preços</strong> são provisórios: use como referência de ordem de grandeza; a reconciliação final vem depois. O preço das três bestas (Pequena 300 pc, Média 550 pc e Grande 950 pc) é de catálogo, sem conta de fabricação: a tabela de fabricação tem uma linha só para "Arco longo, besta", e a Grande é peça de arsenal.</div>
 
 ## Qualidade de Itens
 
@@ -154,9 +154,9 @@ O machado custa de metade a três quartos da espada do mesmo tamanho: a espada p
 |---|:---:|:---:|
 | Camisa de malha | Leve | 900 pc |
 | Couro endurecido | Leve | 130 pc |
-| Gambeson (acolchoado) | Leve | 140 pc |
+| Gibão acolchoado | Leve | 140 pc |
 | Peitoral | Leve | 280 pc |
-| Brigandina sobre malha / coat of plates | Média | 1.600 pc |
+| Brigandina sobre malha | Média | 1.600 pc |
 | Cota de malha | Média | 1.300 pc |
 | Lamelar | Média | 700 pc |
 | Malha completa | Pesada | 1.800 pc |

@@ -105,7 +105,7 @@ A Margem e o dano do raspão são o ponto de partida; várias coisas os ajustam:
 
 ## O Caminho do raspão
 
-A Proeza **Fio da Navalha** (nome provisório), de Destreza e âncora Armas / Atirador, é para quem faz do raspão a arma. Vale em qualquer ataque que raspe: corpo a corpo, tiro, arremesso e Punhos, e só quando a mesa usa o Quase-Acerto. Tem duas linhas, que não pedem uma à outra: a **linha da Margem** e a **linha do raspão**. Em cada linha, cada degrau substitui o anterior. Dois ramos saem da linha do raspão e não são degrau: o raspão que sangra e o raspão que conta como acerto.
+A Proeza **Fio da Navalha**, de Destreza e âncora Armas / Atirador, é para quem faz do raspão a arma. Vale em qualquer ataque que raspe: corpo a corpo, tiro, arremesso e Punhos, e só quando a mesa usa o Quase-Acerto. Tem duas linhas, que não pedem uma à outra: a **linha da Margem** e a **linha do raspão**. Em cada linha, cada degrau substitui o anterior. Dois ramos saem da linha do raspão e não são degrau: o raspão que sangra e o raspão que conta como acerto.
 
 <div class="table-wrap">
 

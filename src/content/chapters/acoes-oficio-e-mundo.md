@@ -132,7 +132,7 @@ A ajuda da [Régua Comum](/regras/acoes-e-sistema) (o ajudante contra metade da 
 
 A condução **herda os modificadores**. Oficina e material são circunstâncias da tarefa e valem para todos que trabalham nela; o **+4** de quem não tem o ofício específico é pessoal, e pesa só sobre quem não o tem. Cada artesão conduz até **dez** ajudantes, como na direção de obra. Sob condução, os aprendizes dispensam o Requisito 3 da espada, e cada um soma o que a sua média passar da Dificuldade que a oficina deixou.
 
-**O braçal, que não tem o ofício, não soma na espada em nenhuma oficina**: na de mestre, a Dificuldade dele é 7 − 4 + 4 = 7, e a média 6 não passa dela. Os aprendizes, de Habilidade 1 ou 2, somam numa oficina de mestre; numa bem equipada, só os de soma 4 ou mais.
+**O braçal, que não tem o ofício, não soma na espada em nenhuma oficina com material corrente**: na de mestre, a Dificuldade dele é 7 − 4 + 4 = 7, e a média 6 não passa dela. Os aprendizes, de Habilidade 1 ou 2, somam numa oficina de mestre; numa bem equipada, só os de soma 4 ou mais.
 
 **Direção de obra.** Esta regra é de **obra**, e não de fabricação.
 
@@ -175,7 +175,7 @@ O tempo da última coluna é o do **oficial**, o artesão comum de vila (soma 6,
 |---|---|:--:|:--:|:--:|:--:|:--:|
 | Porta, banco, mesa tosca, cerca de 20 m | Carpintaria, Gerais | 1 | 4 | 2 | 4 | 1 dia |
 | Escudo | Carpintaria | 1 | 4 | 2 | 6 | 1,5 dia |
-| Gambeson | Costura | 1 | 4 | 3 | 20 | 4,5 dias |
+| Gibão acolchoado | Costura | 1 | 4 | 3 | 20 | 4,5 dias |
 | Faca, machado, ponta de lança | Ferreiro | 2 | 4 | 6 | 3 | 2 dias |
 | Sela, arreio, bota, couro endurecido | Couraria | 2 | 7 | 3 | 9 | 6 dias |
 | Móvel bem-acabado, arca | Carpintaria | 3 | 7 | 3 | 8 | 5,5 dias |
