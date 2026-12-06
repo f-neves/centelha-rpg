@@ -185,9 +185,10 @@
     "termo": "Proeza",
     "aliases": [
       "subcaminho",
-      "trilha de técnicas"
+      "trilha de técnicas",
+      "Caminho"
     ],
-    "definicao": "Árvore temática de Técnicas ancorada num atributo, do mundano ao divino."
+    "definicao": "Árvore temática de Técnicas ancorada num atributo, do mundano ao divino. Caminho é o mesmo que Proeza; a Trilha (Corpo, Mente ou Voz) é o grupo a que a Proeza pertence."
   },
   {
     "id": "tecnica",

@@ -43,19 +43,19 @@
         "exemplos": [
           "jato de fogo em leque, 2d6",
           "incendiar uma porta ou um monte de palha a 4 m",
-          "sustentar uma parede baixa de chamas por 12 ou 24 Ticks"
+          "sustentar o leque de chamas por 12 ou 24 Ticks"
         ]
       },
       {
         "nivel": 4,
         "nome": "Bola de Fogo",
-        "efeito": "Efeito em recalibração: explosão em área (3d6); parede de chamas",
+        "efeito": "Efeito em recalibração: explosão de fogo (3d6) ou leque largo de chamas",
         "custo": {
           "mana": 4
         },
         "exemplos": [
-          "explosão que pega quatro inimigos juntos",
-          "parede de chamas fechando um corredor",
+          "explosão de fogo que pega os inimigos que estão juntos",
+          "leque largo de chamas barrando a passagem",
           "deixar uma grade de metal em brasa"
         ]
       },
@@ -1085,7 +1085,7 @@
         },
         "exemplos": [
           "reescrever memória e lealdade",
-          "virar uma cidade a seu favor"
+          "virar dez pessoas a seu favor"
         ]
       }
     ],
@@ -1716,7 +1716,7 @@
       {
         "nivel": 2,
         "nome": "Anteparo",
-        "efeito": "escudo pessoal que absorve um golpe e dissipa magia de baixo nível ao redor",
+        "efeito": "escudo pessoal que absorve um golpe e dissipa magia de baixo nível sobre um alvo",
         "custo": {
           "mana": 2
         },

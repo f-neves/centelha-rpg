@@ -47,24 +47,24 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 16 | 0 | 24 | 7 | 7 | 2 | 0 | 0 | 0 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 15 | 0 | 25 | 7 | 6 | 2 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 40 | 22 | 0 | 18 | 4 | 12 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 13 | 0 | 15 | 6 | 0 | 0 | 0 | 0 | 7 |
+| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 10 | 0 | 18 | 3 | 0 | 0 | 0 | 0 | 7 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 4 | 0 | 10 | 2 | 2 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
 | G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 87 | 29 | 1 | 57 | 6 | 19 | 1 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 21 | 12 | 0 | 9 | 1 | 7 | 1 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 49 | 19 | 1 | 29 | 9 | 9 | 1 | 0 | 0 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 49 | 16 | 1 | 32 | 6 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 53 | 45 | 0 | 8 | 0 | 40 | 0 | 5 | 0 | 0 |
-| | **Total** | | **475** | **224** | **4** | **247** | **37** | **117** | **15** | **6** | **28** | **25** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
+| | **Total** | | **476** | **218** | **4** | **254** | **31** | **117** | **15** | **6** | **28** | **25** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 80 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 44). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 81 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 45). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -291,10 +291,9 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A31 | aberto | DECIDIR | Energia/Mana fora da Reforma da Centelha, avaliar com as Artes. |
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
-| A38 | aberto | FAZER | O que sobrou da revisão das descrições de nível das Artes (da A15, T130, D-496, 04/12/2026). |
 | A39 | aberto | FAZER | O Volume ainda diz "começa um nível acima da Área" (T127, D-495, 04/12/2026). |
 
-Fechados (24): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35.
+Fechados (25): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35, A38.
 
 ### B · Bestiário
 
@@ -345,14 +344,11 @@ Fechados (2): C2, C4.
 | D17 | aberto, ADIADO | DECIDIR | Revisar as fichas de exemplo (Kael, Sora, Veil, Bram) ao fim da revisão do sistema. |
 | D19 | aberto, ADIADO |  | Orçamento de XP da criação (R54). |
 | D21 | aberto, ADIADO | DECIDIR | A ficha não calcula a Rajada nem a Investida com Técnica: o Frenesi (C20) e a Investida Devastadora (C21) … |
-| D22 | aberto | DECIDIR | A Fortaleza Mental não diz quanto dura (03/12/2026). |
-| D23 | aberto | DECIDIR | A última frase da Imortalidade Tênue pode ser lida como valendo também depois do uso do dia (03/12/2026). |
 | D24 | aberto, ADIADO | ESPERA: | A lista da recalibração: oito Técnicas fortes e três Efeitos (T129, D-490, 04/12/2026). |
 | D25 | aberto | DECIDIR | Os nomes provisórios do Caminho do Quase-Acerto e da Guarda Fechada (T134, D-498, 04/12/2026). |
 | D27 | aberto | DECIDIR | Os nomes provisórios das seis Técnicas novas da Sentinela e do Nível de Perfuração (T139 e T141, D-502 e … |
-| D28 | aberto | DECIDIR | Com o raspão inoculando sempre, a lâmina envenenada pede dose menor ou custo maior? (D26, D-506, 06/12/2026). |
 
-Fechados (15): D1, D2, D4, D5, D7, D8, D9, D10, D11, D12, D13, D16, D18, D20, D26.
+Fechados (18): D1, D2, D4, D5, D7, D8, D9, D10, D11, D12, D13, D16, D18, D20, D22, D23, D26, D28.
 
 ### E · Social, Mental e Antecedentes
 
@@ -482,13 +478,10 @@ Fechados (9): J1, J11, J12, J14, J15, J16, J10, J4, J5.
 | K36 | aberto, FRENTE RUST | FAZER | Dano fenômeno (armadura não absorve, só Centelha) nas fichas de criatura: o campo existe, falta o Grid ler. |
 | K37 | aberto, FRENTE RUST | FAZER | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
-| K43 | aberto | DECIDIR | O Interpor de quem está livre não foi escrito (T92) (04/12/2026, prompt 235). |
 | K44 | aberto | DECIDIR | O Interpor sem teste e sem escudo é forte (T92) (04/12/2026, prompt 235). |
 | K46 | aberto | DECIDIR | O espelho somado ao teste do golpe no Preparo pesa contra conjurador cercado (T89 e T62) (04/12/2026, prompt … |
-| K47 | aberto | DECIDIR | A Rajada dos Punhos Temperados fica escrita na própria Técnica? (D-497, Leitora 04/12, 06/12/2026). |
-| K48 | aberto | DECIDIR | A Rajada de Punhos é de um Punho só ou alterna as mãos? (D-083, Leitora 04/12, 06/12/2026). |
 
-Fechados (29): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K33, K34, K36, K45.
+Fechados (32): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K33, K34, K36, K43, K45, K47, K48.
 
 ### L · Simulação em massa e as oito regras novas do Simultâneo
 
@@ -589,6 +582,7 @@ Fechados (64): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, 
 | N52 | aberto, FRENTE RUST | FAZER | O Grid novo lê o teto da Explosão e as regiões que o livro moveu (T125, T126, T127, 04/12/2026). |
 | N53 | aberto, FRENTE RUST | FAZER | O empurrado em linha por Arte no Grid (K45, D-507, 06/12/2026). |
 | N54 | aberto, FRENTE RUST | FAZER | Três campos de dado da Arte que o livro não usa mais e o Grid ainda lê (Leitora, 06/12/2026, D-509). |
+| N55 | aberto, FRENTE RUST | FAZER | O Interpor de quem está livre (K43, D-512, 06/12/2026). |
 
 Fechados (8): N9, N11, N12, N15, N26, N33, N34, N44.
 
