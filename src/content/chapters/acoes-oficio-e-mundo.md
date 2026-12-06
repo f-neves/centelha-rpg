@@ -185,6 +185,8 @@ O tempo da última coluna é o do **oficial**, o artesão comum de vila (soma 6,
 | Anel, broche, peça de joalheria | Joalheria | 4 | 11 | 3 | 6 | fechada ao oficial |
 | Fechadura, engenho, autômato de corda | Ferreiro | 5 | 11 | 4 | 10 | fechada ao oficial |
 
+Na linha "Faca, machado, ponta de lança", o machado é a ferramenta de uma mão (Machadinha, Machado de Arremesso); o Machado e o Machado Pesado são armas de guerra e entram na linha da espada.
+
 ### Escala de semanas
 
 | Peça | Ofício | Req | Dif | Mont. | Peça | Piso | Oficial |

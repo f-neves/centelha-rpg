@@ -59,7 +59,7 @@
   dinheiro compra pressa e que o custo cresce por nível, e a medida publicada (81 → 42 → 25
   intervalos) depende de um preço por nível que não existe na régua. O capítulo publicou os
   intervalos e deixou o preço com o Mestre, marcado com ⚑, em vez de inventar a tabela.
-- [ ] **E7 · [FAZER] A Dama Vesna tem três estados diferentes no mesmo capítulo.** Anterior a
+- [x] **~~E7 · [FAZER] A Dama Vesna tem três estados diferentes no mesmo capítulo.~~ FECHADA (D-505), em 2026-12-05, pelo Princípio do Mestre (D-087): os dois exemplos Nêmesis abrem com "Numa campanha em que Lírio a ofendeu", e a Dama Vesna segue o mesmo personagem nos outros; nenhum número muda:** Anterior a
   esta conversa e achado de passagem na rodada 85, em `src/content/chapters/relacoes-sociais.md`:
   ela é **−6 (Nêmesis)** no exemplo de "A história empurra o dado", **uma desconhecida no Neutro**
   no exemplo dos povos, e no duelo do Combate Social aceita **uma dança** com Defesa Social 18.
@@ -88,7 +88,7 @@
   O autor está discutindo o cortejo. Até lá ficam como estão a frase "o intervalo do cortejo (8 dias
   ou mais) não é uma ação" (`relacoes-sociais.md`, Quando o alvo segura) e a Vontade presa
   (`vontadePresa` e `vontadePresaNota` em `regras.json`, `social.modoDevagar.resistencia`).
-- [ ] **E12 · [FAZER] Documentos de trabalho fora do site ainda dizem que Antecedente custa XP (T24, 26/11/2026).**
+- [x] **~~E12 · [FAZER] Documentos de trabalho fora do site ainda dizem que Antecedente custa XP (T24, 26/11/2026).~~ FECHADA (D-505), em 2026-12-05, nos documentos versionados (`Antecedentes.md`, `docs/MAPA.md`, `Arcano_revisao.md`); os dois trechos de `lore/economia/etapas-abc/revisao-economica-etapas-abc.md` seguem como estavam, porque o arquivo é ignorado pelo git (`.gitignore`, `etapas-abc/*`):**
   - O livro diz: Antecedente não custa XP, nenhum dos catorze (D-385; `antecedentes.md`, `criacao-de-personagem.md`, `regras.json` `xp.antecedente` como `gratis`).
   - Os documentos de trabalho dizem outra coisa e não foram tocados (não são o site): `Antecedentes.md` na raiz do repositório (seção "Custo e a economia", linhas 61 a 71, com "×2 / ×5 / ×10 / ×15" e "perícia"); `docs/MAPA.md` linha 41 ("14 antecedentes, XP ×3"); `Arcano_revisao.md` linha 1615; e dois trechos de `lore/economia/etapas-abc/revisao-economica-etapas-abc.md` (linhas 629 e 751, sobre o Mentor: "evita cobrar duas vezes (XP e pc)", "A dívida de XP é a mesma").
   - Conserto quando o autor quiser limpar os documentos: tirar o custo de XP desses trechos; nada do site lê isso.

@@ -51,16 +51,16 @@ está na seção 3.
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 40 | 23 | 0 | 17 | 5 | 12 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 27 | 13 | 0 | 14 | 6 | 0 | 0 | 0 | 0 | 7 |
-| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 6 | 0 | 8 | 2 | 4 | 0 | 0 | 0 | 0 |
+| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 4 | 0 | 10 | 2 | 2 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 87 | 34 | 1 | 52 | 7 | 23 | 1 | 0 | 0 | 4 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 87 | 30 | 1 | 56 | 7 | 19 | 1 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 21 | 12 | 0 | 9 | 1 | 7 | 1 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 47 | 18 | 1 | 28 | 8 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 51 | 43 | 0 | 8 | 0 | 38 | 0 | 5 | 0 | 0 |
-| | **Total** | | **470** | **229** | **4** | **237** | **38** | **121** | **15** | **6** | **28** | **25** |
+| | **Total** | | **470** | **223** | **4** | **243** | **38** | **115** | **15** | **6** | **28** | **25** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -361,12 +361,10 @@ Fechados (14): D1, D2, D4, D5, D7, D8, D9, D10, D11, D12, D13, D16, D18, D20.
 |---|---|---|---|
 | E2 | aberto | FAZER | Portar `Ataques_Mentais.md` ao site. |
 | E4 | aberto | FAZER | A jornada "Neutro → +2 Apreço" do ritmo da régua não se reconstrói pela fórmula. |
-| E7 | aberto | FAZER | A Dama Vesna tem três estados diferentes no mesmo capítulo. |
-| E12 | aberto | FAZER | Documentos de trabalho fora do site ainda dizem que Antecedente custa XP (T24, 26/11/2026). |
 | E13 | aberto | DECIDIR | O nível de vida do alvo nas fichas de NPC (T111, D-470, 03/12/2026; prompt 235: ficou com o autor). |
 | E14 | aberto | DECIDIR | A nobreza fica cara de cortejar: 750 pc por intervalo no nível 3 (T111) (04/12/2026, prompt 235). |
 
-Fechados (8): E1, E3, E8, E5, E6, E9, E10, E11.
+Fechados (10): E1, E3, E8, E5, E6, E7, E9, E10, E11, E12.
 
 ### F · Lore
 
@@ -394,13 +392,9 @@ Fechados (3): F3, F9, F10.
 | G23 | aberto | FAZER | Duas espadas no mesmo documento. |
 | G25 | aberto | FAZER | Peça de mais de um ofício. |
 | G26 | aberto | FAZER | O que é "arma marcial". |
-| G27 | aberto | FAZER | O machado da faca. |
 | G30 | aberto | FAZER | O braçal soma com material bom. |
 | G31 | aberto | FAZER | A cerca é obra? |
-| G34 | aberto | FAZER | "Apoio numa jogada única" e "jogada estendida" no mesmo parágrafo. |
-| G35 | aberto | FAZER | O catálogo de ações ainda cita o apoio antigo. |
 | G40 | aberto | FAZER | Preços provisórios de baixa confiança, sem linha de fabricação. |
-| G42 | aberto | FAZER | O preço unitário dos Dardos lido como preço de maço. |
 | G43 | aberto | FAZER | Dois nomes de armadura ainda de trabalho. |
 | G47 | aberto | FAZER | A2 · Equipamento de aventura pela tabela de mercadorias. |
 | G48 | aberto | FAZER | A4 · Moeda e metais. |
@@ -422,7 +416,7 @@ Fechados (3): F3, F9, F10.
 | G84 | aberto | DECIDIR | A linha do Machado na escala de dias do Ofício, agora que o preço é 62,5% da espada (T142) (04/12/2026). |
 | G85 | aberto | DECIDIR | Venenos: as doses por caçada e o custo do basilisco são provisórios; a ficha do basilisco não tem hálito … |
 
-Fechados (52): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G17, G18, G19, G20, G22, G24, G28, G29, G32, G33, G36, G37, G38, G39, G41, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79.
+Fechados (56): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G17, G18, G19, G20, G22, G24, G27, G28, G29, G32, G33, G34, G35, G36, G37, G38, G39, G41, G42, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79.
 
 ### H · Arremesso
 

@@ -226,6 +226,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   dia (`Acoes_Sistema.md:1138-1144`, `:1257`; capítulo `acoes-oficio-e-mundo.md:93`, `:160`). A
   escada de intervalos publicada também põe "forjar a espada" em Semana (`acoes-e-sistema.md:143`).
   Alinhar o exemplo e a escada ao §7.
+  - **PARCIAL (D-505, 2026-12-05):** a escada de intervalos de `acoes-e-sistema.md` já está alinhada ("forjar a espada" saiu da linha Semana, entrou "a sela e o arreio"). **Pendente:** o exemplo do §3.3 de `Acoes_Sistema.md` (linhas 160 a 163, Acúmulo 10 e semana). Passa a "espada Comum, Dificuldade 7, Acúmulo 22, intervalo de um dia", mas a conta do ferreiro tem de sair do §7: a tabela do lote dá 11 dias para uma espada Comum de Acúmulo 22, o que não bate com um ferreiro de soma 7 (5,5 por dia, 4 dias).
 - [x] ~~**G24 · [DECIDIR] Semântica do teto de demanda do ganho de ofício.**~~ Levantado em 24/09/2026.
   `acoes-oficio-e-mundo.md:206-208` e `Acoes_Sistema.md:1318-1322`: "uma aldeia absorve talvez 50
   pc por semana de qualquer ofício" representa o valor bruto das mercadorias vendidas, ou o
@@ -246,7 +247,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   `acoes-oficio-e-mundo.md:160`) usa uma categoria que o livro não define e que o `armas.json` não
   tem. Decidir quais armas entram nela, em particular maças, martelos, picareta e a cabeça da
   Alabarda.
-- [ ] **G27 · [FAZER] O machado da faca.** Levantado em 24/09/2026, na revisão econômica. A linha
+- [x] **~~G27 · [FAZER] O machado da faca.~~ DECIDIDA (D-393, aplicada na D-505), em 2026-12-05: a frase da decisão entrou em `acoes-oficio-e-mundo.md`, abaixo da tabela de fabricação:** Levantado em 24/09/2026, na revisão econômica. A linha
   "Faca, machado, ponta de lança" (`Acoes_Sistema.md:1254`, `acoes-oficio-e-mundo.md:157`) não diz
   se o machado é ferramenta ou arma. O `armas.json` tem Machado, Machadinha, Machado de Arremesso e
   Machado Pesado; a revisão econômica cita Machado (média, 300 pc) e Machadinha (leve, 80 pc).
@@ -298,12 +299,12 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   menos, e o competente vira peso. O capítulo (`acoes-e-sistema.md:178`) dá ao líder +1d6 a cada 6, e
   os dois lados já divergiam antes da 106.
   Fechado em 26/11/2026 (varredura): D-354 (C-REG-2): "o líder rola contra a Dificuldade já com os +2". Livro `acoes-e-sistema.md:210-212`: +2 por participante e líder dá +1d6 a cada 6; a frase "devolve +2 se passar" e o apoio de cada um no coletivo não existem mais. Resta só em `Acoes_Sistema.md:276-290`. Ver nota de cautela abaixo
-- [ ] **G34 · [FAZER] "Apoio numa jogada única" e "jogada estendida" no mesmo parágrafo.**
+- [x] **~~G34 · [FAZER] "Apoio numa jogada única" e "jogada estendida" no mesmo parágrafo.~~ DECIDIDA (D-395, aplicada na D-505), em 2026-12-05: a frase da decisão entrou em `acoes-e-sistema.md`:**
   Levantado em 24/09/2026, pela Revisora no veredito da 106 (`dc3e6ac`). `acoes-e-sistema.md:172`
   abre dizendo que o ajudante é apoio numa jogada única, numa ação que não se divide, e mantém a
   frase "Numa jogada estendida, pode-se usar a média [...] a cada intervalo". O parágrafo se
   contradiz: ou a frase sai, ou a jogada estendida indivisível tem regra própria.
-- [ ] **G35 · [FAZER] O catálogo de ações ainda cita o apoio antigo.** Levantado em 24/09/2026,
+- [x] **~~G35 · [FAZER] O catálogo de ações ainda cita o apoio antigo.~~ FECHADA (D-505), em 2026-12-05: nota em `Acoes_Catalogo.md` apontando para o §3.5 novo:** Levantado em 24/09/2026,
   pela Revisora no veredito da 106 (`dc3e6ac`). `Acoes_Catalogo.md:75` diz "o ajudante rola e dá +2
   mais +1d6 por Margem. Ver §3.5", e o §3.5 mudou na 106. O verbete é registro da bancada: uma nota
   apontando para o §3.5 novo basta.
@@ -346,7 +347,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   econômica, proposta de preços das Fases 1 a 3. Besta Pequena 3 po, Média 55 pp, Grande 95 pp
   (`custo-de-servico-e-itens.md:164-166`) ficaram como estavam, sem conta de fabricação por trás:
   dependem da G25 (peça de mais de um ofício).
-- [ ] **G42 · [FAZER] O preço unitário dos Dardos lido como preço de maço.** Levantado em
+- [x] **~~G42 · [FAZER] O preço unitário dos Dardos lido como preço de maço.~~ FECHADA (D-505), em 2026-12-05: a linha acima do catálogo diz que só Flechas e Virotes vêm em maços de 10 e que o preço dos demais, a Adaga de Arremesso e a Plumbata inclusive, é o de uma unidade:** Levantado em
   25/09/2026, na rodada 107 (ESCALA do veredito `ae1c526`). O catálogo lista "Dardos · 5 pc"
   (`custo-de-servico-e-itens.md:170`) sob o título "Munição vendida em maços", e quem lê pode entender
   que o maço custa 5 pc; o mesmo vale para a Adaga de Arremesso. O item é uma unidade (prova no
