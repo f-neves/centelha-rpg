@@ -4297,7 +4297,7 @@
      "efeito": "Peçonha de aranha gigante. Aplicar os parâmetros de Veneno e doença",
      "dano": "apenas o pool do veneno",
      "resistencia": "Vigor + Resistência pelo relógio do veneno",
-     "limiteDeUso": "O corpo guarda 3 doses e produz 1 dose em 4 horas. Cada uso gasta 1 dose"
+     "limiteDeUso": "O corpo guarda 3 doses e produz 1 dose em 4 horas. Cada uso gasta 1 dose. A carcaça rende as doses que sobraram, extraídas com Sobrevivência ou Cura contra a Dificuldade 15"
     },
     {
      "nome": "agarrar",
@@ -4538,7 +4538,7 @@
   "habilidadesEspeciais": [
    {
     "nome": "Peçonha de aranha gigante",
-    "descricao": "Peçonha de aranha gigante. Aplicar os parâmetros de Veneno e doença. Ativação: Presas (quelíceras) ao causar ao menos 1 PV depois da Absorção. Duração: até o fim do efeito do veneno. Alcance: toque. Área: um alvo. Dano: apenas o pool do veneno. Resistência: Vigor + Resistência pelo relógio do veneno. Limite de uso: O corpo guarda 3 doses e produz 1 dose em 4 horas. Cada uso gasta 1 dose",
+    "descricao": "Peçonha de aranha gigante. Aplicar os parâmetros de Veneno e doença. Ativação: Presas (quelíceras) ao causar ao menos 1 PV depois da Absorção. Duração: até o fim do efeito do veneno. Alcance: toque. Área: um alvo. Dano: apenas o pool do veneno. Resistência: Vigor + Resistência pelo relógio do veneno. Limite de uso: O corpo guarda 3 doses e produz 1 dose em 4 horas. Cada uso gasta 1 dose. A carcaça rende as doses que sobraram, extraídas com Sobrevivência ou Cura contra a Dificuldade 15",
     "classe": "regra da ficha",
     "texto": "Peçonha de aranha gigante. Aplicar os parâmetros de Veneno e doença",
     "campos": [
@@ -4568,7 +4568,7 @@
      },
      {
       "rotulo": "Limite de uso",
-      "valor": "O corpo guarda 3 doses e produz 1 dose em 4 horas. Cada uso gasta 1 dose"
+      "valor": "O corpo guarda 3 doses e produz 1 dose em 4 horas. Cada uso gasta 1 dose. A carcaça rende as doses que sobraram, extraídas com Sobrevivência ou Cura contra a Dificuldade 15"
      }
     ]
    },
@@ -14116,6 +14116,20 @@
      "classe": "sem regra ainda",
      "categoria": "inato",
      "efeito": "o espelho ou a superfície que reflete vira o olhar contra ele mesmo"
+    },
+    {
+     "nome": "Glândula de hálito",
+     "formas": "todas",
+     "classe": "regra da ficha",
+     "categoria": "substancia",
+     "ativacao": "colhida da carcaça; o basilisco vivo não a usa em luta",
+     "duracao": "até o fim do efeito do veneno",
+     "alcance": "não se aplica",
+     "area": "não se aplica",
+     "efeito": "Hálito de basilisco, o veneno do catálogo. A glândula se colhe da carcaça (Sobrevivência ou Cura contra a Dificuldade da tabela), e o basilisco vivo não a usa. Aplicar os parâmetros de Veneno e doença",
+     "dano": "apenas o pool do veneno",
+     "resistencia": "Vigor + Resistência pelo relógio do veneno",
+     "limiteDeUso": "O corpo guarda 1 dose e produz 1 dose por dia. A carcaça rende o saldo (0 ou 1)"
     }
    ],
    "comoLuta": [
@@ -14343,6 +14357,42 @@
     "nome": "reflexo traidor",
     "descricao": "o espelho ou a superfície que reflete vira o olhar contra ele mesmo",
     "classe": "sem regra ainda"
+   },
+   {
+    "nome": "Glândula de hálito",
+    "descricao": "Hálito de basilisco, o veneno do catálogo. A glândula se colhe da carcaça (Sobrevivência ou Cura contra a Dificuldade da tabela), e o basilisco vivo não a usa. Aplicar os parâmetros de Veneno e doença. Ativação: colhida da carcaça; o basilisco vivo não a usa em luta. Duração: até o fim do efeito do veneno. Alcance: não se aplica. Área: não se aplica. Dano: apenas o pool do veneno. Resistência: Vigor + Resistência pelo relógio do veneno. Limite de uso: O corpo guarda 1 dose e produz 1 dose por dia. A carcaça rende o saldo (0 ou 1)",
+    "classe": "regra da ficha",
+    "texto": "Hálito de basilisco, o veneno do catálogo. A glândula se colhe da carcaça (Sobrevivência ou Cura contra a Dificuldade da tabela), e o basilisco vivo não a usa. Aplicar os parâmetros de Veneno e doença",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "colhida da carcaça; o basilisco vivo não a usa em luta"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "até o fim do efeito do veneno"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "não se aplica"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "não se aplica"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "apenas o pool do veneno"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "Vigor + Resistência pelo relógio do veneno"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "O corpo guarda 1 dose e produz 1 dose por dia. A carcaça rende o saldo (0 ou 1)"
+     }
+    ]
    }
   ],
   "comoLuta": [
