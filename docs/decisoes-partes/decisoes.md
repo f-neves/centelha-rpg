@@ -2414,6 +2414,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: conversa do autor com o Arquiteto, 05/12/2026; K45 (T94, D-456).
 - Estado: aplicada no ramo `empurrao-linha-0612`, que parte do `texto-leitora-0612` (D-506). Fecha a K45; abre a N53. Muda regra no livro: o merge depende do PROCEDE da Revisora.
 
+### D-508 · Os textos explicativos do Bestiário passam para uma página secundária, /bestiario/guia/ [tags: bestiario, pagina, texto, navegacao]
+- Data: 2026-12-06
+- Decisão (autor, 06/12/2026, pelo Arquiteto): "mude os textos da página do Bestiário para uma página secundária, para que a página do bestiário já comece com os filtros e criaturas".
+- Contexto: a abertura de `src/pages/bestiario.astro` (o parágrafo de introdução e os sete quadros: Informações, Poderes, Dano, Sopro e área, Valores médios, Fraqueza & Resistência, Regra de Horda) foi movida, sem reescrever uma palavra, para `src/pages/bestiario/guia.astro` (URL `/bestiario/guia/`, título "Como ler as fichas do Bestiário", com link de volta nas duas pontas). A página `/bestiario/` abre com o título, um link pequeno "Como ler as fichas" e logo o campo de busca e os filtros. A contagem das criaturas com fraqueza ou resistência continua calculada do dado a cada build (agora no guia). Nenhuma âncora de capítulo, glossário ou `ref-index.json` apontava para o texto movido (os links do livro vão para `/bestiario`, sem âncora); `scripts/test-fase5.mjs` passou a ler os quadros Dano e Sopro e área no guia; duas citações de `bestiario.astro:878` (`L-simulacao-simultaneo.md`, `Migracao_Dominio.md`) foram reapontadas. O menu não ganhou item: o guia se chega pelo link da página. Nenhum dado de criatura mudou.
+- Origem: pedido direto do autor ao Arquiteto, 06/12/2026.
+- Estado: aplicada no ramo `bestiario-pagina-guia-0612`. A Leitora-novata e o Codex revêem a redação depois.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
