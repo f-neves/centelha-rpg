@@ -234,7 +234,7 @@ const artesDe = (x: any) => [...new Set((x.poderes || []).filter((p: any) => p.t
                   {i.habilidadesEspeciais?.length > 0 && (<>
                     <h4>Poderes</h4>
                     {i.habilidadesEspeciais.some((h: any) => h.base) && <p class="ib-ref muted">{BASE_NOTA}</p>}
-                    <ul class="ib-hab">{i.habilidadesEspeciais.map((h: any) => (<li><b>{h.nome}</b> {h.campos ? <>{h.texto}<ul class="hab-campos">{h.campos.map((x: any) => <li><span class="hc-rot">{x.rotulo}:</span> {x.valor}</li>)}</ul></> : h.descricao}{baseTxt(h.base, arteNome)}{h.classe === 'sem regra ainda' ? ' (sem regra ainda)' : ''}</li>))}</ul>
+                    <ul class="ib-hab">{i.habilidadesEspeciais.map((h: any) => (<li><b>{h.nome}</b> {h.campos ? <>{h.texto}<ul class="hab-campos">{h.campos.map((x: any) => <li><span class="hc-rot">{x.rotulo}:</span> {x.valor}</li>)}</ul></> : h.descricao}{baseTxt(h.base, arteNome)}{h.classe === 'sem regra ainda' && <> <span class="sem-regra" title="Este poder ainda não tem regra escrita: o Mestre decide como ele funciona.">sem regra ainda</span></>}</li>))}</ul>
                   </>)}
                   {i.poderes?.length > 0 && (<>
                     <h4>Poderes <span class="ib-sub-lbl">(sistema)</span></h4>
