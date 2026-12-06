@@ -48,19 +48,19 @@ está na seção 3.
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 16 | 0 | 24 | 7 | 7 | 2 | 0 | 0 | 0 |
-| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 40 | 23 | 0 | 17 | 5 | 12 | 3 | 0 | 1 | 2 |
+| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 40 | 22 | 0 | 18 | 4 | 12 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 27 | 13 | 0 | 14 | 6 | 0 | 0 | 0 | 0 | 7 |
+| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 13 | 0 | 15 | 6 | 0 | 0 | 0 | 0 | 7 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 4 | 0 | 10 | 2 | 2 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 87 | 30 | 1 | 56 | 7 | 19 | 1 | 0 | 0 | 4 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 87 | 29 | 1 | 57 | 6 | 19 | 1 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 21 | 12 | 0 | 9 | 1 | 7 | 1 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 47 | 18 | 1 | 28 | 8 | 9 | 1 | 0 | 0 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 49 | 20 | 1 | 28 | 10 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 51 | 43 | 0 | 8 | 0 | 38 | 0 | 5 | 0 | 0 |
-| | **Total** | | **470** | **223** | **4** | **243** | **38** | **115** | **15** | **6** | **28** | **25** |
+| | **Total** | | **473** | **223** | **4** | **246** | **38** | **115** | **15** | **6** | **28** | **25** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -322,9 +322,8 @@ Fechados (24): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22,
 | B36 | aberto | AUTOR-REGRA | Fichas provisórias do íncubo e do sereiano (D-420, 02/12/2026). |
 | B37 | aberto | BESTIARIO | A lupa do visor pode ficar fora da tela depois do Esc, quando a página mudou de altura. |
 | B38 | aberto | FAZER | O Desafio das sete fichas que baixaram a Integridade (T115, D-480, 04/12/2026). |
-| B39 | aberto | DECIDIR | O Tosco do "Machado (base 160 pc)" sai "por até 55 pc", e a Tosca da tabela de Qualidade diz "até ⅓×" … |
 
-Fechados (17): B12, B1, B1b, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B34.
+Fechados (18): B12, B1, B1b, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B34, B39.
 
 ### C · Trilhas de Feitiçaria
 
@@ -350,10 +349,10 @@ Fechados (2): C2, C4.
 | D23 | aberto | DECIDIR | A última frase da Imortalidade Tênue pode ser lida como valendo também depois do uso do dia (03/12/2026). |
 | D24 | aberto, ADIADO | ESPERA: | A lista da recalibração: oito Técnicas fortes e três Efeitos (T129, D-490, 04/12/2026). |
 | D25 | aberto | DECIDIR | Os nomes provisórios do Caminho do Quase-Acerto e da Guarda Fechada (T134, D-498, 04/12/2026). |
-| D26 | aberto | DECIDIR | O raspão inocula veneno? (T134, D-498, 04/12/2026). |
 | D27 | aberto | DECIDIR | Os nomes provisórios das seis Técnicas novas da Sentinela e do Nível de Perfuração (T139 e T141, D-502 e … |
+| D28 | aberto | DECIDIR | Com o raspão inoculando sempre, a lâmina envenenada pede dose menor ou custo maior? (D26, D-506, 06/12/2026). |
 
-Fechados (14): D1, D2, D4, D5, D7, D8, D9, D10, D11, D12, D13, D16, D18, D20.
+Fechados (15): D1, D2, D4, D5, D7, D8, D9, D10, D11, D12, D13, D16, D18, D20, D26.
 
 ### E · Social, Mental e Antecedentes
 
@@ -413,10 +412,9 @@ Fechados (3): F3, F9, F10.
 | G81 | aberto | DECIDIR | A linha de ofício da Brigandina muda, agora que a peça é o conjunto sobre a malha? (03/12/2026, observação da … |
 | G82 | aberto | DECIDIR | A frase da arma leve (T101): "Acerto +2, +1 no Bloqueio" não vale para três armas (04/12/2026, prompt 235). |
 | G83 | aberto | DECIDIR | O Scutum chega a +5 contra flecha com −3, perto do Pavês (T107) (04/12/2026, prompt 235). |
-| G84 | aberto | DECIDIR | A linha do Machado na escala de dias do Ofício, agora que o preço é 62,5% da espada (T142) (04/12/2026). |
 | G85 | aberto | DECIDIR | Venenos: as doses por caçada e o custo do basilisco são provisórios; a ficha do basilisco não tem hálito … |
 
-Fechados (56): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G17, G18, G19, G20, G22, G24, G27, G28, G29, G32, G33, G34, G35, G36, G37, G38, G39, G41, G42, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79.
+Fechados (57): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G17, G18, G19, G20, G22, G24, G27, G28, G29, G32, G33, G34, G35, G36, G37, G38, G39, G41, G42, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79, G84.
 
 ### H · Arremesso
 
@@ -488,6 +486,8 @@ Fechados (9): J1, J11, J12, J14, J15, J16, J10, J4, J5.
 | K44 | aberto | DECIDIR | O Interpor sem teste e sem escudo é forte (T92) (04/12/2026, prompt 235). |
 | K45 | aberto | DECIDIR | Os Efeitos de Arte que empurram seguem no interino (T94) (04/12/2026, prompt 235). |
 | K46 | aberto | DECIDIR | O espelho somado ao teste do golpe no Preparo pesa contra conjurador cercado (T89 e T62) (04/12/2026, prompt … |
+| K47 | aberto | DECIDIR | A Rajada dos Punhos Temperados fica escrita na própria Técnica? (D-497, Leitora 04/12, 06/12/2026). |
+| K48 | aberto | DECIDIR | A Rajada de Punhos é de um Punho só ou alterna as mãos? (D-083, Leitora 04/12, 06/12/2026). |
 
 Fechados (28): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K33, K34, K36.
 

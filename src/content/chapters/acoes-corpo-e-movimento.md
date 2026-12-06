@@ -312,7 +312,7 @@ A **Funda** e o **atlatl** dobram a Máxima final: calcula-se a Máxima normal p
 
 - **O que é largo e rígido e não tem pega:** o barril, o baú, o caixote, a pedra maior que a cabeça, a roda de carroça.
 - **O que é comprido e pesado:** a tora, a viga, o banco comprido, a escada de mão.
-- **Gente e bicho de porte**, dentro do teto de P/4: o gnomo de 25 kg sai das duas mãos de um humano de Força 3; o adulto de 70 kg passa do teto de qualquer humano sem Proeza (o de Força 6 vai até 55 kg).
+- **Gente e bicho de porte**, dentro do teto de P/4: o gnomo de 25 kg sai das duas mãos de um humano de Força 3; o adulto de 70 kg só sai das duas mãos de um humano de Força 6 com Halterofilismo 4 ou mais (com Halterofilismo 0, o teto dele é 55 kg).
 
 **O peso vem depois do formato:** o que passa de P/8 (o fim da faixa Mínima da carga) sai com as duas, seja qual for o formato.
 
