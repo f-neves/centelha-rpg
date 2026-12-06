@@ -17,7 +17,7 @@ Uma arma ou armadura não é só "a peça": cada **ponto de qualidade** a mais o
 
 | Qualidade | Preço (× Comum) | Pontos |
 |---|:---:|:---:|
-| Sucata | até ⅙× | −2 |
+| Sucata | até ⅙× (arredondado para baixo ao múltiplo de 5) | −2 |
 | Tosca | até ⅓× (arredondado para cima ao múltiplo de 5) | −1 |
 | Comum | 1× (base) | 0 |
 | Boa | 5× | +1 |

@@ -120,4 +120,4 @@ A Proeza **Fio da Navalha**, de Destreza e âncora Armas / Atirador, é para que
 
 </div>
 
-A coluna do raspão diz "seu raspão soma +N". O raspão continua ignorando a Absorção, inclusive a de Proeza. Em Dança da Lâmina há uma Técnica de nível 4 que se defende disso: **raspões contra você não causam dano, salvo os de quem tem Técnica de raspão de nível maior que 4**.
+A coluna do raspão diz "seu raspão soma +N". O raspão continua ignorando a Absorção, inclusive a de Proeza. Em Dança da Lâmina há uma Técnica de nível 4 que se defende disso: **raspões contra você não causam dano, salvo os de quem tem Técnica de raspão de nível maior que 4**. A Guarda anula também o Sangramento dos raspões de nível até 4; o raspão de nível 5 (o Arranhão que Conta) a fura.

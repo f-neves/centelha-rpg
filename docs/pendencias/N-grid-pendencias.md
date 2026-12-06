@@ -347,3 +347,6 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
   - **Mana fixa por nível:** `artes.json` traz `custo: {mana: N}` por nível de Arte (Faísca 1, Cataclismo 6) e o Grid o cobra (`artes-grid-mesa.ts`); o livro paga os pontos investidos menos a Centelha, não um custo fixo do nível.
   - **Atributo de conjuração:** `artes.json` traz `atributo_conjuracao` por Arte (`artes-grid.ts`, `ref-index.json.ts`), e o livro diz que não existe rolagem geral de conjuração.
   - Nada foi mexido no Grid (T21). O livro manda (T49).
+- [ ] **N55 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Interpor de quem está livre (K43, D-512, 06/12/2026).**
+  - O livro diz: quem não está no Preparo nem na Recuperação também se interpõe, sem teste, pagando em Ticks a distância até o aliado (1 por metro, no mínimo 2) e ficando livre depois; se os Ticks que sobram antes de o golpe cair não bastam, o Interpor não acontece e o golpe cai no alvo original.
+  - O Grid de hoje só tem as duas portas da D-454 (Preparo e Recuperação). Nada foi mexido no Grid (T21). O livro manda (T49).

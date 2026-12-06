@@ -241,7 +241,7 @@
     "custo": {},
     "prereq": [],
     "aliases": [],
-    "texto": "Seus Punhos passam a valer como arma de classe média por inteiro: dano de **1d6 + Força** (sem o −2 dos Punhos), Quase-Acerto de classe média e Velocidade 6 (Preparo 2, Golpe 1, Recuperação 3). O Acerto e a Defesa de arma ficam os dos Punhos (+1 e +1). Substitui a linha dos Punhos (dano e classe) e soma com Golpe Pesado e Mão de Ferro. Os dois Punhos ficam médios e fazem par: cada mão bate 1d6 + Força, e a dupla usa o ciclo 7 da arma mais lenta.",
+    "texto": "Seus Punhos passam a valer como arma de classe média por inteiro: dano de **1d6 + Força** (sem o −2 dos Punhos), Quase-Acerto de classe média e Velocidade 6 (Preparo 2, Golpe 1, Recuperação 3). O Acerto e a Defesa de arma ficam os dos Punhos (+1 e +1). Substitui a linha dos Punhos (dano e classe) e soma com Golpe Pesado e Mão de Ferro. Os dois Punhos ficam médios e fazem par: cada mão bate 1d6 + Força, e a dupla usa o ciclo 7 da arma mais lenta. Na Rajada, o teto dos Punhos é o da classe média: 6, 8 e 10 Ticks.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -1566,7 +1566,7 @@
       "recompor-se"
     ],
     "aliases": [],
-    "texto": "Reflexiva, quando um golpe levaria você ao limite de morte. Em vez de morrer, você fica 1 PV acima do limite, desmaiado, e depois de uma hora volta a 1 PV e acorda. Uma vez por dia. Só a destruição do corpo (queimado até as cinzas, desfeito, esmagado sob uma muralha) mata você.",
+    "texto": "Reflexiva, quando um golpe levaria você ao limite de morte. Em vez de morrer, você fica 1 PV acima do limite, desmaiado, e depois de uma hora volta a 1 PV e acorda. Uma vez por dia. Só a destruição do corpo (queimado até as cinzas, desfeito, esmagado sob uma muralha) mata você, enquanto o uso do dia durar; gasto o uso, volta a morte comum.",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -7113,7 +7113,7 @@
       "transe"
     ],
     "aliases": [],
-    "texto": "Blindagem contra intrusões e domínios mentais: barra Técnicas de Comando e de Marionete e Efeitos de Fascinação de nível até 4; os de nível 5 e 6 passam.",
+    "texto": "Blindagem contra intrusões e domínios mentais: barra Técnicas de Comando e de Marionete e Efeitos de Fascinação de nível até 4; os de nível 5 e 6 passam. Dura uma cena.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -7605,7 +7605,7 @@
       "postura-fluida"
     ],
     "aliases": [],
-    "texto": "Raspões contra você não causam dano, salvo os de quem tem Técnica de raspão de nível maior que 4.",
+    "texto": "Raspões contra você não causam dano, salvo os de quem tem Técnica de raspão de nível maior que 4. A Guarda anula também o Sangramento dos raspões de nível até 4; o raspão de nível 5 (o Arranhão que Conta) a fura.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
