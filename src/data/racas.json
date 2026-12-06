@@ -157,7 +157,7 @@
     "atributos": {},
     "aparenciaMod": 0,
     "aparenciaUniversal": true,
-    "longevidade": "padrao",
+    "longevidade": "longa",
     "bonusCondicional": [
       {
         "bonus": "+2",
