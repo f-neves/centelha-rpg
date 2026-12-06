@@ -1612,7 +1612,7 @@ do corpo a corpo. As **Proezas de Destreza** ficaram registradas como o lugar da
 5. Preencher `fraquezas` e `resistencias` no bestiário. **Destravado** (a pendência 4 fechou):
    é o maior item pronto para executar hoje.
 6. Revisar as seções 3 e 4 deste documento quando a rolagem por Tradição fechar.
-7. Portar ao site o que já está escrito e parado em doc: **Antecedentes** (14, com XP ×3) e
+7. Portar ao site o que já está escrito e parado em doc: **Antecedentes** (14, sem custo de XP) e
    **Ataques Mentais** (o capítulo; a Defesa Mental já está no motor).
 8. ~~Portar a **seção 5.2**~~ **FEITO em 2026-08-15**: `regras.json →
    arcano.improviso.combinacoes` e o capítulo XV ganharam as três travas, a tabela dos quatro

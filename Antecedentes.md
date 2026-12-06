@@ -58,16 +58,10 @@ Ou seja: um Antecedente acelera **construir a relação**, não ganhar o duelo s
 
 ### Custo e a economia
 
-- **Tudo por XP.** Antecedente é comprado e elevado com XP como o resto da ficha, a **×3 por
-  ponto** (o custo do próximo ponto é o novo valor × 3: sair de 2 para 3 custa 9 XP). Fica entre
-  a perícia secundária (×2) e a primária (×5): é poder de campanha, não de dado, e não compete de
-  igual para igual com atributo (×10) nem Centelha (×15). Na criação, saem do mesmo orçamento de
-  XP do resto do personagem. *(Um orçamento separado só para Antecedentes fica como opção futura,
-  para quem não quiser que eles disputem XP com combate.)*
+- **Não custa XP.** Nenhum dos catorze Antecedentes custa XP (D-385): o Mestre concede e ajusta o nível pela história e pela ficha. É poder de campanha, não de dado.
 - **São voláteis de propósito.** Diferente de um atributo, um Antecedente **pode subir e cair na
   ficção**: o mentor morre, a fortuna queima num naufrágio, a reputação de herói vira infâmia
-  depois de um escândalo. Quando a história tira um Antecedente de você, o XP investido volta como
-  **crédito** para recomprar outro, para você nunca sentir que perdeu pontos por uma decisão do
+  depois de um escândalo. Quando a história tira um Antecedente de você, o que a história tira, a história pode devolver, sem XP no meio, para você nunca sentir que perdeu pontos por uma decisão do
   Mestre. Ganhar Antecedentes novos no jogo (herdar uma fortuna, conquistar um título) é comum e
   não custa XP quando a ficção entrega.
 

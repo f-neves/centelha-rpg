@@ -38,7 +38,7 @@ tabela por mais que algumas semanas.
 | `Acoes_Catalogo.md` | TRABALHO | um dos três docs da frente "ações fora do combate" (lista); citado por `Acoes_Sistema.md`, `Acoes_Texto.md`, `Combate_Referencias.md`, `Pendencias.md` |
 | `Acoes_Sistema.md` | TRABALHO | o mesmo trio (mecânica); mesma teia de citação |
 | `Acoes_Texto.md` | TRABALHO | o mesmo trio (texto/referência); citado pelos outros dois |
-| `Antecedentes.md` | TRABALHO | 14 antecedentes, XP ×3; citado em `Reescala.md`, `Acoes_Sistema.md`, `Acoes_Catalogo.md` |
+| `Antecedentes.md` | TRABALHO | 14 antecedentes, sem custo de XP; citado em `Reescala.md`, `Acoes_Sistema.md`, `Acoes_Catalogo.md` |
 | `Arcano_revisao.md` | TRABALHO | citado por `scripts/gen-elementos.mjs`, `scripts/test-artes-grid.mjs`, `src/lib/artes-3d.ts` (código real) |
 | `Arremesso.md` | TRABALHO | citado por `src/lib/alcance.ts`, `src/data/regras.json` (código real); a régua de arremesso já foi adotada, mas a proposta que este doc registra ainda tem H3/H4 abertos no `Pendencias` |
 | `Arremesso_Fatos.md` | TRABALHO | companheiro do `Arremesso.md`; citado por `arremesso-bench.html` |

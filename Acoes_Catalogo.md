@@ -72,7 +72,7 @@ sucessos. Centelha já tem a margem (total menos Dificuldade) disponível de gra
 pergunta é o que fazer com ela.
 
 **1.4 · Ajuda e ação em grupo.** **FECHADA:** em tarefa divisível os Acúmulos somam; quando não
-se divide, o ajudante rola e dá +2 mais +1d6 por Margem. Ver §3.5.
+se divide, o ajudante rola e dá +2 mais +1d6 por Margem. Ver §3.5. (Regra substituída na rodada 106: o ajudante rola contra metade da Dificuldade e concede +1 a cada 6 pontos acima; ver §3.5.)
 `refs:` `CofD` tem teamwork (o secundário rola e passa sucessos ao primário). `D5` tem group
 check (metade do grupo passando basta). `PF2` tem Aid como reação preparada. `EX2` deixa vago,
 e é uma das lacunas mais sentidas dele. Centelha vai precisar dos dois casos: **somar esforço**

@@ -85,7 +85,7 @@ Cada ponto compra um efeito. A soma dos modificadores tem de **fechar no orçame
 
 ## Catálogo de Equipamento
 
-<p class="muted">Preço <strong>base</strong> (qualidade Comum). Munição vendida em maços. Clique no cabeçalho <strong>Preço</strong> para ordenar.</p>
+<p class="muted">Preço <strong>base</strong> (qualidade Comum). Flechas e Virotes são vendidos em maços de 10; o preço dos demais itens, a Adaga de Arremesso e a Plumbata inclusive, é o de uma unidade. Clique no cabeçalho <strong>Preço</strong> para ordenar.</p>
 
 O machado custa de metade a três quartos da espada do mesmo tamanho: a espada pede mais técnica, mais trabalho e metal melhor. Quanto menor o machado, mais perto da metade.
 

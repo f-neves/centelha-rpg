@@ -2392,6 +2392,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T141; prompt 232-decisoes; pergunta 47d, lote 11.
 - Estado: aplicada no ramo `decisoes-proezas-6`. A V-1e-D33 (dos documentos, sem linha em `docs/pendencias`) fecha. Nomes provisórios na pendência D27.
 
+### D-505 · Lote de texto: seis pendências FAZER fechadas com decisão já registrada ou pelo Princípio do Mestre [tags: texto, acoes, oficios, antecedentes, relacoes-sociais, g27, g34, g23, g35, g42, e7, e12, d-087]
+- Data: 2026-12-05
+- Decisão (coordenador, a partir da triagem da Executora de 05/12/2026): aplicar as frases já registradas (D-393, G27; D-395, G34) e consertos de texto que não mudam número nem regra (D-087).
+- Contexto: G27, a frase da D-393 em `acoes-oficio-e-mundo.md`, abaixo da tabela de fabricação. G34, a frase da D-395 em `acoes-e-sistema.md` ("Numa ação indivisível que se estende por intervalos (a cirurgia longa, a aula), o ajudante pode usar a média dele..."). G42, a frase acima do catálogo em `custo-qualidade-e-equipamento.md`: Flechas e Virotes em maços de 10, os demais por unidade. G23, só a escada de intervalos do capítulo ("a sela e o arreio" no lugar de "forjar a espada" na linha Semana); fica PARCIAL, com o exemplo do §3.3 de `Acoes_Sistema.md` pendente da conta do §7. G35, nota em `Acoes_Catalogo.md`. E7, alternativa: os dois exemplos Nêmesis de `relacoes-sociais.md` abrem com "Numa campanha em que Lírio a ofendeu" (nome de personagem é lore do autor, nenhum nome novo). E12, os documentos versionados sem custo de XP em Antecedente (`Antecedentes.md`, `docs/MAPA.md`, `Arcano_revisao.md`, D-385); o arquivo `lore/economia/etapas-abc/revisao-economica-etapas-abc.md` é ignorado pelo git e não foi tocado. Ficam fora: G30 (muda quando o braçal soma, é regra) e G43 (nome do autor).
+- Origem: `tmp/ponte/para-decisoes/executora-triagem-fazer-texto-0512.md`; pedido do Arquiteto de 05/12/2026.
+- Estado: aplicada no ramo `texto-fazer-0512`. Nenhum número do motor, da ficha ou do Grid muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
