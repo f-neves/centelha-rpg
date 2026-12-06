@@ -19,6 +19,6 @@ for(const nome of fs.readdirSync(pasta).filter(n=>n.endsWith('.json'))){
 }
 const exemplo=JSON.parse(fs.readFileSync(path.join(pasta,'lobisomem.json'),'utf8'));
 for(const ruim of [-.5,Infinity,NaN]){const teste={...exemplo,deslocamento:{terra:{batalha:ruim}}};if(criaturaNovaSchema.safeParse(teste).success)falhas.push('aceitou velocidade inválida '+ruim)}
-if(conferidas!==326||valores.size<5)falhas.push('cobertura ou variedade insuficiente: '+conferidas+' / '+valores.size);
+if(conferidas!==333||valores.size<5)falhas.push('cobertura ou variedade insuficiente: '+conferidas+' / '+valores.size);
 if(falhas.length){console.error(falhas.slice(0,15).join('\n'));process.exit(1)}
 console.log('✓ Deslocamento: '+conferidas+' fontes, três velocidades declaradas, '+valores.size+' passos distintos');
