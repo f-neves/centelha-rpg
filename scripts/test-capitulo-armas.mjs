@@ -1406,7 +1406,7 @@ function conferirTermos(T) {
   }
   if (!T.calc.includes('<option value="pericia">Habilidade (Dificuldade)</option>') || !T.calc.includes('`Habilidade: Dificuldade ${des(r.dificuldade!)}') || !T.calc.includes("'a Habilidade' : 'o confronto'")) f.push('CalculadoraRecompensa.astro: faltam os três "Habilidade" (opção, linha e o maior dos dois)');
   if (!T.custo.includes('**Trabalho de Habilidade** (investigar, roubar, invadir, entregar)')) f.push('custo-servicos.md: falta "Trabalho de Habilidade"');
-  if (!T.coracao.includes('ela sustenta ataque, Defesa, Habilidade e o bestiário inteiro')) f.push('coracao-do-sistema.md: falta "Habilidade" na frase da fórmula');
+  if (!T.coracao.includes('que sustenta ataque, Defesa, Habilidade e o bestiário inteiro')) f.push('coracao-do-sistema.md: falta "Habilidade" na frase da fórmula');
   return f;
 }
 {
