@@ -23,14 +23,14 @@
   },
   {
     "id": "gambeson",
-    "nome": "Gambeson (acolchoado)",
+    "nome": "Gibão acolchoado",
     "tipo": "armadura",
     "preco": {
       "pc": 140
     },
     "peso": 3.5,
     "acesso": 9,
-    "descricao": "O que quase todo mundo vestia. Vinte a trinta camadas de linho. Bom contra corte e a melhor camada leve contra impacto; ponta passa fácil (Nível 0). Base sob qualquer outra armadura.",
+    "descricao": "O que quase todo mundo vestia (também dito gambeson). Vinte a trinta camadas de linho. Bom contra corte e a melhor camada leve contra impacto; ponta passa fácil (Nível 0). Base sob qualquer outra armadura.",
     "tags": [],
     "arma": null,
     "armadura": {
@@ -98,7 +98,7 @@
   },
   {
     "id": "brigandina",
-    "nome": "Brigandina sobre malha / coat of plates",
+    "nome": "Brigandina sobre malha",
     "tipo": "armadura",
     "preco": {
       "pc": 1600

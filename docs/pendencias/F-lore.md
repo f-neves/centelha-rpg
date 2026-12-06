@@ -33,7 +33,7 @@ Detalhe em `lore/Lore_Centelha.md` §7 e §8. Nada de lore foi ao site ainda.
   Sai daí: as quatro soleiras são as quatro noites de escuro total, nunca há tripla lua cheia,
   eclipse total só nos equinócios, trânsito da terceira só nos solstícios, e maré máxima de 48 em
   48 dias. Nenhuma lua pode ter período de anos, então evento geracional só vem da história.
-- [x] **~~F10 · [AUTOR-REGRA] A moeda mecânica das datas afinadas.~~ DECIDIDA (T121, D-492), em 2026-12-04, só na parte mecânica: +1 de desconto de Mana na noite fina, −1 no véu grosso, +1 a mais na cicatriz do tema (texto em /artes/regras); os nomes das datas seguem com o lore, e o teto +2 da T26 não foi dito:** O grau de afinamento existe, falta o
+- [x] **~~F10 · [AUTOR-REGRA] A moeda mecânica das datas afinadas.~~ DECIDIDA (T121, D-492), em 2026-12-04, só na parte mecânica: +1 de desconto de Mana na noite fina, −1 no véu grosso, +1 a mais na cicatriz do tema (texto em /artes/regras); os nomes das datas seguem com o lore, e o teto +2 da T26 foi dito depois (autor, 06/12/2026: "Teto próprio, acima da fonte"; D-510):** O grau de afinamento existe, falta o
   número: +1d6 por grau (a moeda de Resistir & Desgaste invertida), um degrau de Dificuldade a
   menos, recurso (Centelha e Energia rendendo mais), ou nada além de ficção e frequência de
   encontros. Decidido que a regra é **leve**. Detalhe na §9.7.

@@ -203,13 +203,13 @@ A **Penalidade** incide nas ações físicas. O efeito da armadura no **Quase-Ac
 | Armadura | Classe | Impacto | Corte | Perfuração (Nível) | Penalidade |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Nenhuma | — | 0 | 0 | 0 / N 0 | 0 |
-| Gambeson | leve | 3 | 4 | 1 / N 0 | −1 |
+| Gibão acolchoado | leve | 3 | 4 | 1 / N 0 | −1 |
 | Couro endurecido | leve | 2 | 2 | 1 / N 1 | −1 |
 | Peitoral | leve | 3 | 3 | 1 / N 1 | −1 |
 | Camisa de malha | leve | 1 | 5 | 1 / N 1 | −1 |
 | Cota de malha | média | 1 | 6 | 1 / N 1 | −2 |
 | Brigandina sobre malha | média | 4 | 6 | 3 / N 1 | −2 |
-| Brigandina sem malha | leve | 4 | 5 | 2 / N 0 | −1 |
+| Brigandina | leve | 4 | 5 | 2 / N 0 | −1 |
 | Lamelar | média | 3 | 6 | 3 / N 1 | −2 |
 | Peitoral reforçado | pesada | 4 | 7 | 2 / N 1 | −2 |
 | Placa articulada | pesada | 4 | 8 | 3 / N 2 | −2 |
@@ -224,7 +224,7 @@ A **Penalidade** incide nas ações físicas. O efeito da armadura no **Quase-Ac
 
 <p class="muted"><strong>Empilhar:</strong> dá para vestir mais de uma peça (gambeson sob malha, p.ex.): vale a <strong>maior Absorção de cada categoria</strong>, o <strong>maior Nível</strong> (a Resistência à Perfuração NUNCA soma) e a <strong>soma das Penalidades</strong>. A placa te torna um tanque, mas mais fácil de acertar e furtivo péssimo. Armadura não reduz o Bloqueio diretamente, mas a Penalidade dela, sim.</p>
 
-<p class="muted"><strong>Brigandina sem malha.</strong> Placas pequenas rebitadas em tecido. Ponto fraco nas frestas: a ponta fina acha o vão. Pesa 9 kg, custa 680 pc, tem acesso 6 e é peça leve (Bônus de Quase-Acerto +1, Redução 1). A <strong>Brigandina sobre malha</strong>, a do catálogo de preços (1.600 pc, 16 kg, classe média), já vem com a camisa de malha por baixo. A Brigandina sem malha vestida sobre a Camisa de malha é a Brigandina sobre malha: use a linha dela, e não a conta do Empilhar. A malha fecha as frestas das placas.</p>
+<p class="muted"><strong>Brigandina.</strong> Placas pequenas, sem malha por baixo rebitadas em tecido. Ponto fraco nas frestas: a ponta fina acha o vão. Pesa 9 kg, custa 680 pc, tem acesso 6 e é peça leve (Bônus de Quase-Acerto +1, Redução 1). A <strong>Brigandina sobre malha</strong>, a do catálogo de preços (1.600 pc, 16 kg, classe média), já vem com a camisa de malha por baixo. A Brigandina vestida sobre a Camisa de malha é a Brigandina sobre malha: use a linha dela, e não a conta do Empilhar. A malha fecha as frestas das placas.</p>
 
 ## Escudos
 

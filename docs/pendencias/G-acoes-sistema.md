@@ -278,7 +278,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   de estações). O critério não depende do ofício da linha." Fica em aberto, no relato da rodada 106
   (`106-executora.md`), que o material também herda e, somado a uma oficina boa, faz o braçal somar.
   As linhas citadas neste item são do texto de antes da decisão (`5407b38`).
-- [ ] **G30 · [FAZER] O braçal soma com material bom.** Levantado em 24/09/2026, no relato da
+- [x] **~~G30 · [FAZER] O braçal soma com material bom.~~ DECIDIDA (autor, 06/12/2026: "Acrescentar com material corrente"; D-510), aplicada em 06/12/2026:** `acoes-oficio-e-mundo.md` passa a dizer "em nenhuma oficina com material corrente"; a regra da G29 segue. Nenhum número mudou. Levantado em 24/09/2026, no relato da
   rodada 106 e confirmado pela Revisora (`dc3e6ac`). A condução herda oficina e material (decisão da
   G29), e com material selecionado ou excepcional numa oficina boa o braçal passa a somar (2 ou 4 por
   intervalo). O texto diz "em nenhuma oficina", o que só vale com material corrente
@@ -356,7 +356,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   - **Nota de 10/10/2026 (D-085): os Dardos saem do catálogo e a Plumbata (35 pc, definitivo) ocupa o lugar
     deles.** O item perde o objeto para os Dardos e segue valendo para a Adaga de Arremesso (e para a Plumbata,
     que também é munição).
-- [ ] **G43 · [FAZER] Dois nomes de armadura ainda de trabalho.** Levantado em 25/09/2026, no resíduo
+- [x] **~~G43 · [FAZER] Dois nomes de armadura ainda de trabalho.~~ DECIDIDA (autor, 06/12/2026: "Gibão acolchoado" e "Brigandina sobre malha"; D-510), aplicada em 06/12/2026:** em `armaduras.json` só o `nome` mudou (os ids `gambeson` e `brigandina` ficam; o gambeson aparece como "também dito gambeson" na descrição, porque o catálogo não tem campo de apelido); o catálogo gerado, o capítulo e o aviso "Provisório" de `custo-qualidade-e-equipamento.md` acompanham, e a peça sem malha do capítulo passa a se chamar "Brigandina", sem tocar em número. Levantado em 25/09/2026, no resíduo
   do CORRIGE da rodada 107 (`ae1c526`). O catálogo mostra "Gambeson (acolchoado)" e "Brigandina / coat
   of plates" (`custo-de-servico-e-itens.md:192`, `:194`), que vêm do `nome` no `armaduras.json`, e o
   aviso "Provisório" (`:10`) passou a dizer isso em vez de afirmar que todos os nomes foram traduzidos.
