@@ -176,7 +176,7 @@ const comb=fs.readFileSync('src/content/chapters/combate.md','utf8');const inv=c
 assert.match(inv,/\| \*\*Preparo investindo\*\* \|[^\n]*\| a Força \*\*mais uma vez\*\*, sem dado a mais \|/,'a tabela da Investida dá a Força mais uma vez, sem o +1d6 (P20-b)');
 assert.match(inv,/A Força a mais é da ação de Investida, e não do golpe/);assert.match(inv,/de \*\*× 1 para × 2\*\*/);assert.match(inv,/de \*\*× 2 para × 3\*\*/);assert.match(inv,/o personagem e para a criatura/);assert.ok(!/Força em dobro|Força \*\*× 2\*\* \|/.test(inv),'sobrou a regra da V1 sem a P20');
 const R=JSON.parse(fs.readFileSync('src/data/regras.json','utf8'));assert.match(R.combate.movimento.investida.texto,/Força mais uma vez/);assert.equal(R.combate.movimento.investida.forcaExtra,1);
-const best=fs.readFileSync('src/pages/bestiario.astro','utf8');const dano=best.split('<span class="lbl">Dano</span>')[1].split('</div>')[0];
+const best=fs.readFileSync('src/pages/bestiario/guia.astro','utf8');const dano=best.split('<span class="lbl">Dano</span>')[1].split('</div>')[0];
 assert.match(dano,/ação de <a [^>]*#investida'\}>Investida<\/a>/);assert.match(dano,/de × 2 para × 3 com a arma de duas mãos/);assert.match(dano,/cauda que varre com o giro do corpo inteiro/);assert.ok(!/usam sempre <strong>uma vez a Força/.test(dano),'sobrou a frase de antes');
 });
 // P20 (D-269): a Investida soma a Força mais uma vez no dano, com o +1d6, para o personagem e para a criatura; o
@@ -212,7 +212,7 @@ cases.set('parecer-V3', async () => {
 const comb=fs.readFileSync('src/content/chapters/combate.md','utf8');assert.match(comb,/<span id="contra-area"><\/span>\*\*Contra área, a saída é sair\.\*\*/);
 const area=comb.split('<span id="contra-area">')[1].split('\n## ')[0];assert.match(area,/\*\*O sopro das criaturas é área, e segue esta regra\.\*\*/);assert.match(area,/Destreza \+ Esquiva/);
 assert.match(fs.readFileSync('src/data/regras.json','utf8'),/"jogada": "Destreza \+ Esquiva",\s*"jogadaParado"/,'a jogada do livro é a do regras.json (área, desvio)');
-const best=fs.readFileSync('src/pages/bestiario.astro','utf8');const s=best.split('<span class="lbl">Sopro e área</span>')[1]?.split('</div>')[0];assert.ok(s,'falta o callout do sopro no cabeçalho');
+const best=fs.readFileSync('src/pages/bestiario/guia.astro','utf8');const s=best.split('<span class="lbl">Sopro e área</span>')[1]?.split('</div>')[0];assert.ok(s,'falta o callout do sopro no cabeçalho');
 assert.match(s,/#contra-area'\}>Contra área, a saída é sair<\/a>/);assert.match(s,/5 \+ 5 × os metros/);assert.ok(!/contra a jogada do sopro/.test(s));
 });
 // V4 (decisão 80 do autor, D-234): a Vida da criatura vem da massa; a do personagem, do Tamanho da raça; a massa padrão
@@ -346,7 +346,7 @@ cases.set('P20-b', async () => {
 const R=JSON.parse(fs.readFileSync('src/data/regras.json','utf8')).combate.movimento.investida;assert.ok(!('danoDados' in R),'regras.json ainda tem o danoDados da Investida');assert.equal(R.forcaExtra,1);assert.ok(!/d6/.test(R.texto),R.texto);
 const C=JSON.parse(fs.readFileSync('src/data/condicoes.json','utf8')).lista.find(c=>c.id==='investindo');assert.ok(!/d6/.test(C.nota),C.nota);
 const comb=fs.readFileSync('src/content/chapters/combate.md','utf8');const inv=comb.split('### Investida')[1].split('\n### ')[0];assert.ok(!/d6/.test(inv),'o livro ainda diz dado na Investida');assert.match(inv,/martelo[^<]*cai com a Força <strong>× 3<\/strong> em vez de × 2/);
-const best=fs.readFileSync('src/pages/bestiario.astro','utf8').split('<span class="lbl">Dano</span>')[1].split('</div>')[0];assert.ok(!/d6/.test(best),'callout Dano do bestiário');
+const best=fs.readFileSync('src/pages/bestiario/guia.astro','utf8').split('<span class="lbl">Dano</span>')[1].split('</div>')[0];assert.ok(!/d6/.test(best),'callout Dano do bestiário');
 const T=await carregarTS('src/lib/combate-tempo.ts');const mi=T.MODOS_MOV.find(m=>m.id==='investida');assert.ok(!/d6/.test(mi.nota),mi.nota);assert.match(mi.nota,/Força mais uma vez/);
 const grid=fs.readFileSync('src/pages/mesa/grid.astro','utf8');assert.ok(!/INVESTIDA\.danoDados/.test(grid),'o Grid ainda lê o danoDados da Investida');assert.match(grid,/\? \{ dados: 0, flat: ra\?\.forcaInvestida \?\? 0 \}/);
 const mon=JSON.parse(fs.readFileSync('src/data/monsters.json','utf8'));const todas=mon.flatMap(m=>m.habilidadesEspeciais.filter(h=>h.regra==='investida').map(h=>[m.id,h.descricao]));assert.equal(todas.length,30); // 37 antes do lote r-retidas-06-11 (L20, D-355; a conta no P20)
