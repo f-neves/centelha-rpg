@@ -66645,7 +66645,7 @@
      "nivelPerfuracao": 0,
      "acerto": 0,
      "bloqueiaComoArma": null,
-     "justificativa": "Pancada de vento do Elemental Pequeno na classe do tamanho: Média (Velocidade 6), 1d6, Força × 1; interpolada, a conferir. Jogada: Força 4 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
+     "justificativa": "Pancada de vento do Elemental Pequeno na classe do tamanho: Média (Velocidade 6), 1d6, Força × 1; interpolada, a conferir. Jogada, pela Destreza (o maior entre Força e Destreza, D-208 e D-258): Destreza 6 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
     }
    ],
    "habilidadesEspeciais": [
@@ -66892,7 +66892,7 @@
    ]
   },
   "justificativaDosAtaques": {
-   "Pancada de vento": "Pancada de vento do Elemental Pequeno na classe do tamanho: Média (Velocidade 6), 1d6, Força × 1; interpolada, a conferir. Jogada: Força 4 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
+   "Pancada de vento": "Pancada de vento do Elemental Pequeno na classe do tamanho: Média (Velocidade 6), 1d6, Força × 1; interpolada, a conferir. Jogada, pela Destreza (o maior entre Força e Destreza, D-208 e D-258): Destreza 6 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
   },
   "habilidadesEspeciais": [
    {
@@ -67692,7 +67692,7 @@
      "nivelPerfuracao": null,
      "acerto": 0,
      "bloqueiaComoArma": null,
-     "justificativa": "Pancada flamejante do Elemental Pequeno na classe do tamanho: Pesada (Velocidade 7, D-241), 2d6, Força × 1; interpolada, a conferir. Jogada: Força 4 + Briga 5 + 2 × o menor entre Centelha 3 e Briga 5 (6)"
+     "justificativa": "Pancada flamejante do Elemental Pequeno na classe do tamanho: Pesada (Velocidade 7, D-241), 2d6, Força × 1; interpolada, a conferir. Jogada, pela Destreza (o maior entre Força e Destreza, D-208 e D-258): Destreza 6 + Briga 5 + 2 × o menor entre Centelha 3 e Briga 5 (6)"
     }
    ],
    "habilidadesEspeciais": [
@@ -67924,7 +67924,7 @@
    ]
   },
   "justificativaDosAtaques": {
-   "Pancada flamejante": "Pancada flamejante do Elemental Pequeno na classe do tamanho: Pesada (Velocidade 7, D-241), 2d6, Força × 1; interpolada, a conferir. Jogada: Força 4 + Briga 5 + 2 × o menor entre Centelha 3 e Briga 5 (6)"
+   "Pancada flamejante": "Pancada flamejante do Elemental Pequeno na classe do tamanho: Pesada (Velocidade 7, D-241), 2d6, Força × 1; interpolada, a conferir. Jogada, pela Destreza (o maior entre Força e Destreza, D-208 e D-258): Destreza 6 + Briga 5 + 2 × o menor entre Centelha 3 e Briga 5 (6)"
   },
   "habilidadesEspeciais": [
    {
@@ -68161,7 +68161,7 @@
      "nivelPerfuracao": null,
      "acerto": 0,
      "bloqueiaComoArma": null,
-     "justificativa": "Pancada flamejante do Elemental Pequeno na classe do tamanho: Média (Velocidade 6), 1d6, Força × 1; interpolada, a conferir. Jogada: Força 2 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
+     "justificativa": "Pancada flamejante do Elemental Pequeno na classe do tamanho: Média (Velocidade 6), 1d6, Força × 1; interpolada, a conferir. Jogada, pela Destreza (o maior entre Força e Destreza, D-208 e D-258): Destreza 4 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
     }
    ],
    "habilidadesEspeciais": [
@@ -68393,7 +68393,7 @@
    ]
   },
   "justificativaDosAtaques": {
-   "Pancada flamejante": "Pancada flamejante do Elemental Pequeno na classe do tamanho: Média (Velocidade 6), 1d6, Força × 1; interpolada, a conferir. Jogada: Força 2 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
+   "Pancada flamejante": "Pancada flamejante do Elemental Pequeno na classe do tamanho: Média (Velocidade 6), 1d6, Força × 1; interpolada, a conferir. Jogada, pela Destreza (o maior entre Força e Destreza, D-208 e D-258): Destreza 4 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
   },
   "habilidadesEspeciais": [
    {

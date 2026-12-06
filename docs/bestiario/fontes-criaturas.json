@@ -2211,7 +2211,7 @@
     "pericias": [
       "Atletismo 2"
     ],
-    "nota": "Ser de pura terra: Centelha 2. Corrigido ao SRD do Pathfinder 1e em 06/12/2026 (D-511): Str 24 (era 26), Con 17 (era 21), 20 ft com escavação 20 ft (era 30 ft); AC 18, hp 68, 2 slams +14 (2d6+7), DR 5/—.",
+    "nota": "Ser de pura terra: Centelha 2. Corrigido ao SRD do Pathfinder 1e em 06/12/2026 (D-511): Str 24 (era 26), Con 17 (era 21), 20 ft com escavação 20 ft (era 30 ft); AC 18, hp 68, 2 slams +14 (2d6+7), DR 5/nenhum.",
     "deslocamento": {
       "ft": 20,
       "origem": "fonte"
