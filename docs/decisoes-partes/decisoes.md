@@ -2432,9 +2432,9 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 ### D-513 · A longevidade do Meio-Elfo e a marca "sem regra ainda" à vista na ficha da criatura [tags: racas, meio-elfo, bestiario, interface, k25, p33, leitora]
 - Data: 2026-12-06
 - Decisão (autor, 06/12/2026, "a opção recomendada"): K-25, o texto vale: o Meio-Elfo vive até 200 anos (`racas.md`), e `racas.json` passa de `longevidade: "padrao"` para `"longa"` (nenhum código lê o campo; conferido em `src/`). P-33: a ficha da criatura marca "sem regra ainda" nos poderes de classe `sem regra ainda`.
-- Contexto: a ficha já escrevia " (sem regra ainda)" em texto corrido no fim do poder (76 ocorrências no `/bestiario` gerado, para os 66 poderes das 56 criaturas e as formas); passou a ser uma etiqueta à vista (`<span class="sem-regra">`, borda tracejada e dica "Este poder ainda não tem regra escrita: o Mestre decide como ele funciona."), em `BestaCard.astro` e em `bestiario.astro`. Nenhum dado de criatura mudou, e nenhum poder foi escondido.
+- Contexto: a ficha já escrevia " (sem regra ainda)" em texto corrido no fim do poder (76 ocorrências no `/bestiario` gerado, para os 66 poderes das 56 criaturas e as formas); passou a ser uma etiqueta à vista (`<span class="sem-regra">`, borda tracejada e dica "Este poder ainda não tem regra escrita: o Mestre decide como ele funciona."), em `BestaCard.astro`, `FormaCriatura.astro` e `bestiario.astro`. Nenhum dado de criatura mudou, e nenhum poder foi escondido.
 - Origem: segunda leitura da Leitora-novata (K-25, P-33), resposta do autor ao Arquiteto, 06/12/2026.
-- Estado: aplicada no ramo `dados-autor-0612`. Só a interface do Bestiário muda; a etiqueta aparece também na mesa onde a ficha é a mesma, sem estilo próprio lá.
+- Estado: aplicada no ramo `dados-autor-0612`. Só a interface do Bestiário muda: a etiqueta está em `BestaCard.astro` e em `FormaCriatura.astro` (os poderes e os Sentidos, na ficha principal e nas formas), as duas lidas pela página `/bestiario/`; a mesa tem outros renderizadores e não foi tocada.
 
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04

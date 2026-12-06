@@ -206,7 +206,7 @@ const artesDe = (x: any) => [...new Set((x.poderes || []).filter((p: any) => p.t
           )}
 
           {(i.comoLuta || []).length > 0 && <><h4>Como luta</h4><ul>{i.comoLuta.map((x:any)=><li><b>{x.nome}:</b> {x.texto}</li>)}</ul></>}
-          {(i.sentidos || []).length > 0 && <><h4>Sentidos</h4><ul>{i.sentidos.map((x:any)=><li><b>{x.nome}:</b> {x.descricao}{x.classe ? ' ('+x.classe+')' : ''}</li>)}</ul></>}
+          {(i.sentidos || []).length > 0 && <><h4>Sentidos</h4><ul>{i.sentidos.map((x:any)=><li><b>{x.nome}:</b> {x.descricao}{x.classe === 'sem regra ainda' ? <> <span class="sem-regra" title="Este poder ainda não tem regra escrita: o Mestre decide como ele funciona.">sem regra ainda</span></> : x.classe ? ' ('+x.classe+')' : ''}</li>)}</ul></>}
           </section>
           {(i.formas || []).map((forma:any)=><FormaCriatura forma={forma}/>)}
           {(
