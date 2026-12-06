@@ -57,14 +57,14 @@ está na seção 3.
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 21 | 12 | 0 | 9 | 1 | 7 | 1 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 49 | 20 | 1 | 28 | 10 | 9 | 1 | 0 | 0 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 49 | 19 | 1 | 29 | 9 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 51 | 43 | 0 | 8 | 0 | 38 | 0 | 5 | 0 | 0 |
-| | **Total** | | **473** | **223** | **4** | **246** | **38** | **115** | **15** | **6** | **28** | **25** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 52 | 44 | 0 | 8 | 0 | 39 | 0 | 5 | 0 | 0 |
+| | **Total** | | **474** | **223** | **4** | **247** | **37** | **116** | **15** | **6** | **28** | **25** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 78 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 42). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 79 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 43). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -484,12 +484,11 @@ Fechados (9): J1, J11, J12, J14, J15, J16, J10, J4, J5.
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
 | K43 | aberto | DECIDIR | O Interpor de quem está livre não foi escrito (T92) (04/12/2026, prompt 235). |
 | K44 | aberto | DECIDIR | O Interpor sem teste e sem escudo é forte (T92) (04/12/2026, prompt 235). |
-| K45 | aberto | DECIDIR | Os Efeitos de Arte que empurram seguem no interino (T94) (04/12/2026, prompt 235). |
 | K46 | aberto | DECIDIR | O espelho somado ao teste do golpe no Preparo pesa contra conjurador cercado (T89 e T62) (04/12/2026, prompt … |
 | K47 | aberto | DECIDIR | A Rajada dos Punhos Temperados fica escrita na própria Técnica? (D-497, Leitora 04/12, 06/12/2026). |
 | K48 | aberto | DECIDIR | A Rajada de Punhos é de um Punho só ou alterna as mãos? (D-083, Leitora 04/12, 06/12/2026). |
 
-Fechados (28): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K33, K34, K36.
+Fechados (29): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K33, K34, K36, K45.
 
 ### L · Simulação em massa e as oito regras novas do Simultâneo
 
@@ -588,6 +587,7 @@ Fechados (64): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, 
 | N50 | aberto, FRENTE RUST | FAZER | A Brigandina sem malha no dado: o livro tem a peça, o `armaduras.json` não (T112, D-475, 04/12/2026). |
 | N51 | aberto, FRENTE RUST | FAZER | O estado Em pânico no painel e no Grid (T116, D-481, 04/12/2026). |
 | N52 | aberto, FRENTE RUST | FAZER | O Grid novo lê o teto da Explosão e as regiões que o livro moveu (T125, T126, T127, 04/12/2026). |
+| N53 | aberto, FRENTE RUST | FAZER | O empurrado em linha por Arte no Grid (K45, D-507, 06/12/2026). |
 
 Fechados (8): N9, N11, N12, N15, N26, N33, N34, N44.
 

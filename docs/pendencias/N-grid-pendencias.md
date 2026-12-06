@@ -339,3 +339,6 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
   - **Quatro de aura que viraram zona (T126, D-494):** Dia, Noite, Devorar a Luz e A Mata Levanta declaram `forma: aura` no bloco `grid` e o Grid de hoje os desenha como aura que anda com o corpo; o livro diz Explosão nascida onde quem conjura está e parada ali.
   - **Arena inteira (T127, D-495):** Inverno e Semear o Ermo têm `grid.arenaInteira` verdadeiro; o livro diz Explosão do grau (8 m no grau 6) e o tamanho de paisagem com o Mestre.
   - Nada foi mexido no Grid (T21). O livro manda (T49).
+- [ ] **N53 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O empurrado em linha por Arte no Grid (K45, D-507, 06/12/2026).**
+  - O livro diz: quando um Efeito de Arte que empurra atira um corpo contra outro, quem resiste testa Força + Briga contra 10 × (massa de quem voa ÷ massa de quem resiste) + 2 por metro que faltava; empate falha; passou, o alvo segura e quem voa para ali; falhou, o alvo é empurrado junto e a distância que faltava continua para os dois; razão acima de 4, ninguém segura.
+  - O Grid de hoje: o corpo atirado bate e cai uma casa antes (o interino da D-456), sem teste. Nada foi mexido no Grid (T21). O livro manda (T49).
