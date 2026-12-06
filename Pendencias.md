@@ -50,7 +50,7 @@ está na seção 3.
 | A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 15 | 0 | 25 | 7 | 6 | 2 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 41 | 22 | 1 | 18 | 4 | 13 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 30 | 10 | 0 | 20 | 3 | 0 | 0 | 0 | 0 | 7 |
+| D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 8 | 0 | 20 | 1 | 0 | 0 | 0 | 0 | 7 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 4 | 0 | 10 | 2 | 2 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
 | G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 87 | 27 | 1 | 59 | 6 | 17 | 1 | 0 | 0 | 4 |
@@ -60,7 +60,7 @@ está na seção 3.
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 49 | 16 | 1 | 32 | 6 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **479** | **216** | **5** | **258** | **31** | **116** | **15** | **6** | **28** | **25** |
+| | **Total** | | **477** | **214** | **5** | **258** | **29** | **116** | **15** | **6** | **28** | **25** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -69,8 +69,6 @@ está na seção 3.
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
 - `A-arcano-artes.md`: a sigla **A22** aparece 2 vezes (fechado · fechado)
-- `D-proezas-tecnicas.md`: a sigla **D27** aparece 2 vezes (fechado · aberto)
-- `D-proezas-tecnicas.md`: a sigla **D28** aparece 2 vezes (aberto · fechado)
 - `G-acoes-sistema.md`: item sem sigla, "As cinco físicas de toda sessão." (fechado)
 - `J-infraestrutura.md`: item sem sigla, "A linha de fechamento do `test-grid` é texto fixo · [DECIDIR]" (aberto)
 - `K-combate-linha-do-tempo.md`: a sigla **K36** aparece 2 vezes (fechado · aberto)
@@ -348,8 +346,6 @@ Fechados (2): C2, C4.
 | D19 | aberto, ADIADO |  | Orçamento de XP da criação (R54). |
 | D21 | aberto, ADIADO | DECIDIR | A ficha não calcula a Rajada nem a Investida com Técnica: o Frenesi (C20) e a Investida Devastadora (C21) … |
 | D24 | aberto, ADIADO | ESPERA: | A lista da recalibração: oito Técnicas fortes e três Efeitos (T129, D-490, 04/12/2026). |
-| D28 | aberto | DECIDIR | Com o raspão inoculando sempre, a lâmina envenenada pede dose menor ou custo maior? (D26, D-506, 06/12/2026). |
-| D27 | aberto | DECIDIR | Os nomes provisórios das seis Técnicas novas da Sentinela e do Nível de Perfuração (T139 e T141, D-502 e … |
 
 Fechados (20): D1, D2, D4, D5, D7, D8, D9, D10, D11, D12, D13, D16, D18, D20, D22, D23, D25, D26, D27, D28.
 
