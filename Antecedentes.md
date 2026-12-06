@@ -240,7 +240,7 @@ sobrenatural. Cada relíquia é nomeada; o nível mede a potência.
 
 **Amarra com:** equipamento e Arcano. Uma Relíquia pode conceder uma Arte ou uma Proeza que o
 portador não teria, dentro do nível. **Pode ser roubada ou quebrada** (é volátil por natureza):
-por isso o XP volta como crédito se ela se perde.
+por isso o Mestre pode devolver outra, pela história, se ela se perde.
 
 ### 9. Refúgio · Nomeado
 
@@ -295,7 +295,7 @@ de quem ou do que ele atinge.
 
 **Amarra com:** o Combate Social (munição para as abordagens de Ruptura, Chantagem e Ameaça) e a
 Proeza Teia. **É meio consumível:** usar um segredo a fundo costuma gastá-lo (uma vez revelado ou
-cobrado, perde a força). O XP volta como crédito quando queima.
+cobrado, perde a força). Quando queima, o Mestre ajusta o nível pela história.
 
 ### 12. Fé · Único (ou Nomeado, se houver mais de um culto)
 
@@ -350,7 +350,7 @@ Cada dívida é nomeada por quem deve. O nível mede o tamanho do que pode ser c
 | **6** | Um favor que a arruína: ela dá tudo o que tem por você, uma única vez, e fica em ruínas. |
 
 **Amarra com:** a Régua (é um pico de capital que você gasta de uma vez, sem construir vínculo);
-resolve uma cena e acaba. O XP volta como crédito quando a dívida é cobrada.
+resolve uma cena e acaba. Quando a dívida é cobrada, o Mestre ajusta o nível pela história.
 
 ---
 
@@ -363,11 +363,11 @@ resolve uma cena e acaba. O XP volta como crédito quando a dívida é cobrada.
 > como Únicos, contra o que as seções das duas dizem (a de Posição afirma "cada instituição é uma
 > instância" e dá exemplo com duas), e chamava o **Aliado Animal** de "Familiar", nome que não
 > aparece em nenhum outro lugar. As seções é que valem, e o `antecedentes.json` saiu delas.
-- **Custo:** tudo por XP, **×3 por ponto**, na criação e em jogo (mesmo orçamento do resto). Teto
+- **Custo:** nenhum XP (D-385); o Mestre concede e ajusta o nível pela história e pela ficha. Teto
   3 na criação para Recursos e Relíquia.
 - **Bônus na jogada:** Aparência é geral (toda jogada social); Firula normal em qualquer jogada;
   bônus situacionais de Antecedente só movem a Régua de Relação, somando até +6.
-- **Voláteis:** sobem e caem na ficção; XP perdido volta como crédito.
+- **Voláteis:** sobem e caem na ficção; o Mestre concede e ajusta, sem XP no meio.
 - **Pessoas** (Aliados, Contatos, Mentor, Séquito, Fé) vivem na **Régua de Relação** e podem
   esfriar se maltratadas. **Reputação** dá modificador social direcional. **Segredo** e **Dívida**
   são meio consumíveis. **Relíquia** e **Aliado Animal** têm ficha/stat block por nível.
