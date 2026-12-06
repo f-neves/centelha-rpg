@@ -170,7 +170,7 @@
       "borrao"
     ],
     "aliases": [],
-    "texto": "1× a cada 6 Ticks, faça um **ataque extra** que ocupa só o Tick do Golpe, sem Preparo nem Recuperação: golpe antes que percebam. Continua sendo a ação extra da cota.",
+    "texto": "1× a cada 6 Ticks, faça um **ataque extra** que ocupa só o Tick do Golpe, sem Preparo nem Recuperação: golpe antes que percebam. Continua sendo a ação extra da cota (uma a cada 6 Ticks, Cap. IX).",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -227,7 +227,7 @@
       "cavalgar-o-vento"
     ],
     "aliases": [],
-    "texto": "O tempo parece congelar: a sua próxima ação inteira (Preparo, Golpe e Recuperação) acontece num só Tick. Ninguém vê o sinal, ninguém a interrompe e ninguém responde a ela com uma Reflexiva. Só vale para ação de Velocidade até 7, 1 vez por cena, e soma com o Ataque Relâmpago sem quebrar a cota.",
+    "texto": "O tempo parece congelar: a sua próxima ação inteira (Preparo, Golpe e Recuperação) acontece num só Tick. Ninguém vê o sinal, ninguém a interrompe e ninguém responde a ela com uma Reflexiva. Só vale para ação de Velocidade até 7, 1 vez por cena, e soma com o Ataque Relâmpago sem quebrar a cota (uma ação extra a cada 6 Ticks, Cap. IX).",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -396,7 +396,7 @@
       "punho-que-parte-pedra"
     ],
     "aliases": [],
-    "texto": "Destrói estruturas, portões e muralhas com um golpe. O golpe também atravessa o zero do Inquebrantável.",
+    "texto": "Destrói estruturas, portões e muralhas com um golpe. O golpe também atravessa o zero do Inquebrantável (a Técnica de Pele de Pedra, nível 4).",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -467,7 +467,7 @@
       "tom-de-autoridade"
     ],
     "aliases": [],
-    "texto": "Influência + Intimidação contra a Defesa Social: o alvo obedece uma ordem simples e não-autodestrutiva por uma ação (\"pare\", \"largue\", \"ajoelhe\").",
+    "texto": "Influência + Intimidação contra a Defesa Mental: o alvo obedece uma ordem simples e não-autodestrutiva por uma ação (\"pare\", \"largue\", \"ajoelhe\").",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -485,7 +485,7 @@
       "tom-de-autoridade"
     ],
     "aliases": [],
-    "texto": "Um olhar que faz um alvo de vontade fraca hesitar, recuar ou congelar por um instante.",
+    "texto": "Um olhar que faz um alvo de vontade fraca hesitar, recuar ou congelar por um instante (contra a Defesa Mental).",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -521,7 +521,7 @@
       "encarar"
     ],
     "aliases": [],
-    "texto": "Num confronto, quebra a coragem do alvo: ele se encolhe, foge ou se rende (vontade forte gasta Vontade para resistir). Dura 1 cena.",
+    "texto": "Contra a Defesa Mental, quebra a coragem do alvo: ele se encolhe, foge ou se rende (vontade forte gasta Vontade para resistir). Dura 1 cena.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -701,7 +701,7 @@
       "instinto-de-sobrevivencia"
     ],
     "aliases": [],
-    "texto": "**+6 na Iniciativa**; 1×/cena, obrigue o atacante a refazer o acerto contra você. Soma com Tente novamente.",
+    "texto": "**+6 na Iniciativa**; 1×/cena, obrigue o atacante a refazer o acerto contra você. Soma com Tente novamente (a Técnica de nível 5 de Presságio).",
     "pendente": false,
     "nivel": 3,
     "efeito": "bonus"
@@ -1566,7 +1566,7 @@
       "recompor-se"
     ],
     "aliases": [],
-    "texto": "Reflexiva, quando um golpe levaria você ao limite de morte. Em vez de morrer, você fica 1 PV acima do limite, desmaiado, e depois de uma hora volta a 1 PV e acorda. Uma vez por dia. Só a destruição do corpo (queimado até as cinzas, desfeito, esmagado sob uma muralha) mata você, enquanto o uso do dia durar; gasto o uso, volta a morte comum.",
+    "texto": "Reflexiva, quando um golpe levaria você ao limite de morte. Em vez de morrer, você fica 1 PV acima do limite, desmaiado, e depois de uma hora volta a 1 PV e acorda. Uma vez por dia; gasto o uso do dia, a morte comum volta até o dia seguinte. Com o uso do dia ainda disponível, só a destruição do corpo (queimado até as cinzas, desfeito, esmagado sob uma muralha) mata você.",
     "pendente": false,
     "nivel": 6,
     "efeito": "estado"
@@ -1813,7 +1813,7 @@
       "desarme"
     ],
     "aliases": [],
-    "texto": "Não sofre desgaste de defesa contra vários atacantes por 6 Ticks.",
+    "texto": "Não sofre a Guarda sob pressão contra vários atacantes por 6 Ticks.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -1991,7 +1991,7 @@
       "nao-sentir-dor"
     ],
     "aliases": [],
-    "texto": "Uma tempestade de violência: +6d6 de dano corpo a corpo, imune a medo, quase imparável. Enquanto ativa, substitui as Técnicas Fúria e Investida Furiosa no dano: os dados de dano não somam, vale o +6d6. A penalidade de −1 na Defesa da Fúria continua.",
+    "texto": "Uma tempestade de violência: +6d6 de dano corpo a corpo, imune a medo, quase imparável. Enquanto ativa, substitui as Técnicas Fúria e Investida Furiosa no dano: os dados de dano não somam, vale o +6d6. A penalidade de −1 na Esquiva e no Bloqueio da Fúria continua.",
     "pendente": false,
     "nivel": 6,
     "efeito": "dano"
@@ -2343,7 +2343,7 @@
       "acalmar-fera"
     ],
     "aliases": [],
-    "texto": "Imbui o seu Aliado Animal de Centelha até o fim da cena: ele tem a sua Centelha em tudo que a Centelha soma (ataque, Defesas, dano, Absorção, raspão, massa). Vale no animal do seu Aliado Animal, a até 8 m, e dura a cena sem sustentar; quem tem mais de uma instância do Antecedente escolhe uma por uso.",
+    "texto": "Imbui o seu Aliado Animal (o Antecedente do mesmo nome) de Centelha até o fim da cena: ele tem a sua Centelha em tudo que a Centelha soma (ataque, Defesas, dano, Absorção, raspão e a massa nas Manobras, Cap. IX). Vale no animal do seu Aliado Animal, a até 8 m, e dura a cena sem sustentar; quem tem mais de uma instância do Antecedente escolhe uma por uso.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -2380,7 +2380,7 @@
       "falar-com-os-animais"
     ],
     "aliases": [],
-    "texto": "Imbui de Centelha até 10 animais de Ameaça até 2 que estejam com você (os do Chamado, os que você acalmou), até o fim da cena; eles lutam como um esquadrão, pela Regra de Horda.",
+    "texto": "Imbui de Centelha até 10 animais de Ameaça até 2 (a do Bestiário, que está em recalibração) que estejam com você (os do Chamado, os que você acalmou), até o fim da cena; eles lutam como um esquadrão, pela Regra de Horda.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -2913,7 +2913,7 @@
       "pegada-de-ferro"
     ],
     "aliases": [],
-    "texto": "O dano base cai também no Igual, o único resultado em que o agarrão não machuca.",
+    "texto": "O dano base cai também no Igual (o resultado da manutenção do agarrão, Cap. IX), o único em que o agarrão não machuca.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -2988,7 +2988,7 @@
       "aperto-esmagador"
     ],
     "aliases": [],
-    "texto": "Agarra e esmaga criaturas de qualquer tamanho; o resultado Abaixo conta como Igual (o agarrado só se solta se você desistir).",
+    "texto": "Agarra e esmaga criaturas de qualquer tamanho; o resultado Abaixo da manutenção do agarrão (Cap. IX) conta como Igual (o agarrado só se solta se você desistir).",
     "pendente": false,
     "nivel": 6,
     "efeito": "tamanho"
@@ -4174,7 +4174,7 @@
       "trama"
     ],
     "aliases": [],
-    "texto": "Insinua uma ideia que o alvo crê ser sua.",
+    "texto": "Insinua uma ideia que o alvo crê ser sua (contra a Defesa Mental).",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -4409,7 +4409,7 @@
       "palavras-de-veludo"
     ],
     "aliases": [],
-    "texto": "Sela acordos que o alvo se sente compelido a cumprir.",
+    "texto": "Sela acordos que o alvo se sente compelido a cumprir (contra a Defesa Social).",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -4533,7 +4533,7 @@
       "boato"
     ],
     "aliases": [],
-    "texto": "Corrói a confiança e a sanidade de um alvo ao longo da cena.",
+    "texto": "Corrói a confiança e a sanidade de um alvo ao longo da cena (contra a Defesa Mental).",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -4621,7 +4621,7 @@
       "sugestao"
     ],
     "aliases": [],
-    "texto": "Inclina uma decisão indecisa na direção que você quer. Dura 1 ação.",
+    "texto": "Inclina uma decisão indecisa na direção que você quer (contra a Defesa Mental). Dura 1 ação.",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -4819,7 +4819,7 @@
       "olhar-cativante"
     ],
     "aliases": [],
-    "texto": "O alvo, encantado, cede a pedidos razoáveis.",
+    "texto": "O alvo, encantado, cede a pedidos razoáveis (contra a Defesa Social).",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -4962,7 +4962,7 @@
       "encarar-a-morte"
     ],
     "aliases": [],
-    "texto": "Inimigos comuns congelam ou fogem diante de você.",
+    "texto": "Inimigos comuns congelam ou fogem diante de você (contra a Defesa Mental).",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -4981,7 +4981,7 @@
       "presenca-avassaladora"
     ],
     "aliases": [],
-    "texto": "Irradia autoridade divina; multidões se ajoelham ou tremem.",
+    "texto": "Irradia autoridade divina; multidões se ajoelham ou tremem (contra a Defesa Mental).",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -5267,7 +5267,7 @@
       "mare-emocional"
     ],
     "aliases": [],
-    "texto": "A emoção irradiada torna-se quase irresistível numa grande área.",
+    "texto": "A emoção irradiada torna-se quase irresistível numa grande área (contra a Defesa Mental).",
     "pendente": false,
     "nivel": 5,
     "efeito": "estado"
@@ -7113,7 +7113,7 @@
       "transe"
     ],
     "aliases": [],
-    "texto": "Blindagem contra intrusões e domínios mentais: barra Técnicas de Comando e de Marionete e Efeitos de Fascinação de nível até 4; os de nível 5 e 6 passam. Dura uma cena.",
+    "texto": "Blindagem contra intrusões e domínios mentais: barra as Técnicas que impõem algo à mente (as de Comando e de Marionete e as outras da regra da recusa) e os Efeitos de Fascinação de nível até 4; os de nível 5 e 6 passam. Dura uma cena.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
@@ -7169,7 +7169,7 @@
       "olhar-perspicaz"
     ],
     "aliases": [],
-    "texto": "Quando alguém lhe mente, role **Perspicácia + Empatia** contra a Defesa Social do alvo; o sucesso revela <em>que houve</em> mentira (não o conteúdo).",
+    "texto": "Quando alguém lhe mente, role **Perspicácia + Empatia** contra a Defesa Social do alvo; o sucesso revela que houve mentira (não o conteúdo).",
     "pendente": false,
     "nivel": 1,
     "efeito": "estado"
@@ -7280,7 +7280,7 @@
       "semblante-fechado"
     ],
     "aliases": [],
-    "texto": "Assume uma persona (humor, status aparente) e a sustenta pela cena; **+6** para enganar sobre quem você é (soma à Compostura contra Perspicácia).",
+    "texto": "Assume uma persona (humor, status aparente) e a sustenta pela cena; **+6** para enganar sobre quem você é (soma à sua Defesa Social contra a Perspicácia de quem lê).",
     "pendente": false,
     "nivel": 3,
     "efeito": "bonus"
@@ -7315,7 +7315,7 @@
       "mascara-sustentada"
     ],
     "aliases": [],
-    "texto": "Ignora uma penalidade social ou de medo a cada 6 Ticks; provocações e Influência que **dependam de te abalar** falham se não superarem sua Compostura por 6+.",
+    "texto": "Ignora uma penalidade social ou de medo a cada 6 Ticks; provocações e Influência que **dependam de te abalar** falham se não superarem sua Defesa Social por 6+.",
     "pendente": false,
     "nivel": 3,
     "efeito": "estado"
@@ -8271,7 +8271,7 @@
       "vigilancia"
     ],
     "aliases": [],
-    "texto": "Você sofre um degrau de contrapé a menos: quem entraria no Tick 2 com −1d6 entra inteiro, e no Tick 3, com −1d6. O Tick de entrada não muda.",
+    "texto": "Você sofre um degrau de contrapé (a tabela de entrada, Cap. IX) a menos: quem entraria no Tick 2 com −1d6 entra inteiro, e no Tick 3, com −1d6. O Tick de entrada não muda.",
     "pendente": false,
     "nivel": 2,
     "efeito": "estado"
