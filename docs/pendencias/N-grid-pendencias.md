@@ -342,3 +342,8 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
 - [ ] **N53 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O empurrado em linha por Arte no Grid (K45, D-507, 06/12/2026).**
   - O livro diz: quando um Efeito de Arte que empurra atira um corpo contra outro, quem resiste testa Força + Briga contra 10 × (massa de quem voa ÷ massa de quem resiste) + 2 por metro que faltava; empate falha; passou, o alvo segura e quem voa para ali; falhou, o alvo é empurrado junto e a distância que faltava continua para os dois; razão acima de 4, ninguém segura.
   - O Grid de hoje: o corpo atirado bate e cai uma casa antes (o interino da D-456), sem teste. Nada foi mexido no Grid (T21). O livro manda (T49).
+- [ ] **N54 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Três campos de dado da Arte que o livro não usa mais e o Grid ainda lê (Leitora, 06/12/2026, D-509).**
+  - **Ticks do Efeito:** `regras.json` `arcano.efeitos.ticks` diz "4 + nível do Efeito + 1 por grau que qualquer parâmetro passe do nível dele" (um Efeito de nível 6 daria 10 Ticks), e `src/lib/artes-grid.ts` (por volta da linha 386) lê isso; a página `/artes/regras` e `poderes-das-criaturas.md` dizem 5, 6 ou 7 Ticks pelo maior grau.
+  - **Mana fixa por nível:** `artes.json` traz `custo: {mana: N}` por nível de Arte (Faísca 1, Cataclismo 6) e o Grid o cobra (`artes-grid-mesa.ts`); o livro paga os pontos investidos menos a Centelha, não um custo fixo do nível.
+  - **Atributo de conjuração:** `artes.json` traz `atributo_conjuracao` por Arte (`artes-grid.ts`, `ref-index.json.ts`), e o livro diz que não existe rolagem geral de conjuração.
+  - Nada foi mexido no Grid (T21). O livro manda (T49).
