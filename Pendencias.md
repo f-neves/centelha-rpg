@@ -59,12 +59,12 @@ está na seção 3.
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 21 | 12 | 0 | 9 | 1 | 7 | 1 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 49 | 19 | 1 | 29 | 9 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 52 | 44 | 0 | 8 | 0 | 39 | 0 | 5 | 0 | 0 |
-| | **Total** | | **474** | **223** | **4** | **247** | **37** | **116** | **15** | **6** | **28** | **25** |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 53 | 45 | 0 | 8 | 0 | 40 | 0 | 5 | 0 | 0 |
+| | **Total** | | **475** | **224** | **4** | **247** | **37** | **117** | **15** | **6** | **28** | **25** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 79 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 43). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 80 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 44). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -588,6 +588,7 @@ Fechados (64): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, 
 | N51 | aberto, FRENTE RUST | FAZER | O estado Em pânico no painel e no Grid (T116, D-481, 04/12/2026). |
 | N52 | aberto, FRENTE RUST | FAZER | O Grid novo lê o teto da Explosão e as regiões que o livro moveu (T125, T126, T127, 04/12/2026). |
 | N53 | aberto, FRENTE RUST | FAZER | O empurrado em linha por Arte no Grid (K45, D-507, 06/12/2026). |
+| N54 | aberto, FRENTE RUST | FAZER | Três campos de dado da Arte que o livro não usa mais e o Grid ainda lê (Leitora, 06/12/2026, D-509). |
 
 Fechados (8): N9, N11, N12, N15, N26, N33, N34, N44.
 

@@ -222,7 +222,7 @@ O teste é o mesmo seja ele forçado, seja por vontade própria; o que muda é o
 
 </div>
 
-<p class="muted">Chance de ENTRAR em fúria, em porcentagem, rolando a Temperança limpa: sem ferimento, sem Força de Vontade, sem Firula.</p>
+<p class="muted">Chance de ENTRAR em fúria, em porcentagem, rolando a Temperança limpa: sem ferimento, sem Força de Vontade, sem Firula. T1 a T6 é o nível de Temperança de quem tenta segurar a fúria; a Dificuldade vem da tabela de situações acima.</p>
 
 Entrar não custa nada além do teste: é traço racial, e não Técnica paga.
 
