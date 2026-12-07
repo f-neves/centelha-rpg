@@ -118,7 +118,7 @@
   (4 errados) e o resto sem forma comum (99 − 53 = 46) para outra frente. **O humano decide se
   aplica a regra a `poder`/`esquiva`, o que fica com `bloqueio` e o resto, e se isso é rodada,
   frente, ou fica.**
-- [ ] **J13 · [FAZER] O bestiário recebe link automático só nas fichas montadas quando o índice
+- [ ] **J13 · [FAZER] [FRENTE RUST: tela do site atual, D-518] O bestiário recebe link automático só nas fichas montadas quando o índice
   chega.** Levantado em 25/09/2026, na rodada 108 (`108-revisora.md` §4), tamanho medido na 109
   (`109-executora.md` §1, conferido em `109-revisora.md` §3). A página nasce com as primeiras
   fichas e monta o resto em fatias (`bestiario.astro:142`, `:557-563`); o autolink roda uma vez, no
@@ -137,6 +137,7 @@
   bestiário: ~660-710 ms em CPU normal, ~2,9-3,3 s em CPU 4× mais lenta** (quase igual à passada
   cheia; ela percorre o `main` inteiro de novo, só evita duplicata). Decidir se e onde chamar essa
   2ª passada semeada (candidato: fim de `montarAosPoucos`, quando `restam` chega a zero).
+  - **[FRENTE RUST] (D-518, 07/12/2026):** o que é: o autolink do `/bestiario` roda uma vez, cedo, e a página perde de 32% a 70% dos links quando as fichas montam depois; por que fica para o Rust: é montagem e desempenho da página do bestiário, que o site em Rust refaz (as fatias de filtros e de montagem aos poucos); como saber que ficou certo: abrir o bestiário sem `#` e contar os links do autolink, que têm de ser os mesmos numa máquina rápida e numa lenta.
 
 - [x] **~~J14 · [AUTOR-REGRA] "Margem" nomeia duas grandezas: a Margem do verbete e a Margem de~~ DECIDIDA (T119, D-484), em 2026-12-04: a Margem de Quase-Acerto ganhou verbete próprio:**
   Quase-Acerto.** Levantado em 25/09/2026, na medição da J12 (`108-revisora.md` §6). Dos 20 links

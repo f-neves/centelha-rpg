@@ -48,23 +48,23 @@ está na seção 3.
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 15 | 0 | 25 | 7 | 6 | 2 | 0 | 0 | 0 |
-| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 41 | 22 | 1 | 18 | 4 | 13 | 3 | 0 | 1 | 2 |
+| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 42 | 23 | 1 | 18 | 4 | 14 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 8 | 0 | 20 | 1 | 0 | 0 | 0 | 0 | 7 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 4 | 0 | 10 | 2 | 2 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 87 | 26 | 2 | 59 | 6 | 17 | 1 | 0 | 0 | 4 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 88 | 27 | 2 | 59 | 6 | 18 | 1 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 21 | 12 | 0 | 9 | 1 | 7 | 1 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 49 | 16 | 1 | 32 | 6 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **477** | **213** | **6** | **258** | **29** | **116** | **15** | **6** | **28** | **25** |
+| | **Total** | | **479** | **215** | **6** | **258** | **29** | **118** | **15** | **6** | **28** | **25** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 81 itens abertos ou parciais levam `[FRENTE RUST]` (B 1, H 1, I 11, J 1, K 6, L 16, N 45). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 84 itens abertos ou parciais levam `[FRENTE RUST]` (B 2, G 1, H 1, I 11, J 2, K 6, L 16, N 45). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -130,13 +130,15 @@ fazer:
 | **M-01** · a ficha avisa os limites da criação, sem travar | `limitesCriacao` existe em `regras.json` e nada em `src` o lê | `jogador-novo-decisoes.md`, seção M-01 |
 | **M-18** · Canalizar Virtude com carga binária | decidida em 16/09, com texto antigo no livro; o registro de autoria é o **L102** | tema L (L102) |
 
+**[FRENTE RUST] M-01 (D-518, 07/12/2026):** o que é: a ficha avisar, sem travar, quando um limite de criação do capítulo XVIII é passado; por que fica para o Rust: é função nova de tela (o dado `limitesCriacao` já existe em `regras.json`, e falta a ficha lê-lo); como saber que ficou certo: a ficha mostra o aviso ao passar do limite e deixa salvar.
+
 M-43 e o custo da M-46 são do autor (AUTOR-REGRA), e a M-22 está adiada.
 
 ### Os consertos C que continuam abertos
 
 - **Abertos ou parciais:** **C-12** (falta decisão do autor: as cinco linhas do Bram ficaram por
   escolha registrada na M-02), **C-47** (falta execução) e **C-85** (falta execução: o link do ☆ em
-  `/artes/catalogo` e em `/caminhos/<proeza>`). Os fechados na rodada 99 (`bed1e91`) foram C-22, C-23,
+  `/artes/catalogo` e em `/caminhos/<proeza>`; é defeito de leitura, e fica aqui, D-518, desde que seja um link ou uma frase numa página que já existe: um bloco novo seria tela nova). Os fechados na rodada 99 (`bed1e91`) foram C-22, C-23,
   C-39, C-61 e C-102 a C-104, e a frase "nenhum aberto" vale só para essa lista.
 - **Recusados pela Executora, sem decisão de mesa:** **C-72**, decidido como editorial na D-390 (a
   regra "o como define o Atributo" fica escrita uma vez, com link, em `habilidades.md:24`), e
@@ -322,6 +324,7 @@ Fechados (25): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22,
 | B37 | aberto | BESTIARIO | A lupa do visor pode ficar fora da tela depois do Esc, quando a página mudou de altura. |
 | B38 | aberto | FAZER | O Desafio das sete fichas que baixaram a Integridade (T115, D-480, 04/12/2026). |
 | B40 | aberto | FAZER | Os sete elementais interpolados: teste de ordem, Desafio, poderes ao tamanho, imagens e o Grande da Terra … |
+| B41 | aberto, FRENTE RUST | FAZER | Mostrar o campo `desafio` como número no `/bestiario`, com a Centelha ao lado (B14, item 7). |
 
 Fechados (18): B12, B1, B1b, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B34, B39.
 
@@ -401,6 +404,7 @@ Fechados (3): F3, F9, F10.
 | G74 | aberto, ADIADO | DECIDIR | Poções como estoque de emergência caro. |
 | G76 | aberto | DECIDIR | Itens mágicos: poções, pergaminhos, itens mágicos, armas e armaduras encantadas, artefatos. |
 | G78 | aberto | FAZER | Catálogo de armas: o campo de estilo e as imagens por raça (I1, D-371). |
+| G86 | aberto, FRENTE RUST | FAZER | O catálogo de armas mostra o estilo e a ficha guarda o estilo escolhido (a parte de tela da G78). |
 | G80 | parcial | AUTOR-REGRA | TETO em Livre (Veterana), a Forma 2 do modelo de economia e a tabela `custo_qualidade` do lore (Forma 1, … |
 | G81 | aberto | DECIDIR | A linha de ofício da Brigandina muda, agora que a peça é o conjunto sobre a malha? (03/12/2026, observação da … |
 | G82 | aberto | DECIDIR | A frase da arma leve (T101): "Acerto +2, +1 no Bloqueio" não vale para três armas (04/12/2026, prompt 235). |
@@ -448,7 +452,7 @@ Fechados (4): I5, I7, I9, I13.
 | J6 | aberto, FRENTE RUST | CONSERTAR | `/mesa/referencia` rola de lado no telefone, e a culpa é da classe do embrulho. |
 | J9 | aberto | FAZER | `gen-mermaid.mjs` redesenha os seis diagramas a cada execução, e o `--check` não enxerga isso. |
 | (sem sigla) | aberto |  | A linha de fechamento do `test-grid` é texto fixo · [DECIDIR] |
-| J13 | aberto | FAZER | O bestiário recebe link automático só nas fichas montadas quando o índice chega. |
+| J13 | aberto, FRENTE RUST | FAZER | O bestiário recebe link automático só nas fichas montadas quando o índice chega. |
 | J17 | aberto | FAZER | Busca do site: o componente não tem teste de navegador no CI, e a premissa dos `locations` só tem o guarda de … |
 | J18 | aberto | FAZER | O seed `supabase/migracao-42.sql` ainda grava a tag "projétil veloz" nas armas (RT-045, T13, 25/11/2026). |
 | J19 | aberto | FAZER | O filtro de Tag de `/equipamentos` não casa tag de duas palavras (projétil rápido). |

@@ -50,6 +50,7 @@ Frente de `/mesa` (painel, Grid, Supabase) e frente das regras (dados, ficha, ca
 - Catálogos de Habilidades nos capítulos são **gerados**: `node scripts/gen-cap-pericias.mjs` depois de mexer nos JSONs de habilidades.
 - **Criatura se edita nos dados do site: `src/data/bestiario`, pelo editor novo (B3).** `scripts/bestiario-editor/gera-editor.mjs` gera o editor (fora do git), que exporta um arquivo de alterações por caminho do JSON, e `aplica-alteracoes.mjs` o aplica (dry-run por padrão; lista à parte toda mudança de número). As fichas `.md` (`fichas-v3`, rascunhos da Bestiarista) são histórico. `scripts/test-fonte-criaturas.mjs` compara os JSON com o fixture do motor, e o `esperado` do fixture só muda com a conferência da Revisora.
 - A ficha (`/ficha`) é montada no cliente por `src/lib/ficha-engine.ts`; estilo de elemento criado em tempo de execução precisa de `<style is:global>`. Renomear a chave de um traço quebra fichas salvas: toda renomeação entra em `RENOMES` em `ficha-engine.ts`.
+- **Código de tela do site atual: só correção de defeito e o mínimo para um conteúdo novo aparecer.** Função nova, redesenho, desempenho e o Grid levam `[FRENTE RUST]` e não se fazem aqui (D-518).
 - Para ver o site: `node .claude/skills/run-centelha-rpg/driver.mjs` (dev server, Edge headless, smoke da ficha).
 - **Ações novas do Grid recebem objeto, não leem o DOM**: a função que decide o efeito (`declararNoTabuleiro`, `resolverGolpe` em `src/lib/lance.ts`) é separada da caixa que coleta o objeto. Vale para ação nova, não para retrofit.
 
