@@ -95,7 +95,7 @@ Você tem **sucesso** quando o total **supera** o alvo. O alvo é a Defesa de um
 <ol>
 <li><strong>Dificuldade.</strong> Pela regra de escalar em <a href="/centelha-rpg/regras/acoes-corpo-e-movimento">Corpo e Movimento</a>, some a Dificuldade da superfície (7) e a altura em metros (4). Subtraia o ajuste da subida Direta (1). A conta fica <strong>7 + 4 − 1 = 10</strong>.</li>
 <li><strong>Rolagem.</strong> Kael soma <strong>Força 3 + Atletismo 3 = 6</strong> e rola <strong>3d6</strong>. Com Centelha 3 e Atletismo 3, o bônus é <strong>+6</strong>. Os dados dão <strong>11</strong>, e o total chega a <strong>17</strong>.</li>
-<li><strong>Resultado.</strong> O total supera 10, então Kael sobe. Os 7 pontos acima do alvo dão uma <strong>Margem</strong>. Kael sobe mais rápido ou alcança um peitoril mais alto.</li>
+<li><strong>Resultado.</strong> O total supera 10, então Kael sobe. Os 7 pontos acima do alvo dão uma <strong>Margem</strong>. Kael sobe mais rápido ou alcança um peitoril mais alto (a Margem está explicada na seção seguinte).</li>
 </ol>
 </div>
 
