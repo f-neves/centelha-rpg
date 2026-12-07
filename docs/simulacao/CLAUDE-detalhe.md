@@ -152,6 +152,17 @@ add`/`git commit` voltam a ser seguros e `npm run build` para de disputar `dist/
 sha é sha), o deploy não sente, e a worktree da revisora continua onde está.
 
 
+### Worktree de frente sai no merge
+
+Decidido em 07/12/2026 (propostas 1 e 3 da limpeza, aprovadas pelo autor). Depois do merge do ramo no `main` e do PROCEDE da Revisora, quem criou a worktree em `../tmp/executora/wt-*` a remove na mesma tarefa, nesta ordem:
+
+1. `git -C <wt> status --porcelain` vazio e `git merge-tree --write-tree main <ramo>` igual a `git rev-parse main^{tree}` (a árvore está limpa e o conteúdo inteiro já está no `main`).
+2. Se `<wt>\node_modules` for junction, `cmd /c rmdir <wt>\node_modules`, nunca remoção recursiva (ver `docs/simulacao/caixa/plano-worktrees.md`, "O que a remoção quebrou").
+3. `Test-Path ..\rpg-system\node_modules\astro`: o `node_modules` do rpg-system continua de pé.
+4. `git worktree remove <wt>`, sem `--force`. O ramo fica.
+
+Se o git recusar, a worktree fica e vai para o `REGISTRO.md` da ponte. Atalho: `pwsh scripts/limpa-worktrees.ps1` só lista o que já pode sair; `-Aplicar` remove uma por uma e para na primeira falha; `-Manter wt-a,wt-b` nunca toca nessas.
+
 ### Onde as frentes se encostam
 
 A divisão costuma ser: uma frente cuida de `/mesa` (o painel do mestre, o Grid de

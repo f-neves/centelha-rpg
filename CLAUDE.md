@@ -25,6 +25,8 @@ Outra instância pode estar mexendo neste repositório. Frentes: bestiário, fic
 
 Decidido em 04/09/2026: **worktree, não branch** (o `checkout` reescreveria arquivos debaixo da outra instância). Cada árvore tem diretório, índice, `dist/` e `.astro/` próprios. Migração, no diretório antigo: `git status --short` limpo, `git pull --rebase`, `git worktree add ../centelha-artes main` (se `main` estiver em uso: `git worktree add --detach ../centelha-artes && git -C ../centelha-artes checkout main`). Na árvore nova: `npm install`, copiar `.env`, conferir `git ls-files --eol | awk '$1 !~ /-text/ && $2 ~ /crlf/' | wc -l` = 0, e `node scripts/test-portoes.mjs` verde. As worktrees herdam o `core.hooksPath`.
 
+- **Worktree de frente sai no merge** (detalhe: "Worktree de frente sai no merge"): depois do merge e do PROCEDE, quem criou a worktree em `../tmp/executora/wt-*` a remove na mesma tarefa, sem `--force`; o ramo fica. Atalho: `pwsh scripts/limpa-worktrees.ps1` (só lista) e `-Aplicar`.
+
 ## Onde as frentes se encostam (detalhe: "Onde as frentes se encostam")
 
 Frente de `/mesa` (painel, Grid, Supabase) e frente das regras (dados, ficha, capítulos) quase não se cruzam, exceto em quatro lugares: `src/layouts/Base.astro` e `src/styles/global.css` (edite o mínimo e diga o que mudou); `src/lib/equip.ts` (contrato silencioso: a ficha escreve o formato da arma e o combate da mesa lê por `armaDoSlot`); `src/data/*.json` (as regras escrevem, a mesa lê; renomear Habilidade, Atributo ou chave muda o chão da outra); `src/lib/site.ts` é só das regras, e `src/lib/mesa-*.ts` é só da mesa.
