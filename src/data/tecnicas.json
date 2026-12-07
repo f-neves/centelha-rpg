@@ -1148,7 +1148,7 @@
     "texto": "Um disparo vira uma saraivada que cobre uma área inteira: o disparo ganha **+6d6** de dano e atinge todos na Explosão do grau 6 (8 m de diâmetro).",
     "pendente": false,
     "nivel": 6,
-    "efeito": "estado"
+    "efeito": "dano"
   },
   {
     "id": "primeira-impressao",
