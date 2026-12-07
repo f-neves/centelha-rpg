@@ -2380,7 +2380,7 @@
       "falar-com-os-animais"
     ],
     "aliases": [],
-    "texto": "Imbui de Centelha até 10 animais de Ameaça até 2 (a do Bestiário, que está em recalibração) que estejam com você (os do Chamado, os que você acalmou), até o fim da cena; eles lutam como um esquadrão, pela Regra de Horda.",
+    "texto": "Imbui de Centelha até 10 animais até o nível 2 do Aliado Animal (pelo Porte e pela Força do bicho) que estejam com você (os do Chamado, os que você acalmou), até o fim da cena; eles lutam como um esquadrão, pela Regra de Horda.",
     "pendente": false,
     "nivel": 4,
     "efeito": "estado"
