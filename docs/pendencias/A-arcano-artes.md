@@ -34,6 +34,7 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   schema.
 - [ ] **A7 · [AUTOR] [ESPERA: a lista de recalibração dos Efeitos (D-380, T7a) e a recalibração das Artes (A34); quem move: o Arquiteto abre a lista, o autor abre a recalibração] Treze Efeitos elementais ainda sem número**, e **Fogo, Raio e Luz não têm nada
   de nível 1**. Sua frente de revisão dos elementais.
+  Em 07/12/2026 (T149, D-519), o autor decidiu que os sete Efeitos que prometem número sem dá-lo (pergunta 99 do lote 15, item C3; o Enferrujar já cita o parâmetro Penalidade) esperam esta recalibração, junto com este item; nada muda nos dados agora. Meio Corpo, Fera de Guerra e Asas (T150, pergunta 100) entram aqui e no A34.
 - [ ] **A8 · [FAZER] [ESPERA: jogo em mesa e a recalibração das Artes (A34); quem move: o autor] Revisar em mesa a primeira leva** dos Efeitos das Artes não elementais: os
   números e os limites saíram no papel e não passaram por jogo.
 - [x] **A9 · [FAZER] O Efeito Especial no bestiário.** Na ficha ele já tem lugar; falta decidir
@@ -297,6 +298,7 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
     Golpe, o penúltimo (aviso de 4 a 6 Ticks, janela de sair do caminho 1 Tick menor, esticar decide nos Ticks
     4, 9 e 14). Calibrar ART-34, ART-5, ART-38 e ART-40 com o tempo antigo seria calibrar duas vezes. Medir o
     efeito no T6 de `docs/decisoes-partes/fase-de-testes.md`.
+  - **T150 (07/12/2026, D-519)**: Meio Corpo, Fera de Guerra e Asas ganham parâmetro e número novos na recalibração (pergunta 100, "opção 2"); os sete Efeitos sem número da T149 (pergunta 99) entram junto, pelo A7.
 - [x] **~~A35 · [FAZER] Artes e Técnica que usam o nome das condições com outro efeito (Depois-3 da Revisora, 04/11/2026).~~ Fechada em 06/11/2026 (D-359), branch `a35-artes`.**
   Registrado em 04/11/2026, na revisão da branch `regras-r1-r20` (`tmp/revisora/revisao-regras-r1-r20.md`). O efeito
   de Arte vale pelo próprio texto (D-274; D-284, "se a arma ou o poder disser"), por isso nada aqui é erro de regra;
