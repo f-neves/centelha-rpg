@@ -1,4 +1,5 @@
 import { fichaParaLeitura, fichaParaGravar } from './ficha-formato';
+import { uidSeguro, escaparAtributo } from './uid-seguro';
 // Motor da ficha interativa (extraído de ficha.astro para ser reaproveitado).
 // Renderiza bolinhas/cards/derivados no esqueleto (FichaSkeleton.astro) e calcula XP ao vivo.
 // A persistência e o orçamento são configuráveis via opts, para servir tanto a /ficha
@@ -379,7 +380,7 @@ export function montarFicha(opts: FichaOpts) {
     // Cada Nomeado é uma lista; entrada sem uid ganha um, senão a linha não tem chave estável.
     for (const a of ANTE_NOM) {
       const arr = Array.isArray(S.anteNom[a.id]) ? S.anteNom[a.id] : [];
-      S.anteNom[a.id] = arr.map((x: any) => ({ u: x.u || novoUid(), n: String(x.n ?? ''), v: +x.v || 0 }));
+      S.anteNom[a.id] = arr.map((x: any) => ({ u: uidSeguro(x.u, novoUid), n: String(x.n ?? ''), v: +x.v || 0 }));
     }
     S.equip ??= {};
     // Migração: arma que saiu do catálogo com outro nome (dardos → plumbata), nos slots, no arsenal e no legado S.equip.arma.
@@ -403,16 +404,17 @@ export function montarFicha(opts: FichaOpts) {
     const modsAntigos = (S.equip.armMod && typeof S.equip.armMod === 'object') ? S.equip.armMod : {};
     S.equip.armaduras = S.equip.armaduras.map((p: any) => (typeof p === 'string'
       ? { uid: novoUid(), base: p, mod: modsAntigos[p] ? { ...modsAntigos[p] } : undefined, vestida: true }
-      : { uid: p?.uid || novoUid(), base: p?.base, nome: p?.nome || undefined, mod: p?.mod || undefined,
+      : { uid: uidSeguro(p?.uid, novoUid), base: p?.base, nome: p?.nome || undefined, mod: p?.mod || undefined,
           item: p?.item || undefined, img: p?.img || undefined, enq: p?.enq || undefined, vestida: p?.vestida !== false })
     ).filter((p: any) => p.item || baseArmadura(p.base));
     delete S.equip.armMod;
 
     // Arsenal: as armas e escudos que o personagem possui. Nasce do que já estava nos
     // conjuntos, então nenhuma ficha perde a arma que tinha escolhido.
-    S.arsenal = Array.isArray(S.arsenal) ? S.arsenal.filter((p: any) => p && p.ref).map((p: any) => ({ ...p, uid: p.uid || novoUid() })) : [];
+    S.arsenal = Array.isArray(S.arsenal) ? S.arsenal.filter((p: any) => p && p.ref).map((p: any) => ({ ...p, uid: uidSeguro(p.uid, novoUid) })) : [];
     S.conjuntos.forEach((cj: any) => (['habil', 'inabil'] as const).forEach((hand) => {
       const s = cj[hand];
+      if (s?.uid != null) s.uid = uidSeguro(s.uid, novoUid);
       if (!s || s.ref === 'nada' || s.ref === 'a:desarmado') return;
       const achado = S.arsenal.find((p: any) => assinaturaPeca(p) === assinaturaPeca(s));
       if (achado) { s.uid = achado.uid; return; }
@@ -438,7 +440,7 @@ export function montarFicha(opts: FichaOpts) {
   // ---- builders ----
   const dotsHTML = (kind: string, key: string, value: number, max: number, floor: number) => {
     const cap = capFor(kind, key);
-    let h = `<span class="dots" data-kind="${kind}" data-key="${key}" tabindex="0" role="slider" aria-valuemin="${floor}" aria-valuemax="${cap}" aria-valuenow="${value}" aria-label="${key.replace(/-/g, ' ')} (use as setas)">`;
+    let h = `<span class="dots" data-kind="${escaparAtributo(kind)}" data-key="${escaparAtributo(key)}" tabindex="0" role="slider" aria-valuemin="${floor}" aria-valuemax="${cap}" aria-valuenow="${value}" aria-label="${escaparAtributo(key.replace(/-/g, ' '))} (use as setas)">`;
     for (let d = 1; d <= max; d++) {
       const capped = d > cap;
       const tip = capped ? ' title="Limite de criação: ative \'Evolução\' na barra de XP para passar daqui"' : '';
@@ -850,6 +852,8 @@ export function montarFicha(opts: FichaOpts) {
   function calcConj(cj: any) {
     return conjuntoPersonagem(S, cj, {habil:itemDe(cj.habil),inabil:itemDe(cj.inabil),armorPen:empilharArmaduras(pecasArmadura()).penalidade || 0,atributos:Object.fromEntries((ATTRS_D as any[]).map((a: any) => [a.id,A(a.id)]))});
   }
+  /** Peça da mão sem nome (ficha escrita à mão, importada ou de link): a conta não escreve "undefined". */
+  const nomeMao = (it: any) => it?.nome || 'a peça da mão';
   const sgn = (n: number) => `${n >= 0 ? '+' : '−'}${Math.abs(n)}`;
   // O pool sem dado nenhum se escreve como o Cap. I o chama ("nenhum dado, total fixo 2"), e não "0d6+2", que parece
   // defeito (parecer da Leitora-novata, achado 12).
@@ -1522,7 +1526,7 @@ export function montarFicha(opts: FichaOpts) {
     const cNa = (h: number) => `Centelha ${centelhaNaJogada(C, h)} (2×mín(${C}, ${h}))`;
     const pArm = armPen ? ` − ${armPen} (Armadura)` : '';
     const pEsc = penEsc ? ` − ${penEsc} (Escudo)` : '';
-    const defParts = [act.habil, act.inabil].filter((it: any) => it.def).map((it: any) => ` ${it.def >= 0 ? '+' : '−'} ${Math.abs(it.def)} (${it.nome})`).join('');
+    const defParts = [act.habil, act.inabil].filter((it: any) => it.def).map((it: any) => ` ${it.def >= 0 ? '+' : '−'} ${Math.abs(it.def)} (${nomeMao(it)})`).join('');
     const soakCalc = `Impacto ${soaks[0]} = Vigor ${vig} + Centelha ${C}${armSt.soak.impacto ? ` + ${armSt.soak.impacto} (armadura)` : ''} · Corte ${soaks[1]} e Perfuração ${soaks[2]} = Centelha ${C}${(armSt.soak.corte || armSt.soak.perfuracao) ? ' + armadura' : ''}${armSt.resistPerf ? ` · Resist. Perfuração Nível ${armSt.resistPerf}` : ''}`;
     el('derived').innerHTML =
       r('Pontos de Vida', pvv, `${linhaPV.base} + Vigor ${vig}×${linhaPV.vigorMult}${vitalidade ? ` + Vigor ${vig} (Vitalidade)` : ''} = ${pvv}`) +
@@ -1591,12 +1595,12 @@ export function montarFicha(opts: FichaOpts) {
     const modoStr = modos.map((m) => `${MODO_NOME[m.tipo as keyof typeof MODO_NOME]}${m.perf != null ? ` (N${m.perf})` : ''}${m.principal ? '' : ' *'}`).join(' · ');
     const temSec = modos.some((m) => !m.principal);
     const blk = defesa({ destreza: A('destreza'), habilidade: SK('bloqueio'), centelha: C }) + (act.defSum || 0) - armorPen;
-    const nomeSet = `${act.habil.nome}${act.inabil.kind !== 'nada' ? ` + ${act.inabil.nome}` : ''}`;
+    const nomeSet = `${nomeMao(act.habil)}${act.inabil.kind !== 'nada' ? ` + ${nomeMao(act.inabil)}` : ''}`;
     const escudos = [act.habil, act.inabil].filter((it: any) => it.kind === 'escudo');
     const pecas = pecasArmadura();
     el('combate').innerHTML =
       `<div class="cmb"><b>Conjunto em uso</b>: ${nomeSet}</div>` +
-      `<div class="cmb"><b>Ataque</b>: ${w.nome}, ${act.dados > 0 ? 'rola ' : ''}<b>${atk}</b> · dano <b>${dano}</b> · Velocidade ${w.ticks}</div>` +
+      `<div class="cmb"><b>Ataque</b>: ${nomeMao(w)}, ${act.dados > 0 ? 'rola ' : ''}<b>${atk}</b> · dano <b>${dano}</b> · Velocidade ${w.ticks}</div>` +
       (w.semDano ? '' : `<div class="cmb"><b>Modos</b>: ${modoStr}${temSec ? ' <span class="muted">(* secundário: −2 acerto e −1d6 de dano)</span>' : ''}</div>`) +
       linhaPGR(w) +
       (act.dist ? '' : `<div class="cmb"><b>Defesa por Bloqueio</b>: <b>${blk}</b> <span class="muted">(inclui a Defesa das armas do conjunto)</span></div>`) +
@@ -2401,8 +2405,8 @@ export function montarFicha(opts: FichaOpts) {
       if (!lista.length) h += '<p class="muted ante-vazio">Nenhum comprado.</p>';
       for (const i of lista) {
         const key = a.id + '~' + i.u;
-        const nome = `<input class="ante-nome" data-ante-nome="${key}" value="${escapeHtml(i.n)}" placeholder="quem, o quê, onde" maxlength="40"${opts.readOnly ? ' disabled' : ''} />`;
-        const rm = opts.readOnly ? '' : `<button class="ante-rm" data-ante-rm="${key}" title="Remover" aria-label="Remover">✕</button>`;
+        const nome = `<input class="ante-nome" data-ante-nome="${escaparAtributo(key)}" value="${escapeHtml(i.n)}" placeholder="quem, o quê, onde" maxlength="40"${opts.readOnly ? ' disabled' : ''} />`;
+        const rm = opts.readOnly ? '' : `<button class="ante-rm" data-ante-rm="${escaparAtributo(key)}" title="Remover" aria-label="Remover">✕</button>`;
         h += trow(nome, dotsHTML('anten', key, i.v || 0, 6, 0) + rm);
       }
       h += '</div>';
