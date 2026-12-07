@@ -754,7 +754,7 @@ const opcoesEditor = {
   const onScroll = () => {
     const show = window.scrollY > 600;
     if (show) { topBtn.hidden = false; requestAnimationFrame(() => topBtn.classList.add('show')); }
-    else { topBtn.classList.remove('show'); }
+    else { topBtn.classList.remove('show'); if (getComputedStyle(topBtn).opacity === '0') topBtn.hidden = true; } // sem transição (movimento reduzido) o transitionend não vem
   };
   topBtn.addEventListener('transitionend', () => { if (!topBtn.classList.contains('show')) topBtn.hidden = true; });
   topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
