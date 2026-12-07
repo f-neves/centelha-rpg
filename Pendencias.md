@@ -138,7 +138,7 @@ M-43 e o custo da M-46 são do autor (AUTOR-REGRA), e a M-22 está adiada.
 
 - **Abertos ou parciais:** **C-12** (falta decisão do autor: as cinco linhas do Bram ficaram por
   escolha registrada na M-02), **C-47** (falta execução) e **C-85** (falta execução: o link do ☆ em
-  `/artes/catalogo` e em `/caminhos/<proeza>`; é defeito de leitura, e fica aqui, D-518). Os fechados na rodada 99 (`bed1e91`) foram C-22, C-23,
+  `/artes/catalogo` e em `/caminhos/<proeza>`; é defeito de leitura, e fica aqui, D-518, desde que seja um link ou uma frase numa página que já existe: um bloco novo seria tela nova). Os fechados na rodada 99 (`bed1e91`) foram C-22, C-23,
   C-39, C-61 e C-102 a C-104, e a frase "nenhum aberto" vale só para essa lista.
 - **Recusados pela Executora, sem decisão de mesa:** **C-72**, decidido como editorial na D-390 (a
   regra "o como define o Atributo" fica escrita uma vez, com link, em `habilidades.md:24`), e
