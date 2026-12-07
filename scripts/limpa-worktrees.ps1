@@ -9,6 +9,7 @@
 #   pwsh scripts/limpa-worktrees.ps1 -Aplicar   # remove as que passaram
 #   pwsh scripts/limpa-worktrees.ps1 -Manter wt-txt,wt-x   # nunca toca nessas
 param([switch]$Aplicar, [string[]]$Manter = @())
+$Manter = @($Manter | ForEach-Object { $_ -split ',' } | ForEach-Object { $_.Trim() } | Where-Object { $_ })
 $ErrorActionPreference = 'Stop'
 $repo = (git rev-parse --show-toplevel).Trim() -replace '/', '\'
 $base = [IO.Path]::GetFullPath((Join-Path $repo '..\tmp\executora'))
@@ -22,6 +23,7 @@ foreach ($l in git -C $repo worktree list --porcelain) {
 }
 if ($cur) { $wts += $cur }
 $alvos = $wts | Where-Object { $_.Path.StartsWith("$base\", [StringComparison]::OrdinalIgnoreCase) }
+foreach ($m in $Manter) { if (-not ($alvos | Where-Object { (Split-Path $_.Path -Leaf) -eq $m })) { throw "-Manter: nenhuma worktree de ..\tmp\executora se chama '$m'" } }
 
 $prontas = foreach ($w in $alvos) {
     $nome = Split-Path $w.Path -Leaf
