@@ -2517,6 +2517,14 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T146, T152 e T153; perguntas 42d (lote 14), 102 e 103 (lote 15).
 - Estado: aplicada no ramo `lote15-texto-0712`.
 
+### D-521 · T154: o Punho do Cataclismo deixa só a medida, sem "raio enorme" [tags: tecnicas, punho-do-cataclismo, molde, explosao, t154, t147]
+- Data: 2026-12-07
+- Decisão (autor, 07/12/2026, no chat do Arquiteto, pergunta 104 do lote 16): "Tirar \"raio enorme\" (Recomendada)".
+- Aplicação: `tecnicas.json`, Punho do Cataclismo: "Racha o chão; devasta a área e remodela o terreno: **+6d6** de dano no golpe, a todos na Explosão do grau 6 (8 m de diâmetro)." Nenhum número muda; o Punho e a Chuva de Mil Flechas ficam iguais em área. Só o Punho tinha a expressão nos dados e nos capítulos (conferido; a cópia em `legacy/` é histórico e não se toca).
+- Completa a D-519 (T147): o "raio enorme" que a D-519 manteve no texto, com o juízo de que cabia nos 8 m da Explosão do grau 6, sai.
+- Origem: DECISOES-AUTOR.md, T154; pergunta 104 (lote 16).
+- Estado: aplicada no ramo `lote16-punho-0712`.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
