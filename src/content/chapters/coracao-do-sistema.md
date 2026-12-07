@@ -142,6 +142,7 @@ Tarefas longas, como forjar uma lâmina ou decifrar um tomo, são os modos **Acu
 
 - Na **Acumulada**, você rola a cada Intervalo. Some ao Acúmulo o quanto o total passar da Dificuldade.
 - Na **Longa**, você avança sem rolar. Calcule a média do pool com 3 por dado e acrescente 2 se a soma for ímpar. A cada Intervalo, subtraia a Dificuldade dessa média e some a diferença ao Acúmulo. A Centelha não entra na Longa.
+- Se a média for igual ou menor que a Dificuldade, o Acúmulo não avança e a Longa não se conclui.
 
 Ao alcançar o Acúmulo, a obra está pronta.
 
