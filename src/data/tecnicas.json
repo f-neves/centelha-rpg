@@ -435,7 +435,7 @@
       "quebra-montanhas"
     ],
     "aliases": [],
-    "texto": "Racha o chão num raio enorme; devasta a área e remodela o terreno: **+6d6** de dano no golpe, a todos na Explosão do grau 6 (8 m de diâmetro).",
+    "texto": "Racha o chão; devasta a área e remodela o terreno: **+6d6** de dano no golpe, a todos na Explosão do grau 6 (8 m de diâmetro).",
     "pendente": false,
     "nivel": 6,
     "efeito": "dano"
