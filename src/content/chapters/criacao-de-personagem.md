@@ -162,7 +162,7 @@ Isso abre um arquétipo que os exemplos anteriores escondem: o feiticeiro **mort
 
 ### Bram, o Erudito-tocado · Veterano (Centelha 2)
 
-Passou a vida entre grimórios; a fagulha que carrega é pequena, mas o que sabe fazer com ela humilha conjuradores de tier maior. Conjura Artes de **nível 4** com Centelha **2**: a mesma profundidade que Veil, um Campeão de Centelha 4, alcança, porque a profundidade vem do estudo (ele conjura com **Ocultismo 5**), não da Centelha. O que os separa é o combustível.
+Passou a vida entre grimórios; a fagulha que carrega é pequena, mas o que sabe fazer com ela humilha conjuradores de tier maior. Conjura Artes de **nível 4** com Centelha **2**: a mesma profundidade que Veil, um Campeão de Centelha 4, alcança, porque a profundidade vem do estudo (ele tem **Ocultismo 5**), não da Centelha. O que os separa é o combustível.
 
 | Compra | Detalhe | XP |
 |---|---|:---:|
@@ -174,7 +174,7 @@ Passou a vida entre grimórios; a fagulha que carrega é pequena, mas o que sabe
 | Virtudes | Convicção 4 · Temperança 3 · Compaixão 3 · Bravura 2 | 74 |
 | Força de Vontade | 0 → 9 | 90 |
 | Aparência | 0 → 4 (feio, −2) | 20 |
-| Centelha | 0 → 2 (Desperto) | grátis |
+| Centelha | 0 → 2 ([Desperto](/regras/centelha)) | grátis |
 | Artes | sete: Adivinhação, Forças, Proteção, Cura e Fogo no **nível 4** · Fascinação e Conjuração no 3 | 570 |
 | Técnicas | 6, todas as de Mente Afiada e Erudito até o nível 1 | 60 |
 | **Total** | | **1551** |

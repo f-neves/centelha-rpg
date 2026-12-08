@@ -75,77 +75,96 @@ const monte = (chave, mapa) => soma(Object.entries(mapa || {})
  */
 const EXEMPLOS = {
   'Kael, o Batedor': {
-    orcamento: r.iniciante, totalPub: 1060,
+    orcamento: r.iniciante,
     atributos: { percepcao: 6, destreza: 4, vigor: 4, forca: 3, raciocinio: 3, inteligencia: 2, influencia: 2, perspicacia: 2, compostura: 2 },
-    atributosPub: 375,
     // A linha "Habilidades" do capítulo inclui uma secundária (Cura 1), então
     // ela soma as duas escadas. A linha "Secundárias" é outra, logo abaixo.
-    habPrim: { 5: 1, 3: 5, 2: 2 }, habSec: { 1: 1 }, habilidadesPub: 201,
-    secundarias: { 2: 4 }, secundariasPub: 28,
-    espPrim: 3, especialidadesPub: 36,
-    virtudes: { valor: 4, conviccao: 3, temperanca: 2, compaixao: 2 }, virtudesPub: 64,
-    vontade: 7, vontadePub: 56,
-    aparencia: 4, aparenciaPub: 20,
+    habPrim: { 5: 1, 3: 5, 2: 2 }, habSec: { 1: 1 },
+    secundarias: { 2: 4 },
+    espPrim: 3,
+    virtudes: { valor: 4, conviccao: 3, temperanca: 2, compaixao: 2 },
+    vontade: 7,
+    aparencia: 4,
     centelha: 3,
-    artes: [], artesPub: null,
-    proezas: ['olho-de-aguia', 'sombra', 'vento'], nivelTec: 3, tecnicasPub: 280,
-    derivadosPub: { pv: 37, defesa: 20, defM: 10, defS: 4, energia: 14, mana: 13 },
+    artes: [],
+    proezas: ['olho-de-aguia', 'sombra', 'vento'], nivelTec: 3,
     integridade: 0, raciocinio: 3, compostura: 2, sociabilidade: 0, esquiva: 3,
   },
   'Sora, a Capitã': {
-    orcamento: r.veterano, totalPub: 1318,
+    orcamento: r.veterano,
     atributos: { destreza: 6, forca: 4, vigor: 4, influencia: 4, percepcao: 3, raciocinio: 3, perspicacia: 3, compostura: 3, inteligencia: 2 },
-    atributosPub: 460,
-    habPrim: { 5: 1, 3: 8, 2: 2, 1: 1 }, habSec: {}, habilidadesPub: 276,
-    secundarias: { 3: 2, 2: 5 }, secundariasPub: 59,
-    espPrim: 5, especialidadesPub: 60,
-    virtudes: { valor: 4, conviccao: 4, temperanca: 3, compaixao: 3 }, virtudesPub: 96,
-    vontade: 8, vontadePub: 72,
-    aparencia: 5, aparenciaPub: 30,
+    habPrim: { 5: 1, 3: 8, 2: 2, 1: 1 }, habSec: {},
+    secundarias: { 3: 2, 2: 5 },
+    espPrim: 5,
+    virtudes: { valor: 4, conviccao: 4, temperanca: 3, compaixao: 3 },
+    vontade: 8,
+    aparencia: 5,
     centelha: 3,
-    artes: [], artesPub: null,
-    proezas: ['comando', 'pele-de-pedra', 'danca-da-lamina'], nivelTec: 3, tecnicasPub: 265,
-    derivadosPub: { pv: 37, defesa: 24, defM: 20, defS: 18, energia: 15, mana: 14 },
+    artes: [],
+    proezas: ['comando', 'pele-de-pedra', 'danca-da-lamina'], nivelTec: 3,
     integridade: 3, raciocinio: 3, compostura: 3, sociabilidade: 3, esquiva: 3,
   },
   'Veil, o Feiticeiro-guerreiro': {
-    orcamento: r.especialista, totalPub: 1854,
+    orcamento: r.especialista,
     atributos: { inteligencia: 6, forca: 4, destreza: 4, vigor: 4, percepcao: 3, raciocinio: 3, influencia: 3, perspicacia: 3, compostura: 3 },
-    atributosPub: 480,
-    habPrim: { 5: 1, 3: 8, 2: 3 }, habSec: {}, habilidadesPub: 284,
-    secundarias: { 3: 3, 2: 3 }, secundariasPub: 57,
-    espPrim: 5, especialidadesPub: 60,
-    virtudes: { conviccao: 4, temperanca: 4, valor: 3, compaixao: 3 }, virtudesPub: 96,
-    vontade: 8, vontadePub: 72,
-    aparencia: 4, aparenciaPub: 20,
+    habPrim: { 5: 1, 3: 8, 2: 3 }, habSec: {},
+    secundarias: { 3: 3, 2: 3 },
+    espPrim: 5,
+    virtudes: { conviccao: 4, temperanca: 4, valor: 3, compaixao: 3 },
+    vontade: 8,
+    aparencia: 4,
     centelha: 4,
-    artes: [4, 4, 3, 3, 3, 3], artesPub: 420,
-    proezas: ['mente-afiada', 'reflexo-mental', 'punho-de-ferro'], nivelTec: 4, tecnicasPub: 365,
-    derivadosPub: { pv: 37, defesa: 20, defM: 20, defS: 18, energia: 17, mana: 16 },
+    artes: [4, 4, 3, 3, 3, 3],
+    proezas: ['mente-afiada', 'reflexo-mental', 'punho-de-ferro'], nivelTec: 4,
     // A ficha do Veil nomeia a Sociabilidade entre as oito Habilidades de nível 3 (N1, D-524): a Defesa Social é conferível.
     integridade: 3, raciocinio: 3, compostura: 3, sociabilidade: 3, esquiva: 3,
   },
   'Bram, o Erudito-tocado': {
-    orcamento: r.veterano, totalPub: 1551,
+    orcamento: r.veterano,
     atributos: { inteligencia: 6, influencia: 4, percepcao: 4, raciocinio: 3, vigor: 3, destreza: 3, perspicacia: 3, forca: 2, compostura: 2 },
-    atributosPub: 415,
     // Cura e Ciências 2 são secundárias (C20a): entram na linha de Habilidades, como a Cura 1 de Kael.
-    habPrim: { 5: 1, 3: 4, 2: 3, 1: 1 }, habSec: { 2: 2 }, habilidadesPub: 208,
+    habPrim: { 5: 1, 3: 4, 2: 3, 1: 1 }, habSec: { 2: 2 },
     // Duas em 3 (Acerto Arcano e Alquimia) e seis em 2: 24 + 42 = 66, e a ficha o diz.
-    secundarias: { 3: 2, 2: 6 }, secundariasPub: 66,
+    secundarias: { 3: 2, 2: 6 },
     // Seis Especialidades de nível 1, duas primárias e quatro secundárias: 24 + 24 = 48 (a única composição de seis que dá 48).
-    espPrim: 2, espSec: 4, especialidadesPub: 48,
-    virtudes: { conviccao: 4, temperanca: 3, compaixao: 3, valor: 2 }, virtudesPub: 74,
-    vontade: 9, vontadePub: 90,
-    aparencia: 4, aparenciaPub: 20,
+    espPrim: 2, espSec: 4,
+    virtudes: { conviccao: 4, temperanca: 3, compaixao: 3, valor: 2 },
+    vontade: 9,
+    aparencia: 4,
     centelha: 2,
     // T158 e T161: Centelha 2 (teto de Arte 4); cinco Artes no 4 e duas no 3 (Fascinação e Conjuração).
-    artes: [4, 4, 4, 4, 4, 3, 3], artesPub: 570,
-    proezas: ['mente-afiada', 'erudito'], nivelTec: 1, tecnicasPub: 60,
-    derivadosPub: { pv: 34, defesa: 16, defM: 12, defS: 12, energia: 12, mana: 13 },
+    artes: [4, 4, 4, 4, 4, 3, 3],
+    proezas: ['mente-afiada', 'erudito'], nivelTec: 1,
     integridade: 0, raciocinio: 3, compostura: 2, sociabilidade: 2, esquiva: 3,
   },
 };
+
+/**
+ * O QUE O CAPÍTULO PUBLICA é LIDO DO CAPÍTULO (D-524, controle negativo da Revisora em c5a08e83), e não copiado para cá:
+ * a coluna de XP de cada linha, o Total e a linha de Derivados. Os números "publicados" que viviam dentro deste script
+ * deixavam trocar um número no capítulo (415 por 420, com o Total acertado) e o portão continuar verde, porque comparava
+ * a régua com a cópia. Agora a régua é comparada com o que o leitor vê.
+ */
+const CAPITULO = fs.readFileSync(path.join(ROOT, 'src/content/chapters/criacao-de-personagem.md'), 'utf8').split('\n');
+const PUB = {};
+{
+  let atual = null;
+  for (const l of CAPITULO) {
+    if (l.startsWith('### ')) { const n = l.slice(4).split(' · ')[0].trim(); atual = EXEMPLOS[n] ? n : null; if (atual) PUB[atual] = { linhas: {}, derivados: null }; continue; }
+    if (!atual) continue;
+    const m = /^\|\s*(\*\*Total\*\*|[^|]+?)\s*\|[^|]*\|\s*(?:\*\*)?(\d+|grátis)(?:\*\*)?\s*\|\s*$/.exec(l);
+    if (m && m[1] !== 'Compra') { PUB[atual].linhas[m[1].replace(/\*\*/g, '')] = m[2] === 'grátis' ? 'grátis' : Number(m[2]); continue; }
+    const d = /Derivados: PV (\d+) · Defesa (\d+) · Def\. Mental (\d+) · Def\. Social (\d+) · Energia (\d+) · Mana (\d+)/.exec(l.replace(/<[^>]+>/g, ''));
+    if (d) PUB[atual].derivados = { pv: +d[1], defesa: +d[2], defM: +d[3], defS: +d[4], energia: +d[5], mana: +d[6] };
+  }
+  for (const nome of Object.keys(EXEMPLOS)) {
+    if (!PUB[nome]) throw new Error(`o capítulo não traz a ficha "${nome}"`);
+    for (const rot of ['Atributos', 'Habilidades', 'Secundárias', 'Especialidades', 'Virtudes', 'Força de Vontade', 'Aparência', 'Técnicas', 'Total']) {
+      if (typeof PUB[nome].linhas[rot] !== 'number') throw new Error(`${nome}: o capítulo não traz a linha "${rot}" com um número na coluna de XP`);
+    }
+    if (!PUB[nome].derivados) throw new Error(`${nome}: o capítulo não traz a linha de Derivados no formato esperado`);
+  }
+}
 
 let DIVERGENCIAS = 0;
 const NAO_CONFERIVEL = [];
@@ -170,6 +189,7 @@ for (const [nome, e] of Object.entries(EXEMPLOS)) {
   const xApar = C.custoPontos('aparencia', undefined, e.aparencia);
   const xCent = C.custoPontos('centelha', undefined, e.centelha);
   const xArtes = soma(e.artes.map((n) => C.custoArte(n)));
+  const pub = PUB[nome];
 
   // AS TÉCNICAS SAEM DO CATÁLOGO (D-524, T157). Antes a linha era uma contagem solta ("29, de Olho de Águia, Sombra e
   // Vento") que o catálogo não sustentava, e o total não era conferível. Agora é uma regra ("todas as de ... até o nível K,
@@ -179,19 +199,20 @@ for (const [nome, e] of Object.entries(EXEMPLOS)) {
   const conferivel = xAtr + xHab + xSec + xEsp + xVirt + xVont + xApar + xCent + xArtes + tec.xp;
 
   console.log(`\n${nome} · orçamento ${e.orcamento}`);
-  console.log(linha('Atributos', xAtr, e.atributosPub));
-  console.log(linha('Habilidades', xHab, e.habilidadesPub));
-  console.log(linha('Secundárias', xSec, e.secundariasPub,
+  console.log(linha('Atributos', xAtr, pub.linhas['Atributos']));
+  console.log(linha('Habilidades', xHab, pub.linhas['Habilidades']));
+  console.log(linha('Secundárias', xSec, pub.linhas['Secundárias'],
     e.secundariasSuposta ? '  [níveis supostos: o capítulo dá só a contagem]' : ''));
-  console.log(linha('Especialidades', xEsp, e.especialidadesPub, '  [supõe todas de nível 1]'));
-  console.log(linha('Virtudes', xVirt, e.virtudesPub));
-  console.log(linha('Vontade', xVont, e.vontadePub));
-  console.log(linha('Aparência', xApar, e.aparenciaPub));
+  console.log(linha('Especialidades', xEsp, pub.linhas['Especialidades'], '  [supõe todas de nível 1]'));
+  console.log(linha('Virtudes', xVirt, pub.linhas['Virtudes']));
+  console.log(linha('Vontade', xVont, pub.linhas['Força de Vontade']));
+  console.log(linha('Aparência', xApar, pub.linhas['Aparência']));
   console.log(`  · Centelha       ${String(xCent).padStart(5)}  (grátis por regra, e a régua concorda)`);
-  if (e.artesPub != null) console.log(linha('Artes', xArtes, e.artesPub));
-  console.log(linha('Técnicas', tec.xp, e.tecnicasPub, `  [${tec.n} Técnicas pelo catálogo]`));
+  // a linha de Artes existe só para quem tem Arte: o capítulo e a ficha têm de concordar em ter ou não ter
+  console.log(linha('Artes', xArtes, e.artes.length ? pub.linhas['Artes'] : (pub.linhas['Artes'] === undefined ? 0 : pub.linhas['Artes'])));
+  console.log(linha('Técnicas', tec.xp, pub.linhas['Técnicas'], `  [${tec.n} Técnicas pelo catálogo]`));
 
-  const totalPub = e.totalPub;
+  const totalPub = pub.linhas['Total'];
   console.log(linha('TOTAL', conferivel, totalPub));
 
   // Os derivados saem das MESMAS funções de `calc.ts` que a ficha usa (desde a correção da
@@ -207,7 +228,7 @@ for (const [nome, e] of Object.entries(EXEMPLOS)) {
   const energia = Math.floor(((a.vigor || 0) + (a.compostura || 0) + (a.raciocinio || 0) + e.vontade) / D.energia.divisor)
     + e.centelha * D.energia.centelhaMult;
   const mana = e.centelha * D.mana.centelhaMult + e.vontade;
-  const p = e.derivadosPub;
+  const p = pub.derivados;
   const cmp = (v, pub) => (v == null ? `? (publica ${pub}, sem dado para conferir)` : v === pub ? `${v}` : `${v} (publica ${pub})`);
   const fora = [pv !== p.pv, defF !== p.defesa, defM !== p.defM, defS != null && defS !== p.defS,
     energia !== p.energia, mana !== p.mana].filter(Boolean).length;
