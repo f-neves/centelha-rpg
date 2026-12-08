@@ -405,7 +405,7 @@ Fechados (3): F3, F9, F10.
 | G76 | aberto | DECIDIR | Itens mágicos: poções, pergaminhos, itens mágicos, armas e armaduras encantadas, artefatos. |
 | G78 | aberto | FAZER | Catálogo de armas: o campo de estilo e as imagens por raça (I1, D-371). |
 | G86 | aberto, FRENTE RUST | FAZER | O catálogo de armas mostra o estilo e a ficha guarda o estilo escolhido (a parte de tela da G78). |
-| G87 | aberto, FRENTE RUST | DECIDIR | A ficha tem código sem botão: o 🎲 das Habilidades e a especialidade situacional das Defesas (achado do Rust, … |
+| G87 | aberto, FRENTE RUST | DECIDIR | A ficha desenha o 🎲 só nos Atributos; o ouvinte aceita Habilidade (achado do Rust, 07/12/2026). |
 | G80 | parcial | AUTOR-REGRA | TETO em Livre (Veterana), a Forma 2 do modelo de economia e a tabela `custo_qualidade` do lore (Forma 1, … |
 | G81 | aberto | DECIDIR | A linha de ofício da Brigandina muda, agora que a peça é o conjunto sobre a malha? (03/12/2026, observação da … |
 | G82 | aberto | DECIDIR | A frase da arma leve (T101): "Acerto +2, +1 no Bloqueio" não vale para três armas (04/12/2026, prompt 235). |

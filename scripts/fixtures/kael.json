@@ -41,6 +41,5 @@
       { "uid": "arm1", "base": "gambeson", "vestida": true },
       { "uid": "arm2", "base": "couro", "vestida": false }
     ]
-  },
-  "defSpec": { "esquiva": [], "bloqueio": [], "social": [], "mental": [] }
+  }
 }

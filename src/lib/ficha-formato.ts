@@ -59,7 +59,7 @@ export function fichaParaLeitura(entrada: any): any {
   for (let i = 1; i <= 3; i++) { if (sp2[livreNovo(i)]) { sp2[livre(i)] = sp2[livreNovo(i)]; delete sp2[livreNovo(i)]; } }
   const virtues = { ...(f.virtudes || {}) };
   if (virtues.valor !== undefined && virtues.bravura === undefined) { virtues.bravura = virtues.valor; delete virtues.valor; }
-  const antigos = ['nome','conceito','jogador','titulo','idade','atributos','habilidades','especialidades','habilidadesSec','especialidadesSec','virtudes','vontade','proezas','artes','efeitos','antecedentes','antecedentesNomeados','xpTotal','equipamento'];
+  const antigos = ['nome','conceito','jogador','titulo','idade','atributos','habilidades','especialidades','habilidadesSec','especialidadesSec','virtudes','vontade','proezas','artes','efeitos','antecedentes','antecedentesNomeados','xpTotal','equipamento','defSpec'];
   for (const k of antigos) delete f[k];
   return congelarItens({ ...f, id, attrs: entrada.atributos, skills: entrada.habilidades, spec: specsVelhas(entrada.especialidades),
     skills2: hs, spec2: specsVelhas(sp2), livreNome, virtues, willpower: entrada.vontade,
@@ -96,7 +96,7 @@ export function fichaParaGravar(entrada: any): any {
     const escrita = numero(id.peso);
     if (escrita !== undefined && escrita > 0) corpo.massa = escrita;
   }
-  const antigos = ['id','attrs','skills','spec','skills2','spec2','livreNome','virtues','willpower','tech','arte','efeito','ante','anteNom','budget','equip','arsenal','conjuntos','defSpec','derivCol','secCol'];
+  const antigos = ['id','attrs','skills','spec','skills2','spec2','livreNome','virtues','willpower','tech','arte','efeito','ante','anteNom','budget','equip','arsenal','conjuntos','defSpec','derivCol','secCol'];   // `defSpec` sai (D-232, D-235, D-522): a chave que vier de um arquivo ou link antigo é ignorada
   for (const k of antigos) delete f[k];
   const e = entrada.equip || {};
   return { ...f, nome: id.nome || '', conceito: id.conceito || '', jogador: id.jogador || '', titulo: id.titulo || '', idade: id.idade || '',
