@@ -37,5 +37,10 @@ assert.ok(!('massa' in (novo.corpo || {})), 'D-260: ficha sem massa escrita não
 assert.ok(!('massa' in (fichaParaGravar({ ...old, raca: 'anao' }).corpo || {})), 'D-260: nem com outra raça');
 assert.equal(fichaParaGravar({ ...old, corpo: { massa: 95 } }).corpo.massa, 95, 'D-260: a massa escrita fica');
 assert.ok(!('massa' in (fichaParaGravar({ ...novo, corpo: {} }).corpo || {})), 'D-260: ficha nova sem massa continua sem');
+// D-232 e D-235 (D-522): a Especialidade de Defesa (`defSpec`) não existe; a chave que vem de ficha antiga é ignorada.
+const comDef = { ...old, defSpec: { esquiva: [{ s: 'situação de teste', v: 2 }], bloqueio: [], social: [], mental: [{ s: 'outra situação', v: 1 }] } };
+assert.ok(!('defSpec' in fichaParaGravar(comDef)), 'defSpec não é gravado');
+assert.ok(!('defSpec' in fichaParaLeitura({ ...novo, defSpec: comDef.defSpec })), 'defSpec que vem num arquivo ou link novo/antigo é ignorado na leitura');
+assert.ok(fichaSchema.safeParse(fichaParaGravar(comDef)).success, 'a ficha gravada a partir de uma antiga com defSpec continua válida');
 unlinkSync(out);
 console.log('Ficha 41: formatos velho e novo, ida e volta, Bravura, equipamento e controles negativos OK');

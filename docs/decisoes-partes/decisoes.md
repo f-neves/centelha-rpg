@@ -2525,6 +2525,16 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T154; pergunta 104 (lote 16).
 - Estado: aplicada no ramo `lote16-punho-0712`.
 
+### D-522 · A ficha do jogador deixa de ter o `defSpec`: a Especialidade situacional de Defesa sai, sem migração de valor e sem devolução de XP [tags: ficha, defspec, defesas, especialidade, xp, formato, rust, d-232, d-235]
+- Data: 2026-12-07
+- Decisão: nenhuma nova. Aplica o que o autor já decidiu em 24/10/2026: D-232, "A «Especialidade situacional» das Defesas (defSpec) não existe no jogo: é só Habilidade e Especialidade. O campo sai.", e D-235, "Não há bônus situacional de Defesa (defSpec) em nenhuma ficha salva; o campo só sai." Os dois Estados diziam "a implementar" e nunca foram aplicados na ficha do jogador. O livro já diz o mesmo (`defesas.md`: "a Defesa não tem Especialidade própria").
+- Por que agora: o Arquiteto-RS mediu (nota 012) que a ficha CONTAVA no XP as quatro listas de Defesa e não as gravava: o XP gasto caía ao recarregar (969 para 929 na ficha de exemplo do Rust, 40 XP de duas especialidades que a ficha de exemplo do Rust traz). A causa era contar o que a gravação já descartava.
+- Aplicação (`src/lib/ficha-engine.ts` e `src/lib/ficha-formato.ts`): (1) a conta de XP deixa de somar as quatro listas; (2) o ouvinte do modal "Especialidade situacional" (`data-defspec-add` e `data-defspec-del`) e o modal saem (nenhum botão os acionava desde o `42799d5b`, 18/07/2026), e o `uiFormulario` sem uso sai do import; (3) `fresh()` deixa de criar `defSpec` e `normalize` o apaga se vier no estado; (4) `fichaParaGravar` e `fichaParaLeitura` ignoram a chave `defSpec` de um arquivo ou link antigo, sem erro e sem contar XP; (5) `scripts/fixtures/kael.json` perde a chave (estava vazia) e o `test-ficha-formato.mjs` ganha o caso da ficha antiga com `defSpec` preenchido; (6) o G87 fecha a metade das Defesas e segue aberto no 🎲 das Habilidades.
+- **Muda o formato que o Rust lê (D-518):** nome antigo, a chave `defSpec` (lista `antigos` do `fichaParaGravar`, que já a descartava na gravação, e o objeto `{ esquiva, bloqueio, social, mental }` do estado de leitura); nome novo, nenhum: a chave sai do estado e passa a ser ignorada na leitura de qualquer ficha. A referência `character-write.json` do Rust muda de acordo (a lista de chaves de leitura perde `defSpec`, e o XP gasto não soma mais as quatro listas).
+- Completa a D-232 e a D-235; o estado das duas passa a "aplicada na D-522".
+- Origem: nota 012 do Arquiteto-RS (07/12/2026) e os registros D-232 e D-235.
+- Estado: aplicada no ramo `ficha-defspec-0712`.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
@@ -3896,7 +3906,7 @@ As D-198 a D-202 são as decisões 49 a 53 do autor, na mensagem de 22/10/2026 q
 - Data: 2026-10-24
 - Decisão (autor, 24/10/2026; decisão 77 na numeração do autor; o autor autoriza o registro): "A «Especialidade situacional» das Defesas (defSpec) não existe no jogo: é só Habilidade e Especialidade. O campo sai. Antes, confira se o livro fala disso em algum lugar e quantas fichas salvas no banco têm esse bônus (pelo código, sem acessar o banco agora). Na migração, o que existir vira Especialidade comum ou volta como XP; proponha qual."
 - Origem: a mesma mensagem, decisão 77.
-- Estado: **a implementar**, com a migração da ficha do jogador. **Completada pela D-235:** nenhuma ficha salva tem o campo, e ele só sai; a proposta de devolver o XP e a contagem no banco caem. Conferido em 24/10/2026, pelo código e sem acessar o banco:
+- Estado: **a implementar**, com a migração da ficha do jogador. **Completada pela D-235:** nenhuma ficha salva tem o campo, e ele só sai; a proposta de devolver o XP e a contagem no banco caem. Conferido em 24/10/2026, pelo código e sem acessar o banco: **Aplicada na D-522 (07/12/2026): o `defSpec` saiu da ficha do jogador.**
   - o campo `defSpec` nasce em `fresh()` (`src/lib/ficha-engine.ts:208`) e cobra XP pela curva da Especialidade primária (`:2165`), mas nenhuma conta de Defesa o lê, e nenhum leitor fora da `ficha-engine.ts` o cita;
   - o editor dele ficou no ar uns 31 minutos, em 18/07/2026 (do `633492fe` ao `42799d5b`, que tirou a interface); desde então nenhuma ficha consegue lançá-lo, a não ser por arquivo importado ou editado à mão;
   - o único JSON do repositório com a chave é `scripts/fixtures/kael.json`, vazio. a contagem no banco fica para a migração, com a consulta em `../tmp/arquiteto/bestiario/formato-json/plano-conversao.md`, seção 6;
@@ -3926,7 +3936,7 @@ As D-198 a D-202 são as decisões 49 a 53 do autor, na mensagem de 22/10/2026 q
 - Data: 2026-10-24
 - Decisão (autor, 24/10/2026; decisão 81 na numeração do autor; o autor autoriza o registro): "Não há bônus situacional de Defesa (defSpec) em nenhuma ficha salva; o campo só sai."
 - Origem: mensagem do autor de 24/10/2026, a segunda "Decisões do autor (24/10)", decisões 80 a 85, resposta à pergunta 2 do Arquiteto.
-- Estado: **a implementar**, com a migração da ficha do jogador (parte B do plano da conversão). **Completa a D-232:** o campo sai sem migração de valor, sem devolução de XP e sem a contagem no banco que o plano previa (`../tmp/arquiteto/bestiario/formato-json/plano-conversao.md`, seção 6, refeita). O texto do livro sobre a Especialidade situacional continua a corrigir (lacunas do livro, seção 3).
+- Estado: **a implementar**, com a migração da ficha do jogador (parte B do plano da conversão). **Completa a D-232:** o campo sai sem migração de valor, sem devolução de XP e sem a contagem no banco que o plano previa (`../tmp/arquiteto/bestiario/formato-json/plano-conversao.md`, seção 6, refeita). O texto do livro sobre a Especialidade situacional continua a corrigir (lacunas do livro, seção 3). **Aplicada na D-522 (07/12/2026).**
 - Fase 4: **no ar em 29/10/2026** (merge `4cb057fb` no `main`, deploy verde; migração 41 rodada no banco no mesmo dia). O que dela estava nas 324 fichas e no código da branch foi publicado junto.
 
 ### D-236 · As três secundárias livres ficam dentro de habilidadesSec [tags: ficha, personagem, habilidades-secundarias, livre, especialidades, json, nomes, d-231, d-233, b20]

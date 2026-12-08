@@ -30,7 +30,7 @@ import {
   armadurasDe, baseCampo, itemDaPeca, origemDaPeca, restaurarItem, escreveCampo, congelarItens,
   danoStr, statsArma, statsArmadura, statsEscudo, sinalNum,
 } from './equip';
-import { uiConfirmar, uiErro, uiEscolher, uiFormulario, uiPainel } from './ui-dialog';
+import { uiConfirmar, uiErro, uiEscolher, uiPainel } from './ui-dialog';
 
 /**
  * Uma especialidade de perícia, como ela é gravada na ficha: `s` é o nome que o
@@ -209,7 +209,7 @@ export function montarFicha(opts: FichaOpts) {
   function fresh() {
     // Ficha nova nasce no piso de cada trilha: custo zero até o jogador comprar algo.
     massaEscolhida = false;
-    S = { id: {}, corpo: {}, attrs: {}, skills: {}, spec: {}, skills2: {}, spec2: {}, virtues: {}, willpower: pisoXp('vontade'), aparencia: pisoXp('aparencia'), centelha: 0, raca: 'humano', tech: {}, arte: {}, efeito: {}, ante: {}, anteNom: {}, budget: 1500, equip: { armaduras: [] }, arsenal: [], conjuntos: mkConjuntos(), bolsas: mkBolsas(), defSpec: { esquiva: [], bloqueio: [], social: [], mental: [] } };
+    S = { id: {}, corpo: {}, attrs: {}, skills: {}, spec: {}, skills2: {}, spec2: {}, virtues: {}, willpower: pisoXp('vontade'), aparencia: pisoXp('aparencia'), centelha: 0, raca: 'humano', tech: {}, arte: {}, efeito: {}, ante: {}, anteNom: {}, budget: 1500, equip: { armaduras: [] }, arsenal: [], conjuntos: mkConjuntos(), bolsas: mkBolsas() };
     (ATTRS_D as any[]).forEach((a) => (S.attrs[a.id] = pisoAttr(a.id)));
     (HAB_D as any[]).forEach((h) => { S.skills[h.id] = pisoXp('habilidadePrimaria'); S.spec[h.id] = []; });
     (VIRT_D as any[]).forEach((v) => (S.virtues[v.id] = pisoXp('virtude')));
@@ -307,7 +307,7 @@ export function montarFicha(opts: FichaOpts) {
     // D-260: a massa vazia não se grava; o leitor (`massaDoJogador`) dá o padrão da raça.
     S.corpo ??= {};
     S.id ??= {}; if (S.virtues?.valor !== undefined && S.virtues?.bravura === undefined) { S.virtues.bravura = S.virtues.valor; delete S.virtues.valor; } S.attrs ??= {}; S.skills ??= {}; S.spec ??= {}; S.skills2 ??= {}; S.spec2 ??= {}; S.virtues ??= {}; S.tech ??= {}; S.arte ??= {}; S.efeito ??= {}; S.secCol ??= {};
-    S.defSpec ??= {}; for (const k of ['esquiva', 'bloqueio', 'social', 'mental']) S.defSpec[k] ??= [];
+    delete S.defSpec;   // D-232 e D-235 (D-522): a Defesa não tem Especialidade; a chave de uma ficha antiga é ignorada, sem erro e sem contar XP
     // Migração: a Habilidade "Escudos" virou "Bloqueio" (id escudos -> bloqueio); carrega pontos e especialidade antigos.
     if (S.skills.escudos != null && S.skills.bloqueio == null) S.skills.bloqueio = S.skills.escudos;
     if (S.spec.escudos != null && S.spec.bloqueio == null) S.spec.bloqueio = S.spec.escudos;
@@ -2117,7 +2117,6 @@ export function montarFicha(opts: FichaOpts) {
     // com `de = 2`, some 15 XP em todo nível de 2 a 7.
     (ATTRS_D as any[]).forEach((a) => (xa += custoPontos('atributo', pisoAttr(a.id), S.attrs[a.id] ?? pisoAttr(a.id))));
     (HAB_D as any[]).filter((h) => !h.secundaria).forEach((h) => { xs += custoPontos('habilidadePrimaria', undefined, S.skills[h.id] || 0); xsp += specCostSum(S.spec[h.id]); });
-    ['esquiva', 'bloqueio', 'social', 'mental'].forEach((k) => ((S.defSpec?.[k] || []) as any[]).forEach((e) => (xsp += triCost(e.v || 0))));
     (VIRT_D as any[]).forEach((v) => (xv += custoPontos('virtude', undefined, S.virtues[v.id] ?? 1)));
     xw = custoPontos('vontade', undefined, S.willpower ?? 0);
     xap = custoPontos('aparencia', undefined, S.aparencia ?? 0);
@@ -2262,27 +2261,6 @@ export function montarFicha(opts: FichaOpts) {
     // especialidades: o botão abre o modal (scope 'p' primária, 's' secundária)
     const spBtn = t.closest<HTMLElement>('[data-specbtn]');
     if (spBtn && !opts.readOnly) { const [scope, key] = spBtn.dataset.specbtn!.split(':'); openSpecPop(scope, key); return; }
-    const dsAdd = t.closest<HTMLElement>('[data-defspec-add]');
-    if (dsAdd && !opts.readOnly) {
-      const key = dsAdd.dataset.defspecAdd!;
-      void (async () => {
-        const r = await uiFormulario('Especialidade situacional', [
-          { nome: 's', rotulo: 'Situação', placeholder: 'contra um grupo, vs sedução, na floresta…', obrigatorio: true },
-          { nome: 'v', rotulo: 'Bônus', valor: 2, tipo: 'numero', min: 1, max: 6, dica: 'De 1 a 6, vale só quando a situação acontece.' },
-        ], { ok: 'Adicionar' });
-        if (!r) return;
-        const s = r.s.trim();
-        const v = Math.max(0, Math.min(6, parseInt(r.v, 10) || 0));
-        if (!s || !v) return;
-        (S.defSpec[key] ||= []).push({ s, v }); recompute();
-      })();
-      return;
-    }
-    const dsDel = t.closest<HTMLElement>('[data-defspec-del]');
-    if (dsDel && !opts.readOnly) {
-      const [key, idx] = dsDel.dataset.defspecDel!.split(':');
-      (S.defSpec[key] || []).splice(+idx, 1); recompute(); return;
-    }
     const pill = t.closest<HTMLElement>('.tpill');
     if (pill) { if (opts.readOnly || pill.classList.contains('locked')) return; const id = pill.dataset.tech!; S.tech[id] = !S.tech[id]; renderCaminhos(); recompute(); return; }
     const ct = t.closest<HTMLElement>('[data-camtog]');
