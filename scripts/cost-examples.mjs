@@ -21,12 +21,10 @@ import { pvJogador } from './lib-criatura-motor.mjs';
 // Agora ele empacota `src/lib/motor.ts` com o esbuild e chama as MESMAS funções
 // que a ficha usa. Se a régua mudar, este script muda junto ou quebra alto.
 //
-// NÃO É PORTÃO, E ISSO É DE PROPÓSITO. Ele sai com código 0 mesmo achando
-// divergência, porque hoje ele acha de verdade (as quatro linhas do Bram, o
-// C-12, dependem de uma decisão de mesa que ainda não foi tomada). Pendurá-lo no
-// `validate` antes disso seria nascer vermelho e ensinar todo mundo a ignorá-lo.
-// Quando as tabelas fecharem, trocar o `process.exit(0)` do fim por um que leia
-// `DIVERGENCIAS` é uma linha.
+// É PORTÃO DESDE A D-524 (T157, 08/12/2026). Antes ele saía com 0 mesmo achando divergência, porque as quatro linhas do
+// Bram (C-12) esperavam uma decisão. As quatro fichas foram refeitas e fecham linha a linha, então ele sai com 1 se
+// qualquer linha divergir da régua, e entra no `validate`. Ele supõe o que a ficha não diz (marcado na saída); não ajuste
+// a ENTRADA para o número bater.
 import { build } from 'esbuild';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -128,25 +126,23 @@ const EXEMPLOS = {
     integridade: 3, raciocinio: 3, compostura: 3, sociabilidade: 3, esquiva: 3,
   },
   'Bram, o Erudito-tocado': {
-    orcamento: r.veterano, totalPub: 1868,
+    orcamento: r.veterano, totalPub: 1551,
     atributos: { inteligencia: 6, influencia: 4, percepcao: 4, raciocinio: 3, vigor: 3, destreza: 3, perspicacia: 3, forca: 2, compostura: 2 },
-    atributosPub: 496,
-    habPrim: { 5: 1, 3: 4, 2: 5, 1: 1 }, habSec: {}, habilidadesPub: 220,
-    // O capítulo dá só a CONTAGEM ("oito"), sem os níveis, então esta entrada é
-    // suposição minha e está marcada como tal na saída. Não fabrique níveis que
-    // façam o `pub` bater: é o conferidor que perde o sentido.
-    secundarias: { 2: 8 }, secundariasPub: 66, secundariasSuposta: true,
-    espPrim: 6, especialidadesPub: 48,
-    virtudes: { conviccao: 4, temperanca: 3, compaixao: 3, valor: 2 }, virtudesPub: 63,
+    atributosPub: 415,
+    // Cura e Ciências 2 são secundárias (C20a): entram na linha de Habilidades, como a Cura 1 de Kael.
+    habPrim: { 5: 1, 3: 4, 2: 3, 1: 1 }, habSec: { 2: 2 }, habilidadesPub: 208,
+    // Duas em 3 (Acerto Arcano e Alquimia) e seis em 2: 24 + 42 = 66, e a ficha o diz.
+    secundarias: { 3: 2, 2: 6 }, secundariasPub: 66,
+    // Seis Especialidades de nível 1, duas primárias e quatro secundárias: 24 + 24 = 48 (a única composição de seis que dá 48).
+    espPrim: 2, espSec: 4, especialidadesPub: 48,
+    virtudes: { conviccao: 4, temperanca: 3, compaixao: 3, valor: 2 }, virtudesPub: 74,
     vontade: 9, vontadePub: 90,
     aparencia: 4, aparenciaPub: 20,
-    centelha: 1,
-    // M-02, decidido em 15/09/2026: são SETE Artes, e a sétima é Conjuração no
-    // nível 3. A palavra venceu o número, e o preço publicado (870, que era o de
-    // oito Artes) passou a 745, que é o que esta linha calcula.
-    artes: [5, 5, 5, 5, 5, 3, 3], artesPub: 745,
-    proezas: ['mente-afiada', 'erudito'], nivelTec: 1, tecnicasPub: 120,
-    derivadosPub: { pv: 34, defesa: 14, defM: 12, defS: 10, energia: 10, mana: 11 },
+    centelha: 2,
+    // T158 e T161: Centelha 2 (teto de Arte 4); cinco Artes no 4 e duas no 3 (Fascinação e Conjuração).
+    artes: [4, 4, 4, 4, 4, 3, 3], artesPub: 570,
+    proezas: ['mente-afiada', 'erudito'], nivelTec: 1, tecnicasPub: 60,
+    derivadosPub: { pv: 34, defesa: 16, defM: 12, defS: 12, energia: 12, mana: 13 },
     integridade: 0, raciocinio: 3, compostura: 2, sociabilidade: 2, esquiva: 3,
   },
 };
@@ -168,7 +164,7 @@ for (const [nome, e] of Object.entries(EXEMPLOS)) {
   const xAtr = soma(Object.values(e.atributos).map((v) => C.custoPontos('atributo', undefined, v)));
   const xHab = monte('habilidadePrimaria', e.habPrim) + monte('habilidadeSecundaria', e.habSec);
   const xSec = monte('habilidadeSecundaria', e.secundarias);
-  const xEsp = e.espPrim * C.custoEspecialidade(1);
+  const xEsp = e.espPrim * C.custoEspecialidade(1) + (e.espSec || 0) * C.custoEspecialidade(1, true);
   const xVirt = soma(Object.values(e.virtudes).map((v) => C.custoPontos('virtude', undefined, v)));
   const xVont = C.custoPontos('vontade', undefined, e.vontade);
   const xApar = C.custoPontos('aparencia', undefined, e.aparencia);
@@ -177,7 +173,7 @@ for (const [nome, e] of Object.entries(EXEMPLOS)) {
 
   // AS TÉCNICAS SAEM DO CATÁLOGO (D-524, T157). Antes a linha era uma contagem solta ("29, de Olho de Águia, Sombra e
   // Vento") que o catálogo não sustentava, e o total não era conferível. Agora é uma regra ("todas as de ... até o nível K,
-  // menos a que pede uma de fora"), e `tecnicasDaFicha` a aplica sobre `tecnicas.json`; o teste das Técnicas das fichas
+  // menos a que pede uma de fora"), e `tecnicasDaFicha` a aplica sobre `tecnicas.json`; o `test-fichas-exemplo-tecnicas.mjs`
   // confere o texto do capítulo contra a mesma regra.
   const tec = tecnicasDaFicha(e.proezas, e.nivelTec);
   const conferivel = xAtr + xHab + xSec + xEsp + xVirt + xVont + xApar + xCent + xArtes + tec.xp;
@@ -187,7 +183,7 @@ for (const [nome, e] of Object.entries(EXEMPLOS)) {
   console.log(linha('Habilidades', xHab, e.habilidadesPub));
   console.log(linha('Secundárias', xSec, e.secundariasPub,
     e.secundariasSuposta ? '  [níveis supostos: o capítulo dá só a contagem]' : ''));
-  console.log(linha('Especialidades', xEsp, e.especialidadesPub, '  [supõe todas primárias de nível 1]'));
+  console.log(linha('Especialidades', xEsp, e.especialidadesPub, '  [supõe todas de nível 1]'));
   console.log(linha('Virtudes', xVirt, e.virtudesPub));
   console.log(linha('Vontade', xVont, e.vontadePub));
   console.log(linha('Aparência', xApar, e.aparenciaPub));
@@ -224,5 +220,5 @@ for (const [nome, e] of Object.entries(EXEMPLOS)) {
 console.log(`\n${DIVERGENCIAS} linha(s) divergem entre a régua e o capítulo.`);
 console.log(`${NAO_CONFERIVEL.length} linha(s) não são conferíveis por falta de dado:`);
 for (const x of NAO_CONFERIVEL) console.log(`  · ${x}`);
-console.log('\nEste script NÃO é portão: ele sai com 0 mesmo divergindo. Ver o cabeçalho.');
-process.exit(0);
+console.log(DIVERGENCIAS ? '\n✘ cost-examples: as fichas de exemplo divergem da régua.' : '\n✓ cost-examples: as quatro fichas de exemplo fecham com a régua, linha a linha');
+process.exit(DIVERGENCIAS ? 1 : 0);

@@ -160,25 +160,23 @@ Veil sobe a Centelha junto com a magia, como manda a intuição. Kael e Sora sã
 
 Isso abre um arquétipo que os exemplos anteriores escondem: o feiticeiro **mortal-tocado**, que se destaca pela **amplitude** (muitas Artes, rituais, preparo para cada ocasião), e não pela profundidade.
 
-### Bram, o Erudito-tocado · Veterano (Centelha 1)
+### Bram, o Erudito-tocado · Veterano (Centelha 2)
 
-Passou a vida entre grimórios; a fagulha que carrega é mínima, mas o que sabe fazer com ela humilha conjuradores de tier maior. Conjura Artes de **nível 5** com Centelha **1**: a mesma profundidade que Veil, um Campeão de Centelha 4, alcança, porque a profundidade vem do estudo (ele conjura com **Ocultismo 5**), não da Centelha. O que os separa é o combustível.
+Passou a vida entre grimórios; a fagulha que carrega é pequena, mas o que sabe fazer com ela humilha conjuradores de tier maior. Conjura Artes de **nível 4** com Centelha **2**: a mesma profundidade que Veil, um Campeão de Centelha 4, alcança, porque a profundidade vem do estudo (ele conjura com **Ocultismo 5**), não da Centelha. O que os separa é o combustível.
 
 | Compra | Detalhe | XP |
 |---|---|:---:|
 | Raça | Humano (a régua: nenhum teto movido) | 0 |
-| Atributos | Inteligência 6 · Influência, Percepção 4 · Raciocínio, Vigor, Destreza, Perspicácia 3 · Força, Compostura 2 | 496 |
-| Habilidades | Ocultismo 5 · Conhecimentos, Investigação, Esquiva, Prontidão 3 · Cura, Resistência, Furtividade, Sociabilidade, Ciências 2 · Persuasão 1 | 220 |
-| Secundárias | oito (Astronomia, Alquimia, Caligrafia, História, Herbologia, Genealogia…) | 66 |
-| Especialidades | seis (Ocultismo: invocação · Adivinhação · Conhecimentos…) | 48 |
-| Virtudes | Convicção 4 · Temperança 3 · Compaixão 3 · Bravura 2 | 63 |
+| Atributos | Inteligência 6 · Influência, Percepção 4 · Raciocínio, Vigor, Destreza, Perspicácia 3 · Força, Compostura 2 | 415 |
+| Habilidades | Ocultismo 5 · Conhecimentos Gerais, Investigação, Esquiva, Prontidão 3 · Resistência, Furtividade, Sociabilidade 2 · Persuasão 1 · Cura e Ciências 2 (secundárias) | 208 |
+| Secundárias | oito (duas em 3, Acerto Arcano e Alquimia; seis em 2: Astronomia, Caligrafia, História, Herbologia, Genealogia…) | 66 |
+| Especialidades | seis (duas primárias e quatro secundárias; Ocultismo: invocação · Adivinhação · Conhecimentos…) | 48 |
+| Virtudes | Convicção 4 · Temperança 3 · Compaixão 3 · Bravura 2 | 74 |
 | Força de Vontade | 0 → 9 | 90 |
 | Aparência | 0 → 4 (feio, −2) | 20 |
-| Centelha | 0 → 1 (Tocado) | grátis |
-| Artes | sete: Adivinhação, Forças, Proteção, Cura e Fogo no **nível 5** · Fascinação e Conjuração no 3 | 745 |
-| Técnicas | 12, de Mente Afiada e Erudito (nível 1) | 120 |
-| **Total** | | **1868** |
+| Centelha | 0 → 2 (Desperto) | grátis |
+| Artes | sete: Adivinhação, Forças, Proteção, Cura e Fogo no **nível 4** · Fascinação e Conjuração no 3 | 570 |
+| Técnicas | 6, todas as de Mente Afiada e Erudito até o nível 1 | 60 |
+| **Total** | | **1551** |
 
-<p class="muted">O total deste exemplo ainda não se confere, e o dos outros três também não: a linha de Técnicas de Kael, Sora, Veil e Bram dá a contagem e as Proezas, e não a lista, então o preço delas não sai do catálogo.</p>
-
-<p class="muted">Derivados: PV 34 · Defesa 14 · Def. Mental 12 · Def. Social 10 · Energia 10 · <strong>Mana 11</strong> · Iniciativa 1d6+6. Fecha no orçamento. Repare no preço da fagulha mínima: com Centelha 1, sua <strong>Mana é só 11</strong>: ele conhece magia tão funda quanto Veil, mas o tanque o obriga a poucos Feitiços por cena. Largura de conhecimento, estreiteza de combustível: o feiticeiro de torre, não o de campo.</p>
+<p class="muted">Derivados: PV 34 · Defesa 16 · Def. Mental 12 · Def. Social 12 · Energia 12 · <strong>Mana 13</strong> · Iniciativa 1d6+6. Cabe no orçamento, com folga. Repare no preço da fagulha pequena: com Centelha 2, sua <strong>Mana é só 13</strong> (a de Veil é 16): ele conhece magia tão funda quanto Veil, mas o tanque o obriga a menos Feitiços por cena. Largura de conhecimento, estreiteza de combustível: o feiticeiro de torre, não o de campo.</p>
