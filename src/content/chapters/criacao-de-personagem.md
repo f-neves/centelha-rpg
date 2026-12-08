@@ -36,7 +36,7 @@ Alcançar **Centelha 1** é o que torna alguém especial. Isso se conquista na h
 
 > **Modelo de custo (fechado).** O preço de um nível é **base + (multiplicador × nível)**. A escada dos níveis altos é suave, e o topo da régua é alcançável em jogo. **Força de Vontade e Aparência têm piso 0** (você compra o nível 1). **A Centelha e os Antecedentes não custam XP**. Duas trilhas não acumulam, a Técnica de Proeza e o Efeito Especial. Paga-se só o preço do nível da Técnica ou do Efeito comprado.
 >
-> **Pendente.** Os orçamentos de 1500 / 2000 / 2600 foram calibrados na economia antiga, quando as Proezas comiam cerca de 40% do bolo. Com a curva nova elas se acumulam ao longo da campanha em vez de saírem da criação, e um personagem inicial típico fecha perto de **1050 XP**. Os três exemplos abaixo estão **recusteados pela função de custo real**, mas os orçamentos ainda serão reajustados.
+> **Pendente.** Os orçamentos de 1500 / 2000 / 2600 foram calibrados na economia antiga, quando as Proezas comiam cerca de 40% do bolo. Com a curva nova elas se acumulam ao longo da campanha em vez de saírem da criação, e um personagem inicial típico fecha perto de **1050 XP**. Os quatro exemplos abaixo estão **recusteados pela função de custo real** e cabem nos orçamentos com folga; os orçamentos ainda serão reajustados.
 
 ## Custos de XP
 
@@ -101,7 +101,7 @@ Olhos sobre-humanos e passos que não fazem som; bate o terreno à frente do gru
 
 | Compra | Detalhe | XP |
 |---|---|:---:|
-| Raça | Humano (a régua: nenhum teto movido, nenhum traço racial) | 0 |
+| Raça | Humano (a régua: nenhum teto movido) | 0 |
 | Atributos | Percepção 6 · Destreza, Vigor 4 · Força, Raciocínio 3 · Inteligência, Influência, Perspicácia, Compostura 2 | 375 |
 | Habilidades | Furtividade 5 · Atirador, Prontidão, Esquiva, Atletismo, Sobrevivência 3 · Investigação, Briga 2 · Cura 1 (secundária) | 201 |
 | Secundárias | quatro em 2 (Rastreio, Escalada, Falcoaria, Armadilhas) | 28 |
@@ -110,16 +110,16 @@ Olhos sobre-humanos e passos que não fazem som; bate o terreno à frente do gru
 | Força de Vontade | 0 → 7 | 56 |
 | Aparência | 0 → 4 (feio, −2) | 20 |
 | Centelha | 0 → 3 (Herói) | grátis |
-| Técnicas | 29, de Olho de Águia, Sombra e Vento (níveis 1 a 3, já com o [Desperto](/regras/centelha), o degrau 2 da Centelha) | 450 |
-| **Total** | | **1230** |
+| Técnicas | 19, todas as de Olho de Águia, Sombra e Vento até o nível 3, menos o Encontrão Relâmpago (pede o Golpe Pesado, de Punho de Ferro) | 280 |
+| **Total** | | **1060** |
 
-<p class="muted">Derivados: PV 37 · Defesa 20 · Def. Mental 10 · Def. Social 4 · Energia 14 · Mana 13 · Iniciativa 1d6+6. Fecha no orçamento. Mira firme à distância e some na sombra entre os tiros; guarda social baixa, porque não é o forte dele.</p>
+<p class="muted">Derivados: PV 37 · Defesa 20 · Def. Mental 10 · Def. Social 4 · Energia 14 · Mana 13 · Iniciativa 1d6+6. Cabe no orçamento, com folga. Mira firme à distância e some na sombra entre os tiros; guarda social baixa, porque não é o forte dele.</p>
 
 ### Sora, a Capitã · Veterana (Centelha 3)
 
 | Compra | Detalhe | XP |
 |---|---|:---:|
-| Raça | Humano (a régua: nenhum teto movido, nenhum traço racial) | 0 |
+| Raça | Humano (a régua: nenhum teto movido) | 0 |
 | Atributos | Destreza 6 · Força, Vigor, Influência 4 · Percepção, Raciocínio, Perspicácia, Compostura 3 · Inteligência 2 | 460 |
 | Habilidades | Armas 5 · oito em 3 (Esquiva, Prontidão, Atletismo, Integridade, Política, Manha, Resistência, Sociabilidade) · duas em 2 · uma em 1 | 276 |
 | Secundárias | sete (duas em 3, cinco em 2: Estratégia, Cavalgar, Jogos de Guerra…) | 59 |
@@ -128,35 +128,35 @@ Olhos sobre-humanos e passos que não fazem som; bate o terreno à frente do gru
 | Força de Vontade | 0 → 8 | 72 |
 | Aparência | 0 → 5 (sem graça, −1) | 30 |
 | Centelha | 0 → 3 (Herói) | grátis |
-| Técnicas | 35, de Comando, Pele de Pedra e Dança da Lâmina (níveis 1 a 3) | 590 |
-| **Total** | | **1643** |
+| Técnicas | 19, todas as de Comando, Pele de Pedra e Dança da Lâmina até o nível 3, menos o Comando Inspirador (pede a Presença Imponente, de Lenda Viva) | 265 |
+| **Total** | | **1318** |
 
-<p class="muted">Derivados: PV 37 · Defesa 24 · Def. Mental 20 · Def. Social 18 · Energia 15 · Mana 14 · Iniciativa 1d6+6. Fecha no orçamento. Uma líder de tropa que combina posturas defensivas, golpes precisos e uma guarda social sólida.</p>
+<p class="muted">Derivados: PV 37 · Defesa 24 · Def. Mental 20 · Def. Social 18 · Energia 15 · Mana 14 · Iniciativa 1d6+6. Cabe no orçamento, com folga. Uma líder de tropa que combina posturas defensivas, golpes precisos e uma guarda social sólida.</p>
 
 ### Veil, o Feiticeiro-guerreiro · Especialista (Centelha 4)
 
-<p class="muted"><strong>Exceção declarada:</strong> o teto de criação é Centelha 3; Veil sobe a 4 porque a Centelha não se compra com XP, é concedida pelo Mestre num marco de história, e o orçamento Especialista é o único que já supõe esse marco alcançado. Não é o número padrão de um personagem recém-criado: pela faixa padrão (0 numa campanha mortal; de 1 a 3 numa heroica), Veil é de uma campanha heroica que o Mestre abre acima dela.</p>
+<p class="muted"><strong>Exceção declarada:</strong> a campanha dele declara o limite da Centelha antes da criação, e Veil está acima do padrão. Veil sobe a 4 porque a Centelha não se compra com XP, é concedida pelo Mestre num marco de história, e o orçamento Especialista é o único que já supõe esse marco alcançado. Não é o número padrão de um personagem recém-criado: pela faixa padrão (0 numa campanha mortal; de 1 a 3 numa heroica), Veil é de uma campanha heroica que o Mestre abre acima dela.</p>
 
 | Compra | Detalhe | XP |
 |---|---|:---:|
-| Raça | Humano (a régua: nenhum teto movido, nenhum traço racial) | 0 |
+| Raça | Humano (a régua: nenhum teto movido) | 0 |
 | Atributos | Inteligência 6 · Força, Destreza, Vigor 4 · Percepção, Raciocínio, Influência, Perspicácia, Compostura 3 | 480 |
-| Habilidades | Ocultismo 5 · oito em 3 (Esquiva, Prontidão, Integridade, Conhecimentos…) · três em 2 | 284 |
-| Secundárias | seis (três em 3, três em 2) | 57 |
+| Habilidades | Ocultismo 5 · oito em 3 (Esquiva, Prontidão, Integridade, Sociabilidade, Conhecimentos Gerais…) · três em 2 | 284 |
+| Secundárias | seis (três em 3, entre elas Acerto Arcano; três em 2) | 57 |
 | Especialidades | cinco (Ocultismo, Integridade…) | 60 |
 | Virtudes | Convicção 4 · Temperança 4 · Bravura 3 · Compaixão 3 | 96 |
 | Força de Vontade | 0 → 8 | 72 |
 | Aparência | 0 → 4 (feio, −2) | 20 |
 | Centelha | 0 → 4 (Campeão) | grátis |
 | Artes | seis: Fogo e Forças no nível 4 · Cura, Raio, Proteção e Fortuna no 3 | 420 |
-| Técnicas | 34, de Mente Afiada, Reflexo Mental e Punho de Ferro (níveis 1 a 4) | 615 |
-| **Total** | | **2104** |
+| Técnicas | 23, todas as de Mente Afiada, Reflexo Mental e Punho de Ferro até o nível 4, menos a Investida Devastadora (pede o Salto do Grilo, de Vento) | 365 |
+| **Total** | | **1854** |
 
-<p class="muted">Derivados: PV 37 · Defesa 20 · Def. Mental 20 · Def. Social 18 (pendente: supõe Sociabilidade 3, que a ficha acima ainda não nomeia) · Energia 17 · Mana 16 · Iniciativa 1d6+6. Fecha no orçamento. Tece Feitiço e lâmina no mesmo lance; com o XP investido poderia ter mergulhado numa Arte de nível 5, mas preferiu largura a profundidade.</p>
+<p class="muted">Derivados: PV 37 · Defesa 20 · Def. Mental 20 · Def. Social 18 · Energia 17 · Mana 16 · Iniciativa 1d6+6. Cabe no orçamento, com folga. Tece Feitiço e lâmina no mesmo lance; com o XP investido poderia ter mergulhado numa Arte de nível 5, mas preferiu largura a profundidade.</p>
 
 ## O mortal-tocado: magia como estudo, não como tier
 
-Os três acima sobem a Centelha junto com a magia, como manda a intuição. Mas a regra de Arcano **separa as duas coisas**: para aprender e conjurar uma Arte **não é preciso Centelha**: o mortal conjura com a Mana, uma reserva separada da Força de Vontade e do mesmo valor dela, e a Centelha engorda essa reserva e segura o nível de cada Arte (o teto é Centelha + 2: Centelha 0 chega ao nível 2, Centelha 1 ao 3).
+Veil sobe a Centelha junto com a magia, como manda a intuição. Kael e Sora são guerreiros de Proeza, sem Arte. Mas a regra de Arcano **separa as duas coisas**: para aprender e conjurar uma Arte **não é preciso Centelha**: o mortal conjura com a Mana, uma reserva separada da Força de Vontade e do mesmo valor dela, e a Centelha engorda essa reserva e segura o nível de cada Arte (o teto é Centelha + 2: Centelha 0 chega ao nível 2, Centelha 1 ao 3).
 
 Isso abre um arquétipo que os exemplos anteriores escondem: o feiticeiro **mortal-tocado**, que se destaca pela **amplitude** (muitas Artes, rituais, preparo para cada ocasião), e não pela profundidade.
 
@@ -166,7 +166,7 @@ Passou a vida entre grimórios; a fagulha que carrega é mínima, mas o que sabe
 
 | Compra | Detalhe | XP |
 |---|---|:---:|
-| Raça | Humano (a régua: nenhum teto movido, nenhum traço racial) | 0 |
+| Raça | Humano (a régua: nenhum teto movido) | 0 |
 | Atributos | Inteligência 6 · Influência, Percepção 4 · Raciocínio, Vigor, Destreza, Perspicácia 3 · Força, Compostura 2 | 496 |
 | Habilidades | Ocultismo 5 · Conhecimentos, Investigação, Esquiva, Prontidão 3 · Cura, Resistência, Furtividade, Sociabilidade, Ciências 2 · Persuasão 1 | 220 |
 | Secundárias | oito (Astronomia, Alquimia, Caligrafia, História, Herbologia, Genealogia…) | 66 |

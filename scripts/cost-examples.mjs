@@ -48,6 +48,14 @@ const C = await import(pathToFileURL(saida).href);
 fs.rmSync(saida, { force: true });
 
 const r = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/regras.json'), 'utf8'));
+const TEC = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/tecnicas.json'), 'utf8'));
+const TEC_POR_ID = Object.fromEntries(TEC.map((t) => [t.id, t]));
+/** As Técnicas de uma ficha: todas as das Proezas dela até o nível, menos as que pedem uma Técnica de fora (D-047, D-059). */
+function tecnicasDaFicha(proezas, nivel) {
+  const lista = TEC.filter((t) => proezas.includes(t.caminho) && t.nivel <= nivel);
+  const ficam = lista.filter((t) => t.prereq.every((p) => proezas.includes(TEC_POR_ID[p].caminho)));
+  return { n: ficam.length, xp: ficam.reduce((s, t) => s + r.xp.tecnica.base + r.xp.tecnica.mult * t.nivel, 0) };
+}
 const D = r.derivados;
 const soma = (a) => a.reduce((s, x) => s + x, 0);
 
@@ -69,7 +77,7 @@ const monte = (chave, mapa) => soma(Object.entries(mapa || {})
  */
 const EXEMPLOS = {
   'Kael, o Batedor': {
-    orcamento: r.iniciante, totalPub: 1230,
+    orcamento: r.iniciante, totalPub: 1060,
     atributos: { percepcao: 6, destreza: 4, vigor: 4, forca: 3, raciocinio: 3, inteligencia: 2, influencia: 2, perspicacia: 2, compostura: 2 },
     atributosPub: 375,
     // A linha "Habilidades" do capítulo inclui uma secundária (Cura 1), então
@@ -82,12 +90,12 @@ const EXEMPLOS = {
     aparencia: 4, aparenciaPub: 20,
     centelha: 3,
     artes: [], artesPub: null,
-    tecnicasPub: 450,
+    proezas: ['olho-de-aguia', 'sombra', 'vento'], nivelTec: 3, tecnicasPub: 280,
     derivadosPub: { pv: 37, defesa: 20, defM: 10, defS: 4, energia: 14, mana: 13 },
     integridade: 0, raciocinio: 3, compostura: 2, sociabilidade: 0, esquiva: 3,
   },
   'Sora, a Capitã': {
-    orcamento: r.veterano, totalPub: 1643,
+    orcamento: r.veterano, totalPub: 1318,
     atributos: { destreza: 6, forca: 4, vigor: 4, influencia: 4, percepcao: 3, raciocinio: 3, perspicacia: 3, compostura: 3, inteligencia: 2 },
     atributosPub: 460,
     habPrim: { 5: 1, 3: 8, 2: 2, 1: 1 }, habSec: {}, habilidadesPub: 276,
@@ -98,12 +106,12 @@ const EXEMPLOS = {
     aparencia: 5, aparenciaPub: 30,
     centelha: 3,
     artes: [], artesPub: null,
-    tecnicasPub: 590,
+    proezas: ['comando', 'pele-de-pedra', 'danca-da-lamina'], nivelTec: 3, tecnicasPub: 265,
     derivadosPub: { pv: 37, defesa: 24, defM: 20, defS: 18, energia: 15, mana: 14 },
     integridade: 3, raciocinio: 3, compostura: 3, sociabilidade: 3, esquiva: 3,
   },
   'Veil, o Feiticeiro-guerreiro': {
-    orcamento: r.especialista, totalPub: 2104,
+    orcamento: r.especialista, totalPub: 1854,
     atributos: { inteligencia: 6, forca: 4, destreza: 4, vigor: 4, percepcao: 3, raciocinio: 3, influencia: 3, perspicacia: 3, compostura: 3 },
     atributosPub: 480,
     habPrim: { 5: 1, 3: 8, 2: 3 }, habSec: {}, habilidadesPub: 284,
@@ -114,13 +122,10 @@ const EXEMPLOS = {
     aparencia: 4, aparenciaPub: 20,
     centelha: 4,
     artes: [4, 4, 3, 3, 3, 3], artesPub: 420,
-    tecnicasPub: 615,
+    proezas: ['mente-afiada', 'reflexo-mental', 'punho-de-ferro'], nivelTec: 4, tecnicasPub: 365,
     derivadosPub: { pv: 37, defesa: 20, defM: 20, defS: 18, energia: 17, mana: 16 },
-    // A ficha do Veil lista só quatro das oito Habilidades de nível 3 e fecha
-    // com reticências, então a Sociabilidade dele NÃO ESTÁ PUBLICADA. Sem ela a
-    // Defesa Social não é conferível, e deduzi-la do número publicado seria o
-    // conferidor confirmando a si mesmo.
-    integridade: 3, raciocinio: 3, compostura: 3, sociabilidade: null, esquiva: 3,
+    // A ficha do Veil nomeia a Sociabilidade entre as oito Habilidades de nível 3 (N1, D-524): a Defesa Social é conferível.
+    integridade: 3, raciocinio: 3, compostura: 3, sociabilidade: 3, esquiva: 3,
   },
   'Bram, o Erudito-tocado': {
     orcamento: r.veterano, totalPub: 1868,
@@ -140,7 +145,7 @@ const EXEMPLOS = {
     // nível 3. A palavra venceu o número, e o preço publicado (870, que era o de
     // oito Artes) passou a 745, que é o que esta linha calcula.
     artes: [5, 5, 5, 5, 5, 3, 3], artesPub: 745,
-    tecnicasPub: 120,
+    proezas: ['mente-afiada', 'erudito'], nivelTec: 1, tecnicasPub: 120,
     derivadosPub: { pv: 34, defesa: 14, defM: 12, defS: 10, energia: 10, mana: 11 },
     integridade: 0, raciocinio: 3, compostura: 2, sociabilidade: 2, esquiva: 3,
   },
@@ -170,14 +175,12 @@ for (const [nome, e] of Object.entries(EXEMPLOS)) {
   const xCent = C.custoPontos('centelha', undefined, e.centelha);
   const xArtes = soma(e.artes.map((n) => C.custoArte(n)));
 
-  // O TOTAL CONFERÍVEL NÃO INCLUI AS TÉCNICAS, e a ausência é o achado.
-  // A lista de Técnicas de cada exemplo não existe em lugar nenhum do dado: o
-  // capítulo dá só uma contagem e os caminhos ("29, de Olho de Águia, Sombra e
-  // Vento, níveis 1 a 3"). Somar as Técnicas desses caminhos em `tecnicas.json`
-  // dá 19 e 285 XP, contra as 29 e 450 publicadas, e o mesmo desencontro
-  // aparece nos quatro, em proporções diferentes. Não há régua a aplicar, então
-  // somar o número publicado aqui faria o total se autoconfirmar.
-  const conferivel = xAtr + xHab + xSec + xEsp + xVirt + xVont + xApar + xCent + xArtes;
+  // AS TÉCNICAS SAEM DO CATÁLOGO (D-524, T157). Antes a linha era uma contagem solta ("29, de Olho de Águia, Sombra e
+  // Vento") que o catálogo não sustentava, e o total não era conferível. Agora é uma regra ("todas as de ... até o nível K,
+  // menos a que pede uma de fora"), e `tecnicasDaFicha` a aplica sobre `tecnicas.json`; o teste das Técnicas das fichas
+  // confere o texto do capítulo contra a mesma regra.
+  const tec = tecnicasDaFicha(e.proezas, e.nivelTec);
+  const conferivel = xAtr + xHab + xSec + xEsp + xVirt + xVont + xApar + xCent + xArtes + tec.xp;
 
   console.log(`\n${nome} · orçamento ${e.orcamento}`);
   console.log(linha('Atributos', xAtr, e.atributosPub));
@@ -190,12 +193,10 @@ for (const [nome, e] of Object.entries(EXEMPLOS)) {
   console.log(linha('Aparência', xApar, e.aparenciaPub));
   console.log(`  · Centelha       ${String(xCent).padStart(5)}  (grátis por regra, e a régua concorda)`);
   if (e.artesPub != null) console.log(linha('Artes', xArtes, e.artesPub));
-  console.log(`  ? Técnicas       ${String(e.tecnicasPub).padStart(5)}  NÃO CONFERÍVEL: a lista de Técnicas deste exemplo não existe no dado`);
-  NAO_CONFERIVEL.push(`${nome}: Técnicas (${e.tecnicasPub} XP publicados)`);
+  console.log(linha('Técnicas', tec.xp, e.tecnicasPub, `  [${tec.n} Técnicas pelo catálogo]`));
 
   const totalPub = e.totalPub;
-  const fechaPub = totalPub != null ? `${totalPub} publicado, dos quais ${e.tecnicasPub} são Técnicas` : '';
-  console.log(`  TOTAL conferível ${String(conferivel).padStart(5)}  +  Técnicas ${e.tecnicasPub}  =  ${conferivel + e.tecnicasPub}   (${fechaPub})`);
+  console.log(linha('TOTAL', conferivel, totalPub));
 
   // Os derivados saem das MESMAS funções de `calc.ts` que a ficha usa (desde a correção da
   // Reforma, 02/10/2026: antes este trecho somava a Centelha flat, pelo `centelhaMult`, e
