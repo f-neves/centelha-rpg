@@ -2535,6 +2535,14 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: nota 012 do Arquiteto-RS (07/12/2026) e os registros D-232 e D-235.
 - Estado: aplicada no ramo `ficha-defspec-0712`.
 
+### D-523 · Revisão 003 do Codex: "Criação de Personagem" em frases curtas, sem mudar informação, fora das quatro fichas de exemplo [tags: texto, codex, criacao, leitura, d-087, d-332, d-053]
+- Data: 2026-12-07
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-003-20261207-205155.md` e o veredito da Revisora `tmp/revisora/veredito-codex-003.txt`): aplicar as propostas do Codex nas seções 0 a 6 do veredito do capítulo `criacao-de-personagem.md` (a abertura, o Passo a passo, Pisos e princípios, Custos de XP, Limites na criação, Traços derivados e a abertura dos exemplos), com os ajustes da Revisora. Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: 21 linhas do capítulo dividiram frases e trocaram pontuação. Pontos que a Revisora ajustou e foram aplicados: o ponto e vírgula da faixa de Centelha fica no passo 8 e nos Pisos ("mortal; de 1 a 3", a D-332 chama a faixa de texto do autor); ", e o custo em Energia é o da Técnica que se ativa" fica dentro da definição de "Substitui" (a frase solta passaria a valer para toda Técnica); e a linha da Mana diz "A Mana é uma reserva própria que não se mistura com a Força de Vontade" (o "É" solto era ambíguo). Nenhum número, tabela, título, âncora, link ou numeração de passo mudou (`test-exemplos-criacao` e `test-antecedente-gratis` leem isso).
+- **Fica de fora, de propósito:** as trocas dentro das quatro fichas de exemplo (Kael, Sora, Veil e Bram: itens 7, 8 e 9 do veredito, a linha do mortal-tocado e a nota do Bram), porque o autor decidiu refazer as quatro fichas (T157); as dívidas da D17 (Bram, Técnicas, a Exceção de Veil e "os três acima") seguem como estão.
+- Origem: revisão de texto 003 do Codex, 07/12/2026.
+- Estado: aplicada no ramo `codex-criacao-0712`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
