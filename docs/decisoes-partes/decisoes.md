@@ -1461,7 +1461,7 @@ Origem de todas: "conversa do autor, 03/10 e 04/10, veterana-1e" (numeração do
 ### D-044 · Bram: Artes no nível 3, total 1401 [tags: bram, arte, teto, criacao]
 - Data: 2026-10-04
 - Decisão (decisão 40 do 1e): Bram com as Artes no nível 3, total 1401. Já adiantada pelo autor na D-035.
-- Estado: a implementar na rodada 10 (ART-26, BRAM). Aplica a D-006 e a D-035.
+- Estado: a implementar na rodada 10 (ART-26, BRAM). Aplica a D-006 e a D-035. **Substituída pela D-524 (08/12/2026, T158 e T161) no total e nas Artes: o Bram passa a Centelha 2 e fecha em 1551, com cinco Artes no nível 4 e duas no 3.**
 
 ### D-045 · Prensa Crescente, Esmagar nos Braços e Abraço do Titã vão para a calibração [tags: proezas, tecnicas, calibracao, agarrao]
 - Data: 2026-10-04
@@ -1508,7 +1508,7 @@ Origem de todas: "conversa do autor, 03/10 e 04/10, veterana-1e" (numeração do
 - Data: 2026-10-04
 - Decisao: "as fichas de exemplo (Kael, Sora, Veil, Bram) sao so um direcionamento. Depois desta correcao, nao gaste mais rodada nelas. Ficam como estiverem ate o fim da revisao do sistema, quando o autor volta a elas. Registre como pendencia (revisar as fichas de exemplo ao fim) e, se algum ponto do 1e mexer nelas alem disso, pule e anote."
 - Origem: conversa do autor, 04/10/2026
-- Estado: em vigor. Vale na rodada 10: so a troca das Tecnicas da D-047; os demais pontos sobre as fichas (totais de XP, Bram em 1401, contagens) sao pulados e anotados. Pendencia "revisar as fichas de exemplo ao fim" no Pendencias.md (pasta docs/pendencias).
+- Estado: em vigor. Vale na rodada 10: so a troca das Tecnicas da D-047; os demais pontos sobre as fichas (totais de XP, Bram em 1401, contagens) sao pulados e anotados. Pendencia "revisar as fichas de exemplo ao fim" no Pendencias.md (pasta docs/pendencias). **Substituída em parte pela D-524 (08/12/2026, T157): o autor voltou às fichas e mandou refazer as quatro agora; a D-053 deixa de valer para elas.**
 - Item 134 de `99-sem-decisao.md` (05/11/2026): o exemplo de Bram fica congelado até o recálculo do orçamento (R54, pendência D19).
 - Teto do Veil (06/11/2026, D-352): a nota "o teto de criação é Centelha 3" (`criacao-de-personagem.md`, Veil) contradiz a D-055, e fica como está até o fim da revisão, por esta decisão.
 
@@ -2542,6 +2542,20 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - **Fica de fora, de propósito:** as trocas dentro das quatro fichas de exemplo (Kael, Sora, Veil e Bram: itens 7, 8 e 9 do veredito, a linha do mortal-tocado e a nota do Bram), porque o autor decidiu refazer as quatro fichas (T157); as dívidas da D17 (Bram, Técnicas, a Exceção de Veil e "os três acima") seguem como estão.
 - Origem: revisão de texto 003 do Codex, 07/12/2026.
 - Estado: aplicada no ramo `codex-criacao-0712`. Nenhuma regra muda.
+
+### D-524 · As quatro fichas de exemplo da Criação de personagem são refeitas pelo catálogo de hoje: Kael 1060, Sora 1318, Veil 1854 e Bram com Centelha 2, 1551 [tags: criacao, exemplos, kael, sora, veil, bram, tecnicas, d17, t157, t158, t159, t160, t161]
+- Data: 2026-12-08
+- Decisão (autor, 07 e 08/12/2026, no chat do Arquiteto): T157, "Refazer as quatro agora (Recomendada)"; T158, "Dar Centelha 2 ao Bram" (não a recomendada); T159, "Corrigir para só o Veil (Recomendada)"; T160, "Reescrever a Exceção sem número"; T161, "Cinco no 4, duas no 3 (Recomendada)".
+- Aplicação (`criacao-de-personagem.md`, `scripts/cost-examples.mjs`, `scripts/test-fichas-exemplo-tecnicas.mjs`):
+  - **Técnicas** (D-047, D-059): a linha de cada ficha passa a ser uma regra conferível pelo catálogo, "todas as de A, B e C até o nível K, menos a que pede uma Técnica de outra Proeza". Pelo catálogo de HOJE: Kael 19 Técnicas, 280 XP (sai o Encontrão Relâmpago), Sora 19, 265 XP (sai o Comando Inspirador), Veil 23, 365 XP (sai a Investida Devastadora), Bram 6, 60 XP. Os totais da D-059 (1045, 1303, 1844) estavam superados: o catálogo cresceu desde 04/10/2026 (as Técnicas de Nível de Perfuração da T141, entre outras), e os totais mudam por isso, não por mudança de regra.
+  - **Totais:** Kael 1230 para 1060 (71% de 1500); Sora 1643 para 1318 (66% de 2000); Veil 2104 para 1854 (71% de 2600). Os derivados e as outras linhas já conferiam e não mudam.
+  - **Bram** (T158, T161, C20a): Centelha 2 (grátis; teto de Arte 4, D-006); Atributos 415, Habilidades 208 (Cura e Ciências secundárias), Secundárias 66 (duas em 3, Acerto Arcano e Alquimia, e seis em 2), Especialidades 48 (duas primárias e quatro secundárias, a única composição de seis que dá 48), Virtudes 74, Vontade 90, Aparência 20, Artes 570 (Adivinhação, Forças, Proteção, Cura e Fogo no 4; Fascinação e Conjuração no 3), Técnicas 60. Total **1551** (78% de 2000). Derivados: Energia 12, Mana 13, Defesa 16, Def. Social 12; Def. Mental 12, PV 34 e Iniciativa iguais. A abertura diz "nível 4 com Centelha 2" e "a mesma profundidade que Veil" (Veil chega ao 4 em Fogo e Forças; o Bram tem sete Artes contra as seis de Veil); o fecho, "Mana é só 13 (a de Veil é 16)". "Mínima" virou "pequena" na abertura.
+  - **Apelido:** "Erudito-tocado" fica, e a legenda da tabela passa a "(Desperto)", o degrau 2 da Centelha (D-087): a D-035 e a D-038 falam do mortal de Centelha baixa que se destaca pela amplitude, e o Bram segue sendo o exemplo entre o mortal e Veil; o texto da D-038 não muda.
+  - **Texto:** T159, a linha da seção do mortal-tocado passa a "Veil sobe a Centelha junto com a magia" e a dizer que Kael e Sora são guerreiros de Proeza, sem Arte. T160, a Exceção declarada de Veil perde "o teto de criação é Centelha 3" e diz, sem número, que a campanha dele declara o limite e que Veil está acima do padrão (Veil segue em Centelha 4). N1, a Sociabilidade entra entre as oito Habilidades em 3 de Veil. ART-25, o Acerto Arcano entra nas Secundárias de Veil e de Bram, sem mudar o XP. "Nenhum traço racial" sai (o Humano tem o traço "Sem inimizades naturais"); "Conhecimentos" vira "Conhecimentos Gerais"; "Fecha no orçamento" vira "Cabe no orçamento, com folga"; a nota Pendente fala em "quatro exemplos"; sai o aviso de que o total do Bram não se confere.
+  - **Testes:** `cost-examples.mjs` passa a ser portão (sai com 1 se uma linha divergir da régua) e entra no `validate`; o teste novo `test-fichas-exemplo-tecnicas.mjs` confere a linha de Técnicas das quatro fichas contra `tecnicas.json`.
+- **Substitui:** a D-053 (as fichas ficam como estão) e a D-044 (Bram com as Artes no nível 3, total 1401), no que foi dito; completa a D-047 e a D-059 (as Técnicas), a D-006, a D-035 e a D-038 (a profundidade e a amplitude). A pendência D17 fecha.
+- Origem: DECISOES-AUTOR.md, T157 a T161; a revisão 003 do Codex e o veredito da Revisora; o estudo `tmp/executora/estudo-d17-fichas.md` e a proposta `tmp/executora/proposta-bram-centelha2.md`.
+- Estado: aplicada no ramo `fichas-exemplo-0712` (Kael, Sora e Veil no primeiro commit, o Bram e o resto no segundo).
 
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04

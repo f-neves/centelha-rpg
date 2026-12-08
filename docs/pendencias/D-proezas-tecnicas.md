@@ -113,7 +113,7 @@ Detalhe em `Proezas_revisao.md`.
   - o campo `folego` de cada arma (`armas.json`) e dos schemas (`scripts/validate-data.mjs`,
     `src/content.config.ts`), que nenhuma tela mostra mais.
   Decidir o destino de cada um junto com a recalibração das Proezas.
-- [ ] **D17 · [ADIADO: D-053 e D-059: as fichas de exemplo ficam até o fim da revisão] [DECIDIR] Revisar as fichas de exemplo (Kael, Sora, Veil, Bram) ao fim da revisão do sistema.**
+- [x] **~~D17 · [ADIADO: D-053 e D-059: as fichas de exemplo ficam até o fim da revisão] [DECIDIR] Revisar as fichas de exemplo (Kael, Sora, Veil, Bram) ao fim da revisão do sistema.~~ FECHADA em 08/12/2026 (T157 a T161, D-524):** as quatro fichas foram refeitas pelo catálogo de hoje (Kael 1060, Sora 1318, Veil 1854, Bram com Centelha 2 em 1551), com o texto do Bram, a Exceção de Veil e a Técnica de cada ficha conferidos; o histórico abaixo fica como estava.
   Registrado em 04/10/2026, rodada 10 do veterana-1e (D-053). As fichas são só direcionamento. Elas ficam
   como estão até o fim da revisão do sistema, quando o autor volta a elas.
   - Bram precisa do corte das Artes ao nível 3, com total 1401 (D-044). A seção dele na Criação
