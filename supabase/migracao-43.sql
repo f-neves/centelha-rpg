@@ -7,46 +7,54 @@
 -- `jogador_muda_peca` (migracao-22) so conferia `eh_membro(mesa)`: qualquer
 -- membro da mesa podia gravar `pv_atual`, `mana_atual`, `condicoes` e `ativo`
 -- de QUALQUER peca (a dele, a de outro jogador, a do inimigo), com valor
--- arbitrario. Curar ou matar o vizinho, apagar a condicao de um inimigo,
--- desativar a invocacao de outro: tudo valido para a funcao.
+-- arbitrario.
 --
 -- POR QUE NAO BASTAVA TROCAR A CONFERENCIA
 --
 -- Exigir so `minha_peca(p_comb)` ou ser mestre derrubaria o que o jogador faz
 -- DE VERDADE em peca alheia, pelas Artes do tabuleiro (src/lib/artes-grid-mesa.ts):
--- por a condicao de uma Arte em um alvo, curar um aliado e ferir um alvo. Isso
--- precisa de verbos que escrevam so aquilo, de forma RELATIVA, e nao um
--- `update` livre. Esta migracao os cria, e fecha a `jogador_muda_peca`.
+-- por a condicao de uma Arte em um alvo, curar um aliado e ferir um alvo.
 --
--- O QUE MUDA
+-- O QUE ESTA MIGRACAO FECHA (e so isto)
 --
 -- 1. `jogador_muda_peca(p_comb, p_dados)`: mesma assinatura, mesmo jsonb, mesma
 --    mensagem de membro; passa a exigir `minha_peca(p_comb)` OU ser mestre da
---    mesa. Em peca alheia, o jogador usa os verbos abaixo e `jogador_dano`.
---    O `condicoes` continua SUBSTITUINDO (o cliente manda o vetor inteiro, nas
---    pecas dele): NAO transformar em soma, que e o conserto que quebraria a
---    remocao (docs/pendencias/L-simulacao-simultaneo.md, o aviso do L87/L45).
--- 2. `jogador_cura(p_comb, p_quanto)`: cura RELATIVA, so para cima, sem passar
---    do `pv_max` e sem baixar a Vida que ja esta acima dele. Qualquer membro da
---    mesa (curar um aliado, ou a si mesmo, e coisa de jogador). Nao decide a
---    trava da morte: ela continua do cliente (`curarPv`), como sempre foi.
--- 3. `jogador_condicao(p_comb, p_op, p_cond)`: poe ou tira UMA condicao, pelo
---    `id` dela. `p_op` e 'poe' (troca a de mesmo id por `p_cond`) ou 'tira'
---    (remove todas as de `p_cond->>'id'`). O vocabulario de remocao e este, no
---    mesmo arquivo em que a `jogador_muda_peca` muda, como o aviso do L87 exige.
---    So mexe em `condicoes`, e so na condicao nomeada: as outras ficam.
--- 4. O dano de Arte em alvo passa a usar `jogador_dano` (migracao-22/40), que ja
---    e relativo e calcula a Vida pelo valor do BANCO. Antes, a Arte mandava um
---    `pv_atual` absoluto calculado a partir do que o jogador enxerga, e a view
---    do jogador esconde a Vida do inimigo (`pv_atual` chega nulo): o valor saia
---    de `0 - dano`, e o goblin de 14 de Vida ia para -5. Nao muda esta migracao;
---    muda o cliente (ver abaixo).
+--    mesa. Fecha, em peca alheia: `mana_atual`, `ativo` e o vetor `condicoes`
+--    inteiro, alem de qualquer `pv_atual` ABSOLUTO (o valor que o jogador quisesse).
+--    `condicoes` continua SUBSTITUINDO na peca propria (o cliente manda o vetor
+--    inteiro): NAO transformar em soma, que quebraria a remocao (aviso do L87).
+-- 2. `jogador_condicao(p_comb, p_op, p_cond)`: poe ou tira UMA condicao, pelo `id`.
+--    Quem NAO e dono nem mestre so mexe em condicao DE ARTE: `poe` exige
+--    `porArte = true`, so as chaves que a Arte grava (id, ate, porArte, desde,
+--    pago, nome) e no maximo 512 bytes, e nao troca uma condicao que o mestre pos
+--    a mao; `tira` so remove a condicao de Arte (a manual fica). Dono e mestre
+--    seguem sem essas travas. Fecha: apagar a condicao manual do mestre de um
+--    inimigo, e gravar condicao de conteudo arbitrario em peca alheia.
+-- 3. `jogador_cura(p_comb, p_quanto)`: cura RELATIVA, so para cima, sem passar do
+--    `pv_max` e sem baixar a Vida que ja esta acima dele. Substitui o `pv_atual`
+--    absoluto que as Artes mandavam por `jogador_muda_peca`.
+-- 4. O dano de Arte em alvo passa a usar `jogador_dano` (migracao-22/40), relativo e
+--    calculado pelo valor do BANCO. Antes, a Arte mandava um `pv_atual` absoluto
+--    calculado a partir do que o jogador enxerga, e a view do jogador esconde a Vida
+--    do inimigo (`pv_atual` chega nulo): o valor saia de `0 - dano`, e o goblin de 28
+--    de Vida ia para -5. Muda o cliente, nao esta migracao.
 --
--- O INVOCADO (item 4 do mapeamento): `ativo` agora so muda pelo dono da peca
--- (`minha_peca`, que inclui quem a invocou, por `criado_por`) ou pelo mestre.
--- Se outro jogador encerra o efeito que trouxe a invocacao, a invocacao fica
--- ativa ate o dono ou o mestre a tirarem. E a escolha mais segura, e nenhum
--- caminho legitimo de jogo depende do contrario.
+-- O QUE CONTINUA ABERTO, E POR QUE (nada disto e novo: so deixou de estar escondido)
+--
+-- * `jogador_cura` e RELATIVA e so para cima, mas qualquer membro da mesa a chama em
+--   QUALQUER peca: leva um inimigo ao `pv_max` e REVIVE uma peca morta (`pv_atual`
+--   <= 0), porque a trava da morte (`passouDoLimite`, `curarPv`) e so do cliente.
+-- * `jogador_dano` (migracao-22 e 40) e relativa, sem teto, em qualquer peca, desde a
+--   22: qualquer membro fere qualquer peca.
+-- Os dois ficam abertos a qualquer membro porque as Artes os usam em peca alheia
+-- (cura de aliado, dano em alvo). Fecha-los exige uma regra nova (por exemplo: cura so
+-- em peca que nao e do mestre e que nao esta morta; reviver so o mestre ou o dono),
+-- que e decisao do autor e esta levantada, nao implementada.
+--
+-- O INVOCADO: `ativo` agora so muda pelo dono da peca (`minha_peca`, que inclui quem
+-- a invocou, por `criado_por`) ou pelo mestre. Se outro jogador encerra o efeito que
+-- trouxe a invocacao, ela fica ativa ate o dono ou o mestre a tirarem. E a escolha
+-- mais segura, e nenhum caminho legitimo de jogo depende do contrario.
 --
 -- ORDEM DE DEPLOY
 --
@@ -115,7 +123,7 @@ $$;
 -- ---------------------------------------------------- condicao: poe ou tira
 create or replace function public.jogador_condicao(p_comb uuid, p_op text, p_cond jsonb)
 returns void language plpgsql security definer set search_path = public as $$
-declare v_mesa uuid; v_id text;
+declare v_mesa uuid; v_id text; v_livre boolean;
 begin
   v_mesa := mesa_do_combatente(p_comb);
   if v_mesa is null or not eh_membro(v_mesa) then
@@ -128,10 +136,30 @@ begin
     raise exception 'Condicao sem id.';
   end if;
   v_id := p_cond->>'id';
+  -- Dono e mestre mexem em qualquer condicao da peca. Os outros membros so em
+  -- condicao de ARTE (a que a Arte do tabuleiro grava: `porArte`).
+  v_livre := eh_mestre(v_mesa) or minha_peca(p_comb);
+  if not v_livre and p_op = 'poe' then
+    if coalesce(p_cond->>'porArte', '') <> 'true' then
+      raise exception 'So uma condicao de Arte se poe em peca alheia.';
+    end if;
+    if exists (select 1 from jsonb_object_keys(p_cond) k
+                where k not in ('id', 'ate', 'porArte', 'desde', 'pago', 'nome')) then
+      raise exception 'Condicao com campo que a Arte nao grava.';
+    end if;
+    if octet_length(p_cond::text) > 512 then
+      raise exception 'Condicao grande demais.';
+    end if;
+    if exists (select 1 from combatentes c, jsonb_array_elements(coalesce(c.condicoes, '[]'::jsonb)) x
+                where c.id = p_comb and x->>'id' = v_id and coalesce(x->>'porArte', '') <> 'true') then
+      raise exception 'Esta condicao foi posta pelo mestre e so ele a troca.';
+    end if;
+  end if;
   update combatentes set condicoes =
       coalesce((select jsonb_agg(x order by i)
                   from jsonb_array_elements(coalesce(condicoes, '[]'::jsonb)) with ordinality t(x, i)
-                 where x->>'id' is distinct from v_id), '[]'::jsonb)
+                 where not (coalesce(x->>'id', '') = v_id
+                            and (v_livre or coalesce(x->>'porArte', '') = 'true'))), '[]'::jsonb)
       || (case when p_op = 'poe' then jsonb_build_array(p_cond) else '[]'::jsonb end)
    where id = p_comb;
 end;
@@ -163,6 +191,6 @@ commit;
 -- corrigir o hash e tirar o `a_mao` da carga histórica da migração 36. Quem
 -- rerodou sabe mais do que quem escreveu a carga de memória.
 insert into public.migracoes (numero, arquivo, sha256, a_mao) values
-  (43, 'migracao-43.sql', '52d8ec9747103e4a', false)
+  (43, 'migracao-43.sql', 'cb1d41894a1c0dc8', false)
   on conflict (numero) do update set arquivo = excluded.arquivo,
     sha256 = excluded.sha256, a_mao = false, aplicada_em = now();

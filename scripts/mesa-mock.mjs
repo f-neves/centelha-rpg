@@ -1721,13 +1721,24 @@ function rpcJogador(nome, args) {
     return [];
   }
   if (nome === 'jogador_condicao') {
-    // Migração 43: põe ou tira UMA condição pelo id; as outras ficam.
+    // Migração 43: põe ou tira UMA condição pelo id. Dono e mestre (`posse`) mexem em qualquer uma; os outros
+    // membros só em condição de ARTE, com as chaves que a Arte grava, pequena, e sem trocar a que o mestre pôs.
     const c = acha(a.p_comb);
     if (!c) return { __erro: 'Esta peca nao e de uma mesa sua.' };
     if (a.p_op !== 'poe' && a.p_op !== 'tira') return { __erro: 'Operacao de condicao desconhecida.' };
     const id = a.p_cond && a.p_cond.id;
     if (!id) return { __erro: 'Condicao sem id.' };
-    const resto = (c.condicoes || []).filter((k) => k.id !== id);
+    const livre = posse(c);
+    const atuais = c.condicoes || [];
+    if (!livre && a.p_op === 'poe') {
+      if (a.p_cond.porArte !== true) return { __erro: 'So uma condicao de Arte se poe em peca alheia.' };
+      if (Object.keys(a.p_cond).some((k) => !['id', 'ate', 'porArte', 'desde', 'pago', 'nome'].includes(k))) {
+        return { __erro: 'Condicao com campo que a Arte nao grava.' };
+      }
+      if (JSON.stringify(a.p_cond).length > 512) return { __erro: 'Condicao grande demais.' };
+      if (atuais.some((k) => k.id === id && k.porArte !== true)) return { __erro: 'Esta condicao foi posta pelo mestre e so ele a troca.' };
+    }
+    const resto = atuais.filter((k) => !(k.id === id && (livre || k.porArte === true)));
     c.condicoes = a.p_op === 'poe' ? [...resto, a.p_cond] : resto;
     return [];
   }

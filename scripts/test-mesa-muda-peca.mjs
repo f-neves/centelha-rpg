@@ -68,8 +68,13 @@ const cura = corpo(m43, 'jogador_cura');
 ok(cura.includes('eh_membro(v_mesa)') && /p_quanto is null or p_quanto <= 0 then return/.test(cura) && cura.includes('least(') && cura.includes('pv_max'), 'jogador_cura: membro da mesa, só para cima, capada em pv_max');
 ok(cura.includes('greatest('), 'jogador_cura nunca baixa a Vida que já está acima do pv_max');
 const cd = corpo(m43, 'jogador_condicao');
-ok(cd.includes("p_op not in ('poe', 'tira')") && cd.includes("coalesce(p_cond->>'id', '') = ''") && cd.includes("x->>'id' is distinct from v_id"), 'jogador_condicao: op conhecida, condição com id, remove só a condição nomeada');
+ok(cd.includes("p_op not in ('poe', 'tira')") && cd.includes("coalesce(p_cond->>'id', '') = ''") && cd.includes("coalesce(x->>'id', '') = v_id"), 'jogador_condicao: op conhecida, condição com id, remove só a condição nomeada');
 ok(/case when p_op = 'poe'/.test(cd), 'jogador_condicao: PÕE troca a de mesmo id; TIRA remove (vocabulário de remoção, aviso do L87)');
+ok(cd.includes('v_livre := eh_mestre(v_mesa) or minha_peca(p_comb)') && cd.includes("coalesce(p_cond->>'porArte', '') <> 'true'") && cd.includes("'id', 'ate', 'porArte', 'desde', 'pago', 'nome'") && cd.includes('octet_length(p_cond::text) > 512'), 'jogador_condicao: quem não é dono nem mestre só põe condição de Arte, com as chaves da Arte e até 512 bytes');
+ok(/if not v_livre and p_op = 'poe' then[\s\S]*?raise exception 'So uma condicao de Arte[\s\S]*?octet_length\(p_cond::text\) > 512[\s\S]*?end if;\s*end if;/.test(cd), 'jogador_condicao: as travas de PÔR valem justamente para quem NÃO é dono nem mestre (o `if` que as guarda está ligado)');
+ok(cd.includes("and (v_livre or coalesce(x->>'porArte', '') = 'true')"), 'jogador_condicao: em peça alheia TIRAR só remove a condição de Arte');
+ok(cd.includes('foi posta pelo mestre'), 'jogador_condicao: não troca a condição que o mestre pôs à mão');
+ok(/jogador_cura[\s\S]*REVIVE|REVIVE[\s\S]*jogador_cura/.test(m43) && /jogador_dano/.test(m43.slice(m43.indexOf('CONTINUA ABERTO'), m43.indexOf('O INVOCADO'))), 'o cabeçalho da 43 diz o que continua aberto (cura que revive, dano sem teto) e por quê');
 for (const f of ['jogador_muda_peca(uuid, jsonb)', 'jogador_cura(uuid, int)', 'jogador_condicao(uuid, text, jsonb)']) {
   ok(m43.includes(`grant execute on function public.${f} to authenticated;`), `grant só a authenticated: ${f}`);
 }
@@ -115,15 +120,35 @@ ok(/case when v\.vida = 'numero' then c\.pv_atual else null::int end as pv_atual
 const antigo = (visto, liquido, limite) => Math.max(limite, (visto ?? 0) - liquido);
 eq(antigo(null, 5, -Math.ceil(inimigo.pv_max / 2)), -5, `antes: o valor absoluto saía de 0 - dano (-5), e a Vida de verdade era ${antesInimigo}`);
 ok((await peca(inimigo.id)).pv_atual === antesInimigo - 5, `agora: o banco desconta de ${antesInimigo} e fica ${antesInimigo - 5}, como a quantidade pedia`);
-await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'cego', ate: 9 } });
-await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'lento', ate: 9 } });
+await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'cego', ate: 9, porArte: true, desde: 1, pago: 1 } });
+await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'lento', ate: 9, porArte: true } });
 eq(((await peca(inimigo.id)).condicoes || []).map((k) => k.id).sort(), ['cego', 'lento'], 'condição de Arte em INIMIGO: passa, e uma não apaga a outra');
-await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'cego', ate: 20 } });
+await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'cego', ate: 20, porArte: true } });
 eq(((await peca(inimigo.id)).condicoes || []).filter((k) => k.id === 'cego').map((k) => k.ate), [20], 'PÔR a de mesmo id troca, não duplica');
 await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'tira', p_cond: { id: 'cego' } });
 eq(((await peca(inimigo.id)).condicoes || []).map((k) => k.id), ['lento'], 'TIRAR remove só a nomeada');
 r = await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'apaga', p_cond: { id: 'lento' } });
 ok(r.error != null, 'operação desconhecida: erro');
+// O RESÍDUO QUE A REVISORA ACHOU (0331cb5f): quem não é dono nem mestre só mexe em condição DE ARTE.
+// O mestre pôs uma condição à mão no inimigo (sem `porArte`); o jogador não a apaga, não a troca, e não grava lixo.
+await sb.from('combatentes').update({ condicoes: [{ id: 'cego', ate: 9, porArte: true }, { id: 'amarrado', ate: 50 }] }).eq('id', inimigo.id);
+r = await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'tira', p_cond: { id: 'amarrado' } });
+eq(((await peca(inimigo.id)).condicoes || []).map((k) => k.id), ['cego', 'amarrado'], 'TIRAR em peça alheia NÃO remove a condição que o mestre pôs à mão');
+r = await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'amarrado', ate: 1, porArte: true } });
+ok(r.error != null && ((await peca(inimigo.id)).condicoes || []).find((k) => k.id === 'amarrado').ate === 50, 'PÔR uma de Arte com o id de uma condição do mestre: nega, e a dele fica');
+r = await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'veneno', ate: 9 } });
+ok(r.error != null, 'PÔR em peça alheia sem `porArte`: nega');
+r = await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'veneno', ate: 9, porArte: true, vida: 999 } });
+ok(r.error != null, 'PÔR com chave que a Arte não grava: nega');
+r = await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'veneno', ate: 9, porArte: true, nome: 'x'.repeat(600) } });
+ok(r.error != null, 'PÔR grande demais (acima de 512 bytes): nega');
+r = await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'poe', p_cond: { id: 'veneno', ate: 9, porArte: true, desde: 3, pago: 3 } });
+ok(!r.error && ((await peca(inimigo.id)).condicoes || []).some((k) => k.id === 'veneno'), 'a condição que a Arte grava (id, ate, porArte, desde, pago): passa');
+await sb.rpc('jogador_condicao', { p_comb: inimigo.id, p_op: 'tira', p_cond: { id: 'veneno' } });
+ok(!((await peca(inimigo.id)).condicoes || []).some((k) => k.id === 'veneno'), 'e TIRAR a condição de Arte: passa');
+r = await sb.rpc('jogador_condicao', { p_comb: minha.id, p_op: 'poe', p_cond: { id: 'manual', ate: 5 } });
+ok(!r.error && ((await peca(minha.id)).condicoes || []).some((k) => k.id === 'manual'), 'o DONO da peça põe qualquer condição, sem as travas de peça alheia');
+// Não trazemos de volta a Mana e o `ativo` de peça alheia, nem a cura que vira Vida absoluta: o que continua aberto está dito na 43.
 
 // ===================================================================== 4 · a fiação, por texto
 console.log('\n· 4. a fiação nos dois lugares que escrevem');

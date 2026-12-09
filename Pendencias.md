@@ -457,7 +457,7 @@ Fechados (4): I5, I7, I9, I13.
 | J18 | aberto | FAZER | O seed `supabase/migracao-42.sql` ainda grava a tag "projétil veloz" nas armas (RT-045, T13, 25/11/2026). |
 | J19 | aberto | FAZER | O filtro de Tag de `/equipamentos` não casa tag de duas palavras (projétil rápido). |
 | J20 | aberto | AUTOR-REGRA | Os apelidos do glossário que ainda ligam ao verbete errado (T119, D-484, 04/12/2026). |
-| J21 | aberto | FAZER | Rodar a migração 43: o jogador deixa de escrever em peça alheia (segurança, 08/12/2026). |
+| J21 | aberto | FAZER | Rodar a migração 43: o jogador deixa de escrever em peça alheia o que não precisa (segurança, 08/12/2026). |
 
 Fechados (9): J1, J11, J12, J14, J15, J16, J10, J4, J5.
 

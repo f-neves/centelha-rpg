@@ -1741,7 +1741,7 @@ relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`
   **E A MESCLA PRECISOU DE LÁPIDE**, que é o achado da construção: para o `mesclarLog`, uma linha
   que está no banco e não está na memória é **indistinguível** de uma que acabou de chegar. Sem o
   `LOG_APAGADAS`, toda linha que o mestre apagou voltaria dos mortos na escrita seguinte · a mescla
-  desfaria o `desfazer`. A migração 34 não vai precisar dela, porque lá quem apaga é o banco, com o
+  desfaria o `desfazer`. A migração do log do mestre (a 34, que nunca foi escrita: a pasta pula da 33 para a 35, e a 43 é outra coisa) não vai precisar dela, porque lá quem apagaria é o banco, com o
   id na mão.
 
   **O REFAZER RELÊ DEPOIS DO CLIQUE**, e não antes de abrir a caixa. A confirmação é uma pausa
