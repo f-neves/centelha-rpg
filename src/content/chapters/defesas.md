@@ -26,7 +26,7 @@ Guarde esta frase e você quase nunca vai errar a divisão:
 A confusão mais comum é entre Social e Mental, porque as duas lidam com a sua vontade. A regra é simples e **não depende de a coisa ser mágica ou não**. Depende do **canal**, ou seja, de **como** o efeito age.
 
 - Se o efeito passa pela sua **interação e pelo seu juízo**, é **Social**. É o caso de um argumento, uma sedução, uma ameaça, uma performance ou alguém lendo o seu rosto. Você continua dono da sua decisão, mesmo pressionado.
-- Se o efeito **entra direto na mente** e contorna o seu juízo, é **Mental**. É o caso de uma ordem que você obedece sem querer, uma emoção plantada ou alguém lendo os seus pensamentos. O efeito tira ou substitui a sua escolha.
+- Se o efeito **entra direto na mente** e contorna o seu juízo, é **Mental**. É o caso de uma ordem que você obedece sem querer, uma emoção plantada ou alguém lendo os seus pensamentos. Quando o efeito impõe algo, ele tira ou substitui a sua escolha.
 
 A magia cai dos dois lados. O que importa é: ela **turbina um argumento** (Social) ou **substitui o argumento** e age na mente (Mental)?
 
