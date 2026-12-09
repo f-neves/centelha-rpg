@@ -37875,7 +37875,7 @@
  {
   "id": "sereiano",
   "nome": "Sereiano",
-  "nomeIngles": "não tem",
+  "nomeIngles": null,
   "ameaca": 1,
   "centelha": 1,
   "categoria": "humanoide",
@@ -37974,7 +37974,8 @@
    "tipo": "humanoide",
    "terreno": [
     "aquático",
-    "litoral"
+    "litoral",
+    "pântano"
    ],
    "clima": [
     "frio",

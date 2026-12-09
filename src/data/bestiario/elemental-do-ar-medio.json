@@ -226,6 +226,10 @@
     {
       "campo": "habilidadesEspeciais.Redemoinho",
       "motivo": "largura de 1,2 m para 1,9 m, a do Pequeno × 1,5811, como o corpo"
+    },
+    {
+      "campo": "ameaca",
+      "motivo": "Ameaça sem medição do Desafio na bancada (T23, B40)"
     }
   ]
 }

@@ -217,6 +217,10 @@
     {
       "campo": "habilidadesEspeciais.Toque em chamas",
       "motivo": "1d6, como o Pequeno; a fonte dá 1d6 no Médio"
+    },
+    {
+      "campo": "ameaca",
+      "motivo": "Ameaça sem medição do Desafio na bancada (T23, B40)"
     }
   ]
 }

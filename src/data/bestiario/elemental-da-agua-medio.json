@@ -234,6 +234,10 @@
     {
       "campo": "corpo.area",
       "motivo": "Grande (2,25 m²) com o vórtice, o funil do Pequeno × 2,5"
+    },
+    {
+      "campo": "ameaca",
+      "motivo": "Ameaça sem medição do Desafio na bancada (T23, B40)"
     }
   ]
 }

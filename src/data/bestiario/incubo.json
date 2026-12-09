@@ -339,6 +339,10 @@
     {
       "campo": "atributos.forca",
       "motivo": "4, e não 3; `destreza`: 4, e não 5. Dano médio 8,5 para 9,5; Esquiva 14 para 12, Bloqueio 10 para 8"
+    },
+    {
+      "campo": "ameaca",
+      "motivo": "Ameaça sem medição do Desafio na bancada (T23, B40)"
     }
   ]
 }

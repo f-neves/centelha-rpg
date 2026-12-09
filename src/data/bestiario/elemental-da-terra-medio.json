@@ -239,6 +239,10 @@
     {
       "campo": "ataques",
       "motivo": "Média, 1d6, Acerto 0, pela classe do tamanho; a Pesada fica para o Grande"
+    },
+    {
+      "campo": "ameaca",
+      "motivo": "Ameaça sem medição do Desafio na bancada (T23, B40)"
     }
   ]
 }

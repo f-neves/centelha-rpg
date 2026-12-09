@@ -216,6 +216,10 @@
     {
       "campo": "ataques",
       "motivo": "Pesada, 2d6, Acerto 0, como a terra grande; a fonte dá duas pancadas, e aqui fica uma por ação"
+    },
+    {
+      "campo": "ameaca",
+      "motivo": "Ameaça sem medição do Desafio na bancada (T23, B40)"
     }
   ]
 }

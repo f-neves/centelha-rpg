@@ -160780,7 +160780,7 @@
    "id": "sereiano",
    "idAntigo": "mon-sereiano",
    "nome": "Sereiano",
-   "nomeIngles": "não tem",
+   "nomeIngles": null,
    "categoria": "humanoide",
    "papel": "capanga",
    "ameaca": 1,
@@ -160943,7 +160943,8 @@
    "ecologia": {
     "terreno": [
      "aquático",
-     "litoral"
+     "litoral",
+     "pântano"
     ],
     "clima": [
      "frio",
@@ -160967,7 +160968,7 @@
   },
   "id": "sereiano",
   "nome": "Sereiano",
-  "nomeIngles": "não tem",
+  "nomeIngles": null,
   "categoria": "humanoide",
   "categoriaNome": "Humanoide",
   "tipo": "capanga",
@@ -160997,7 +160998,8 @@
    "tipo": "humanoide",
    "terreno": [
     "aquático",
-    "litoral"
+    "litoral",
+    "pântano"
    ],
    "clima": [
     "frio",

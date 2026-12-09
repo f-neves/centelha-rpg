@@ -2,7 +2,7 @@
   "id": "sereiano",
   "idAntigo": "mon-sereiano",
   "nome": "Sereiano",
-  "nomeIngles": "não tem",
+  "nomeIngles": null,
   "categoria": "humanoide",
   "papel": "capanga",
   "ameaca": 1,
@@ -165,7 +165,8 @@
   "ecologia": {
     "terreno": [
       "aquático",
-      "litoral"
+      "litoral",
+      "pântano"
     ],
     "clima": [
       "frio",
