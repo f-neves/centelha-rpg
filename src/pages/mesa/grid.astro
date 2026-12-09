@@ -2426,6 +2426,7 @@ const SETAS = [
   } from '../../lib/mesa-tempo-real';
   import { modeloNaForma, modeloDaPeca, seletorFormaDaPecaHTML, MON, resumoDe, iniDeMonstro, d6, cardCriaturaHTML, criaturaCompleta, imagemDe } from '../../lib/mesa-bestiario';
   import { rolarIniciativaPC, resumoFicha } from '../../lib/mesa-ficha';
+import { escritaDeCondicao, escritaDeVida, semMigracao43, ARQUIVO_MIGRACAO_43, type OpCondicao } from '../../lib/mesa-escrita';
   import { fichaParaLeitura } from '../../lib/ficha-formato';
   import { mana as manaDaFicha, modificadorPorte, porteDeRotulo, gatePerfuracaoAbre, limiteDaMorte, passouDoLimite } from '../../lib/motor';
   import {
@@ -2663,10 +2664,31 @@ const SETAS = [
    * Do lado de cá, o formato de retorno é o mesmo dos dois lados (`{ error }`),
    * então o resto do arquivo não precisa saber quem está jogando.
    */
-  const gravarPeca = async (cid: string, campos: Record<string, any>): Promise<{ error: any }> => {
-    const { error } = await (MESTRE
-      ? SB.from('combatentes').update(campos).eq('id', cid)
-      : SB.rpc('jogador_muda_peca', { p_comb: cid, p_dados: campos }));
+  /**
+   * MIGRAÇÃO 43 (correção de segurança, D-518): `jogador_muda_peca` só aceita a PEÇA DO PRÓPRIO jogador (ou o
+   * mestre). O que o jogador faz em peça alheia pelas Artes vai por verbo próprio: `jogador_condicao` (uma
+   * condição por vez, pelo nome), `jogador_cura` e `jogador_dano` (relativos, pelo valor do banco). A escolha
+   * é de `mesa-escrita.ts`, pura e testada; aqui só se executa. Se a 43 ainda não rodou (`PGRST202`), cai no
+   * caminho antigo e diz no console qual arquivo rodar, em vez de quebrar a Arte do jogador.
+   */
+  let TEM_43: boolean | null = null;
+  const avisarSem43 = () => {
+    if (TEM_43 === false) return;
+    TEM_43 = false;
+    console.warn(`A migração 43 não rodou neste banco: o jogador ainda escreve em qualquer peça da mesa. Rode ${ARQUIVO_MIGRACAO_43} no SQL Editor.`);
+  };
+  const gravarPeca = async (cid: string, campos: Record<string, any>, op?: OpCondicao): Promise<{ error: any }> => {
+    let error: any;
+    if (MESTRE) {
+      ({ error } = await SB.from('combatentes').update(campos).eq('id', cid));
+    } else {
+      const via = escritaDeCondicao(cid, campos, { minha: minhaPeca(COMBS.find((c: any) => c.id === cid)), op, tem43: TEM_43 });
+      ({ error } = await SB.rpc(via.rpc, via.args));
+      if (error && via.rpc === 'jogador_condicao' && semMigracao43(error)) {
+        avisarSem43();
+        ({ error } = await SB.rpc('jogador_muda_peca', { p_comb: cid, p_dados: campos }));
+      }
+    }
     if (!error) avisarAgora('combatentes');
     return { error };
   };
@@ -2710,7 +2732,18 @@ const SETAS = [
       } };
     }
     const pv = Math.min(c.pv_max ?? antesPv + quanto, antesPv + quanto);
-    const { error } = await gravarPeca(cid, { pv_atual: pv });
+    let error: any;
+    const via = MESTRE ? null : escritaDeVida(cid, quanto, TEM_43);
+    if (via) {
+      // O jogador cura (ou fere) por quantidade, e o banco calcula a Vida: a view dele esconde a do inimigo.
+      ({ error } = await SB.rpc(via.rpc, via.args));
+      if (error && via.rpc === 'jogador_cura' && semMigracao43(error)) {
+        avisarSem43();
+        ({ error } = await gravarPeca(cid, { pv_atual: pv }));
+      } else if (!error) avisarAgora('combatentes');
+    } else {
+      ({ error } = await gravarPeca(cid, { pv_atual: pv }));
+    }
     if (error) return { pv: null, error };
     c.pv_atual = pv;
     return { pv, error: null };
@@ -2847,7 +2880,15 @@ const SETAS = [
     // `porCondicao`/`tirarCondicao`/`varrerCondicoesVencidas` pedem em vez de
     // escrever direto em `combatentes.condicoes`, pelo mesmo motivo do
     // `gravarToken` acima (L70, rodada 50): o campo que faltava nesse idioma.
-    gravarCondicao: (cid: string, condicoes: any[]) => gravarPeca(cid, { condicoes }),
+    gravarCondicao: (cid: string, condicoes: any[], op?: OpCondicao) => gravarPeca(cid, { condicoes }, op),
+    // Dano de Arte em peça (`morder`, `aplicarDano`): o mestre grava o valor que a Arte calculou; o jogador
+    // manda a QUANTIDADE (`jogador_dano`, relativa), porque o `pv` dele sai de `alvo.pv_atual ?? 0` e a
+    // view do jogador esconde a Vida do inimigo (migração 43; antes a Arte zerava o goblin pelo valor nulo).
+    gravarDano: async (cid: string, liquido: number, pv: number) => {
+      if (MESTRE) return await SB.from('combatentes').update({ pv_atual: pv }).eq('id', cid);
+      const via = escritaDeVida(cid, -liquido, TEM_43);
+      return via ? await SB.rpc(via.rpc, via.args) : { error: null };
+    },
     // A cura das Artes (L86a, rodada 55) pede pelo mesmo motivo do
     // `gravarCondicao` acima: o teto de `pv_max` mora em `curarPv`, num
     // lugar só, e não em cada Efeito que cura.
@@ -7766,9 +7807,9 @@ const SETAS = [
       // é ele que acabou de rolar o golpe") descrevia uma intenção legítima, e
       // ela continua valendo para quem for decidir: no Simultâneo é o atacante
       // que rola. O que faltava era o outro lado, e ele é do banco:
-      // `jogador_dano` só confere se quem pede é MEMBRO da mesa, o ↶ Desfazer
-      // está escondido do jogador, e `jogador_muda_peca` aceita SUBIR
-      // `pv_atual` sem que exista botão para isso.
+      // `jogador_dano` só confere se quem pede é MEMBRO da mesa e o ↶ Desfazer
+      // está escondido do jogador. (A `jogador_muda_peca` aceitava SUBIR `pv_atual`
+      // em peça alheia, e a migração 43 fechou isso: peça alheia só por verbo.)
       //
       // Reverter é trocar `(MESTRE || meu)` por `true`. Uma linha.
       (MESTRE || meu) ? item('dano', '✖ Tirar Vida') : '',
@@ -11361,11 +11402,10 @@ let roladoDano = '';
    * (`logar`, com a redação do jogador decidida por `REV.condInimigo` e pelo
    * `oculto` da peça) e o que repintar.
    *
-   * QUEM PODE ABRIR: o mestre em qualquer peça, o jogador só na dele. A trava
-   * que vale é a do banco, e ela é mais frouxa que esta (`jogador_muda_peca`
-   * aceita `condicoes` de qualquer peça da mesa); aqui vale o mesmo critério
-   * do ✖ Tirar Vida, que é não deixar um jogador mexer na peça de outro sem
-   * ninguém saber. Se a decisão de lá mudar, esta muda junto.
+   * QUEM PODE ABRIR: o mestre em qualquer peça, o jogador só na dele. Desde a
+   * migração 43 a trava do banco é a mesma (`jogador_muda_peca` só aceita a
+   * peça do próprio jogador, ou o mestre); o ✖ Tirar Vida segue o mesmo critério.
+   * Se a decisão de lá mudar, esta muda junto.
    */
   function abrirCondicoes(cid: string) {
     const c = COMBS.find((z: any) => z.id === cid); if (!c) return;
@@ -11657,7 +11697,7 @@ let roladoDano = '';
    * Sem esta lista o `mesclarLog` ressuscitaria toda linha apagada: para ele,
    * uma linha que está no banco e não está na memória é indistinguível de uma
    * linha que acabou de chegar. É por isso que a mescla precisa de lápide e a
-   * migração 34 não precisa · lá quem apaga é o banco, com o id na mão.
+   * migração do log do mestre (nunca escrita) não precisaria · lá quem apaga seria o banco, com o id na mão.
    *
    * Ela vive só enquanto a aba vive, e isso basta: depois do `update` a linha
    * não está mais no banco, e não há o que ressuscitar.
@@ -11711,10 +11751,11 @@ let roladoDano = '';
     // ISTO É MITIGAÇÃO E NÃO CONSERTO, e a distinção não é modéstia: sem esta
     // linha, quem ler daqui a três meses vai achar que o defeito está resolvido.
     //
-    // O CONSERTO É A MIGRAÇÃO 34, e é ela que faz o mestre parar de escrever o
-    // vetor inteiro: `mestre_registra`, `log_apaga`, `log_edita` e
+    // O CONSERTO É A MIGRAÇÃO DO LOG DO MESTRE (ainda NÃO escrita: não existe
+    // `migracao-34.sql`, a pasta pula da 33 para a 35), e é ela que faria o mestre
+    // parar de escrever o vetor inteiro: `mestre_registra`, `log_apaga`, `log_edita` e
     // `log_refaz_efeitos`, todas concatenando ou filtrando DENTRO do `update`, a
-    // partir do valor que está na linha. Enquanto ela não roda, o mestre
+    // partir do valor que está na linha. Enquanto ela não existe, o mestre
     // continua mandando um vetor montado aqui, e continua havendo corrida.
     //
     // O QUE ESTA RELEITURA COMPRA: hoje o `LOG` do mestre só é atualizado pela

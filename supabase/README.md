@@ -220,6 +220,24 @@ Supabase pelo navegador. Passos para ligar tudo:
     e `auth.uid()` envolvido em `(select …)` nas policies, o que o faz ser avaliado uma vez por
     comando em vez de uma vez por linha. Vem de medição: veja `Auditoria_Tecnica.md`, seção 2.6.
 
+> **As migrações 27 a 42 não estão numeradas nesta lista** (a lista parou na 26). O carimbo de cada
+> arquivo (`migracoes`, criada na 36) é quem diz quais rodaram. A 43 vai aqui porque é de **segurança**.
+
+43. Rode [`migracao-43.sql`](./migracao-43.sql), depois da 42: **o jogador deixa de escrever em peça
+    alheia**. Idempotente. Conferência (só leitura): [`migracao-43-confere.sql`](./migracao-43-confere.sql);
+    volta: [`migracao-43-volta.sql`](./migracao-43-volta.sql).
+
+    A `jogador_muda_peca` (migração 22) só conferia que quem pede é da mesa, e por isso qualquer
+    membro gravava a Vida, a Mana, as condições e o `ativo` de **qualquer** peça. Agora ela exige
+    `minha_peca` ou ser o mestre. O que o jogador faz de verdade em peça alheia pelas Artes ganhou
+    verbo próprio, **relativo**: `jogador_cura(peça, quanto)` (sobe até o `pv_max`),
+    `jogador_condicao(peça, 'poe'|'tira', condição)` (uma condição por vez, pelo `id`) e o
+    `jogador_dano` que já existia. Peça invocada: só o dono (`criado_por`) ou o mestre a desativa.
+
+    **A migração é manual e o push no `main` publica a tela sozinho.** A tela nova degrada sem
+    quebrar se a 43 ainda não rodou: cai no caminho antigo e diz no console para rodar
+    `supabase/migracao-43.sql`. Até ela rodar, a falha continua aberta: rode o quanto antes.
+
 ## 3. Ajustes no painel
 
 - **Authentication > Providers > Email**: deixe **Email** ligado. Para um grupo privado, você pode

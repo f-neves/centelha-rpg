@@ -1686,15 +1686,49 @@ function rpcJogador(nome, args) {
     }
     return [];
   }
+  // A POSSE, como a `minha_peca` do banco: personagem do jogador, ou figurante que ele mesmo invocou
+  // (`criado_por`). O mestre não passa por estas funções no app, mas o banco o deixa passar: `eh_mestre`.
+  const posse = (c) => PAPEL === 'mestre' || c.personagem_id === MEU_PC || c.criado_por === UID;
   if (nome === 'jogador_muda_peca') {
     // Quatro colunas, e o que não for isso ela ignora calada: é o que a
-    // migração 22 faz, e é por isso que o relógio precisou da 28.
+    // migração 22 faz, e é por isso que o relógio precisou da 28. Desde a
+    // migração 43 só a peça do próprio jogador (ou o mestre) passa por aqui.
     const c = acha(a.p_comb);
-    if (c) {
-      for (const k of ['pv_atual', 'mana_atual', 'condicoes', 'ativo']) {
-        if (a.p_dados && k in a.p_dados) c[k] = a.p_dados[k];
-      }
+    if (!c) return { __erro: 'Esta peca nao e de uma mesa sua.' };
+    if (!posse(c)) return { __erro: 'So o mestre ou o dono mexe nesta peca.' };
+    for (const k of ['pv_atual', 'mana_atual', 'condicoes', 'ativo']) {
+      if (a.p_dados && k in a.p_dados) c[k] = a.p_dados[k];
     }
+    return [];
+  }
+  if (nome === 'jogador_cura') {
+    // Migração 43: cura relativa, sobe até o pv_max e nunca baixa. Qualquer membro da mesa.
+    const c = acha(a.p_comb);
+    if (!c) return { __erro: 'Esta peca nao e de uma mesa sua.' };
+    if (!(a.p_quanto > 0)) return [];
+    const antes = c.pv_atual ?? 0;
+    const topo = Math.min(c.pv_max ?? antes + a.p_quanto, antes + a.p_quanto);
+    c.pv_atual = Math.max(antes, topo);
+    return [];
+  }
+  if (nome === 'jogador_dano') {
+    // Migração 22/40: dano relativo, pelo valor do BANCO, até o limite da morte (-ceil(pv_max / 2)).
+    const c = acha(a.p_comb);
+    if (!c) return { __erro: 'Esta peca nao e de uma mesa sua.' };
+    if (!(a.p_quanto > 0)) return [];
+    const limite = c.pv_max > 0 ? -Math.ceil(c.pv_max / 2) : 0;
+    c.pv_atual = Math.max(limite, (c.pv_atual ?? 0) - a.p_quanto);
+    return [];
+  }
+  if (nome === 'jogador_condicao') {
+    // Migração 43: põe ou tira UMA condição pelo id; as outras ficam.
+    const c = acha(a.p_comb);
+    if (!c) return { __erro: 'Esta peca nao e de uma mesa sua.' };
+    if (a.p_op !== 'poe' && a.p_op !== 'tira') return { __erro: 'Operacao de condicao desconhecida.' };
+    const id = a.p_cond && a.p_cond.id;
+    if (!id) return { __erro: 'Condicao sem id.' };
+    const resto = (c.condicoes || []).filter((k) => k.id !== id);
+    c.condicoes = a.p_op === 'poe' ? [...resto, a.p_cond] : resto;
     return [];
   }
   return [];
