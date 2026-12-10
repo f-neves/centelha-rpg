@@ -330,7 +330,7 @@ Repare que a régua de carga e a de altura se encontram: a **Leve** termina exat
 
 **FAA = Força × 2 + Atletismo + Arremesso**, de 2 a 24.
 
-A **Máxima**, na melhor situação possível (correndo e girando), é **7 × FAA^0,7 ÷ peso^0,4** metros, com o peso em kg. Só se arremessa até um quarto de P (a terceira das três alturas), e a partir de 80% desse teto a distância cai em linha reta até zero. A fórmula vale de 100 g para cima: abaixo disso a distância cai com o peso (o ápice é 100 g, como diz "O que o motor já responde").
+A **Máxima**, na melhor situação possível (correndo e girando), é **7 × FAA^0,7 ÷ peso^0,4** metros, com o peso em kg. Só se arremessa até um quarto de P (a terceira das três alturas), e a partir de 80% desse teto a distância cai em linha reta até zero. A queda é intencional: perto do teto de Força a distância desaba até zero, e onde a tabela da ficha diz "não arremessa", o objeto é pesado demais para esse arremessador. A fórmula vale de 100 g para cima: abaixo disso a distância cai com o peso (o ápice é 100 g, como diz "O que o motor já responde").
 
 A **Funda** e o **atlatl** dobram a Máxima final: calcula-se a Máxima normal pela fórmula e dobra-se (a pedra de 100 g de uma Funda vai a 93, 176, 245 e 325 m com FAA 4, 10, 16 e 24). O peso de cada arma de Arremesso está na coluna Peso da tabela de [Armas & Armaduras](/regras/armas-e-armaduras).
 

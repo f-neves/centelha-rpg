@@ -47,7 +47,7 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 15 | 0 | 25 | 7 | 6 | 2 | 0 | 0 | 0 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 14 | 0 | 26 | 7 | 5 | 2 | 0 | 0 | 0 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 25 | 1 | 19 | 4 | 16 | 3 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 7 | 0 | 21 | 1 | 0 | 0 | 0 | 0 | 6 |
@@ -60,7 +60,7 @@ está na seção 3.
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 17 | 1 | 32 | 7 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **484** | **218** | **6** | **260** | **31** | **120** | **15** | **6** | **28** | **24** |
+| | **Total** | | **484** | **217** | **6** | **261** | **31** | **119** | **15** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -142,7 +142,7 @@ M-43 e o custo da M-46 são do autor (AUTOR-REGRA), e a M-22 está adiada.
   C-39, C-61 e C-102 a C-104, e a frase "nenhum aberto" vale só para essa lista.
 - **Recusados pela Executora, sem decisão de mesa:** **C-72**, decidido como editorial na D-390 (a
   regra "o como define o Atributo" fica escrita uma vez, com link, em `habilidades.md:24`), e
-  **C-87** (a tabela de arremesso desaba nos últimos 20% até o teto de Força: é intencional e só está no comentário de `ficha-engine.ts:1705`), que é **FAZER**: escrever no livro a frase "Perto do teto de Força a distância desaba...".
+  **C-87** (a tabela de arremesso desaba nos últimos 20% até o teto de Força: é intencional e só está no comentário de `ficha-engine.ts:1705`), **FEITO** em 10/12/2026: a frase está em `acoes-corpo-e-movimento.md`, em "Arremessar: o FAA".
 
 ### Nos temas
 
@@ -293,9 +293,8 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A31 | aberto | DECIDIR | Energia/Mana fora da Reforma da Centelha, avaliar com as Artes. |
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
-| A39 | aberto | FAZER | O Volume ainda diz "começa um nível acima da Área" (T127, D-495, 04/12/2026). |
 
-Fechados (25): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35, A38.
+Fechados (26): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35, A38, A39.
 
 ### B · Bestiário
 
