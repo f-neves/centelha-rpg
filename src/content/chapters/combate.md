@@ -269,11 +269,11 @@ Total que supera: o alvo fica **Agarrado**, e quem agarrou **controla**. Errar a
 
 Há duas saídas: abrir uma ferida por dentro, de tantos PV quanto a ficha diz (um aliado pode abri-la por fora), ou subir pela garganta, como quem escapa de um agarrão. Se quem engoliu morre, a vítima sai com uma ação.
 
-**Derrubar.** Ataque comum, Força ou Destreza (à escolha) + Briga, contra a Defesa do alvo (a melhor entre Esquiva e Bloqueio). O alvo fica **Caído**: −2 na Defesa contra corpo a corpo e +2 contra distância (Vantagem tática). Quem está Caído age normalmente, e levantar-se é uma ação de Velocidade 3. Se alguém está de pé no mesmo lugar, quem levanta vai para uma casa vizinha livre, pelo mesmo preço. Se não houver casa livre, ou se quiser ficar, disputa com quem está em cima: (Força ou Destreza) + Briga dos dois, −2 para quem está deitado, e o empate fica com quem está em cima. Perdendo, continua no chão e gastou a ação. O Caído continua sem penalidade nas outras jogadas.
+**Derrubar.** Ataque comum, Força ou Destreza (à escolha) + Briga, contra a Defesa do alvo (a melhor entre Esquiva e Bloqueio). O alvo fica **Caído**: −2 na Defesa contra corpo a corpo e +2 contra distância (Vantagem tática). Quem está Caído age normalmente, e levantar-se é uma ação de Velocidade 3. Se alguém está de pé no mesmo lugar, quem levanta vai para um lugar livre ao lado, pelo mesmo preço. Se não houver lugar livre, ou se quiser ficar, disputa com quem está em cima: (Força ou Destreza) + Briga dos dois, −2 para quem está deitado, e o empate fica com quem está em cima. Perdendo, continua no chão e gastou a ação. O Caído continua sem penalidade nas outras jogadas.
 
 **Empurrar.** Ataque comum, contra a Defesa do alvo. O alvo recua 1 m mais 1 m por Margem, afastando-se de quem empurra. Se o recuo o leva a uma borda, valem [Cair](/regras/acoes-corpo-e-movimento) e Agarrar a borda, no Cap. VIII. Se o recuo termina contra algo que não cede (parede, rocha, tronco), o alvo sofre 1d6 de Impacto a mais, uma vez por ação, e esse dano passa pela Absorção, como todo dano; prensar contra o obstáculo pede manter um agarrão.
 
-**Empurrar um corpo contra outro.** Se o recuo leva o alvo contra outro corpo: **1.** quem está no caminho pode sair da frente antes (livre, pelo próprio passo; no meio de uma ação, pelo desvio de emergência, 1 Tick por metro), e saiu, o corpo segue o recuo; **2.** se não sai, há disputa: quem empurrou rola de novo (Força ou Destreza) + Briga pelo corpo que voa, contra o (Força ou Destreza) + Briga de quem é atingido, e as Massas das Manobras valem entre os dois corpos; **3.** quem é atingido vence ou empata e segura: o corpo bate, sofre o 1d6 de Impacto de quem bate no que não cede e cai uma casa antes; **4.** quem empurrou vence: o atingido fica Caído, e os dois ficam no chão no mesmo lugar (vencendo por 6 ou mais, os dois seguem o resto do recuo e caem no fim dele); **5.** cada empurrão faz no máximo uma colisão: se o resto do recuo encontra outro corpo ou parede, os dois param ali; **6.** a criatura grande bate na primeira que toca.
+**Empurrar um corpo contra outro.** Se o recuo leva o alvo contra outro corpo: **1.** quem está no caminho pode sair da frente antes (livre, pelo próprio passo; no meio de uma ação, pelo desvio de emergência, 1 Tick por metro), e saiu, o corpo segue o recuo; **2.** se não sai, há disputa: quem empurrou rola de novo (Força ou Destreza) + Briga pelo corpo que voa, contra o (Força ou Destreza) + Briga de quem é atingido, e as Massas das Manobras valem entre os dois corpos; **3.** quem é atingido vence ou empata e segura: o corpo bate, sofre o 1d6 de Impacto de quem bate no que não cede e cai ali mesmo, junto de quem o segurou; **4.** quem empurrou vence: o atingido fica Caído, e os dois ficam no chão no mesmo lugar (vencendo por 6 ou mais, os dois seguem o resto do recuo e caem no fim dele); **5.** cada empurrão faz no máximo uma colisão: se o resto do recuo encontra outro corpo ou parede, os dois param ali; **6.** a criatura grande bate na primeira que toca.
 
 **Empurrado em linha por Arte.** Os Efeitos de Arte que empurram (Empurrão, Onda, Maremoto, Tromba e outros) não têm a disputa acima, porque quem conjura não rola Força. Quando o corpo que voa encontra outro pelo caminho, quem está no caminho pode sair da frente (ponto 1 acima). Se não sai, **resiste**: testa **Força + Briga** contra uma Dificuldade que é **10 vezes a razão** entre a massa de quem voa e a massa de quem resiste, mais **2 por metro** que ainda faltava percorrer. Empate falha.
 
@@ -425,6 +425,8 @@ A Dificuldade é a mesma nos dois casos, e sai da distância: **5 + 5 × os metr
 
 **O sopro das criaturas é área, e segue esta regra.** O fogo do dragão, o gelo do linnorm, o ácido do behir e todo cone, linha ou nuvem que uma criatura cospe não têm jogada de ataque a esquivar: quem está na área sai dela como acima, contra a mesma Dificuldade da distância, e quem não sai leva o dano inteiro. O card do bestiário diz a área, o alcance e o dano de cada sopro.
 
+**Área e volume, e quem voa.** Há efeito de **área** (no chão: a bola, o cone, a linha, o sopro) e efeito de **volume** (com altura: o muro, a coluna, a cúpula). Quem está na área é afetado, mas se a área é no chão e a criatura está **acima** do efeito, ela não é afetada. Se o efeito é um volume e a criatura, voando ou não, está **dentro** dele, é afetada normalmente. A fronteira entre estar "acima" e estar "dentro" é do Mestre, sem medida. A Arte mirada continua pela jogada de Percepção + Acerto Arcano. Ver [Voar](/regras/acoes-corpo-e-movimento#voar).
+
 **Depois da área.** Uma área não deixa dano para trás, a não ser que o efeito diga. Ela pode deixar consequências: o sopro de fogo que pega o mato seco começa um incêndio, o de gelo congela a água. Isso o Mestre decide.
 
 ## Movimento: Deslocamento, Corrida e Salto
@@ -435,6 +437,8 @@ O jogo tem **um só número de andar em combate**, e ele serve para duas coisas:
 
 - **O primeiro Tick é de graça durante outra ação** (atacar, conjurar), em qualquer direção e sem gastar a vez. É o arqueiro que recua e dispara, o duelista que circula enquanto golpeia. É a regra da versão simplificada e das ações sem Preparo: no P/G/R, o Preparo pode ser andado inteiro (ver *Investida*, o Preparo andando), e quem ataca acompanha o alvo que se afastou.
 - **Para ir além, cada Tick a mais rende outro tanto.** Não há ação separada nem tabela: andar cobra Tick como qualquer outra coisa, e você para quando quiser.
+
+- **Voar tem regra própria** (**Voando**, a Habilidade secundária **Voo**, subir pela metade, mergulhar): ver [Voar](/regras/acoes-corpo-e-movimento#voar), em Corpo e Movimento. O voo de batalha é este mesmo passo, 2 + (Destreza + Atletismo) ÷ 4 m por Tick.
 
 O Centelha **não tem ataque de oportunidade nem zona de controle**, de propósito: sair do alcance já custa Ticks e deixa o atacante com o golpe no ar.
 
@@ -496,6 +500,10 @@ Como toda arma tem ao menos 1 Tick de Preparo, **toda arma investe**, a leve tam
 
 Quanto maior o Preparo, mais longe e mais forte vai o golpe que investe, e a pesada, com Preparo 3, é a que investe melhor, que é exatamente a imagem de quem atravessa o salão com o martelo erguido.
 
+### Investida do ar
+
+**Mergulhar é investir no ar.** Quem a ficha diz que caça mergulhando (a águia, o falcão, o grifo, o roc) gasta o Preparo **mergulhando**: é a mesma Investida, com a descida no lugar da corrida. A Defesa fica em **−2 a mais**, e a **Força soma mais uma vez** no dano do golpe que fecha o mergulho, sem dado a mais. Nenhum mergulho passa de **55 m/s**, a velocidade-limite da queda (ver [Cair](/regras/acoes-corpo-e-movimento#cair)). Os poderes de mergulho dos dragões (Iniciativa e primeiro golpe) seguem como poder de criatura.
+
 ### Atropelar e Pisoteio
 
 **Atropelar.** Um ataque diferente dos outros. São **3 Ticks de Preparo**; depois do terceiro Tick, cada Tick em que você segue correndo é um **Tick de Golpe** (o primeiro é o quarto, e cada um tem a mesma penalidade do Golpe), até você decidir parar ou ser parado; depois vêm **3 Ticks de Recuperação**. Quem estiver no caminho pode ser atropelado. A jogada é de **Força pura**, sem Habilidade, e soma **2 × Centelha** (uma exceção à regra do Atributo puro), mais 3 por categoria de Tamanho que você tem acima do alvo (menos 3 por categoria abaixo). Quem tenta **Parar** também soma 2 × Centelha à Força pura. Você rola uma vez, e o total vale contra cada alvo, com o ajuste de Tamanho de cada um.
@@ -548,6 +556,8 @@ Posição, cobertura e postura mudam o combate sem mudar suas fichas: todos eles
 | Alvo caído, atacado **corpo a corpo** | **−2** |
 | Alvo caído, atacado **à distância** | **+2** |
 | Flanco ou pelas costas | **−2** |
+
+<p class="muted"><strong>Terreno alto inclui quem voa acima do alvo:</strong> o atacante que voa acima de quem está no chão ataca com o −2 de terreno alto. O Mestre diz se há altura e se a posição vale; ver <a href="/centelha-rpg/regras/acoes-corpo-e-movimento#voar">Voar</a>.</p>
 
 <p class="muted">O <strong>aliado à frente</strong> da cobertura parcial só tapa o alvo: ninguém leva o golpe. Quem entra na frente de um golpe e o leva <em>se interpõe</em> (ver <em>Três fases: o que se faz no Preparo e na Recuperação</em>).</p>
 
@@ -655,11 +665,11 @@ Isso é **só no acerto**: não muda a Defesa passiva do alvo, não é modificad
 
 **Duas posturas, dois Tamanhos.** Algumas criaturas mudam de Tamanho pela postura: a águia gigante é maior de asas abertas que pousada; o polvo, maior com os braços estendidos. Vale sempre o Tamanho da postura atual. Abrir as asas para voar e fechá-las ao pousar fazem parte do movimento e não custam nada; qualquer outra troca de postura custa 1 Tick e vale até ser desfeita.
 
-**O Tamanho do enxame.** Um quadrado cheio de enxame conta como **Médio** para atacar e para ser atacado, qualquer que seja o tamanho de cada bicho. O tamanho do indivíduo só diz onde o enxame cabe e por onde passa.
+**O Tamanho do enxame.** Uma porção de enxame que enche o espaço de uma criatura Média conta como **Médio** para atacar e para ser atacado, qualquer que seja o tamanho de cada bicho. O tamanho do indivíduo só diz onde o enxame cabe e por onde passa.
 
-**Ferir um enxame.** A ficha diz se arma comum fere o enxame: uma espada mata ratos, mas não mosquitos. Quando fere, cada golpe atinge um quadrado. Um ataque de área aplica o dano inteiro a cada quadrado de enxame que cobre, sem dividir. Fogo, fumaça, água e Artes de área são as ferramentas contra o enxame que a arma não alcança.
+**Ferir um enxame.** A ficha diz se arma comum fere o enxame: uma espada mata ratos, mas não mosquitos. Quando fere, cada golpe atinge uma porção do enxame, do tamanho de um Médio. Um ataque de área aplica o dano inteiro a cada porção de enxame que cobre, sem dividir. Fogo, fumaça, água e Artes de área são as ferramentas contra o enxame que a arma não alcança.
 
-**Dentro do enxame.** Ninguém se esquiva de mil picadas. Quem começa uma ação dentro de um quadrado ocupado pelo enxame sofre o dano de pulso da ficha, sem jogada de ataque, no máximo uma vez a cada 6 Ticks. A Absorção vale, e o veneno entra se o pulso causar ao menos 1 PV. Como em toda área, a saída é sair.
+**Dentro do enxame.** Ninguém se esquiva de mil picadas. Quem começa uma ação dentro do espaço ocupado pelo enxame sofre o dano de pulso da ficha, sem jogada de ataque, no máximo uma vez a cada 6 Ticks. A Absorção vale, e o veneno entra se o pulso causar ao menos 1 PV. Como em toda área, a saída é sair.
 
 ### Pressão: muitos contra um
 
@@ -669,7 +679,7 @@ Cada inimigo extra desgasta a sua guarda, e cada golpe que **você** desfere tam
 
 Na regra básica, o tiro com tempo de voo conta como **recebido** no Tick da **chegada** (ver *Distância e tempo de voo*), e não no do Golpe.
 
-A posição fecha o cerco: quem ataca pelo **flanco ou pelas costas** ganha o **−2 na Defesa** do alvo, porque ele não pode voltar a melhor guarda contra todos ao mesmo tempo. Dois inimigos coordenados (um prendendo a frente, outro contornando) combinam a penalidade de pressão com a de flanco: é assim que o número vira vantagem tática, e não só mais dados.
+A posição fecha o cerco: quem ataca pelo **flanco ou pelas costas** ganha o **−2 na Defesa** do alvo, porque ele não pode voltar a melhor guarda contra todos ao mesmo tempo. Vale em **todo ataque com jogada** (corpo a corpo, tiro, arremesso). Fora do tabuleiro, os jogadores **descrevem a posição** para tentar ganhar a vantagem, e **quem diz se é flanco ou costas é o Mestre**, que aprova a descrição. A ficha da criatura diz quem **não pode ser flanqueado** (com o motivo na descrição); quem decide é o Mestre. Dois inimigos coordenados (um prendendo a frente, outro contornando) combinam a penalidade de pressão com a de flanco: é assim que o número vira vantagem tática, e não só mais dados.
 
 ### Regra de Horda
 

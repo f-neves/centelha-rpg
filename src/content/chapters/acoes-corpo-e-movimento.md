@@ -2,7 +2,7 @@
 ordem: 11
 numeral: "VIII"
 titulo: "Corpo e Movimento"
-resumo: "O corpo contra o mundo físico. Fichas de Escalar, Nadar, Cair e Feito de força, mais o que a ficha de personagem já responde sem jogada nenhuma."
+resumo: "O corpo contra o mundo físico. Fichas de Escalar, Nadar, Voar, Cair e Feito de força, mais o que a ficha de personagem já responde sem jogada nenhuma."
 ---
 
 <p class="muted">Parte do capítulo <strong>Ações & Sistema</strong>. Os cinco modos de ação, de onde sai a Dificuldade, o que a Margem mede e as regras de ajuda estão em <a href="/centelha-rpg/regras/acoes-e-sistema">A Régua Comum</a>, e valem para tudo o que vem aqui.</p>
@@ -77,9 +77,48 @@ A carga usa uma curva própria, mais dura que a da Corrida: metade do peso máxi
 
 Estes três testes de água brava usam a carga como Circunstância fixa na Dificuldade, sem a curva da Vel. de Natação acima: são contas diferentes, de propósito, para não calibrar as duas juntas.
 
+## Voar
+
+**Voar é um estado**, o **Voando** de [Condições](/regras/condicoes), e não uma Habilidade. Ele nasce de uma fonte: asas de nascença, o Efeito Asas, uma Arte (Vento, Forças) ou uma Técnica (Cavalgar o Vento). A fonte diz **se** voa e por quanto tempo; os Atributos e a Habilidade secundária **Voo** dizem **como**. A secundária Voo só vale a quem tem um poder que voa; sem ele, o nível é só ficha. Quem voa sem Voo usa o Atletismo no lugar.
+
+**Modo** · a ação de voar lê o Atributo **na ação**, como toda secundária: manobrar, pousar e mergulhar com precisão são **Destreza + Voo**; aguentar voo longo contra vento ou carga é **Vigor + Voo**.
+
+### Velocidades
+
+- **Voo de batalha** é o passo da batalha, o mesmo de [Movimento](/regras/combate#movimento-deslocamento-corrida-e-salto): **2 + (Destreza + Atletismo) ÷ 4** m por Tick.
+- **Subir** vale a **metade** do voo de batalha, arredondada para cima.
+- **Descer** e voar em linha seguem o **cruzeiro** do voador, o que a ficha dele grava. A Habilidade Voo mede a manobra, e não a velocidade; o porte não multiplica a velocidade no ar (D-136).
+- **Mergulho**: quem a ficha diz que **caça mergulhando** desce 4 vezes o cruzeiro, e esse mergulho é a **Investida do ar** (ver [Combate](/regras/combate#investida-do-ar)). Nenhum mergulho passa de **55 m/s**, a velocidade-limite da queda.
+- **Abrir e fechar as asas** ao voar e ao pousar faz parte do movimento e não custa nada (D-310).
+
+### Altitude, por situação
+
+Sem metros: o **Mestre diz** em que faixa está quem voa, e a faixa decide quem o alcança.
+
+| Faixa | O que é | Quem o alcança |
+|---|---|---|
+| **Rente** | voando colado ao chão ou a uma superfície | todo mundo, como no corpo a corpo; quem voa não tem o −2 de terreno alto contra o chão |
+| **No ar** | acima do alcance de um golpe de quem está de pé | haste, ataque natural longo, tiro, arremesso e Arte (o corpo a corpo comum não chega) |
+| **Alto** | longe o bastante para sair do campo da luta | só tiro de longe e Arte de alcance; quem voa escolhe quando desce |
+
+Sem espaço para abrir as asas (corredor estreito, copa fechada, dentro de casa), quem voa fica **Rente**, e vale *Restrição de corpo e de lugar* (pouco espaço), em [Combate](/regras/combate#restrição-de-corpo-e-de-lugar).
+
+### Golpe entre quem voa e quem está no chão
+
+- Quem voa **acima** do alvo ataca com o **−2 de terreno alto** (Vantagem tática, em [Combate](/regras/combate#vantagem-tática-posição-e-número)).
+- Quem voa luta com o **Tamanho da postura atual**: de asas abertas, o Tamanho maior.
+- Contra quem está **no ar**, o chão só alcança pela faixa dele. O Mestre decide.
+- **Arte contra quem voa**: a regra de área e volume está em [Combate](/regras/combate#contra-area): a área no chão não pega quem voa acima, o volume pega quem está dentro.
+
+### Perder o voo
+
+Quem está Voando **cai** quando o Efeito, a Arte ou a Técnica acaba, ou quando fica **Atordoado, Paralisado, Imobilizado ou Inconsciente**: esses só caem, sem jogada. A queda é a de [Cair](#cair), pela tabela, na altura da faixa em que estava, que o Mestre diz. Uma ferida na asa fica com o Mestre. Quem tem asas ou o poder ainda ativos e **pode agir** tem uma Reflexiva: [Recobrar o voo](#recobrar-o-voo--reflexiva).
+
+**Carga**: a carga pesada corta o voo (o Efeito Asas diz); quanto, o Mestre decide.
+
 ## Cair
 
-**Modo** · **nenhum para a queda em si**, que é consequência e não tentativa. O que existe são duas Reflexivas: agarrar a borda antes, e amortecer depois.
+**Modo** · **nenhum para a queda em si**, que é consequência e não tentativa. O que existe são duas Reflexivas: agarrar a borda antes, e amortecer depois. Quem perdeu o voo tem uma terceira, Recobrar o voo.
 
 ### O ar segura, e por isso existe um teto
 
@@ -154,6 +193,10 @@ A jogada **salva de verdade entre 7 e 20 metros**, que é a faixa em que a queda
 Havendo borda, telhado, galho ou corda ao alcance, existe uma **primeira** Reflexiva, antes da de amortecer: Destreza + Atletismo contra **Dificuldade 15**. Passando, a queda não acontece e o personagem fica pendurado.
 
 **Circunstância** (nas duas Reflexivas) · água funda **−4**, e a partir dali vale Nadar · neve, feno, lama ou copa de árvore **−2** · pedra, escada ou entulho **+2** · cair de costas, Surpreso ou Inconsciente **anula as duas**.
+
+### Recobrar o voo · Reflexiva
+
+Para quem perdeu o voo mas ainda tem as asas ou o poder ativos, e **pode agir**: **Destreza + Voo** contra **Dificuldade 10**, o espelho do Amortecer. Passando, **a queda não acontece** e o personagem fica pairando; falhando, cai pela tabela. Quem está Atordoado, Paralisado, Imobilizado ou Inconsciente não rola: só cai.
 
 ## Feito de força
 
