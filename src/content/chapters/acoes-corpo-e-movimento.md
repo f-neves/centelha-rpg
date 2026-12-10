@@ -87,9 +87,9 @@ Estes três testes de água brava usam a carga como Circunstância fixa na Dific
 
 - **Voo de batalha** é o passo da batalha, o mesmo de [Movimento](/regras/combate#movimento-deslocamento-corrida-e-salto): **2 + (Destreza + Atletismo) ÷ 4** m por Tick.
 - **Subir** vale a **metade** do voo de batalha, arredondada para cima.
-- **Descer** e voar em linha seguem o **cruzeiro** do voador: o deslocamento de corrida no ar, que a Habilidade Voo aumenta em 0,5 m por Tick por nível (D-119). Quem tem asas pesa o mesmo no ar que no chão, e o porte não multiplica a velocidade no ar (D-136).
+- **Descer** e voar em linha seguem o **cruzeiro** do voador, o que a ficha dele grava. A Habilidade Voo mede a manobra, e não a velocidade; o porte não multiplica a velocidade no ar (D-136).
 - **Mergulho**: quem a ficha diz que **caça mergulhando** desce 4 vezes o cruzeiro, e esse mergulho é a **Investida do ar** (ver [Combate](/regras/combate#investida-do-ar)). Nenhum mergulho passa de **55 m/s**, a velocidade-limite da queda.
-- **Abrir e fechar as asas** ao voar e ao pousar faz parte do movimento e não custa nada (D-310). Decolar sem impulso, de uma posição travada, gasta o primeiro Tick de voo; a subida só começa no segundo.
+- **Abrir e fechar as asas** ao voar e ao pousar faz parte do movimento e não custa nada (D-310).
 
 ### Altitude, por situação
 
