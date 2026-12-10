@@ -24,7 +24,8 @@ Condições diferentes, de origens diferentes, somam todas: quem está com medo,
 - **Dormindo**: na mesma tabela. Dormindo zera as **Defesas Físicas** (Esquiva e Bloqueio). A mente continua se defendendo: um poder de mente contra quem dorme ainda enfrenta a **Defesa Mental**.
 - **Incapacitado**: a faixa de Vida em 0 ou menos, em [Vida, Ferimentos & Cura](/regras/vida-ferimentos-cura). Chegar a ela normalmente deixa Inconsciente (*Queda e Morte*).
 - **Cego**: as Defesas da mesma tabela; o que ele soma está abaixo, em *Os sentidos*.
-- **Flanqueado** não é condição: atacar pelo flanco ou pelas costas é um modificador de −2 na Defesa do alvo (*Vantagem tática*).
+- **Flanqueado** não é condição: atacar pelo flanco ou pelas costas é um modificador de −2 na Defesa do alvo, em todo ataque com jogada, quando o Mestre aprova a posição (*Vantagem tática*).
+- **Voando**: o estado de quem voa (asa, Arte, Efeito ou Técnica), em [Voar](/regras/acoes-corpo-e-movimento#voar), em Corpo e Movimento. Quem voa fica fora do alcance de quem luta no chão; chegam a ele o tiro, o arremesso, a Arte e a arma ou o corpo que alcançam. Perder o voo é cair pela tabela de *Cair*.
 
 ## Medo e fúria
 

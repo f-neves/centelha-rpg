@@ -1058,7 +1058,7 @@
         "nome": "Flanco ou pelas costas",
         "valor": -2,
         "alvo": "defesa",
-        "nota": "não pode usar a melhor defesa contra você"
+        "nota": "não pode usar a melhor defesa contra você; vale em todo ataque com jogada, e o Mestre aprova a posição"
       },
       {
         "nome": "Postura agressiva",
@@ -1103,7 +1103,7 @@
       "teto": null,
       "corpoACorpo": "só o menor ganha: +3 por categoria contra o maior; o maior ataca o menor sem penalidade",
       "aDistancia": "relativo nos dois sentidos: alvo maior +3 por categoria, alvo menor −3 por categoria",
-      "enxame": "o quadrado cheio conta como Médio, como alvo e como atacante; o tamanho do indivíduo só diz onde cabe e por onde passa (R34)",
+      "enxame": "a porção de enxame que enche o espaço de um Médio conta como Médio, como alvo e como atacante; o tamanho do indivíduo só diz onde cabe e por onde passa (R34)",
       "fora": ["ataques Sociais e Mentais", "Artes de área sem rolagem de ataque"],
       "efetiva": "o porte não escala a Efetiva: entra só como bônus fixo no acerto"
     },
@@ -2424,8 +2424,8 @@
     "sistemas": [
       {
         "id": "normal",
-        "nome": "Normal",
-        "resumo": "A ação custa a Velocidade e resolve no primeiro Tick. É o sistema do capítulo IX.",
+        "nome": "Versão simplificada",
+        "resumo": "A ação custa a Velocidade e resolve no primeiro Tick. É a versão simplificada do tempo (D-419); a regra básica do capítulo IX é o P/G/R.",
         "detalhe": "Você declara, rola e resolve na hora; a Velocidade empurra a sua próxima ação. Só as Artes telegrafam, porque só elas têm montagem visível."
       },
       {
