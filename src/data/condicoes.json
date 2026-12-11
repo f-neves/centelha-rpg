@@ -265,7 +265,7 @@
     },
     {
       "id": "voando", "nome": "Voando", "icone": "🕊", "grupo": "arcano", "cor": "bom",
-      "nota": "O estado de quem voa (Voar, em Corpo e Movimento). Fora do alcance de quem luta no chão: corpo a corpo só de quem também voa ou tem alcance. Perder o voo é cair pela tabela de Queda; Recobrar o voo é Reflexiva."
+      "nota": "O estado de quem voa (Voar, em Corpo e Movimento). Fora do alcance de quem luta no chão, salvo na faixa Rente (colado ao chão ou a uma superfície), onde todo mundo se alcança como no corpo a corpo: corpo a corpo só de quem também voa ou tem alcance. Perder o voo é cair pela tabela de Queda; Recobrar o voo é Reflexiva, e quem está Atordoado, Paralisado, Imobilizado ou Inconsciente não a rola: só cai."
     },
     {
       "id": "fora-do-tempo",
