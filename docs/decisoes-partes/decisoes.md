@@ -2664,6 +2664,14 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 009 do Codex, 11/12/2026.
 - Estado: aplicada no ramo `codex-009-1112`. Nenhuma regra muda.
 
+### D-537 · Revisão 010 do Codex: "A Régua Comum" em frases curtas, sem mudar informação [tags: texto, codex, regua-comum, acoes, leitura, d-087, d-523, d-525, d-532, d-536, g16]
+- Data: 2026-12-11
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-010-20261211-011731.md` e a conferência da Revisora `tmp/revisora/conferencia-codex-010.md`): aplicar as 17 seções do Codex no capítulo `acoes-e-sistema.md`, no molde da D-523, da D-525 e da D-536: 11 ACEITA como o Codex propôs e 6 ACEITA COM AJUSTE como a Revisora disse. Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: as seções dividem frases e trocam pontuação, sem mudar Dificuldade, Circunstância, Margem, a tabela dos cinco modos, a banda morta, a média da Longa, a Passiva, a escada de intervalos, Trabalho em Grupo, Ajudante, Teste Coletivo, a tabela da primária e da secundária, link, título nem âncora (conferido contra o main: links, números, as 52 linhas de tabela, títulos e frontmatter iguais; o sinal de menos U+2212 do repositório mantido nos sete sinais de menos do repositório; o relatório transcrevia hífen em seis deles). Ajustes da Revisora aplicados: a Direta sem imperativo ("Uma jogada contra a Dificuldade. O resultado sai na hora."); a Acumulada com "Um é o nunca retrocede... Outro é a falha completa e recomeço"; em Primária e secundária a última frase fica a original, sem sujeito novo, porque dar sujeito fecharia por redação a G16 (alcance da regra da maior e da menor, aberta), que seria mudar regra.
+- Fica como está, só anotado: as lacunas de redação das perguntas 5 (a célula Tempo da tabela remete "à mesma escada de intervalo desta seção", e a escada está em "O intervalo"; um link é decisão do Arquiteto), 6 (a frase sugerida é redundante com a banda morta logo abaixo) e 7 (uma nota na tabela da Passiva sobre a parcela-base, opcional; o glossário `valor-passivo` já a explica); não havia dado velho a corrigir (a pergunta 11 é de um catálogo fora do pacote do Codex).
+- Origem: revisão de texto 010 do Codex, 11/12/2026.
+- Estado: aplicada no ramo `codex-010-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
