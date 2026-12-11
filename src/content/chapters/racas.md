@@ -94,7 +94,7 @@ Pequenos e resistentes. Pesam **20–30 kg** e medem **1,00–1,30 m**. Atingem 
 - **`−1` teto de Força** (máx 5, piso normal): pequenos demais para grande força bruta.
 - **Baixa estatura**: **todo deslocamento vale dois terços** do de um humano, o passo em combate, o Arranque, a Corrida **e os Saltos**.
 - **Visão no escuro**: enxergam na escuridão total, sem distinguir cores. Precisam de tempo para adaptar os olhos.
-- **Feitiçaria**, facilidade com ilusões: **+2** para **criar e detectar ilusões**.
+- **Feitiçaria ilusória**: **+2** para **criar e detectar feitiçarias de ilusão**.
 - **Empatia com animais**, o carisma natural alcança outros seres: **+2** ao lidar com animais.
 - **Relações Sociais:** o povo mais fácil de conviver: **Neutro** com Humano, Anão e Orc, e **+1 (Simpatia)** só com quem os entende de perto, **Elfo** e **Halfling** (os dois, recíprocos).
 
@@ -145,13 +145,13 @@ Filhos de humano e orc, têm a força e o porte da herança orc temperados pelo 
 
 Humanóides de herança metamorfa, com constituição física superior a qualquer outra raça mediana. Pele e pelos variam do marrom ao verde. Olhos e cabelos costumam ser pretos.
 
-Medem **1,80–2,30 m** e pesam **80–140 kg**. Idade adulta por volta dos 14 anos; vivem pouco mais de **60 anos**. São mais bestiais que os meio-orcs, e pagam por isso em juízo e trato.
+Medem **1,80–2,30 m** e pesam **80–140 kg**. Idade adulta por volta dos 14 anos; têm vida curta (**60 anos**). São mais bestiais que os meio-orcs, e pagam por isso em juízo e trato.
 
 - **Custo de XP:** 40
 - **Vida pelo Tamanho Médio**: a Vida é 25 + Vigor × 3, e a Vitalidade soma +Vigor por cima.
 - **`+1` de Força e de Vigor**: os dois começam em **2** e vão até **7**. Criaturas poderosas e truculentas.
 - **`−1` teto de Perspicácia, Compostura e Inteligência** (máx 5, piso normal): a força não vem acompanhada de tato social nem de lógica fina.
-- **Aparência rebaixada**: a Aparência do orc vale **1 a menos** que o nível pago. Se paga Aparência 7, vale 6.
+- **Aparência bruta**: a Aparência efetiva de um Orc é **1 a menos** do valor pago (já embutido na ficha). Se paga Aparência 7, vale 6.
 - **Vitalidade**, couro grosso: ganha **+Vigor** pontos de vida adicionais (PV = 25 + Vigor×3 + Vigor).
 - **Frenesi**: pode entrar em fúria como certas feras, e nela **ignora as penalidades de ferimento até Incapacitado**. A regra inteira está em [Frenesi](#frenesi), abaixo.
 - **Visão Noturna**: enxerga sem penalidade sob **penumbra**, mas não na escuridão completa.
