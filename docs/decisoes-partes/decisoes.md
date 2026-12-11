@@ -2689,6 +2689,14 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 012 do Codex, 11/12/2026.
 - Estado: aplicada no ramo `codex-012-1112`. Nenhuma regra muda.
 
+### D-541 · Revisão 013 do Codex: "Ofício e Mundo" em frases curtas, sem mudar informação [tags: texto, codex, oficio, mundo, longa, economia, leitura, d-087, d-523, d-525, d-539]
+- Data: 2026-12-11
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-013-20261211-022137.md` e a conferência da Revisora `tmp/revisora/conferencia-codex-013.md`): aplicar as 23 substituições por linha do Codex no capítulo `acoes-oficio-e-mundo.md`, no molde da D-523, da D-525 e da D-539: 18 ACEITA como o Codex propôs e 5 ACEITA COM AJUSTE como a Revisora disse. Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: as substituições dividem frases e trocam pontuação, sem mudar os cinco números da peça, os Pisos, as fórmulas de lote e de qualidade, as quatro escalas, as tabelas de referência, a Jogada Longa, link, título nem âncora (conferido contra o main: links, números, títulos, as 92 linhas de tabela e o frontmatter iguais). O bloco gerado (`<!-- gen:economia-ganhar-a-vida -->`, linhas 242 a 275, de `renda.json` por `gen-cap-economia.mjs`) não foi tocado; o `--check` passa. Ajustes da Revisora aplicados: a Longa como parede "é o comportamento certo"; as duas exceções mantêm "mas trabalha" e "e trabalha"; Melhorar e o Livre sem o imperativo "Melhore"/"Use"; "Quem os administra é aquele" em "O que não está aqui".
+- Fica como está, só anotado: as lacunas de redação das perguntas 3, 4 e 9 (em qual etapa a Montagem e a Peça arredondam por grau, e o 16,5 do Melhorar que o exemplo imprime como 17) e 6 ("respeitado o Piso" nos cinco carpinteiros), que pedem escolher regra ou texto novo. Achado da Revisora, não deste capítulo e sem mexer: a tabela gerada mostra Perito 330 pc e Mestre 670 pc, e a fórmula do capítulo dá (14−7)×47 = 329 e (18−11)×96 = 672; os valores vêm de `curva_por_soma` em `src/data/renda.json` (saída arredondada de `lore/economia/v2/gerar.py`), só arredondamento do modelo; se o Arquiteto quiser a tabela batendo com a fórmula, o conserto é no `renda.json`.
+- Origem: revisão de texto 013 do Codex, 11/12/2026.
+- Estado: aplicada no ramo `codex-013-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
