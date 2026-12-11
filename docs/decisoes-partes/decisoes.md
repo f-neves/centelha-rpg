@@ -2754,6 +2754,14 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 018 do Codex, 11/12/2026.
 - Estado: aplicada no ramo `codex-018-1112`. Nenhuma regra muda.
 
+### D-548 · Revisão 019 do Codex: "Moeda, Renda e Custo de Vida" em frases curtas, sem mudar informação [tags: texto, codex, moeda, renda, custo-de-vida, economia, leitura, d-087, d-523, d-525, d-547]
+- Data: 2026-12-11
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-019-20261211-053811.md` e a conferência da Revisora `tmp/revisora/conferencia-codex-019.md`): aplicar as 9 substituições de prosa do Codex no capítulo `custo-de-servico-e-itens.md`, no molde da D-523, da D-525 e da D-547: 8 ACEITA como o Codex propôs e 1 ACEITA COM AJUSTE como a Revisora disse. Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: as substituições dividem frases e trocam pontuação, sem mudar moeda, conversão, faixa de Recursos, Renda, Custo, Livre, Imprevistos (48 − 4 × Recursos), a semana de 6 dos 8 dias, o exemplo de 50 pc contra 53 pc, link, título nem âncora (conferido contra o main: links, números, as 37 linhas de tabela, títulos e frontmatter iguais). Os três blocos gerados (`<!-- gen:economia-renda -->`, de `renda.json`; `economia-custo-de-vida` e `economia-pacote-familia`, de `custo-de-vida.json`, todos por `gen-cap-economia.mjs`) não foram tocados e o `--check` passa. Ajuste da Revisora aplicado: em Renda fica o original "É uma simplificação, decisão do Mestre, para poupar a conta de gastos" (o Codex tornava opcional uma regra que o original adota por decisão do Mestre), e "Nunca se usam as duas ao mesmo tempo" fica.
+- Fica como está, só anotado: a lacuna da pergunta 6 (a sigla "AE" nas linhas do pacote da casa vem do dado, `custo-de-vida.json`, `pacotes_familia`, e a definição está na abertura da seção; escrevê-la por extenso seria conserto do dado, nunca da tabela gerada) e a da pergunta 1 (a algibeira de 5 litros, 5 kg e 150 moedas: 150 × 30 g = 4,5 kg, a nota usa "~"); e os dados velhos das perguntas 5 e 9 (a estalagem e as remissões, fora do pacote do Codex; os links existem no gerado).
+- Origem: revisão de texto 019 do Codex, 11/12/2026.
+- Estado: aplicada no ramo `codex-019-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
