@@ -2681,6 +2681,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 011 do Codex, 11/12/2026.
 - Estado: aplicada no ramo `codex-011-1112`. Nenhuma regra muda.
 
+### D-540 · A tabela da longevidade do cortejo põe o Meio-Elfo na faixa longa, como o `racas.json` [tags: texto, relacoes-sociais, longevidade, meio-elfo, d-513, d-538]
+- Data: 2026-12-11
+- Decisão (Arquiteto; a Revisora concordou que é defeito de texto, sem precisar do autor): em `relacoes-sociais.md`, a tabela "O intervalo é uma semana, e a longevidade multiplica" passa a "humano | ×1 | 8 dias" e "anão, gnomo, halfling, meio-elfo | ×2 | 16 dias". Multiplicadores e dias não mudam; só o Meio-Elfo troca de linha.
+- Contexto: a D-513 (06/12/2026, o autor: "a opção recomendada") passou o Meio-Elfo de `longevidade: "padrao"` para `"longa"` em `racas.json` (vive até 200 anos), e a D-538 corrigiu o exemplo em `regras.json` (`acoes.longevidadeFirula.porFaixa`). A tabela do livro ficou com o Meio-Elfo em ×1, 8 dias. Conferido: nenhum outro texto de livro põe o Meio-Elfo na faixa padrão de longevidade (a busca em `src/content/chapters` e nos dados só achou esta linha); o histórico de `docs/simulacao/caixa/` fica como está.
+- Origem: consequência da D-513, achado da revisão 011 do Codex (D-538).
+- Estado: aplicada no ramo `longevidade-meio-elfo-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
