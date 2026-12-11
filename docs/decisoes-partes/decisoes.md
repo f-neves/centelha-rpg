@@ -2808,6 +2808,128 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T178, T170.
 - Estado: aplicada no ramo `livro-parte2-1112`.
 
+### D-554 · O campo `ataques[].alcance` do bestiário: o alcance do corpo a corpo de cada ataque, em metros [tags: bestiario, alcance, ataques, schema, t167, t176, d-551, d-518, b3]
+- Data: 2026-12-11
+- Decisão (autor): T176, GitLab 126 (11/12/2026), "recomendado" (o alcance do corpo a corpo é físico; "o campo `ataques[].alcance` entra nos dados das criaturas (T167)"); T167 (08/12/2026): "Cada ataque natural escreve o seu alcance na ficha (Recomendada)", a fórmula é só o padrão. Respostas do Arquiteto ao plano da 2b: escrever o padrão também nos 30 ataques de membro longo, marcados "padrão da fórmula, a revisar pelo autor", sem alcance inventado à mão; 2 casas; incluir os ataques com arma; distância, arremesso e corpo sem medida ficam sem o campo.
+- **Formato (campo novo, o que o Rust copia):** `ataques[n].alcance`, número em metros com 2 casas, no próprio ataque de `src/data/bestiario/*.json` e no de `formas[i].ataques[j]`. Chave nova no fim do objeto do ataque. Para o Rust: ataque de distância ou de arremesso não tem o campo (o alcance é a Efetiva); ataque sem o campo e com corpo sem medida fica a cargo de quem lê. O `src/data/monsters.json` (derivado) e `dist/dados/criatura/<id>.json` carregam a chave.
+- **Esquema:** só `scripts/criatura-schema.mjs` muda (`alcance: z.number().min(0).optional()` em `ataqueNatural` e em `ataqueComArma`, que são `.strict()`). Nenhum código de tela, e nenhuma tela mostra o campo.
+- **Conta:** `scripts/lib-alcance-ataque.mjs`, da fórmula de `regras.json`, `combate.alcance.corpoACorpo` (D-551): corpo por forma (bípede 0,4 × altura; quadrúpede 0,25 × comprimento, ou 0,4 × altura se falta o comprimento; outras formas 0,3 × comprimento) mais, se o ataque é com arma, o que a ponta da arma passa da mão pela classe (leve 0,4, média 0,8, pesada 1,1, haste 1,6, haste de Guerra 2,5 m; a Haste de Guerra é a haste de Velocidade 7) × 1,26 por categoria do `tamanho` do ataque acima de Médio. Ataque natural: só o corpo. A forma que tem `corpo` próprio usa o dela.
+- **Aplicação:** pelo editor B3. Arquivo de alterações v2 gerado por script (`antes` ausente), `aplica-alteracoes.mjs` em dry-run e depois `--aplicar` (que rodou `gen-bestiario` e `gen-monsters`). 324 criaturas, **494 alterações**, todas `ataques.N.alcance` (ou `formas.I.ataques.J.alcance`) de `(ausente)` para o número; **nenhum número existente muda** (o campo é novo), e o dry-run não lista mudança de número de atributo, Habilidade, Vontade, Centelha, corpo, couraça nem ataque. Dry-run, início: aasimar ataques.0.alcance: (ausente) -> 1.5 | aboleth ataques.0.alcance: (ausente) -> 1.95 | aguia-gigante ataques.0.alcance: (ausente) -> 0.78 | aguia-gigante ataques.1.alcance: (ausente) -> 0.78 | aguia-gigante ataques.2.alcance: (ausente) -> 0.78 | aguia-real ataques.0.alcance: (ausente) -> 0.23 | aguia-real ataques.1.alcance: (ausente) -> 0.23 | alce ataques.0.alcance: (ausente) -> 0.73. Faixa de 0 a 10,8 m, mediana 0,84 m. Das 494: 427 naturais de corpo a corpo e 67 com arma de corpo a corpo; 5 delas em formas. Ficam sem o campo 50 ataques (41 de distância ou arremesso, 9 sem medida do corpo).
+- **O fixture do motor:** `scripts/fixtures/criaturas-esperado.json` guarda a `entrada` de cada criatura, que tem de ser a do site; ela acompanhou o site (só as chaves `alcance` entram). **O `esperado` não mudou** (conferido: igual em toda criatura), porque o motor não calcula alcance; não há número novo a conferir contra a Revisora.
+- **Portão:** `scripts/test-alcance-ataques.mjs`, no `validate` (`package.json`, depois de `test-fonte-criaturas`). Recalcula o alcance de cada ataque de corpo a corpo pela fórmula e acusa divergência. Exceção declarada: o ataque natural em membro longo (cauda, cauda-de-ferrão, ramo-ou-membro-natural, pseudópode, língua, tentáculo, 30 ataques) entra com o padrão da fórmula, "a revisar pelo autor", e pode ter outro número escrito à mão, desde que seja número. Controle negativo feito: antes de aplicar os dados o teste ficou vermelho nos 494 ataques com "falta o alcance"; nos clones, um alcance adulterado em 0,01 m, um ausente e um ataque de distância com o campo são acusados, e a cauda com 6 m à mão é aceita. O esquema recusa alcance negativo e em texto.
+- **Lista à parte** (para a Bestiarista, a Revisora e o autor; nada disto foi escrito à mão):
+Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de corpo a corpo; 5 deles em formas). Faixa 0 a 10.8 m, mediana 0.84 m.
+
+  - **1. Sem o campo: distância ou arremesso (41)**
+    - ankheg · Cuspe ácido (boca)
+    - arconte-lanterna · Raio de luz (luz-do-corpo)
+    - arqueiro · Arco longo
+    - behir · Sopro elétrico (boca)
+    - bralani · Rajada cortante (lamina-de-ar)
+    - cao-de-guerra-nessiano · Sopro de fogo (boca)
+    - cao-infernal · Sopro de fogo (boca)
+    - centauro · Azagaia
+    - ciclope · Rocha arremessada
+    - dracolisk · Sopro ácido (boca)
+    - dragao-azul-adulto · Sopro elétrico (boca)
+    - dragao-branco-jovem · Sopro de frio (boca)
+    - dragao-dourado-adulto · Sopro de fogo (boca)
+    - dragao-verde-adulto · Sopro ácido (boca)
+    - dragao-vermelho-adulto · Sopro de fogo (boca)
+    - dragao-vermelho-anciao · Sopro de fogo (boca)
+    - dragao-vermelho-jovem · Sopro de fogo (boca)
+    - erinia · Arco longo
+    - filhote-de-dragao-vermelho · Sopro de fogo (boca)
+    - ghaele-azata · Raio de luz (raio-de-luz)
+    - gigante-da-colina · Rocha arremessada
+    - gigante-da-pedra · Rocha arremessada
+    - gigante-das-nuvens · Rocha arremessada
+    - gigante-do-fogo · Rocha arremessada
+    - gigante-do-gelo · Rocha arremessada
+    - gorgona-touro-de-ferro · Sopro petrificante (boca)
+    - grande-wyrm-vermelho · Sopro cataclísmico (boca)
+    - lagarto-eletrico · Choque (corpo)
+    - linnorm-do-gelo · Sopro gélido (boca)
+    - linnorm-dos-lagos · Sopro ácido (boca)
+    - linnorm-dos-penhascos · Sopro de magma (boca)
+    - lobo-do-inverno · Sopro gélido (boca)
+    - manticora · Espinhos de cauda (cauda)
+    - medusa · Arco curto
+    - mephit · Sopro elemental (boca)
+    - merfolk · Besta Média
+    - pixie · Flecha
+    - quimera · Sopro dracônico (cabeca-de-dragao)
+    - sereiano · Besta Média
+    - solar · Arco longo
+    - tartaruga-dragao · Sopro de vapor (boca)
+
+  - **2. Sem o campo: sem altura nem comprimento (9)**
+    - elemental-do-ar-grande · Pancada de vento (rajada-do-redemoinho) [sem-medida]
+    - elemental-do-ar-medio · Pancada de vento (rajada-do-redemoinho) [sem-medida]
+    - elemental-do-ar-pequeno · Pancada de vento (rajada-do-redemoinho) [sem-medida]
+    - fogo-fatuo · Toque elétrico (o-corpo-de-luz) [sem-medida]
+    - homem-rato-forma-humana · Espada curta [sem-medida]
+    - lobisomem · Espada curta [sem-medida]
+    - vargouille · Mordida (presas) [sem-medida]
+    - xorn · Garras (garras-dos-tres-bracos) [sem-medida]
+    - xorn · Mordida (boca-no-alto-do-corpo) [sem-medida]
+
+  - **3. Padrão da fórmula, a revisar pelo autor: membro longo (30)**
+    - anquilossauro · Clava da cauda (cauda): 1.8 m
+    - basidirond · Golpe (ramo-ou-membro-natural): 0.8 m
+    - cubo-gelatinoso · Pseudópode (pseudopode): 0.9 m
+    - diabo-chifrudo · Cauda (cauda-de-ferrao): 1.08 m
+    - diabo-de-gelo · Cauda (cauda-de-ferrao): 1.32 m
+    - diabo-do-fosso-pit-fiend · Cauda (cauda-de-ferrao): 1.08 m
+    - diabrete-imp · Ferrão (cauda-de-ferrao): 0.24 m
+    - dragao-azul-adulto · Cauda (cauda): 2.38 m
+    - dragao-vermelho-adulto · Cauda (cauda): 2.25 m
+    - dragao-vermelho-anciao · Cauda (cauda): 4.13 m
+    - estegossauro · Cauda de espinhos (thagomizer) (cauda): 1.8 m
+    - froghemoth · Língua (lingua): 1.85 m
+    - fungo-violeta · Tentáculo (ramo-ou-membro-natural): 0.48 m
+    - geleia-ocre · Pseudópode (pseudopode): 0.23 m
+    - grande-wyrm-vermelho · Cauda (cauda): 6 m
+    - homem-lagarto · Rabada (cauda): 0.72 m
+    - kraken · Tentáculo (tentaculo): 10.5 m
+    - lagarto-de-gola-gigante · Chicotada de cauda (cauda): 1 m
+    - lillend · Cauda (cauda): 1.8 m
+    - limo-cinzento · Pseudópode (pseudopode): 0.3 m
+    - linnorm-dos-lagos · Cauda (cauda): 10.8 m
+    - papa-moscas-gigante · Mordida (ramo-ou-membro-natural): 1.8 m
+    - pseudodragao · Ferrão (cauda): 0.23 m
+    - ra-gigante · Língua (lingua): 0.45 m
+    - salamandra · Cauda (cauda): 0.81 m
+    - tarrasque · Cauda (cauda): 6 m
+    - treant · Pancada (ramo-ou-membro-natural): 3 m
+    - trepadeira-de-almiscar-amarelo · Tendrilho (ramo-ou-membro-natural): 0.9 m
+    - vegepygmy · Garra (ramo-ou-membro-natural): 0.4 m
+    - wyvern · Ferrão (cauda): 0.6 m
+
+  - **4. Natural com corpo abaixo de 0,1 m (11)**
+    - doninha · Mordida (mordida): 0.06 m
+    - enxame-de-aranhas · Picada do enxame (queliceras): 0 m
+    - enxame-de-caranguejos · Pinça do enxame (pinca): 0.02 m
+    - enxame-de-centopeias · Garra de veneno (forcipulas): 0.01 m
+    - enxame-de-formigas · Mordida do enxame (mandibulas): 0 m
+    - enxame-de-formigas · Ferroada do enxame (ferrao): 0 m
+    - enxame-de-morcegos · Mordida do enxame (mordida): 0.03 m
+    - enxame-de-sanguessugas · Mordida do enxame (ventosa-com-tres-mandibulas): 0.04 m
+    - enxame-de-vespas · Ferroada do enxame (ferrao): 0 m
+    - morcego · Mordida (incisivos) (mordida): 0.02 m
+    - stirge · Probóscide (proboscide): 0.09 m
+
+  - **5. Natural cuja parte parece uma arma (3)**
+    - campeao · Espada longa a duas mãos (espada-longa-duas-maos): 0.76 m
+    - ettercap · Foices (maos-em-foice-de-quitina): 0.72 m
+    - soldado-veterano · Espada longa a duas mãos (espada-longa-duas-maos): 0.71 m
+
+
+- **Textos de `habilidadesEspeciais` que dependem do número, não alterados:** a língua do froghemoth e da rã-gigante ("três vezes o alcance normal do corpo a corpo", antes 3 hexágonos) e o "1 m, o aliado ao lado" do hobgoblin e da guarda-da-cidade ficam como estão; o autor decide depois.
+- **Fora desta D:** a passada de Voo (T179), o alcance das Manobras (desarmadas), o "toque" do Arcano e o "colado" do Efeito, a classe própria da Haste de Guerra (D-551).
+- Origem: DECISOES-AUTOR.md, T167 e T176.
+- Estado: aplicada no ramo `alcance-ataques-1112`.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

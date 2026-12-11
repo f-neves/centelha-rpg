@@ -100,7 +100,8 @@
       "nivelPerfuracao": 0,
       "acerto": 0,
       "bloqueiaComoArma": 1,
-      "justificativa": "A pancada do Pequeno na classe do tamanho: o braço de pedra de um homem inteiro, com o corpo atrás, Média (`regra-construcao.md` §7), entre a Leve do Pequeno e a Pesada do Grande. Bloqueia como arma: corpo de pedra (D-066), Defesa +1 . Jogada: Força 8 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
+      "justificativa": "A pancada do Pequeno na classe do tamanho: o braço de pedra de um homem inteiro, com o corpo atrás, Média (`regra-construcao.md` §7), entre a Leve do Pequeno e a Pesada do Grande. Bloqueia como arma: corpo de pedra (D-066), Defesa +1 . Jogada: Força 8 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)",
+      "alcance": 0.76
     }
   ],
   "habilidadesEspeciais": [

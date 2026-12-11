@@ -88,7 +88,8 @@
       "nivelPerfuracao": 0,
       "acerto": 0,
       "bloqueiaComoArma": null,
-      "justificativa": "A pancada do Pequeno na classe do tamanho: o braço de água de um homem inteiro, que bate como onda com o corpo atrás, Média (`regra-construcao.md` §7). Jogada: Força 5 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)"
+      "justificativa": "A pancada do Pequeno na classe do tamanho: o braço de água de um homem inteiro, que bate como onda com o corpo atrás, Média (`regra-construcao.md` §7). Jogada: Força 5 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)",
+      "alcance": 0.76
     }
   ],
   "habilidadesEspeciais": [
