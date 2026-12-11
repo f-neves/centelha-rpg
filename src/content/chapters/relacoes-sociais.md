@@ -259,8 +259,8 @@ O intervalo-base é de **8 dias**, e a longevidade do povo de quem corteja multi
 | Povos | Multiplicador | Intervalo |
 |---|:---:|---:|
 | orc, meio-orc | ×½ | 4 dias |
-| humano, meio-elfo | ×1 | 8 dias |
-| anão, gnomo, halfling | ×2 | 16 dias |
+| humano | ×1 | 8 dias |
+| anão, gnomo, halfling, meio-elfo | ×2 | 16 dias |
 | elfo | ×4 | 32 dias |
 
 Quem vive pouco se apega depressa; quem vive séculos mede o mesmo afeto em estações. Um cortesão humano leva 32 dias até o Apreço de uma desconhecida difícil; um elfo, no lugar dele, leva mais de uma estação.
