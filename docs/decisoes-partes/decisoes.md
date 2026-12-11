@@ -2729,6 +2729,13 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 015 do Codex, 11/12/2026, segunda parte (015b).
 - Estado: aplicada no ramo `codex-015b-1112`. Nenhuma regra muda.
 
+### D-545 · A descrição do Humano em `racas.json` conta as três exceções como o livro conta [tags: texto, racas, humano, relacoes-sociais, d-544]
+- Data: 2026-12-11
+- Decisão (Arquiteto): em `src/data/racas.json` (descrição do Humano), "com três exceções não recíprocas (Elfo e Meio-Elfo em +1; Orc e Meio-Orc em −1)" listava quatro povos em dois pares, sob a contagem "três". Passa a "com três exceções não recíprocas: o Elfo, com o Meio-Elfo que puxa a ele, em +1; o Orc em −1; e o Meio-Orc em −1", que é a contagem de `racas.md` (linha 36: "Três exceções, e nenhuma recíproca: olha o Elfo (e o Meio-Elfo, que puxa a ele) com +1 (Simpatia), ... o Orc com −1 (Antipatia) ... e o Meio-Orc também com −1").
+- Contexto: o livro e o JSON concordam nos fatos (o Humano parte de +1 com o Elfo e o Meio-Elfo e de −1 com o Orc e o Meio-Orc, sem reciprocidade; os outros povos confirmam: os Elfos tratam o Meio-Elfo com −2, o Meio-Orc é recebido em −1, `racas.md` linhas 71 a 140) e só diferiam na contagem. Nenhum valor muda; `racas.md` não foi tocado. O traço "Sem inimizades naturais" do Humano já listava os quatro povos sem contar. A pergunta nasceu do achado da 015b (D-544, pergunta 11) e da 008.
+- Origem: achado da 015b e da 008.
+- Estado: aplicada no ramo `humano-excecoes-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
