@@ -85,7 +85,8 @@
     {
       "nome": "Montante",
       "arma": "montante",
-      "justificativa": "Montante do catálogo com duas mãos; jogada 25 com Armas"
+      "justificativa": "Montante do catálogo com duas mãos; jogada 25 com Armas",
+      "alcance": 2.3
     },
     {
       "nome": "Arco longo",

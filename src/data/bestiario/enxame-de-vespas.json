@@ -103,7 +103,8 @@
       "nivelPerfuracao": 0,
       "acerto": 1,
       "bloqueiaComoArma": null,
-      "justificativa": "Igual à ficha de hoje: a Força segue 0, e o dano é só o dado (D-115). Pica várias vezes, sem perder o ferrão (Wikipédia, Yellowjacket): isso é o ataque de cada ação, e não golpes somados (D-097)"
+      "justificativa": "Igual à ficha de hoje: a Força segue 0, e o dano é só o dado (D-115). Pica várias vezes, sem perder o ferrão (Wikipédia, Yellowjacket): isso é o ataque de cada ação, e não golpes somados (D-097)",
+      "alcance": 0
     }
   ],
   "habilidadesEspeciais": [

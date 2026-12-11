@@ -84,7 +84,8 @@
     {
       "nome": "Montante",
       "arma": "montante",
-      "justificativa": "Montante do catálogo com duas mãos; jogada 24 com Armas"
+      "justificativa": "Montante do catálogo com duas mãos; jogada 24 com Armas",
+      "alcance": 2.18
     }
   ],
   "habilidadesEspeciais": [

@@ -44,10 +44,14 @@ const ataqueNatural = z.object({
   tipoDano: z.enum([...elementosVocab.grupos.flatMap(g=>g.palavras),'fenomeno','eletricidade','nao-se-aplica']), nivelPerfuracao: naoNeg.nullable(), acerto: inteiro, bloqueiaComoArma: inteiro.nullable(),
   // F1 (D-357; a forma no card o autor decide na revisão de layout): a Justificativa da linha de Ataques, que o card mostra
   justificativa: texto.trim().min(1).optional(),
+  // D-554 (T167, T176): o alcance do corpo a corpo deste ataque, em metros. A fórmula de `regras.json` (combate.alcance.corpoACorpo) é só o padrão: a ficha pode escrever o seu.
+  alcance: z.number().min(0).optional(),
 }).strict();
 const ataqueComArma = z.object({ nome: texto, arma: id, justificativa: texto.trim().min(1).optional(),
   // G1 (D-363): o Tamanho da arma de outro tamanho; o dado base muda pela régua de `regras.json` `combate.escalaPorTamanho`
-  tamanho: tamanho.optional() }).strict();
+  tamanho: tamanho.optional(),
+  // D-554: o alcance do corpo a corpo, em metros (o corpo mais a arma, pela fórmula de `regras.json`).
+  alcance: z.number().min(0).optional() }).strict();
 const ataqueNovo = z.union([ataqueComArma, ataqueNatural]);
 const oitoCampos = { ativacao: texto, duracao: texto, alcance: texto, area: texto, efeito: texto, dano: texto, resistencia: texto, limiteDeUso: texto };
 const habilidadeEspecial = z.object({
