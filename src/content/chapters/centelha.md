@@ -91,7 +91,7 @@ Como numa disputa o bônus do outro lado se subtrai, o nível baixo é modesto (
 
 Mas nem toda melhora é um bônus de rolagem. Erguer peso não é o mesmo que mirar melhor, e pular longe não é o mesmo que resistir a veneno. Por isso cada **tipo** de efeito tem sua própria escala por nível:
 
-O nível 2 (Desperto) é o meio-degrau entre o Tocado (1) e o Herói (3): os valores interpolam entre os dois. Onde a trilha é discreta (dados de dano, tamanho), o Desperto repete o valor do Tocado e a Técnica carrega um efeito extra como degrau (um golpe do Desperto soma +1d6 mais um [raspão](/regras/quase-acerto)).
+O nível 2 (Desperto) é o meio-degrau entre o Tocado (1) e o Herói (3): os valores interpolam entre os dois. Onde a trilha é discreta (dados de dano, tamanho), o Desperto repete o valor do Tocado e a Técnica carrega um efeito extra como degrau (um golpe do Desperto soma +1d6 mais um raspão).
 
 | Trilha | O que cresce | N1 | N2 | N3 | N4 | N5 | N6 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
