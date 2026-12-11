@@ -2858,8 +2858,8 @@
       "intervaloBaseDias": 8,
       "porFaixa": {
         "curta": { "multiplicador": 0.5, "exemplo": "orc, meio-orc" },
-        "padrao": { "multiplicador": 1, "exemplo": "humano, meio-elfo" },
-        "longa": { "multiplicador": 2, "exemplo": "anão, gnomo, halfling" },
+        "padrao": { "multiplicador": 1, "exemplo": "humano" },
+        "longa": { "multiplicador": 2, "exemplo": "anão, gnomo, halfling, meio-elfo" },
         "muito-longa": { "multiplicador": 4, "exemplo": "elfo" }
       }
     }
