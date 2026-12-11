@@ -750,7 +750,7 @@ Algumas ativas são **guardas que você assume**. Você paga a Energia **uma vez
 
 Proezas dão bônus, e bônus que se somam sem limite quebram o combate. Cinco travas mantêm o número no lugar:
 
-- **Absorção de Proeza** não soma entre passivas: vale a **maior** de cada tipo de dano (Impacto, Corte, Perfuração). Bônus reflexivos ou de cena (como Tensionar) entram por cima só naquele golpe. A Absorção de Proeza soma normalmente com a da **armadura** e com a **natural** (Vigor/Centelha).
+- **Absorção de Proeza** não soma entre passivas: vale a **maior** de cada tipo de dano (Impacto, Corte, Perfuração). Bônus reflexivos ou ativos (como Tensionar e Pele de Pedra) entram por cima, só naquele golpe ou naquela cena. A Absorção de Proeza soma normalmente com a da **armadura** e com a **natural** (Vigor/Centelha).
 - **Defesa reflexiva** de Proeza (Aparar, Reflexos de Vento, Voz Calma, +3) conta para o **teto de +6** dos bônus de Defesa: não empilha além disso com cobertura e Defesa total.
 - **Ação extra** não acumula: no máximo **uma ação extra a cada 6 Ticks**, não importa de quantas fontes (Proeza ou Arte). Os vários "aja de novo" não se somam.
 - **Ignorar a Absorção da armadura** (Punho que Parte Pedra, Esmagar) afeta só a parte da **armadura**; a Absorção **natural** do alvo continua valendo.
