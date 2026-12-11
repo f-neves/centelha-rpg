@@ -2745,6 +2745,15 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 017 do Codex, 11/12/2026.
 - Estado: aplicada no ramo `codex-017-1112`. Nenhuma regra muda.
 
+### D-547 · Revisão 018 do Codex: "Qual Sistema Eu Uso?" em frases curtas, sem mudar informação [tags: texto, codex, qual-sistema, mapa, mermaid, leitura, d-087, d-523, d-525, d-546]
+- Data: 2026-12-11
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-018-20261211-050151.md` e a conferência da Revisora `tmp/revisora/conferencia-codex-018.md`): aplicar as propostas do Codex no capítulo `qual-sistema.md`, no molde da D-523, da D-525 e da D-546: 3 seções ACEITA como o Codex propôs, 3 ACEITA COM AJUSTE como a Revisora disse, 1 RECUSADA (Percepção ou Perspicácia: o mnemônico "Nomes parecidos, fronteira simples: o mundo x as pessoas." fica) e 1 sem proposta (o grande roteador, só o diagrama). Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: as propostas só tocam prosa e itens de lista; os seis blocos mermaid ficam idênticos byte a byte ao main (conferido), e links, números, títulos e frontmatter também. A regra zero ("Rola-se dado só quando há oposição ou risco real") está preservada. Ajustes da Revisora aplicados: "A pergunta não é se a coisa é mágica. É por onde ela age." mantido (sem o "veja"); "Quem move a régua são os atos e o cortejo com calma" mantido; na Folha, "Trivial, não. Pedido dentro do nível da relação, não." (sem "não role").
+- Uma correção de redação fora da proposta, na Folha de bolso: "O alvo é o total dos dados somado, não uma face que caiu" passa a "O resultado é o total dos dados somado...", porque o livro chama de alvo a Dificuldade ("supera o alvo", "folga acima dele", e `coracao-do-sistema.md`: "pontos acima do alvo") e o que se soma é o total rolado; o sentido da regra não muda.
+- Fica como está, só anotado: a lacuna da pergunta 8 (o nó "Você usa a maior das duas" e o ramo "Aparando com arma ou escudo" do diagrama da defesa física, que resume o caso armado; `defesas.md` diz que o Bloqueio apara com escudo, arma ou o próprio corpo).
+- Origem: revisão de texto 018 do Codex, 11/12/2026.
+- Estado: aplicada no ramo `codex-018-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
