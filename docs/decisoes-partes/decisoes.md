@@ -2599,7 +2599,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Aplicação (`regras.json`, `combate.sistemas`): o nome do sistema `normal` passa de "Normal" a "Versão simplificada", e o resumo diz que a regra básica do capítulo IX é o P/G/R (antes dizia que o "normal" era o sistema do capítulo IX). O livro já dizia "versão simplificada (o antigo Normal)".
 - **Não mudou, e por quê:** o `id` `normal` e o `sistemaPadrao: "normal"` ficam. O id está gravado em encontros salvos e lido por `combate-tempo.ts`, `mesa-tempo-ui.ts`, `combate.astro`, `grid.astro` e por três testes (`test-combate-tempo`, `test-simultaneo`, o painel do Grid); trocá-lo, ou trocar o padrão para `pgr`, é mudança de formato e de comportamento da mesa, e pede D com nome antigo e novo (D-518) e cuidado com as mesas já abertas. Vira a K49.
 - Origem: DECISOES-AUTOR.md, T170.
-- Completada pela D-552 (T178): o livro diz que a versão simplificada é um segundo sistema que o Mestre pode usar; o `id` `normal` e o `sistemaPadrao` seguem como estão.
+- Completada pela D-553 (T178): o livro diz que a versão simplificada é um segundo sistema que o Mestre pode usar; o `id` `normal` e o `sistemaPadrao` seguem como estão.
 - Estado: aplicada no ramo `livro-parte1-1012`.
 
 ### D-530 · A regra de voo do livro e a Habilidade secundária Voo [tags: livro, voo, voando, habilidade-secundaria, t171, t172, d-119, d-136, d-137, d-310, d-458]
@@ -2772,7 +2772,15 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 020 do Codex, 11/12/2026, quatro capítulos de custos.
 - Estado: aplicada no ramo `codex-020-1112`. Nenhuma regra muda.
 
-### D-550 · O alcance do corpo a corpo é físico: tabela por Tamanho e arma no livro, fórmula em metros nos dados [tags: livro, alcance, corpo-a-corpo, tamanho, arma, regras, t166, t167, t168, t169, t176, d-087, d-147, d-527]
+### D-550 · Migração 43: o jogador deixa de escrever em peça alheia o que não precisa; aprovada como está pelo autor [tags: mesa, supabase, migracao-43, seguranca, grid, artes, jogador-muda-peca, t177]
+- Data: 2026-12-11
+- Decisão (autor, 11/12/2026, pergunta 127 do GitLab, entre aplicar a 43 como está (recomendada), fechar antes só a peça morta e guardar tudo): "recomendado". Registrada como T177.
+- Contexto: a função `jogador_muda_peca` (migração 22) só conferia `eh_membro(mesa)`: qualquer membro da mesa gravava `pv_atual`, `mana_atual`, `condicoes` e `ativo` de qualquer peça com valor arbitrário. A migração 43 (ramo `mesa-muda-peca-0712`, fc5bc285, PROCEDE da Revisora) passa a exigir `minha_peca(p_comb)` ou ser mestre da mesa, e põe as Artes do tabuleiro em verbos relativos: `jogador_condicao` (pôr ou tirar uma condição pelo `id`; quem não é dono nem mestre só mexe em condição de Arte, com as chaves que a Arte grava e no máximo 512 bytes, e não troca a que o mestre pôs à mão), `jogador_cura` (relativa, só para cima, sem passar do `pv_max`) e `jogador_dano` (migrações 22 e 40, relativo, calculado pelo valor do banco). O cliente muda junto (`src/lib/mesa-escrita.ts`, `src/lib/artes-grid-mesa.ts`, `src/pages/mesa/grid.astro`): é defeito de segurança, o caso que o critério da D-518 deixa passar.
+- Fica aberto, e o autor decidiu deixar assim por ora: `jogador_cura` e `jogador_dano` continuam abertos a qualquer membro da mesa em qualquer peça, porque as Artes os usam em peça alheia. A cura pode levar um inimigo ao `pv_max` e reviver uma peça morta, pois a trava da morte só existe no cliente. Fechar isso pede regra nova, que é do autor; não é desta D.
+- Aplicação: o ramo entra no main com este merge. Até a migração rodar, a tela cai no caminho antigo e o furo continua aberto. Migração não é automática: o autor roda `supabase/migracao-43.sql` no SQL Editor, depois `supabase/migracao-43-confere.sql` (e, para desfazer, `migracao-43-volta.sql`). A J21 em `Pendencias.md` fica aberta até ele rodar; o site em Rust, que usa o mesmo banco, chama as funções do mesmo jeito.
+- Origem: pergunta 127 do GitLab, 11/12/2026; achado da Revisora na revisão da mesa.
+- Estado: no ar com o merge; o banco só muda quando o autor rodar o SQL.
+### D-551 · O alcance do corpo a corpo é físico: tabela por Tamanho e arma no livro, fórmula em metros nos dados [tags: livro, alcance, corpo-a-corpo, tamanho, arma, regras, t166, t167, t168, t169, t176, d-087, d-147, d-527]
 - Data: 2026-12-11
 - Decisão (autor, T176, GitLab 126, lote 21, 11/12/2026, 15:13): entre a leitura física com a tabela no livro e a fórmula nos dados e no Grid (recomendada), a leitura de engajamento perto do que vale hoje e sem tabela, e só uma frase ao Mestre: "recomendado". Antes (T166, 08/12): "Comprimento físico de braço e arma"; (T167) cada ataque natural escreve o seu alcance na ficha.
 - Fórmula (dados): alcance do corpo (bípede 0,4 × altura; quadrúpede 0,25 × comprimento, ou 0,4 × altura se falta o comprimento; outras formas 0,3 × comprimento) mais o que a ponta da arma passa da mão (leve 0,4 m, média 0,8, pesada 1,1, haste média 1,6, haste de Guerra 2,5) × 1,26 por categoria de Tamanho acima de Médio da arma, medido de borda a borda; sem arma, só o corpo. Mora em `regras.json`, `combate.alcance.corpoACorpo` (`corpo`, `arma`, `conta`), no lugar de `hexagonos: 1` e `hasteHexagonos: 2`, que a T168 diz nunca terem sido regra do livro. O código do Grid de hoje (`src/lib/alcance.ts`, linhas 23 e 24) lê esses dois campos com `?? 1` e `?? 2`: sem eles continua no mesmo comportamento; a troca para metros é da reforma do tabuleiro (D-518). A nota de `combate.simultaneo.alcanceParaGolpe` passa a apontar o alcance em metros.
@@ -2783,7 +2791,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T166, T167, T168, T169, T176.
 - Estado: aplicada no ramo `livro-parte2-1112`. Nenhuma mudança de número do bestiário.
 
-### D-551 · Contra área, quem está só com a ponta do corpo na borda é pego de raspão: uma frase para o Mestre, sem número [tags: livro, area, esquiva, raspao, mestre, t175, t169]
+### D-552 · Contra área, quem está só com a ponta do corpo na borda é pego de raspão: uma frase para o Mestre, sem número [tags: livro, area, esquiva, raspao, mestre, t175, t169]
 - Data: 2026-12-11
 - Decisão (autor, T175, GitLab 113, 09/12/2026, e chat do Arquiteto, 10/12): "se está mais de 50% do corpo dentro do efeito, toma o dano completo. Menos de 50% (talvez até uns 10%) toma metade do dano, se não sair do lugar. Com 10% ou menos tem chance de não tomar dano, sem precisar sair do lugar. No caso, eu acho que já temos o teste de tentar não tomar dano"; e, entre faixa define a base e teste melhora (recomendada), só o teste do livro, e faixa com o teste só a partir dos 10%: "Faixa define a base, teste melhora".
 - Aplicação (`combate.md`, *Contra área, a saída é sair*): uma frase para o Mestre, "Quem está na borda da área, com só uma ponta do corpo dentro, é pego de raspão: o Mestre pode dar metade do dano, mesmo sem a pessoa sair do lugar. A jogada de sair continua valendo.", no molde "pego de raspão, metade do dano". Sem porcentagem no livro (T169).
@@ -2791,7 +2799,7 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T175.
 - Estado: aplicada no ramo `livro-parte2-1112`. A regra do teste (Destreza + Esquiva contra 5 + 5 × os metros que faltam) não muda.
 
-### D-552 · O livro diz que existe um segundo sistema de tempo e que o Mestre pode usá-lo; o `sistemaPadrao` continua `normal` [tags: livro, tempo, pgr, versao-simplificada, sistema-padrao, mesa, t178, t170, d-529, d-419, k49]
+### D-553 · O livro diz que existe um segundo sistema de tempo e que o Mestre pode usá-lo; o `sistemaPadrao` continua `normal` [tags: livro, tempo, pgr, versao-simplificada, sistema-padrao, mesa, t178, t170, d-529, d-419, k49]
 - Data: 2026-12-11
 - Decisão (autor, T178, GitLab 128, lote 21, 11/12/2026, 15:13): "o Sistema Padrão é o P/G/R. o Sistema Simplificado é o de Velocidade. Não precisamos trocar se já estiver certo. E só precisamos explicar em algum que existe um segundo sistema (simplificado) e que é possível usá-lo." Antes (T170): o modo simplificado segue chamado só "versão simplificada", e o `sistemaPadrao` seria corrigido numa rodada de dados.
 - Aplicação (`combate.md`, "Dois sistemas de tempo"): "O sistema padrão é o P/G/R. A versão simplificada, por Velocidade, é um segundo sistema, e o Mestre pode escolher usá-lo na mesa." O id `normal` e o nome "Versão simplificada" não mudam. Completa a D-529, que deixou o `id` e o `sistemaPadrao` como estavam e abriu a K49.

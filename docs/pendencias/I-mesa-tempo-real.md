@@ -19,7 +19,7 @@ Medido: 1,1 s do dedo sair do mouse até a peça aparecer na outra tela, uma con
 - [x] **I5 · [DECIDIDO 2026-12-03] Um editor de cenário no Grid (T96, D-458: terreno difícil, visão e altura decididos no livro; o editor é código do Grid refeito, N46).** O texto abaixo é o histórico.
   Histórico: **Um editor de cenário no Grid.** Hoje o mestre só põe peças: o tabuleiro não
   tem parede, terreno difícil nem item no chão, e o único veto de passo é casa ocupada
-  (`ocupadoPor`, `grid.astro:7457`). Decidido em 02/09/2026, ao desenhar o harness de simulação
+  (`ocupadoPor`, `grid.astro:7498`). Decidido em 02/09/2026, ao desenhar o harness de simulação
   (`docs/simulacao/02-projeto-harness.md` §0.4 P2): a **parede entra como funcionalidade**, e o
   encaixe já existe, porque `caminharHex` recebe um veto arbitrário (`hex.ts:131`). O terreno
   difícil tem gancho pronto e não usado: a condição `terreno-dificil` existe em `condicoes.json`
