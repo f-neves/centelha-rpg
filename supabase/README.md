@@ -220,6 +220,33 @@ Supabase pelo navegador. Passos para ligar tudo:
     e `auth.uid()` envolvido em `(select …)` nas policies, o que o faz ser avaliado uma vez por
     comando em vez de uma vez por linha. Vem de medição: veja `Auditoria_Tecnica.md`, seção 2.6.
 
+> **As migrações 27 a 42 não estão numeradas nesta lista** (a lista parou na 26). O carimbo de cada
+> arquivo (`migracoes`, criada na 36) é quem diz quais rodaram. A 43 vai aqui porque é de **segurança**.
+
+43. Rode [`migracao-43.sql`](./migracao-43.sql), depois da 42: **o jogador deixa de escrever em peça
+    alheia o que não precisa**. Idempotente. Conferência (só leitura):
+    [`migracao-43-confere.sql`](./migracao-43-confere.sql); volta: [`migracao-43-volta.sql`](./migracao-43-volta.sql).
+
+    **O que ela fecha.** A `jogador_muda_peca` (migração 22) só conferia que quem pede é da mesa, e por
+    isso qualquer membro gravava a Vida, a Mana, as condições e o `ativo` de qualquer peça. Agora ela exige
+    `minha_peca` ou ser o mestre: em peça alheia fecham a **Mana**, o **`ativo`** (só o dono ou o mestre
+    desativa a invocação), o vetor de **condições** inteiro e qualquer **Vida absoluta**. O que o jogador
+    faz de verdade em peça alheia pelas Artes ganhou verbo próprio: `jogador_condicao(peça,
+    'poe'|'tira', condição)`, que para quem não é dono nem mestre **só mexe em condição de Arte**
+    (`porArte`, só as chaves que a Arte grava, até 512 bytes, sem trocar nem tirar a condição que o mestre
+    pôs à mão), e `jogador_cura(peça, quanto)`, relativa e capada em `pv_max`. O dano de Arte vai por
+    `jogador_dano`.
+
+    **O que continua ABERTO, e por quê.** `jogador_cura` leva qualquer peça, **inclusive um inimigo, ao
+    `pv_max` e revive uma peça morta**, porque a trava da morte é só do cliente. `jogador_dano` (migrações 22
+    e 40) é relativo, sem teto, em qualquer peça, desde a 22. Os dois ficam abertos a qualquer membro porque
+    as Artes os usam em peça alheia; fechá-los pede uma regra nova (cura só em peça que não é do mestre e não
+    morta; reviver só o mestre ou o dono), que é do autor.
+
+    **A migração é manual e o push no `main` publica a tela sozinho.** A tela nova degrada sem quebrar se a
+    43 ainda não rodou: cai no caminho antigo e diz no console para rodar `supabase/migracao-43.sql`. Até ela
+    rodar, a falha continua inteira aberta: rode o quanto antes.
+
 ## 3. Ajustes no painel
 
 - **Authentication > Providers > Email**: deixe **Email** ligado. Para um grupo privado, você pode

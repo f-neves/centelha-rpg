@@ -4,6 +4,7 @@
 // (`artes-grid-ui.ts`, que só pergunta) e a aba Grid, que é dona do Supabase e
 // dos hexágonos. A aba entrega um contexto e chama quatro funções; tudo o mais
 // mora aqui, e é por isso que `grid.astro` quase não muda para ganhar isso.
+import type { OpCondicao } from './mesa-escrita';
 import { esc, novoId, somarCondicoes, danoContinuoDevido, COND, tierDe, elementosCombate } from './mesa-core';
 import { MON, modeloDaPeca } from './mesa-bestiario';
 import { uiErro, uiConfirmar, uiEscolher, uiPainel } from './ui-dialog';
@@ -104,7 +105,19 @@ export interface CtxGrid {
    * própria só depois de conferir que não veio `error` (mesmo desenho do
    * `gravarToken` acima).
    */
-  gravarCondicao: (cid: string, condicoes: any[]) => Promise<{ error: any }>;
+  gravarCondicao: (cid: string, condicoes: any[], op?: OpCondicao) => Promise<{ error: any }>;
+  /**
+   * Migração 43 (correção de segurança): o que a Arte PÔS (`poe`) ou TIROU (`tira`) numa condição, além do
+   * vetor inteiro. Em peça alheia o jogador não escreve o vetor: pede UMA condição pelo nome
+   * (`jogador_condicao`), e a aba usa esta operação para isso. O mestre ignora e grava o vetor.
+   */
+  /**
+   * O dano de uma Arte numa peça: `liquido` é o que a Arte tirou, `pv` o valor absoluto que ela calculou a
+   * partir do que ESTA aba enxerga. O mestre grava o `pv`; o jogador manda o `liquido` (`jogador_dano`,
+   * relativo, pelo valor do banco), porque a view dele esconde a Vida do inimigo e o `pv` sairia de `0 - dano`.
+   * Opcional: quem não o fornece (os testes) grava o `pv` direto, como sempre.
+   */
+  gravarDano?: (cid: string, liquido: number, pv: number) => Promise<{ error: any }>;
   /**
    * Cura `cid` em `quanto` PV, sem passar do `pv_max` (o teto mora aqui, do
    * lado da aba, não neste módulo): mesmo formato do `gravarCondicao` acima,
@@ -1650,7 +1663,7 @@ async function porCondicao(ctx: CtxGrid, c: any, id: string, turnos: number): Pr
   // `desde`/`pago`: o relógio do dano contínuo, contado da ferida (`M-04`).
   const nova = { id, ate, porArte: true, desde: agora, pago: agora };
   const novas = [...atuais, nova];
-  const { error } = await ctx.gravarCondicao(c.id, novas);
+  const { error } = await ctx.gravarCondicao(c.id, novas, { poe: nova });
   if (error) return;
   c.condicoes = novas;
   MORDIDAS += 1;
@@ -1660,7 +1673,7 @@ async function tirarCondicao(ctx: CtxGrid, c: any, id: string): Promise<void> {
   if (!c || !id) return;
   const restam = (c.condicoes || []).filter((k: any) => k.id !== id);
   if (restam.length === (c.condicoes || []).length) return;
-  const { error } = await ctx.gravarCondicao(c.id, restam);
+  const { error } = await ctx.gravarCondicao(c.id, restam, { tira: id });
   if (error) return;
   c.condicoes = restam;
 }
@@ -1871,7 +1884,9 @@ async function morder(ctx: CtxGrid, ef: EfeitoAtivo, alvo: any, verbo: string, f
   // VIDA NEGATIVA ATÉ O LIMITE DA MORTE (item 4, M-21): antes travava em zero.
   const limite = limiteDaMorte(alvo.pv_max, ctx.resumo[alvo.id]?.centelha ?? null) ?? -Infinity;
   const pv = Math.max(limite, (alvo.pv_atual ?? 0) - golpe.liquido);
-  const { error } = await ctx.SB.from('combatentes').update({ pv_atual: pv }).eq('id', alvo.id);
+  const { error } = ctx.gravarDano
+    ? await ctx.gravarDano(alvo.id, golpe.liquido, pv)
+    : await ctx.SB.from('combatentes').update({ pv_atual: pv }).eq('id', alvo.id);
   if (error) return uiErro('Erro ao aplicar o dano: ' + error.message);
   alvo.pv_atual = pv;
   MORDIDAS += 1;
@@ -1907,7 +1922,8 @@ async function aplicarDano(ctx: CtxGrid, alvo: any, bruto: number, plano: Plano,
   // VIDA NEGATIVA ATÉ O LIMITE DA MORTE (item 4, M-21): antes travava em zero.
   const limite = limiteDaMorte(alvo.pv_max, ctx.resumo[alvo.id]?.centelha ?? null) ?? -Infinity;
   const pv = Math.max(limite, (alvo.pv_atual ?? 0) - golpe.liquido);
-  await ctx.SB.from('combatentes').update({ pv_atual: pv }).eq('id', alvo.id);
+  if (ctx.gravarDano) await ctx.gravarDano(alvo.id, golpe.liquido, pv);
+  else await ctx.SB.from('combatentes').update({ pv_atual: pv }).eq('id', alvo.id);
   alvo.pv_atual = pv;
   await ctx.logar(alvo, `${alvo.nome} sofreu ${golpe.liquido} de dano por ${motivo} [${golpe.nota}]`, { acao: null });
 }

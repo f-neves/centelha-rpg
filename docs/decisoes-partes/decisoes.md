@@ -2771,6 +2771,15 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 020 do Codex, 11/12/2026, quatro capítulos de custos.
 - Estado: aplicada no ramo `codex-020-1112`. Nenhuma regra muda.
 
+### D-550 · Migração 43: o jogador deixa de escrever em peça alheia o que não precisa; aprovada como está pelo autor [tags: mesa, supabase, migracao-43, seguranca, grid, artes, jogador-muda-peca, t177]
+- Data: 2026-12-11
+- Decisão (autor, 11/12/2026, pergunta 127 do GitLab, entre aplicar a 43 como está (recomendada), fechar antes só a peça morta e guardar tudo): "recomendado". Registrada como T177.
+- Contexto: a função `jogador_muda_peca` (migração 22) só conferia `eh_membro(mesa)`: qualquer membro da mesa gravava `pv_atual`, `mana_atual`, `condicoes` e `ativo` de qualquer peça com valor arbitrário. A migração 43 (ramo `mesa-muda-peca-0712`, fc5bc285, PROCEDE da Revisora) passa a exigir `minha_peca(p_comb)` ou ser mestre da mesa, e põe as Artes do tabuleiro em verbos relativos: `jogador_condicao` (pôr ou tirar uma condição pelo `id`; quem não é dono nem mestre só mexe em condição de Arte, com as chaves que a Arte grava e no máximo 512 bytes, e não troca a que o mestre pôs à mão), `jogador_cura` (relativa, só para cima, sem passar do `pv_max`) e `jogador_dano` (migrações 22 e 40, relativo, calculado pelo valor do banco). O cliente muda junto (`src/lib/mesa-escrita.ts`, `src/lib/artes-grid-mesa.ts`, `src/pages/mesa/grid.astro`): é defeito de segurança, o caso que o critério da D-518 deixa passar.
+- Fica aberto, e o autor decidiu deixar assim por ora: `jogador_cura` e `jogador_dano` continuam abertos a qualquer membro da mesa em qualquer peça, porque as Artes os usam em peça alheia. A cura pode levar um inimigo ao `pv_max` e reviver uma peça morta, pois a trava da morte só existe no cliente. Fechar isso pede regra nova, que é do autor; não é desta D.
+- Aplicação: o ramo entra no main com este merge. Até a migração rodar, a tela cai no caminho antigo e o furo continua aberto. Migração não é automática: o autor roda `supabase/migracao-43.sql` no SQL Editor, depois `supabase/migracao-43-confere.sql` (e, para desfazer, `migracao-43-volta.sql`). A J21 em `Pendencias.md` fica aberta até ele rodar; o site em Rust, que usa o mesmo banco, chama as funções do mesmo jeito.
+- Origem: pergunta 127 do GitLab, 11/12/2026; achado da Revisora na revisão da mesa.
+- Estado: no ar com o merge; o banco só muda quando o autor rodar o SQL.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
