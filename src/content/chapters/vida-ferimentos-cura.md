@@ -160,6 +160,6 @@ A cada intervalo, você recupera o equivalente ao seu Vigor em PV. Quanto pior o
 | Crítico (1–10%) | por semana |
 | Incapacitado (0 PV ou menos) | por dia, pelo teste de Tratar, até 1 PV |
 
-<p class="muted">Cura é cura: a tabela vale para qualquer dano, salvo o dano agravado descrito na abertura, venha ele de malho, de lâmina ou de queda. Quem trata acelera a recuperação. <strong>Cada nível de Cura</strong> de quem cuida <strong>encurta o intervalo</strong> da tabela em <strong>10%</strong>. Com Cura 3, o "a cada 5 dias" vira 3,5 dias. Com Cura 5, cai à metade.</p>
+<p class="muted">Cura é cura: a tabela vale para qualquer dano, venha ele de malho, de lâmina ou de queda, salvo o dano agravado descrito na abertura. Quem trata acelera a recuperação. <strong>Cada nível de Cura</strong> de quem cuida <strong>encurta o intervalo</strong> da tabela em <strong>10%</strong>. Com Cura 3, o "a cada 5 dias" vira 3,5 dias. Com Cura 5, cai à metade.</p>
 
 <p class="muted">O encurtamento não vale na linha "por dia", porque o dia é o menor intervalo da tabela. Também não vale para quem está em 0 PV ou menos, que sobe pelo teste de Tratar. A magia também acelera (Acelerar a Cura, na Arte de Vida).</p>
