@@ -49,7 +49,10 @@ const rotulo = (e: any) => (e.data.capitulo && e.data.numeral !== entry.data.num
   main table th.ord::after { content: ' ⇅'; opacity: .35; font-size: .82em; }
   main table th.ord.asc::after { content: ' ↑'; opacity: .9; }
   main table th.ord.desc::after { content: ' ↓'; opacity: .9; }
-  main table th.ord:hover, main table th.ord:focus-visible { color: var(--accent-strong); outline: none; }
+  /* O thead tem fundo de destaque (--accent-strong é a cor dele): trocar o texto para essa cor no hover e no foco o apagava junto com a seta.
+     O texto fica na cor do cabeçalho e o estado se marca por sublinhado; o foco de teclado leva ainda um contorno. */
+  main table th.ord:hover, main table th.ord:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .22em; }
+  main table th.ord:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
 </style>
 <script>
   function ordenarTabelas() {
