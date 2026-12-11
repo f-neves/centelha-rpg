@@ -7,19 +7,19 @@ resumo: "O lado social do jogo em três marchas: a régua de disposição do dia
 
 O lado social do jogo tem **três marchas**, da mais leve à mais pesada:
 
-- **A régua** resolve o **dia a dia** sem rolar dado: o quanto alguém gosta de você decide o que faz quando você pede algo.
-- O **Combate Social** entra quando há **aposta alta e resistência declarada**: um duelo lance a lance, espelhado no [Combate Físico](/regras/combate), em que se gasta a Força de Vontade do outro até ele ceder.
-- A **Influência Estendida** é o modo de **calma e tempo**: um cortejo longo, sem dado nenhum, em que se troca **tempo** por régua.
+- **A régua** resolve o **dia a dia** sem rolar dado. Quando você pede algo, o quanto a pessoa gosta de você decide o que ela faz.
+- O **Combate Social** entra quando há **aposta alta e resistência declarada**. É um duelo lance a lance, espelhado no [Combate Físico](/regras/combate). No duelo, gasta-se a Força de Vontade do outro até ele ceder.
+- A **Influência Estendida** é o modo de **calma e tempo**. É um cortejo longo, sem dado nenhum, em que se troca **tempo** por régua.
 
-Comece pela régua; as outras duas são escaladas dela.
+Comece pela régua. As outras duas marchas são escaladas dela.
 
-E há uma divisão que atravessa o capítulo inteiro, melhor dita de uma vez: **a cena com dados na mesa não move a régua** (a única exceção é o Coração nas Mãos, da Voz de Mel, adiante). Ela compra o que se consegue naquela cena, e nada além.
+Há uma divisão que atravessa o capítulo inteiro, melhor dita de uma vez: **a cena com dados na mesa não move a régua.** A única exceção é o Coração nas Mãos, da Voz de Mel, adiante. A cena compra o que se consegue nela, e nada além.
 
-Quem move a régua são os **atos** e o **cortejo com calma**; para baixo, mexem nela também, e só nos casos escritos mais adiante, cobrar favor, vencer feio (Ameaça e Chantagem), o boato e, no cortejo, a Firula Infeliz.
+Quem move a régua são os **atos** e o **cortejo com calma**. Só nos casos escritos mais adiante, a régua também pode descer ao cobrar favor, vencer feio (Ameaça e Chantagem), por boato ou, no cortejo, por Firula Infeliz.
 
 ## A régua
 
-A relação de alguém com você vai de **−6 a +6**, com um **meio neutro largo**. A parte de cima é **Favorecimento** (a pessoa gosta de você e ajuda); a de baixo é **Desfavorecimento** (a pessoa te quer mal). No meio fica o **Neutro**, o estado natural da esmagadora maioria das relações: ninguém é seu amigo nem seu inimigo até ter um motivo.
+A relação de alguém com você vai de **−6 a +6**, com um **meio neutro largo**. A parte de cima é **Favorecimento** (a pessoa gosta de você e ajuda). A de baixo é **Desfavorecimento** (a pessoa te quer mal). No meio fica o **Neutro**, o estado natural da esmagadora maioria das relações. Ninguém é seu amigo nem seu inimigo até ter um motivo.
 
 | Nível | Nome | O que a pessoa faz |
 |---:|---|---|
@@ -37,11 +37,11 @@ A relação de alguém com você vai de **−6 a +6**, com um **meio neutro larg
 | **−5** | Inimizade | Investe dinheiro e tempo em planos longos para te arruinar. |
 | **−6** | Nêmesis | Faz da sua ruína o propósito da vida: sacrifica bens, aliados e a si mesmo para te ver cair. |
 
-A régua é **direcional**: ela mede o que **a outra pessoa sente por você**. O que você sente por ela pode ser bem diferente.
+A régua é **direcional**. Ela mede o que **a outra pessoa sente por você**. O que você sente por ela pode ser bem diferente.
 
 ## Pedir as coisas
 
-Antes de qualquer rolagem, o Mestre olha o que você quer e compara com o nível da relação. Cada nível é o que a pessoa faz **de graça**:
+Antes de qualquer rolagem, o Mestre compara o que você quer com o nível da relação. Cada nível é o que a pessoa faz **de graça**:
 
 | Precisa de | Exemplos de pedido |
 |---:|---|
@@ -54,13 +54,15 @@ Antes de qualquer rolagem, o Mestre olha o que você quer e compara com o nível
 | **+6 Consagração** | Dar a vida por você sem hesitar, trair tudo e todos por você; não há limite ao que faz. |
 
 - **Pedido dentro do nível (ou abaixo):** concedido, sem rolar.
-- **Pedido acima do nível:** ou você **move a régua** até lá (a seguir), que leva tempo, ou você compra **alcance** na hora: uma jogada de influência boa estica o pedido alguns níveis acima da relação de hoje, **só naquela cena**. É o que a conversa e o Combate Social rendem.
+- **Pedido acima do nível:** ou você **move a régua** até lá (a seguir), o que leva tempo, ou você compra **alcance** na hora. Uma boa jogada de influência estica o pedido alguns níveis acima da relação de hoje, **só naquela cena**. É o que a conversa e o Combate Social rendem.
 
-**Alcance é empréstimo, não vínculo.** Passada a cena, a relação está onde estava, e o mesmo pedido volta a ser grande outra vez.
+**Alcance é empréstimo, não vínculo.** Passada a cena, a relação está onde estava. O mesmo pedido volta a ser grande outra vez.
 
 ## Como a régua se move
 
-Relações mudam por **duas coisas**, sempre medidas em **passos** na régua: os **atos**, que saltam sozinhos, e os **gestos**, que só acumulam, e só no cortejo com calma. E há outras que a movem só para baixo: **cobrar favor gasta crédito**, vencer feio (Ameaça e Chantagem), o boato (Rumor e fofoca) e, no cortejo, a Firula Infeliz que derruba um passo.
+Relações mudam por **duas coisas**, sempre medidas em **passos** na régua. Os **atos** saltam sozinhos. Os **gestos** só acumulam, e só no cortejo com calma.
+
+Outras coisas só movem a régua para baixo. **Cobrar favor gasta crédito.** Vencer feio (Ameaça e Chantagem) e o boato (Rumor e fofoca) também movem a régua para baixo. No cortejo, a Firula Infeliz derruba um passo.
 
 ### Atos valem mais que palavras
 
@@ -88,9 +90,11 @@ Presentinhos repetidos e baratos **valem cada vez menos**: não dá para comprar
 
 ### Conversa compra a cena, não o vínculo
 
-Uma boa conversa **não move a régua** (a única exceção é o Coração nas Mãos, da Voz de Mel, adiante). Ela usa a jogada de influência (o seu **Ataque Social** contra a **Defesa Social** da pessoa), e o que ela rende é **alcance do pedido**: a cada **6 pontos de folga** na jogada, o pedido pode chegar **um nível acima** da relação de hoje, na tabela de "Pedir as coisas", e só naquela cena. Um sucesso apertado rende o favor **no nível em que a relação já está**.
+Uma boa conversa **não move a régua**. A única exceção é o Coração nas Mãos, da Voz de Mel, adiante. A conversa usa a jogada de influência (o seu **Ataque Social** contra a **Defesa Social** da pessoa) e rende **alcance do pedido**.
 
-Amanhã a régua está onde estava. Não é que a conversa não valha: é que ela ganha a cena, e vínculo se constrói com **tempo** (o cortejo) ou com **feito** (os atos).
+A cada **6 pontos de folga** na jogada, o pedido pode chegar **um nível acima** da relação de hoje na tabela de "Pedir as coisas". Isso vale só naquela cena. Um sucesso apertado rende o favor **no nível em que a relação já está**.
+
+Amanhã a régua está onde estava. Não é que a conversa não valha. A conversa ganha a cena, e vínculo se constrói com **tempo** (o cortejo) ou com **feito** (os atos).
 
 ### A história empurra o dado
 
@@ -106,11 +110,15 @@ E ele não tranca a porta sozinho: um alvo hostil ainda se move pelos **atos** (
 
 ### Favor gasta crédito
 
-Cobrar um favor grande **consome** o carinho que você juntou. Quando a pessoa concede algo que estava no limite do nível dela, a régua **desce um passo**. Favor é capital: junta-se com atos, gasta-se ao cobrar. (Cortesias e trocas justas não custam nada.)
+Cobrar um favor grande **consome** o carinho que você juntou. A régua **desce um passo** quando a pessoa concede algo que estava no limite do nível dela.
+
+Favor é capital. Junta-se com atos e gasta-se ao cobrar. (Cortesias e trocas justas não custam nada.)
 
 ### Favor comprado é alugado
 
-Suborno, presentes caros e mesada são **gestos**, e dinheiro compra pressa no cortejo: a régua sobe mais rápido. Mas o que sobe assim é **alugado**: no instante em que o dinheiro para, a régua **volta quase na hora**, e quem foi cortado pode até ficar **abaixo do Neutro** por ressentimento. Lealdade comprada não é lealdade; só o vínculo de verdade fica quando o ouro some.
+Suborno, presentes caros e mesada são **gestos**. Dinheiro compra pressa no cortejo e a régua sobe mais rápido. Mas o que sobe assim é **alugado**.
+
+No instante em que o dinheiro para, a régua **volta quase na hora**. Quem foi cortado pode até ficar **abaixo do Neutro** por ressentimento. Lealdade comprada não é lealdade. Só o vínculo de verdade fica quando o ouro some.
 
 ## Sair do Neutro é o mais difícil
 
@@ -126,7 +134,9 @@ E repare no lado de baixo: **nenhuma linha da tabela de atos para em −1**, por
 
 ## Esfriar com o tempo
 
-Relação sem cuidado esfria. Sem contato, favores ou atos por uma **estação**, a régua **escorrega um passo** rumo ao **Neutro**, e para lá, venha a relação de cima ou de baixo: o carinho esmaece, e a mágoa também. O Neutro é o repouso de toda relação abandonada, com qualquer povo.
+Relação sem cuidado esfria. Sem contato, favores ou atos por uma **estação**, a régua **escorrega um passo** rumo ao **Neutro**. Ela para lá, venha a relação de cima ou de baixo. O carinho esmaece, e a mágoa também.
+
+O Neutro é o repouso de toda relação abandonada, com qualquer povo.
 
 ## Onde cada relação começa: os povos
 
@@ -140,11 +150,13 @@ Um ato forte fura o ponto de partida (um elfo que salva a vida de um anão vira,
 
 ## Quando a cena vira duelo: o Combate Social
 
-Na conversa comum, a influência compra o alcance do pedido e vai embora (a seção anterior). A cena vira **Combate Social** quando alguém **crava os pés**: recusa-se conscientemente a ser movido, com uma aposta real na mesa (dobrar um juiz, aguentar uma sedução decisiva, não entregar o segredo sob pressão).
+Na conversa comum, a influência compra o alcance do pedido e vai embora (a seção anterior). A cena vira **Combate Social** quando alguém **crava os pés**. A pessoa se recusa conscientemente a ser movida, com uma aposta real na mesa (dobrar um juiz, aguentar uma sedução decisiva, não entregar o segredo sob pressão).
 
-Aí a mesma jogada de influência ganha uma camada: para **não ceder**, o alvo **queima Força de Vontade**, e segurar a linha fica mais caro quanto mais forte vem o ataque. Quando a Força de Vontade acaba, ou deixa de valer a pena, ele **cede**.
+A mesma jogada de influência ganha uma camada. Para **não ceder**, o alvo **queima Força de Vontade**. Quanto mais forte vem o ataque, mais caro fica segurar a linha. Quando a Força de Vontade acaba, ou deixa de valer a pena, ele **cede**.
 
-É o lado da **Defesa Social**: influência (te mover) e leitura (te ler). Ataque mágico à mente (controle, ordem, medo mágico) é [Defesa Mental](/regras/defesas), outro sistema, e o Resistir dele está em As Três Defesas, Queimar Força de Vontade. E **ceder é o ponto, não a alma**: perder aqui é conceder aquela discussão, sedução ou negociação, não virar fantoche.
+É o lado da **Defesa Social**: influência (te mover) e leitura (te ler). Ataque mágico à mente (controle, ordem, medo mágico) é [Defesa Mental](/regras/defesas), outro sistema. O Resistir dele está em As Três Defesas, Queimar Força de Vontade.
+
+**Ceder é o ponto, não a alma.** Perder aqui é conceder aquela discussão, sedução ou negociação, não virar fantoche.
 
 ### Iniciativa e ritmo
 
@@ -152,9 +164,15 @@ Aí a mesma jogada de influência ganha uma camada: para **não ceder**, o alvo 
 
 Sem Centelha, sem Especialidade e sem penalidade, como a Iniciativa física ([Cap. V](/regras/centelha)).
 
-Quem lê melhor a sala toma a palavra primeiro: entra sozinho no **Tick 1**, e os demais entram um Tick depois por degrau de 6 pontos de atraso, arredondando para cima, pela mesma regra da [iniciativa física](/regras/combate#a-linha-do-tempo-ticks-velocidade-e-iniciativa).
+Quem lê melhor a sala toma a palavra primeiro e entra sozinho no **Tick 1**. Os demais entram um Tick depois por degrau de 6 pontos de atraso, arredondando para cima, pela mesma regra da [iniciativa física](/regras/combate#a-linha-do-tempo-ticks-velocidade-e-iniciativa).
 
-As abordagens vêm em três pesos, e o peso dá a **Velocidade** (Ticks até o próximo lance): **leve 5** (uma alfinetada, um elogio), **média 6** (um argumento, uma sedução), **pesada 7** (um discurso, um esquema). Rápido arranha; lento constrói.
+As abordagens vêm em três pesos. O peso dá a **Velocidade** (Ticks até o próximo lance):
+
+- **leve 5** (uma alfinetada, um elogio)
+- **média 6** (um argumento, uma sedução)
+- **pesada 7** (um discurso, um esquema)
+
+Rápido arranha. Lento constrói.
 
 ### O ataque social
 
@@ -216,7 +234,13 @@ As três esfriam (ver A história empurra o dado) e são Ataque Social e Combate
 
 ### Rumor e fofoca
 
-Plantar boato é Longa (Influência + Manha, intervalo de dia; Cap. VIII, Social). Dificuldade e Acúmulo saem das tabelas gerais do Cap. VIII, pelo Mestre, conforme a credibilidade do boato e o tamanho do círculo. Os Contatos (Cap. VII) não somam na jogada: dizem onde o boato circula, que é o meio que a rede cobre. Fechado o Acúmulo, quem ouviu o boato trata o alvo dele 1 passo abaixo, só no círculo que o boato alcançou, até uma estação (o prazo de Esfriar com o tempo) ou até o alvo desmentir com um ato; o passo também para em −2. Colher boato é a mesma Longa, para saber o que o círculo diz do alvo, sem mover ninguém.
+Plantar boato é Longa (Influência + Manha, intervalo de dia, Cap. VIII, Social). O Mestre tira a Dificuldade e o Acúmulo das tabelas gerais do Cap. VIII, conforme a credibilidade do boato e o tamanho do círculo.
+
+Os Contatos (Cap. VII) não somam na jogada. Eles dizem onde o boato circula, que é o meio que a rede cobre.
+
+Fechado o Acúmulo, quem ouviu o boato trata o alvo dele 1 passo abaixo, só no círculo que o boato alcançou. Isso vale até uma estação (o prazo de Esfriar com o tempo) ou até o alvo desmentir com um ato. O passo também para em −2.
+
+Colher boato é a mesma Longa. Ela serve para saber o que o círculo diz do alvo, sem mover ninguém.
 
 ---
 
@@ -224,7 +248,9 @@ Plantar boato é Longa (Influência + Manha, intervalo de dia; Cap. VIII, Social
 
 *(o modo devagar, e o único lugar do jogo onde conversa move a régua, fora o Coração nas Mãos)*
 
-Quando não há pressa nem plateia (um cortejo de meses, uma amizade cultivada, um vassalo trabalhado com paciência), **não se rola nada**. Troca-se **tempo** por régua: cada passo custa um número de **intervalos**, e o que encurta esse número é o seu carisma e os seus **gestos**. Numa cena tensa ao vivo, volta o Combate Social com dados, e ali a régua para de andar.
+Quando não há pressa nem plateia (um cortejo de meses, uma amizade cultivada, um vassalo trabalhado com paciência), **não se rola nada**. Troca-se **tempo** por régua. Cada passo custa um número de **intervalos**. O seu carisma e os seus **gestos** encurtam esse número.
+
+Numa cena tensa ao vivo, volta o Combate Social com dados. Ali a régua para de andar.
 
 ### A escala parada
 
@@ -236,11 +262,15 @@ Sem dado, os dois lados entram somados, sem multiplicador:
 
 <p class="formula">Tempo do passo = máx(1, ⌈(Defesa parada − Ataque parado) ÷ (1 + gesto)⌉)</p>
 
-O **Tempo do passo** é quantos intervalos aquele passo da régua leva, com o mesmo gesto em todo intervalo e arredondado para cima (⌈ ⌉); cada intervalo rende 1 ponto mais o gesto, como na seção dos gestos. O `máx(1, …)` é o freio: por mais gesto que se empilhe, **nenhum passo sai em menos de um intervalo**. Não há teto de bônus decretado em lugar nenhum; o limite aparece sozinho aqui.
+O **Tempo do passo** é o número de intervalos que aquele passo da régua leva. A conta usa o mesmo gesto em todo intervalo e arredonda para cima (⌈ ⌉). Cada intervalo rende 1 ponto mais o gesto, como na seção dos gestos.
 
-Compostura + Sociabilidade entram **sem o ×2** da Defesa Social (o 2 × mín(Centelha, Sociabilidade) entra inteiro, como lá) porque não há dado: o ×2 existe para casar com a média de um punhado de dados rolados, e um ataque parado vale a própria soma. É a mesma calibragem, não outro número. E repare que a **Centelha só entra de um lado**, o de quem resiste, pela mesma razão que ela não entra no modo Longa do capítulo de [Ações & Sistema](/regras/acoes-e-sistema): quem atravessa parede pelo trabalho longo é ofício, não fagulha.
+O `máx(1, …)` é o freio. Por mais gesto que se empilhe, **nenhum passo sai em menos de um intervalo**. Não há teto de bônus decretado em lugar nenhum. O limite aparece sozinho aqui.
 
-O **termo da régua** é o mesmo de "A história empurra o dado", lá atrás: aquecer um vínculo hostil soma à Defesa parada, aquecer um vínculo favorável subtrai, e no Neutro ele vale zero.
+Compostura + Sociabilidade entram **sem o ×2** da Defesa Social porque não há dado. O 2 × mín(Centelha, Sociabilidade) entra inteiro, como lá. O ×2 existe para casar com a média de um punhado de dados rolados. Um ataque parado vale a própria soma. É a mesma calibragem, não outro número.
+
+A **Centelha só entra de um lado**, o de quem resiste. É pela mesma razão que ela não entra no modo Longa do capítulo de [Ações & Sistema](/regras/acoes-e-sistema). Quem atravessa parede pelo trabalho longo é ofício, não fagulha.
+
+O **termo da régua** é o mesmo de "A história empurra o dado", lá atrás. Aquecer um vínculo hostil soma à Defesa parada. Aquecer um vínculo favorável subtrai. No Neutro, ele vale zero.
 
 | Alvo | Defesa Social (com dado) | Defesa parada |
 |---|---:|---:|
@@ -250,11 +280,11 @@ O **termo da régua** é o mesmo de "A história empurra o dado", lá atrás: aq
 | Sora | 18 | 12 |
 | a Dama Vesna | 18 | 11 |
 
-Do outro lado, para o Mestre ter referência: um **cortesão** ataca com 10, um sujeito **mediano** com 7, um **inepto** com 4, um **bruto** com 1.
+Do outro lado, para o Mestre ter referência, um **cortesão** ataca com 10, um sujeito **mediano** com 7, um **inepto** com 4, um **bruto** com 1.
 
 ### O intervalo é uma semana, e a longevidade multiplica
 
-O intervalo-base é de **8 dias**, e a longevidade do povo de quem corteja multiplica:
+O intervalo-base é de **8 dias**. A longevidade do povo de quem corteja multiplica esse intervalo:
 
 | Povos | Multiplicador | Intervalo |
 |---|:---:|---:|
@@ -263,9 +293,11 @@ O intervalo-base é de **8 dias**, e a longevidade do povo de quem corteja multi
 | anão, gnomo, halfling, meio-elfo | ×2 | 16 dias |
 | elfo | ×4 | 32 dias |
 
-Quem vive pouco se apega depressa; quem vive séculos mede o mesmo afeto em estações. Um cortesão humano leva 32 dias até o Apreço de uma desconhecida difícil; um elfo, no lugar dele, leva mais de uma estação.
+Quem vive pouco se apega depressa. Quem vive séculos mede o mesmo afeto em estações. Um cortesão humano leva 32 dias até o Apreço de uma desconhecida difícil. Um elfo, no lugar dele, leva mais de uma estação.
 
-**A escada de seis degraus não serve aqui** (Tick, minuto, hora, dia, semana, estação), e é por isso que ela saiu desta regra: o ajuste racial precisa de **quatro degraus seguidos**, os saltos entre os degraus que caberiam aqui multiplicam de 8 a 24 vezes cada um, e a única base plausível para caber os quatro seria "dia", que produz um orc saindo de estranho a Apreço em quatro horas. A escada é boa para ações longas e grossa demais para uma régua de quatro faixas.
+**A escada de seis degraus não serve aqui** (Tick, minuto, hora, dia, semana, estação). Por isso ela saiu desta regra. O ajuste racial precisa de **quatro degraus seguidos**. Os saltos entre os degraus que caberiam aqui multiplicam de 8 a 24 vezes cada um. A única base plausível para caber os quatro seria "dia", que produz um orc saindo de estranho a Apreço em quatro horas.
+
+A escada é boa para ações longas e grossa demais para uma régua de quatro faixas.
 
 ### Os gestos são a moeda, e só cabe um por intervalo
 
