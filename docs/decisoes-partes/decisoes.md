@@ -2729,6 +2729,15 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 015 do Codex, 11/12/2026, segunda parte (015b).
 - Estado: aplicada no ramo `codex-015b-1112`. Nenhuma regra muda.
 
+### D-546 · Revisão 017 do Codex: "Quase-Acerto" em frases curtas, sem mudar informação, e o "raspão" do Desperto sem link [tags: texto, codex, quase-acerto, raspao, centelha, leitura, d-087, d-523, d-525, d-544, d-534]
+- Data: 2026-12-11
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-017-20261211-044433.md` e a conferência da Revisora `tmp/revisora/conferencia-codex-017.md`): aplicar as 7 seções do Codex no capítulo `quase-acerto.md`, no molde da D-523, da D-525 e da D-544: 3 ACEITA como o Codex propôs e 4 ACEITA COM AJUSTE como a Revisora disse. Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: as seções dividem frases e trocam pontuação, sem mudar a Margem, o dano do raspão, as classes de arma e de armadura, as quatro tabelas (26 linhas), as fórmulas, o Caminho Fio da Navalha, link, título nem âncora (conferido contra o main: links, números, títulos e frontmatter iguais; os 6 sinais U+2212 mantidos). A regra continua opcional ("O Quase-Acerto é regra opcional... vale quando a mesa usa a regra"). Ajustes da Revisora aplicados: "tem o dano médio lido da própria expressão" no lugar do imperativo "leia"; "Repare na contramão:" mantido; "Várias coisas os ajustam:" no lugar de "podem ajustá-los"; "âncora" em minúscula e "Tem duas linhas, que não pedem uma à outra:". Todos os números, classes e limites do capítulo conferem com `regras.json`, `armas.json` e `tecnicas.json`.
+- O "raspão" do Desperto (a pergunta pendente da D-534): em `centelha.md` (linha 94) a palavra "raspão" deixa de ser link para `/regras/quase-acerto` e fica "mais um raspão". O link levava a uma regra que a mesa pode ter desligado, e a palavra tem dois sentidos: no Quase-Acerto, o dano de um golpe que errou por pouco; em `regras.json`, `escalasProeza.notaDesperto`, o efeito extra (atordoar, empurrar, penetrar) do golpe que acertou. A palavra fica porque o JSON a usa no segundo sentido. `regras.json` não foi tocado.
+- Fica como está, só anotado: as lacunas das perguntas 1 ("um pingo de dano garantido" frente ao mínimo 0) e 8 (o cabeçalho "Outros degraus" na tabela do Caminho, que o texto diz serem ramos); e os dados velhos das perguntas 6 e 10 (fora do pacote).
+- Origem: revisão de texto 017 do Codex, 11/12/2026.
+- Estado: aplicada no ramo `codex-017-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
