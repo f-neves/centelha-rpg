@@ -2617,6 +2617,16 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T173.
 - Estado: aplicada no ramo `livro-parte1-1012`.
 
+### D-532 · Revisão 005 do Codex: "Aparência, Virtudes & Força de Vontade" em frases curtas, sem mudar informação, e a nota velha da K12 em `levarAdiante` [tags: texto, codex, aparencia, virtudes, vontade, leitura, d-087, d-523, d-525, k12]
+- Data: 2026-12-10
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-005-20261210-231113.md` e a conferência da Revisora `tmp/revisora/conferencia-codex-005.md`): aplicar as 20 substituições do Codex no capítulo `aparencia-virtudes-vontade.md`, no molde da D-523 e da D-525: 12 ACEITA como o Codex propôs e 8 ACEITA COM AJUSTE como a Revisora disse. Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: as 20 substituições dividem frases e trocam pontuação em 8 seções, sem mudar regra, número, fórmula, tabela, link, título nem âncora. Pontos que a Revisora ajustou e foram aplicados: a abertura volta a dizer "A pessoa queima Força de Vontade" (o "Ela" ficaria preso a "alma"); a Aparência direcional mantém "no mesmo tamanho da curva, com o sinal trocado"; "Antes de escolher os números:" volta a afirmação, sem o "lembre que"; os quatro exemplos de pressão da alma ficam entre parênteses na abertura do teste de Virtude; a Firula negativa mantém "é outra coisa" diante da Firula Infeliz; "Você ainda gasta" (não "pode gastar"); "Uma exceção" (não "A exceção") na Firula da estação; e a Defesa Mental termina em dois pontos, porque a fórmula vem logo depois.
+- Três lacunas pequenas de redação, resolvidas com a redação que a Revisora sugeriu, sem mudar número nem regra: a nota da tabela de chances diz "em porcentagem arredondada" (a Virtude 6 na Branda é 215/216 e a tabela mostra 100); a frase do 20 e do 25 diz "A da Virtude, sem Firula, para em 3d6, 18 no máximo" (com a Firula de nível 3 a parada passa disso); e a Firula de nível 3 é "pelo relógio de cada reserva, o ganho mais forte das três".
+- Dado velho: `regras.json`, `combate.abortar.levarAdiante`, dizia que como se conta o teste de Virtude "ainda não está decidido (K12)". A K12 está fechada (23/09/2026: a Virtude sozinha pela conversão de sempre, a forma pool, com régua de Dificuldade própria, e no livro). A nota passa a dizer isso; é texto de dado, sem mudar regra.
+- Fica como está, só anotado: as 16 perguntas do Codex, que já têm resposta no repositório, são do Mestre (D-087) ou de outro capítulo, ou são a A34 (as Dificuldades de `ficarParado`, à espera da recalibração das Artes) e a L102 (Canalizar), já registradas.
+- Origem: revisão de texto 005 do Codex, 10/12/2026.
+- Estado: aplicada no ramo `codex-005-1012`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
