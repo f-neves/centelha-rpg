@@ -2664,6 +2664,14 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 009 do Codex, 11/12/2026.
 - Estado: aplicada no ramo `codex-009-1112`. Nenhuma regra muda.
 
+### D-539 · Revisão 012 do Codex: "Sentidos, Engano e Fé" em frases curtas, sem mudar informação [tags: texto, codex, sentidos, engano, fe, esgueirar, leitura, d-087, d-523, d-525, d-536, d-538]
+- Data: 2026-12-11
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-012-20261211-013931.md` e a conferência da Revisora `tmp/revisora/conferencia-codex-012.md`): aplicar as 21 substituições pontuais do Codex no capítulo `acoes-sentidos-e-engano.md`, no molde da D-523, da D-525 e da D-536: 17 ACEITA como o Codex propôs e 4 ACEITA COM AJUSTE como a Revisora disse. Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: as substituições dividem frases e trocam pontuação, sem mudar a jogada de partida de nenhuma ação, as três tabelas, as ressalvas "ainda espera regra", o 70% e os números do Esgueirar-se, link, título nem âncora (conferido contra o main: links, números, títulos, as 17 linhas de tabela e o frontmatter iguais). Ajustes da Revisora aplicados: a Abertura volta a "têm em comum mais do que o tema"; o exemplo do guarda vira quadro, com a frase "O que acontece depois depende do estado dele" fora dele, antes da tabela; Rezar e Exorcizar sem o imperativo "Use" (as descrições dos Atributos ficam descritivas). Colher e Plantar boato passam a dois itens, com a mesma jogada em cada um.
+- Fica como está, só anotado: a pergunta 6 (a "regra do Esgueirar" na ficha de Esgueirar-se, que a Técnica Esgueirar de nome parecido pode confundir), conserto de uma palavra, a decidir à parte; e o dado velho do exemplo "meio-elfo" da faixa padrão de `regras.json`, já corrigido na D-538.
+- Origem: revisão de texto 012 do Codex, 11/12/2026.
+- Estado: aplicada no ramo `codex-012-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
