@@ -2221,6 +2221,7 @@
     "recuperacaoMana": {
       "normal": "Centelha por hora",
       "descanso": "2 × Centelha por hora em descanso completo ou sono profundo",
+      "mortal": "O mortal (Centelha 0) tem a Mana como reserva própria, com o valor da Força de Vontade: volta 1 por dia, ou 2 por dia descansando (D-002). Com Centelha 0 o relógio por hora não dá nada.",
       "firula": "1 de Mana por Firula de nível 2 e 3 por Firula de nível 3, quando a Mana for a reserva escolhida pelo jogador (`M-11b`). É a única porta que devolve Mana dentro da cena, e ela não é relógio, é recompensa.",
       "nota": "Pelo RELÓGIO a reserva não volta por cena: o feiticeiro que se esvazia numa luta precisa de horas, não de um respiro. É o que separa a economia do Arcano da economia das Proezas (a Energia, essa sim, é o combustível da cena).",
       "arteManipulacao": "A Arte Mana soma +1 por nível dela a cada 2 horas, e o dobro em descanso."

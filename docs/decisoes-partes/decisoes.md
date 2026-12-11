@@ -2627,6 +2627,16 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: revisão de texto 005 do Codex, 10/12/2026.
 - Estado: aplicada no ramo `codex-005-1012`. Nenhuma regra muda.
 
+### D-534 · Revisão 007 do Codex: "A Centelha, o coração do sistema" em frases curtas, sem mudar informação, e a Mana do mortal em `recuperacaoMana` [tags: texto, codex, centelha, mana, mortal, leitura, d-087, d-523, d-525, d-532, d-002]
+- Data: 2026-12-11
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-007-20261210-232623.md` e a conferência da Revisora `tmp/revisora/conferencia-codex-007.md`): aplicar as 15 substituições do Codex no capítulo `centelha.md`, no molde da D-523, da D-525 e da D-532: 13 como o Codex propôs e 2 ajustadas como a Revisora disse. Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: as substituições dividem frases e trocam pontuação em 5 seções, sem mudar número, tabela (as três), quadro (os dois), a lista de nomes 7 a 12, as fórmulas de Energia e Mana, a régua de Duração, link, título nem âncora (conferido contra o main: links, números, tabelas e títulos iguais). Ajustes da Revisora aplicados: na abertura, "Dela pende tudo que é extraordinário: as Proezas ... e a estatura ..." (aposição, sem o "incluindo"); no Desperto, volta o "Mas o salto pleno ao sobre-humano vem no degrau seguinte".
+- Três lacunas pequenas de redação, resolvidas com a redação que a Revisora sugeriu, sem mudar número nem regra: a faixa de Iniciativa de 2 a 18 é "a de quem tem ficha e não tem esses bônus" (o `regras.json` diz "em quem tem ficha"); "no ataque, no Valor Passivo e em cada Defesa" (o ataque sai de dentro do parêntese das Defesas); e a vantagem líquida é "a diferença entre os bônus que entram na conta".
+- Dado: `regras.json`, `arcano.recuperacaoMana`, só tinha "Centelha por hora" e "2 × Centelha por hora", que com Centelha 0 dão zero. A D-002 manda a Mana do mortal: "a reserva tem o mesmo valor da Força de Vontade ... Recupera 1 de Mana por dia, 2 se estiver descansando". Entra a chave `mortal` com isso (a página `artes/regras` e o capítulo já diziam); nenhuma regra muda.
+- Fica como está, só anotado: a pergunta 10 do Codex (o "raspão" do Desperto liga a `/regras/quase-acerto`, regra opcional, e o JSON `escalasProeza.notaDesperto` o diz efeito extra da Técnica), não tocada, para o Arquiteto decidir o link; e as demais perguntas, que já têm resposta no repositório ou são do Mestre (D-087).
+- Origem: revisão de texto 007 do Codex, 11/12/2026.
+- Estado: aplicada no ramo `codex-007-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
