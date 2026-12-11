@@ -2617,6 +2617,15 @@ Origem de todas: "conversa do autor, 04/10/2026, respostas às 12 dúvidas da en
 - Origem: DECISOES-AUTOR.md, T173.
 - Estado: aplicada no ramo `livro-parte1-1012`.
 
+### D-533 · Revisão 006 do Codex: "Vida, Ferimentos & Cura" em frases curtas, sem mudar informação [tags: texto, codex, vida, ferimentos, cura, leitura, d-087, d-523, d-525, d-532]
+- Data: 2026-12-11
+- Decisão (Arquiteto, pelo relatório do Codex `D:\Codex\ponte-claude\codex\de-codex\rev-006-20261210-231804.md` e a conferência da Revisora `tmp/revisora/conferencia-codex-006.md`): aplicar as 7 seções do Codex no capítulo `vida-ferimentos-cura.md`, no molde da D-523, da D-525 e da D-532: 5 ACEITA como o Codex propôs e 2 ACEITA COM AJUSTE como a Revisora disse. Regra de avaliação R0 (`tmp/codex/REGRAS-DE-AVALIACAO.md`): a informação não muda; o objetivo é leitura fácil para quem começa.
+- Contexto: as propostas reordenam a abertura, dividem frases e trocam pontuação, sem mudar número, limiar de ferimento, prazo, condição de morte ou de estabilização, tabela, link, título nem âncora (conferido contra o main: links, números, tabelas e títulos iguais). Pontos que a Revisora ajustou e foram aplicados: em Pontos de Vida volta o parêntese "(o robusto sobe, o frágil desce)" junto de "pelo corpo"; na tabela dos Limiares a célula Incapacitado/Defesa Física fica com o glifo de célula vazia, que o `test-travessao-capitulos` aceita, e a tabela fica idêntica; o exemplo de Sora vira quadro, uma linha por dia, com os mesmos números.
+- Cinco lacunas pequenas de redação, resolvidas com a redação que a Revisora sugeriu, sem mudar número nem regra: a Absorção "salvo o golpe na Fraqueza, que a ignora" (o `regras.json` diz que ela é ignorada toda); as "duas contas" na massa padrão "sem contar a Vitalidade do orc e do meio-orc"; "quem tinha dado e fica abaixo do piso rola 1d6"; as Proezas "que mantêm de pé ou deixam agir" (o Último Suspiro age); e a tabela da Recuperação vale para qualquer dano "salvo o dano agravado descrito na abertura".
+- Fica como está, só anotado: as 11 perguntas do Codex, que já têm resposta no repositório, são do Mestre (D-087) ou são de cobertura; em especial a 11 (o glossário não tem entrada para Dano agravado, Desgaste, Frenesi, Anticoagulante, Cura, Sangramento, Incapacitado nem Tratar) não é defeito deste capítulo.
+- Origem: revisão de texto 006 do Codex, 11/12/2026.
+- Estado: aplicada no ramo `codex-006-1112`. Nenhuma regra muda.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
