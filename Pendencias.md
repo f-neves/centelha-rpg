@@ -56,11 +56,11 @@ está na seção 3.
 | G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 28 | 2 | 59 | 7 | 18 | 1 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
-| J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 22 | 13 | 0 | 9 | 1 | 8 | 1 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 17 | 1 | 32 | 7 | 9 | 1 | 0 | 0 | 1 |
+| J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 14 | 0 | 9 | 1 | 9 | 1 | 1 | 1 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 16 | 1 | 33 | 6 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **485** | **218** | **6** | **261** | **31** | **120** | **15** | **6** | **28** | **24** |
+| | **Total** | | **486** | **218** | **6** | **262** | **30** | **121** | **15** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -459,6 +459,7 @@ Fechados (4): I5, I7, I9, I13.
 | J19 | aberto | FAZER | O filtro de Tag de `/equipamentos` não casa tag de duas palavras (projétil rápido). |
 | J20 | aberto | AUTOR-REGRA | Os apelidos do glossário que ainda ligam ao verbete errado (T119, D-484, 04/12/2026). |
 | J21 | aberto | FAZER | Rodar a migração 43: o jogador deixa de escrever em peça alheia o que não precisa (segurança, 08/12/2026). |
+| J22 | aberto | FAZER | O que a parte 2 do lote do livro deixou de fora (D-551, D-553, 11/12/2026). |
 
 Fechados (9): J1, J11, J12, J14, J15, J16, J10, J4, J5.
 
@@ -483,9 +484,8 @@ Fechados (9): J1, J11, J12, J14, J15, J16, J10, J4, J5.
 | K38 | aberto, ADIADO | DECIDIR | Guarda sob pressão: como a guarda se renova para quem não age. |
 | K44 | aberto | DECIDIR | O Interpor sem teste e sem escudo é forte (T92) (04/12/2026, prompt 235). |
 | K46 | aberto | DECIDIR | O espelho somado ao teste do golpe no Preparo pesa contra conjurador cercado (T89 e T62) (04/12/2026, prompt … |
-| K49 | aberto | DECIDIR | O id `normal` do sistema de tempo e o `sistemaPadrao` (T170, D-529, 10/12/2026). |
 
-Fechados (32): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K33, K34, K36, K43, K45, K47, K48.
+Fechados (33): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K33, K34, K36, K43, K45, K47, K48, K49.
 
 ### L · Simulação em massa e as oito regras novas do Simultâneo
 

@@ -360,7 +360,7 @@ eq(T.fita(null, 4, 3).map((c) => c.fase), ['livre', 'livre', 'livre'], 'a fita d
   eq(T.reguaDaArte(6, 'normal').preparo, 0, 'no sistema normal a Arte também resolve no primeiro Tick');
 }
 eq(T.combateDaMesa(null),
-  { sistema: 'normal', marcacao: 'fita', rolagem: 'mesa', golpeAdiado: false },
+  { sistema: 'pgr', marcacao: 'fita', rolagem: 'mesa', golpeAdiado: false },
   'a mesa sem escolha usa o padrão');
 eq(T.combateDaMesa({ combate: { sistema: 'pgr' } }),
   { sistema: 'pgr', marcacao: 'fita', rolagem: 'mesa', golpeAdiado: false },

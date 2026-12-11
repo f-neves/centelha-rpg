@@ -2421,7 +2421,7 @@
   "combate": {
     "nota": "A linha do tempo do combate. O jogo tem DOIS sistemas de tempo, à escolha do mestre por mesa, e UM conjunto de regras: tudo aqui está escrito em moeda comum (Ticks de Velocidade, dados de rolagem e pontos de Defesa) e vale nos dois. Ver `Combate_Tempo.md`, seção 15.",
     "escalaPorTamanho": { "dadosPorCategoriaAcima": 1, "bonusPorCategoriaAbaixo": -2, "base": "medio", "vale": ["arma de outro tamanho", "rocha arremessada"], "nota": "G1 (D-363, 07/11/2026): uma arma feita para um corpo maior ou menor muda só o dado de dano base, +1d6 por categoria de Tamanho acima de Médio e −2 por categoria abaixo; a Força continua ×1 com uma mão e ×2 com duas. A régua das categorias é a do Porte (a mesma do Atropelar)." },
-    "sistemaPadrao": "normal",
+    "sistemaPadrao": "pgr",
     "sistemas": [
       {
         "id": "normal",
@@ -2479,7 +2479,7 @@
         "nota": "Metros por Tick quando a ficha não diz (o bestiário ainda não guarda passo, K28). O campo é editável na declaração: quem sabe o passo da criatura é a mesa. As referências são as de Golpe_Tardio.md §14: andar 1,5 · combate 2 a 5 · corrida 5 a 12."
       },
       "alcanceParaGolpe": {
-        "nota": "O trajeto declarado contra um alvo para quando entra no alcance da arma: 1 hexágono no corpo a corpo, 2 na haste (combate.alcance). O golpe cai em max(Preparo, Ticks de viagem) depois do início: deslocar cabe dentro do Preparo, e só o excedente atrasa o golpe."
+        "nota": "O trajeto declarado contra um alvo para quando entra no alcance da arma: o alcance do corpo a corpo, em metros (combate.alcance.corpoACorpo). O golpe cai em max(Preparo, Ticks de viagem) depois do início: deslocar cabe dentro do Preparo, e só o excedente atrasa o golpe."
       },
       "reprojecao": {
         "nota": "A agenda é recalculada a CADA avanço enquanto a peça está a caminho, pela distância que sobrou depois do passo do Tick. Sem isso, o Tick do golpe ficava congelado na declaração (que assume o alvo parado) e o cartão vencia com o atacante ainda longe.",
@@ -2539,9 +2539,22 @@
     "alcance": {
       "nota": "Até onde o golpe chega, e o que custa mirar longe. Estava escrito na tela do Grid e subiu para cá: o tabuleiro é o único que sabe a distância entre duas peças, e a régua que ele usa tem de ser a mesma que o livro usa.",
       "corpoACorpo": {
-        "hexagonos": 1,
-        "hasteHexagonos": 2,
-        "nota": "Uma criatura de porte médio ocupa um hexágono, e o braço alcança o vizinho. A haste alcança o vizinho do vizinho, que é a razão de ela existir. Passou disso não há penalidade: há um passo a dar antes de bater."
+        "nota": "O alcance do corpo a corpo é físico (T166, T176): o alcance do corpo mais o quanto a ponta da arma passa da mão, em metros, medido de borda a borda entre os dois corpos. Vale nos dois jogos: o programa do tabuleiro usa a fórmula contínua; o livro traz a tabela por Tamanho e arma em passos de 0,5 m (combate.md, Alcance do corpo a corpo), e o Mestre diz chega ou não chega por bom senso (D-087). Passou do alcance não há penalidade: há um passo a dar antes de bater. O antigo \"1 hexágono, 2 na haste\" nunca foi regra do livro (T168) e saiu daqui; o código do Grid de hoje (src/lib/alcance.ts) continua com os seus padrões próprios até a reforma do tabuleiro.",
+        "medidoDe": "borda a borda",
+        "unidade": "m",
+        "corpo": {
+          "nota": "Alcance do próprio corpo, sem arma (punho, mordida, garra, coice). A ficha de um ataque natural pode escrever o seu (T167); a fórmula é o padrão de quem não escreve nada.",
+          "bipede": { "fator": 0.4, "de": "altura" },
+          "quadrupede": { "fator": 0.25, "de": "comprimento", "semComprimento": "0,4 × a altura" },
+          "outro": { "fator": 0.3, "de": "comprimento" }
+        },
+        "arma": {
+          "nota": "O que a ponta da arma passa da mão, para a arma feita para um corpo Médio; cresce por categoria de Tamanho acima de Médio da arma e encolhe por categoria abaixo (a escala do peso, em Armas de outro tamanho). Arma de distância e de arremesso não entram: o alcance delas é a Efetiva.",
+          "passaDaMao": { "leve": 0.4, "media": 0.8, "pesada": 1.1, "haste": 1.6, "hasteGuerra": 2.5 },
+          "porCategoriaAcimaDeMedio": 1.26,
+          "hasteGuerra": "É a haste de Velocidade 7 (alabarda, glaive, lança longa, corrente farpada); a haste média é a de Velocidade 6 (lança, tridente, bordão, forcado). Em armas.json as duas seguem na classe `haste`, e a Velocidade é o que as separa."
+        },
+        "conta": "alcance = corpo + passaDaMao × 1,26 por categoria acima de Médio da arma. Sem arma, só o corpo."
       },
       "faixas": {
         "nota": "O que sobra entre o alcance LIVRE e o MÁXIMO, cortado em partes iguais. Cada parte custa penPorParte no acerto. Ver Arremesso.md: os quartos são do que sobra, e não do total, e é isso que faz a mesma regra servir ao dardo e ao machado.",

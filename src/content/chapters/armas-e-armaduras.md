@@ -49,7 +49,7 @@ Antes do catálogo, o que cada número de uma arma quer dizer, e onde ele entra 
 
 </div>
 
-**Armas de outro tamanho.** Uma arma feita para um corpo maior ou menor muda só o dado de dano base: **+1d6 por categoria de Tamanho acima de Médio**, e **−2 por categoria abaixo**. A espada pesada (2d6) feita para um Grande dá 3d6; para um Enorme, 4d6. A Força segue a regra de sempre: ×1 com uma mão, ×2 com duas. O peso também muda: o dobro por categoria acima de Médio e a metade por categoria abaixo. O montante de um Grande pesa 5,6 kg; o de um Enorme, 11,2 kg.
+**Armas de outro tamanho.** Uma arma feita para um corpo maior ou menor muda só o dado de dano base: **+1d6 por categoria de Tamanho acima de Médio**, e **−2 por categoria abaixo**. A espada pesada (2d6) feita para um Grande dá 3d6; para um Enorme, 4d6. A Força segue a regra de sempre: ×1 com uma mão, ×2 com duas. O peso também muda: o dobro por categoria acima de Médio e a metade por categoria abaixo. O alcance acompanha: a ponta da arma passa mais da mão numa arma feita para um corpo maior (a tabela de *Alcance do corpo a corpo*, em [Combate](/regras/combate), já traz isso). O montante de um Grande pesa 5,6 kg; o de um Enorme, 11,2 kg.
 
 A rocha que uma criatura arremessa (arma improvisada da ficha dela) segue a mesma régua pelo tamanho dela: a pedra de mão dá 1d6−4, a que um humano arremessa, 1d6, e cada categoria acima soma +1d6.
 
@@ -57,7 +57,7 @@ A rocha que uma criatura arremessa (arma improvisada da ficha dela) segue a mesm
 
 ## Tags
 
-- **Alcance**: ataca a 1 m de distância (uma casa); **+2 no acerto** contra quem se aproxima, **−2** contra quem já está colado. É bônus de acerto de quem ataca, e não modificador de Defesa: não entra no teto de +6 dos bônus de Defesa.
+- **Alcance**: ataca de mais longe que as outras armas do mesmo Tamanho (ver *Alcance do corpo a corpo*, em [Combate](/regras/combate#alcance-do-corpo-a-corpo)); **+2 no acerto** contra quem se aproxima, **−2** contra quem já está colado, perto demais para a ponta da arma servir. Quanto maior a criatura e a arma, maior o espaço em que o corpo a corpo vale como colado, e quem decide é o Mestre. É bônus de acerto de quem ataca, e não modificador de Defesa: não entra no teto de +6 dos bônus de Defesa.
 - **Ágil**: só descritiva, sem efeito mecânico próprio; o jeito ágil da arma já está nos números dela (dano baixo, acerto alto).
 - **Versátil**, 1 ou 2 mãos: com uma mão soma Força no dano; com as duas, Força×2. A exceção é a haste de estocada, que fere por alcance e não soma o dobro. São versáteis o machado, a espada (a comum, não a curta nem a longa), a maça, a picareta, a lança, o martelo (o de uma mão), o porrete e a espada serrilhada. As **versões grandes** dessas armas são armas de duas mãos, e a **Espada Longa** é uma delas: a versão grande da espada, e não uma versátil. A espada comum, o martelo de uma mão, o porrete e as versões grandes entram no catálogo depois, sem data. O catálogo e a ficha ainda não marcam o machado, a maça, a picareta de guerra e a espada serrilhada como versáteis (a lança é de duas mãos, e não versátil sem o dobro), e só a Espada Longa traz a marca, que a regra tira dela: tudo isso se acerta numa etapa seguinte, junto com as armas que faltam.
 - **Sangramento**, um golpe que abre Margem deixa uma ferida que continua drenando: **Sangramento igual à Margem** (máx 3). Ver *Sangramento e Estabilização* em Vida & Ferimentos.
