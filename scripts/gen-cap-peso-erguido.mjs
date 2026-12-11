@@ -29,6 +29,8 @@ const HALTS = [0, 1, 2, 3, 4, 5, 6];
 
 // o quanto cada ponto rende sobre P, pela base e pelos pesos de E (um ponto de Força = eForca ÷ eDivisor de E)
 const ganho = (pesoEmE) => Math.round((P.base ** (pesoEmE / P.eDivisor) - 1) * 100);
+// e o quanto cada ponto tira: P divide pela mesma razão, então descer um ponto rende menos que subir um (1 − 1/razão, e não a razão menos 1)
+const perda = (pesoEmE) => Math.round((1 - P.base ** (-pesoEmE / P.eDivisor)) * 100);
 
 const formula = [
   `<p class="formula">P = máx(curva da massa ; ${virgula(P.piso, 2)} × massa) × ${virgula(P.base, 1)}<sup>(E − E típica)</sup></p>`,
@@ -37,7 +39,7 @@ const formula = [
   `- **E típica**, a de um corpo comum daquela massa: (Força de referência × ${P.eRefForca} + ${P.eRefSoma}) ÷ ${P.eDivisor}. A Força de referência é **${P.forcaRef}** de ${P.forcaRefAbaixoKg} a ${P.forcaRefAcimaKg} kg; abaixo de ${P.forcaRefAbaixoKg} kg, ${P.forcaRef} + ${virgula(P.forcaRefInclinacao, 1)} × log₁₀(massa ÷ ${P.forcaRefAbaixoKg}); acima de ${P.forcaRefAcimaKg} kg, ${P.forcaRef} + ${virgula(P.forcaRefInclinacao, 1)} × log₁₀(massa ÷ ${P.forcaRefAcimaKg}); nunca abaixo de 0.`,
   `- **A curva da massa**, o que um corpo comum daquela massa ergue: ${P.curvaA} × 10<sup>(${virgula(P.curvaB, 2)} × L − ${virgula(P.curvaC, 3)} × L²)</sup> kg, com L = log₁₀(massa ÷ ${P.curvaMassaKg}). O piso de ${virgula(P.piso, 2)} × a massa vale antes do multiplicador.`,
   '',
-  `Cada ponto de Força acima ou abaixo da referência vale cerca de **${ganho(P.eForca)}%** de P; cada ponto de Halterofilismo, cerca de **${ganho(P.eHalterofilismo)}%**. A **Musculatura** vale o mesmo que um ponto de Força, e é só de criatura: aparece no bestiário, e o personagem não a tem.`,
+  `Cada ponto de Força acima da referência vale cerca de **${ganho(P.eForca)}%** a mais de P, e cada ponto abaixo, cerca de **${perda(P.eForca)}%** a menos; cada ponto de Halterofilismo, cerca de **${ganho(P.eHalterofilismo)}%** a mais. A **Musculatura** vale o mesmo que um ponto de Força, e é só de criatura: aparece no bestiário, e o personagem não a tem.`,
 ].join('\n');
 
 // a massa padrão de cada raça é a que a ficha usa quando o jogador não escreve nenhuma (massaDoJogador)
