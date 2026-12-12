@@ -3116,6 +3116,13 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - Origem: despacho `tmp/arquiteto/despacho-pendencias-1212.md`, ramo `economia-1212`.
 - Estado: aplicada (G53 parada).
 
+### D-572 · O campo `custo.mana` dos níveis das Artes sai do dado e dos esquemas [tags: artes, dado, esquema, custo, mana, a33, t183, pergunta-146]
+- Data: 2026-12-12
+- Decisão (autor, T183, pergunta 146, 12/12/2026): "recomendado" (a solução 1: apagar o campo). `src/data/artes.json` perde o bloco `custo: { mana: N }` dos níveis (138 blocos, em 23 das 24 Artes; a Manipulação do Mana não o tinha; 144 níveis no total; cada valor era o número do nível, conferido por script antes de apagar); `src/content.config.ts` e `scripts/validate-data.mjs` perdem o campo do esquema. Mudança de formato de dado, não de tela; o diff é só as 414 linhas do campo. Nenhuma leitura do campo foi achada em `src/`, `scripts/` ou testes. O `plano.custo.mana` de `artes-grid*.ts` é o custo calculado e não se tocou. O Rust (`crates/centelha-data/src/arts.rs`) já aceita o campo como opcional e não foi mexido: o arquivo de dados mudou de forma e o Arquiteto-RS deve ser avisado.
+- Prova: `git diff --stat` com 1 arquivo de dado e 414 deleções; `validate`, `test-portoes`, `test-kael`, `npm run espelho` e `smoke` verdes; build `--force` sem erro.
+- Origem: `tmp/decisoes/gitlab/lote-27/146-o-campo-custo-mana-dos-niveis.md`, A33 (ART-19).
+- Estado: aplicada.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
