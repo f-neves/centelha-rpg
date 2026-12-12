@@ -55,7 +55,7 @@
     "equilibrio": 1,
     "escalada": 0,
     "natacao": 0,
-    "voo": 5,
+    "voo": 3,
     "musculatura": 2
   },
   "especialidades": {
@@ -209,5 +209,10 @@
     "resistencias": [],
     "imunidades": []
   },
-  "revisao": []
+  "revisao": [
+    {
+      "campo": "habilidadesSec.voo",
+      "motivo": "D-560 (T181, 11/12/2026): Voo 3, pela régua absoluta do verbete (nível 3, \"Pousa em galho, torre e convés, e aproveita a corrente.\"). Ave comum de voo seguro e de corrente, no mesmo degrau da águia-real (3); o 5 era valor de ficha, não de régua. Nenhum texto da ficha cita o valor do Voo (conferido). Antes: 5. A velocidade está congelada (D-180, ponto 18)."
+    }
+  ]
 }

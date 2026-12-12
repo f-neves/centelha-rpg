@@ -46,7 +46,8 @@
   },
   "habilidadesSec": {
     "natacao": 3,
-    "musculatura": 3
+    "musculatura": 3,
+    "voo": 3
   },
   "especialidades": {},
   "especialidadesSec": {},
@@ -407,6 +408,10 @@
     {
       "campo": "habilidadesEspeciais.Regeneração 10",
       "motivo": "Antes: sem regra e sem nível. N 10 pela referência Crag Linnorm (Archives of Nethys)."
+    },
+    {
+      "campo": "habilidadesSec.voo",
+      "motivo": "D-560 (T181, 11/12/2026): Voo 3, pela régua absoluta do verbete (nível 3, \"Pousa em galho, torre e convés, e aproveita a corrente.\"). Serpente-dragão sem asas que voa por poder (corpo.postura): os dragões da casa ficam em 3 (azul, verde e vermelho adultos, wyvern). Antes: sem a chave. A velocidade está congelada (D-180, ponto 18)."
     }
   ]
 }

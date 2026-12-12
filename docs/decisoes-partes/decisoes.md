@@ -2998,6 +2998,30 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - Origem: DECISOES-AUTOR.md, T181; `tmp/decisoes/gitlab/lote-23/138-*.md`.
 - Estado: aplicada no ramo `alcance-138-1112`.
 
+### D-560 · A passada de Voo: régua absoluta no verbete, 15 fichas mudam e a águia-real fica em 3 [tags: bestiario, voo, habilidade-secundaria, regua, t181, t179, b44, d-136, d-180, d-530, b3]
+- Data: 2026-12-11
+- Decisão (autor, T181, perguntas 139 e 140 do GitLab, lote 24, commit 9bcb2db): na 139, entre a régua absoluta do verbete, o 0 como o normal da espécie e deixar como estava, **"recomendado"** (a solução 1): "régua absoluta no Voo; o 0 é quem não voa de verdade e toda criatura que voa por natureza sobe para 1 ou mais; a D-136 (ave comum no 0, águia 0) fica substituída em parte; a águia-real fica em 3". Na 140, **"recomendado"**: o corvo tem Voo 3. A lista é a de `tmp/executora/lista-voo.md` (leitura 1).
+- **Aplicação, pelo editor B3 (`aplica-alteracoes.mjs`, dry-run e `--aplicar`), 15 fichas, 30 alterações (o `habilidadesSec.voo` e uma nota `revisao` em cada), nenhuma velocidade muda (`deslocamento.voo` congelado, D-180, ponto 18).** A pergunta 139 dizia 13 e o despacho 14; a lista da 139 enumera 14 fichas, e com o corvo são 15 (a T181 registra as 14 da lista mais o corvo). **Lista à parte de toda mudança de número (criatura, antes, depois, motivo):**
+  - falcao-peregrino: 1 para 4. Caça mergulhando (D-137), o "mergulha" do nível 4; o 1 era o contrário do que ele faz.
+  - besouro-de-fogo: 0 para 1. Voa (batalha 4) sem manobra escrita; o 0 é quem não sai do chão.
+  - besouro-veado-gigante: 0 para 1. 39 kg, "voa pesado e zumbindo" na descrição.
+  - louva-a-deus-gigante: 0 para 1. 15 kg, nenhuma linha de manobra no ar; como o besouro-veado.
+  - enxame-de-vespas: 0 para 2. Voa o dia inteiro e escolhe onde pousar; sem medida de manobra, como o morcego, não passa de 2.
+  - arconte-trombeta: sem chave para 3. Celestial alado, Destreza 5, como os alados da casa (deva-astral, hipogrifo, grifo, gárgula, harpia, wyvern).
+  - planetar: sem chave para 3. Dois pares de asas, Destreza 5, o grupo do arconte-trombeta.
+  - ghaele-azata: sem chave para 4. Azata, Destreza 6, a família do bralani (4).
+  - solar: sem chave para 4. Três pares de asas, Destreza 6, o topo da categoria; o 5 ficaria acima de qualquer outro alado.
+  - arconte-lanterna: sem chave para 3. Esfera de luz que só voa, Destreza 2; fantasma, sombra, espectro e assombração, que voam sem asa e sem corpo, ficam em 3.
+  - lillend: sem chave para 3. Alado de 1.700 kg que "voa para interceptar ameaças".
+  - linnorm-do-gelo, linnorm-dos-lagos e linnorm-dos-penhascos: sem chave para 3. Serpentes-dragão sem asas que voam por poder; os dragões da casa ficam em 3.
+  - corvo: 5 para 3. Ave comum de voo seguro e de corrente, no degrau da águia-real; o 5 era valor de ficha, não de régua. **Conferido: nenhum texto da ficha do corvo cita o valor do Voo nem "tempestade"**, então não saiu texto; o "voa contra a tempestade" era só o texto do nível 5 do verbete.
+  - Ficam: águia-real em 3, quetzalcoatlo em 6, pteranodonte em 2 (já batem). Não se tocou nas 86 fichas de bicho que não voa com Voo 0, nem nos outros voadores do item (c) da lista (68 fichas; entre elas, o enxame-de-morcegos em 4 contra o morcego em 2 e o morcego-atroz em 1, e a vespa-gigante em 1).
+- **Uma nota `revisao` em cada ficha que muda**, com o nível, o texto do nível do verbete e a conta: "D-560 (T181, 11/12/2026): Voo N, pela régua absoluta do verbete (nível N, ...). <motivo> Antes: <valor>. A velocidade está congelada (D-180, ponto 18)."
+- **D-136 substituída em parte:** a D-136 ("a ave comum fica no 0", "águia 0") ganha a marca "Substituída em parte também pela D-560"; o resto dela (o porte não multiplica a velocidade no ar) continua, como a D-180 já tinha deixado.
+- **Fixture do motor:** a `entrada` de `scripts/fixtures/criaturas-esperado.json` acompanhou o site (as 15 fichas); o `esperado` **não mudou** (conferido igual em toda criatura): o motor não lê o Voo para nenhum número. `test-fonte-criaturas` verde, o motor sobre a entrada do site dá o esperado.
+- Origem: DECISOES-AUTOR.md, T181 e T179; `tmp/decisoes/gitlab/lote-24/139-*.md` e `140-*.md`; `tmp/executora/lista-voo.md`.
+- Estado: aplicada no ramo `voo-t181-1112`.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
@@ -3558,6 +3582,7 @@ As D-132 a D-138 são a resposta do autor às questões do relatório de PV cont
   - Secundária Voo: águia 0, pteranodonte 2 (acima do estol de 8 m/s), quetzalcoatlo 6 (no começo do planeio do modelo, 13,3 a 24,9 m/s).
   - **Leitura do Arquiteto:** "o porte vale para os PV" se lê pela D-132, que é da mesma mensagem (os PV saem da faixa de massa; o porte decide acerto, espaço e alcance).
   - Substitui o porte de voo da proposta de `voo.md` (0,6 a 2,9). Completa a D-130.
+  - **Substituída em parte também pela D-560 (T181, 11/12/2026):** "a ave comum fica no 0" e "águia 0" não valem mais; o Voo segue a régua absoluta do verbete (0 é quem não voa de verdade) e a águia-real fica em 3. O resto (o porte não multiplica a velocidade no ar) continua.
 
 ### D-137 · Mergulho só para quem caça mergulhando [tags: bestiario, criatura, voo, mergulho, comportamento, ave, d-130, b20]
 - Data: 2026-10-11

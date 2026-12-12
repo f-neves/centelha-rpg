@@ -43,7 +43,8 @@
   },
   "habilidadesSec": {
     "musculatura": 0,
-    "religiao": 4
+    "religiao": 4,
+    "voo": 3
   },
   "especialidades": {},
   "especialidadesSec": {},
@@ -255,6 +256,10 @@
     {
       "campo": "habilidadesEspeciais.Resistência à magia",
       "motivo": "R7. SR 25 da fonte passa a grau 2 (+4)."
+    },
+    {
+      "campo": "habilidadesSec.voo",
+      "motivo": "D-560 (T181, 11/12/2026): Voo 3, pela régua absoluta do verbete (nível 3, \"Pousa em galho, torre e convés, e aproveita a corrente.\"). Celestial alado, Destreza 5, Médio: os alados da casa ficam em 3 (deva-astral, hipogrifo, grifo, gárgula, harpia, wyvern). Antes: sem a chave. A velocidade está congelada (D-180, ponto 18)."
     }
   ]
 }

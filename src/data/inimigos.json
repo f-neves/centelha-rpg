@@ -847,7 +847,8 @@
       "sobrevivencia": 0,
       "sociabilidade": 1,
       "atirador": 3,
-      "musculatura": 0
+      "musculatura": 0,
+      "voo": 3
     }
   },
   {
@@ -937,7 +938,8 @@
       "armas": 5,
       "ocultismo": 0,
       "musculatura": 0,
-      "religiao": 4
+      "religiao": 4,
+      "voo": 3
     }
   },
   {
@@ -2100,7 +2102,7 @@
       "equilibrio": 0,
       "escalada": 1,
       "natacao": 0,
-      "voo": 0,
+      "voo": 1,
       "musculatura": 2
     }
   },
@@ -2171,7 +2173,7 @@
       "equilibrio": 0,
       "escalada": 1,
       "natacao": 0,
-      "voo": 0,
+      "voo": 1,
       "musculatura": 5
     }
   },
@@ -5305,7 +5307,7 @@
       "equilibrio": 1,
       "escalada": 0,
       "natacao": 0,
-      "voo": 5,
+      "voo": 3,
       "musculatura": 2
     }
   },
@@ -9870,7 +9872,7 @@
       "equilibrio": 0,
       "escalada": 0,
       "natacao": 0,
-      "voo": 0,
+      "voo": 2,
       "musculatura": 2
     }
   },
@@ -10802,7 +10804,7 @@
       "equilibrio": 1,
       "escalada": 0,
       "natacao": 0,
-      "voo": 1,
+      "voo": 4,
       "musculatura": 2
     }
   },
@@ -11785,7 +11787,8 @@
       "oratoria": 0,
       "empatia": 3,
       "armas": 5,
-      "musculatura": 0
+      "musculatura": 0,
+      "voo": 4
     }
   },
   {
@@ -16230,7 +16233,8 @@
       "armas": 4,
       "empatia": 3,
       "tocar-instrumento": 4,
-      "musculatura": 2
+      "musculatura": 2,
+      "voo": 3
     }
   },
   {
@@ -16390,7 +16394,8 @@
       "atirador": 4,
       "escalada": 3,
       "natacao": 3,
-      "musculatura": 4
+      "musculatura": 4,
+      "voo": 3
     }
   },
   {
@@ -16499,7 +16504,8 @@
       "integridade": 6,
       "atirador": 5,
       "natacao": 4,
-      "musculatura": 4
+      "musculatura": 4,
+      "voo": 3
     }
   },
   {
@@ -16594,7 +16600,8 @@
       "integridade": 6,
       "atirador": 4,
       "natacao": 3,
-      "musculatura": 3
+      "musculatura": 3,
+      "voo": 3
     }
   },
   {
@@ -16987,7 +16994,7 @@
       "equilibrio": 0,
       "escalada": 1,
       "natacao": 0,
-      "voo": 0,
+      "voo": 1,
       "musculatura": 3
     }
   },
@@ -20749,7 +20756,8 @@
       "armas": 5,
       "ocultismo": 5,
       "empatia": 4,
-      "musculatura": 1
+      "musculatura": 1,
+      "voo": 3
     }
   },
   {
@@ -23274,7 +23282,8 @@
       "ocultismo": 5,
       "empatia": 4,
       "atirador": 5,
-      "musculatura": 1
+      "musculatura": 1,
+      "voo": 4
     }
   },
   {

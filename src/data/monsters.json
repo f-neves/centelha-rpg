@@ -5780,7 +5780,8 @@
     "atirador": 3
    },
    "habilidadesSec": {
-    "musculatura": 0
+    "musculatura": 0,
+    "voo": 3
    },
    "especialidades": {},
    "especialidadesSec": {},
@@ -6118,7 +6119,8 @@
    "atirador": 3
   },
   "habilidadesSec": {
-   "musculatura": 0
+   "musculatura": 0,
+   "voo": 3
   },
   "vontade": 7,
   "aparencia": 10,
@@ -6595,7 +6597,8 @@
    },
    "habilidadesSec": {
     "musculatura": 0,
-    "religiao": 4
+    "religiao": 4,
+    "voo": 3
    },
    "especialidades": {},
    "especialidadesSec": {},
@@ -6861,7 +6864,8 @@
   },
   "habilidadesSec": {
    "musculatura": 0,
-   "religiao": 4
+   "religiao": 4,
+   "voo": 3
   },
   "vontade": 11,
   "aparencia": 12,
@@ -15782,7 +15786,7 @@
     "equilibrio": 0,
     "escalada": 1,
     "natacao": 0,
-    "voo": 0,
+    "voo": 1,
     "musculatura": 2
    },
    "especialidades": {},
@@ -15986,7 +15990,7 @@
    "equilibrio": 0,
    "escalada": 1,
    "natacao": 0,
-   "voo": 0,
+   "voo": 1,
    "musculatura": 2
   },
   "vontade": 3,
@@ -16158,7 +16162,7 @@
     "equilibrio": 0,
     "escalada": 1,
     "natacao": 0,
-    "voo": 0,
+    "voo": 1,
     "musculatura": 5
    },
    "especialidades": {
@@ -16373,7 +16377,7 @@
    "equilibrio": 0,
    "escalada": 1,
    "natacao": 0,
-   "voo": 0,
+   "voo": 1,
    "musculatura": 5
   },
   "vontade": 3,
@@ -36703,7 +36707,7 @@
     "equilibrio": 1,
     "escalada": 0,
     "natacao": 0,
-    "voo": 5,
+    "voo": 3,
     "musculatura": 2
    },
    "especialidades": {
@@ -36934,7 +36938,7 @@
    "equilibrio": 1,
    "escalada": 0,
    "natacao": 0,
-   "voo": 5,
+   "voo": 3,
    "musculatura": 2
   },
   "vontade": 3,
@@ -72638,7 +72642,7 @@
     "equilibrio": 0,
     "escalada": 0,
     "natacao": 0,
-    "voo": 0,
+    "voo": 2,
     "musculatura": 2
    },
    "especialidades": {
@@ -72878,7 +72882,7 @@
    "equilibrio": 0,
    "escalada": 0,
    "natacao": 0,
-   "voo": 0,
+   "voo": 2,
    "musculatura": 2
   },
   "vontade": 4,
@@ -78564,7 +78568,7 @@
     "equilibrio": 1,
     "escalada": 0,
     "natacao": 0,
-    "voo": 1,
+    "voo": 4,
     "musculatura": 2
    },
    "especialidades": {
@@ -78818,7 +78822,7 @@
    "equilibrio": 1,
    "escalada": 0,
    "natacao": 0,
-   "voo": 1,
+   "voo": 4,
    "musculatura": 2
   },
   "vontade": 3,
@@ -85324,7 +85328,8 @@
     "armas": 5
    },
    "habilidadesSec": {
-    "musculatura": 0
+    "musculatura": 0,
+    "voo": 4
    },
    "especialidades": {},
    "especialidadesSec": {},
@@ -85769,7 +85774,8 @@
    "armas": 5
   },
   "habilidadesSec": {
-   "musculatura": 0
+   "musculatura": 0,
+   "voo": 4
   },
   "vontade": 11,
   "aparencia": 12,
@@ -86201,7 +86207,8 @@
       "armas": 5
      },
      "habilidadesSec": {
-      "musculatura": 0
+      "musculatura": 0,
+      "voo": 4
      },
      "vontade": 11,
      "aparencia": 12,
@@ -115348,7 +115355,8 @@
    },
    "habilidadesSec": {
     "tocar-instrumento": 4,
-    "musculatura": 2
+    "musculatura": 2,
+    "voo": 3
    },
    "especialidades": {},
    "especialidadesSec": {},
@@ -115630,7 +115638,8 @@
   },
   "habilidadesSec": {
    "tocar-instrumento": 4,
-   "musculatura": 2
+   "musculatura": 2,
+   "voo": 3
   },
   "vontade": 9,
   "aparencia": 10,
@@ -116371,7 +116380,8 @@
    "habilidadesSec": {
     "escalada": 3,
     "natacao": 3,
-    "musculatura": 4
+    "musculatura": 4,
+    "voo": 3
    },
    "especialidades": {},
    "especialidadesSec": {},
@@ -116729,7 +116739,8 @@
   "habilidadesSec": {
    "escalada": 3,
    "natacao": 3,
-   "musculatura": 4
+   "musculatura": 4,
+   "voo": 3
   },
   "vontade": 11,
   "aparencia": 9,
@@ -117131,7 +117142,8 @@
    },
    "habilidadesSec": {
     "natacao": 4,
-    "musculatura": 4
+    "musculatura": 4,
+    "voo": 3
    },
    "especialidades": {
     "prontidao": [
@@ -117570,7 +117582,8 @@
   },
   "habilidadesSec": {
    "natacao": 4,
-   "musculatura": 4
+   "musculatura": 4,
+   "voo": 3
   },
   "vontade": 11,
   "aparencia": 9,
@@ -118101,7 +118114,8 @@
    },
    "habilidadesSec": {
     "natacao": 3,
-    "musculatura": 3
+    "musculatura": 3,
+    "voo": 3
    },
    "especialidades": {},
    "especialidadesSec": {},
@@ -118479,7 +118493,8 @@
   },
   "habilidadesSec": {
    "natacao": 3,
-   "musculatura": 3
+   "musculatura": 3,
+   "voo": 3
   },
   "vontade": 11,
   "aparencia": 9,
@@ -121561,7 +121576,7 @@
     "equilibrio": 0,
     "escalada": 1,
     "natacao": 0,
-    "voo": 0,
+    "voo": 1,
     "musculatura": 3
    },
    "especialidades": {
@@ -121834,7 +121849,7 @@
    "equilibrio": 0,
    "escalada": 1,
    "natacao": 0,
-   "voo": 0,
+   "voo": 1,
    "musculatura": 3
   },
   "vontade": 3,
@@ -147962,7 +147977,8 @@
     "empatia": 4
    },
    "habilidadesSec": {
-    "musculatura": 1
+    "musculatura": 1,
+    "voo": 3
    },
    "especialidades": {},
    "especialidadesSec": {},
@@ -148292,7 +148308,8 @@
    "empatia": 4
   },
   "habilidadesSec": {
-   "musculatura": 1
+   "musculatura": 1,
+   "voo": 3
   },
   "vontade": 12,
   "aparencia": 11,
@@ -163771,7 +163788,8 @@
     "atirador": 5
    },
    "habilidadesSec": {
-    "musculatura": 1
+    "musculatura": 1,
+    "voo": 4
    },
    "especialidades": {},
    "especialidadesSec": {},
@@ -164138,7 +164156,8 @@
    "atirador": 5
   },
   "habilidadesSec": {
-   "musculatura": 1
+   "musculatura": 1,
+   "voo": 4
   },
   "vontade": 12,
   "aparencia": 12,

@@ -1361,7 +1361,8 @@
    "atirador": 3
   },
   "habilidadesSec": {
-   "musculatura": 0
+   "musculatura": 0,
+   "voo": 3
   },
   "artes": [],
   "tecnicas": [],
@@ -1480,7 +1481,8 @@
   },
   "habilidadesSec": {
    "musculatura": 0,
-   "religiao": 4
+   "religiao": 4,
+   "voo": 3
   },
   "artes": [
    {
@@ -3843,7 +3845,7 @@
    "equilibrio": 0,
    "escalada": 1,
    "natacao": 0,
-   "voo": 0,
+   "voo": 1,
    "musculatura": 2
   },
   "artes": [],
@@ -3960,7 +3962,7 @@
    "equilibrio": 0,
    "escalada": 1,
    "natacao": 0,
-   "voo": 0,
+   "voo": 1,
    "musculatura": 5
   },
   "artes": [],
@@ -9181,7 +9183,7 @@
    "equilibrio": 1,
    "escalada": 0,
    "natacao": 0,
-   "voo": 5,
+   "voo": 3,
    "musculatura": 2
   },
   "artes": [],
@@ -17017,7 +17019,7 @@
    "equilibrio": 0,
    "escalada": 0,
    "natacao": 0,
-   "voo": 0,
+   "voo": 2,
    "musculatura": 2
   },
   "artes": [],
@@ -18447,7 +18449,7 @@
    "equilibrio": 1,
    "escalada": 0,
    "natacao": 0,
-   "voo": 1,
+   "voo": 4,
    "musculatura": 2
   },
   "artes": [],
@@ -19937,7 +19939,8 @@
    "armas": 5
   },
   "habilidadesSec": {
-   "musculatura": 0
+   "musculatura": 0,
+   "voo": 4
   },
   "artes": [
    {
@@ -20072,7 +20075,8 @@
       "armas": 5
      },
      "habilidadesSec": {
-      "musculatura": 0
+      "musculatura": 0,
+      "voo": 4
      },
      "artes": [
       {
@@ -27094,7 +27098,8 @@
   },
   "habilidadesSec": {
    "tocar-instrumento": 4,
-   "musculatura": 2
+   "musculatura": 2,
+   "voo": 3
   },
   "artes": [
    {
@@ -27347,7 +27352,8 @@
   "habilidadesSec": {
    "escalada": 3,
    "natacao": 3,
-   "musculatura": 4
+   "musculatura": 4,
+   "voo": 3
   },
   "artes": [],
   "tecnicas": [],
@@ -27481,7 +27487,8 @@
   },
   "habilidadesSec": {
    "natacao": 4,
-   "musculatura": 4
+   "musculatura": 4,
+   "voo": 3
   },
   "artes": [],
   "tecnicas": [],
@@ -27620,7 +27627,8 @@
   },
   "habilidadesSec": {
    "natacao": 3,
-   "musculatura": 3
+   "musculatura": 3,
+   "voo": 3
   },
   "artes": [],
   "tecnicas": [],
@@ -28486,7 +28494,7 @@
    "equilibrio": 0,
    "escalada": 1,
    "natacao": 0,
-   "voo": 0,
+   "voo": 1,
    "musculatura": 3
   },
   "artes": [],
@@ -34633,7 +34641,8 @@
    "empatia": 4
   },
   "habilidadesSec": {
-   "musculatura": 1
+   "musculatura": 1,
+   "voo": 3
   },
   "artes": [
    {
@@ -38534,7 +38543,8 @@
    "atirador": 5
   },
   "habilidadesSec": {
-   "musculatura": 1
+   "musculatura": 1,
+   "voo": 4
   },
   "artes": [
    {
