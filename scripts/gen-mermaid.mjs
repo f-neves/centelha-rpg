@@ -21,8 +21,12 @@
 // `var(--bg)`, `var(--ink)`, `var(--accent)`, e segue o tema como qualquer outro
 // pedaço da página, inclusive as cores personalizadas.
 //
-//   node scripts/gen-mermaid.mjs           # redesenha e grava
+//   node scripts/gen-mermaid.mjs           # desenha só os diagramas que faltam e grava
 //   node scripts/gen-mermaid.mjs --check   # falha se algum diagrama está velho
+//
+// Só desenha o que mudou (J9): a chave de cada desenho é o hash da fonte, então um diagrama que já está em
+// `diagramas.json` é reaproveitado como está, e só os `faltam` vão ao navegador. Os `sobram` (fonte que mudou ou saiu
+// do capítulo) são descartados. Sem nada para desenhar nem descartar, o arquivo não é nem reescrito.
 //
 // O `--check` roda no portão, no mesmo espírito do gen-grid-artes: mexeu no
 // diagrama e esqueceu de redesenhar, o build para e diz isso.
@@ -111,64 +115,72 @@ if (!blocos.length) {
 }
 
 // -------------------------------------------------------- desenhar de fato
-const puppeteer = (await import('puppeteer-core')).default;
-const EDGE = process.env.EDGE || 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
-if (!fs.existsSync(EDGE)) {
-  console.error(`✘ Navegador não encontrado em ${EDGE}. Defina EDGE=<caminho do msedge/chrome>.`);
-  process.exit(2);
-}
-
-const lib = fs.readFileSync(MERMAID, 'utf8');
-// A FONTE precisa ser a mesma da página final, e não uma parecida.
-//
-// Com `htmlLabels: false` o mermaid escreve o texto em <text> e MEDE cada
-// palavra para dimensionar a caixa em volta. Medindo com uma fonte e desenhando
-// com outra, o texto sai maior que a caixa e vaza pela borda: foi exatamente o
-// que aconteceu na primeira tentativa, com a página de desenho caindo no serif
-// do sistema.
-const FONTE = path.join(ROOT, 'node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-normal.woff2');
-const fonte = fs.readFileSync(FONTE);
-const srv = http.createServer((req, res) => {
-  if (req.url === '/mermaid.js') {
-    res.writeHead(200, { 'content-type': 'text/javascript' });
-    return res.end(lib);
-  }
-  if (req.url === '/fonte.woff2') {
-    res.writeHead(200, { 'content-type': 'font/woff2' });
-    return res.end(fonte);
-  }
-  res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' });
-  res.end(`<!doctype html><meta charset="utf-8">
-    <style>@font-face{font-family:'EB Garamond';src:url('/fonte.woff2') format('woff2');font-weight:400;font-display:block}
-      body{font-family:'EB Garamond',Georgia,serif}</style>
-    <body><script src="/mermaid.js"></script>`);
-});
-await new Promise((r) => srv.listen(0, r));
-const porta = srv.address().port;
-
-const br = await puppeteer.launch({ executablePath: EDGE, headless: 'new', args: ['--no-sandbox'] });
-const pg = await br.newPage();
-await pg.goto(`http://localhost:${porta}/`, { waitUntil: 'networkidle0' });
-await pg.evaluate(() => document.fonts.load("16px 'EB Garamond'").then(() => document.fonts.ready));
-
+// Só os blocos de `faltam` (sem repetir o mesmo hash); os demais vêm do arquivo.
+const paraDesenhar = [...new Map(faltam.map((b) => [b.id, b])).values()];
 const novo = {};
-for (const b of blocos) {
-  const svg = await pg.evaluate(async (fonte, tema, id) => {
-    // eslint-disable-next-line no-undef
-    const mermaid = window.mermaid;
-    mermaid.initialize({
-      startOnLoad: false, securityLevel: 'strict', theme: 'base',
-      fontFamily: "'EB Garamond', Georgia, serif", themeVariables: tema,
-      flowchart: { useMaxWidth: true, htmlLabels: false },
-    });
-    const { svg } = await mermaid.render('d' + id, fonte);
-    return svg;
-  }, b.fonte, TEMA, b.id);
-  novo[b.id] = limpar(svg);
-  console.log(`  ${b.cap} · ${b.id} · ${(novo[b.id].length / 1024).toFixed(1)} KB`);
+if (!paraDesenhar.length && !sobram.length) {
+  console.log(`✓ diagramas em dia · ${blocos.length} desenhos, nada a redesenhar`);
+  process.exit(0);
 }
-await br.close();
-srv.close();
+if (paraDesenhar.length) {
+  const puppeteer = (await import('puppeteer-core')).default;
+  const EDGE = process.env.EDGE || 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+  if (!fs.existsSync(EDGE)) {
+    console.error(`✘ Navegador não encontrado em ${EDGE}. Defina EDGE=<caminho do msedge/chrome>.`);
+    process.exit(2);
+  }
+
+  const lib = fs.readFileSync(MERMAID, 'utf8');
+  // A FONTE precisa ser a mesma da página final, e não uma parecida.
+  //
+  // Com `htmlLabels: false` o mermaid escreve o texto em <text> e MEDE cada
+  // palavra para dimensionar a caixa em volta. Medindo com uma fonte e desenhando
+  // com outra, o texto sai maior que a caixa e vaza pela borda: foi exatamente o
+  // que aconteceu na primeira tentativa, com a página de desenho caindo no serif
+  // do sistema.
+  const FONTE = path.join(ROOT, 'node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-normal.woff2');
+  const fonte = fs.readFileSync(FONTE);
+  const srv = http.createServer((req, res) => {
+    if (req.url === '/mermaid.js') {
+      res.writeHead(200, { 'content-type': 'text/javascript' });
+      return res.end(lib);
+    }
+    if (req.url === '/fonte.woff2') {
+      res.writeHead(200, { 'content-type': 'font/woff2' });
+      return res.end(fonte);
+    }
+    res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' });
+    res.end(`<!doctype html><meta charset="utf-8">
+      <style>@font-face{font-family:'EB Garamond';src:url('/fonte.woff2') format('woff2');font-weight:400;font-display:block}
+        body{font-family:'EB Garamond',Georgia,serif}</style>
+      <body><script src="/mermaid.js"></script>`);
+  });
+  await new Promise((r) => srv.listen(0, r));
+  const porta = srv.address().port;
+
+  const br = await puppeteer.launch({ executablePath: EDGE, headless: 'new', args: ['--no-sandbox'] });
+  const pg = await br.newPage();
+  await pg.goto(`http://localhost:${porta}/`, { waitUntil: 'networkidle0' });
+  await pg.evaluate(() => document.fonts.load("16px 'EB Garamond'").then(() => document.fonts.ready));
+
+  for (const b of paraDesenhar) {
+    const svg = await pg.evaluate(async (fonte, tema, id) => {
+      // eslint-disable-next-line no-undef
+      const mermaid = window.mermaid;
+      mermaid.initialize({
+        startOnLoad: false, securityLevel: 'strict', theme: 'base',
+        fontFamily: "'EB Garamond', Georgia, serif", themeVariables: tema,
+        flowchart: { useMaxWidth: true, htmlLabels: false },
+      });
+      const { svg } = await mermaid.render('d' + id, fonte);
+      return svg;
+    }, b.fonte, TEMA, b.id);
+    novo[b.id] = limpar(svg);
+    console.log(`  ${b.cap} · ${b.id} · ${(novo[b.id].length / 1024).toFixed(1)} KB`);
+  }
+  await br.close();
+  srv.close();
+}
 
 /** Troca as sentinelas por variáveis do site e tira o que não serve no HTML. */
 function limpar(svg) {
@@ -193,9 +205,12 @@ const restos = new Map();
 for (const s of Object.values(novo)) {
   for (const m of s.matchAll(/#[0-9a-fA-F]{3,8}\b/g)) restos.set(m[0], (restos.get(m[0]) || 0) + 1);
 }
-fs.writeFileSync(SAIDA, JSON.stringify(novo, null, 1) + '\n');
-const peso = Object.values(novo).reduce((n, s) => n + s.length, 0);
-console.log(`\n✓ ${blocos.length} diagramas · ${(peso / 1024).toFixed(0)} KB de SVG em src/data/diagramas.json`);
+// O que já estava desenhado é reaproveitado (a chave é o hash da fonte); só o que faltava veio do navegador.
+const final = {};
+for (const b of blocos) final[b.id] = novo[b.id] ?? velho[b.id];
+fs.writeFileSync(SAIDA, JSON.stringify(final, null, 1) + '\n');
+const peso = Object.values(final).reduce((n, s) => n + s.length, 0);
+console.log(`\n✓ ${blocos.length} diagramas (${paraDesenhar.length} desenhados, ${blocos.length - paraDesenhar.length} reaproveitados, ${sobram.length} descartados) · ${(peso / 1024).toFixed(0)} KB de SVG em src/data/diagramas.json`);
 if (restos.size) {
   console.log('  cores ainda gravadas (não seguem o tema): '
     + [...restos].sort((a, b) => b[1] - a[1]).map(([c, n]) => `${c}×${n}`).join(' '));
