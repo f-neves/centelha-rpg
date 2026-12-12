@@ -104,7 +104,7 @@
       "acerto": 0,
       "bloqueiaComoArma": 1,
       "justificativa": "O site dava \"Garras e presas\" de 1 dado e 5 Ticks; o lore diz que \"as mãos terminam em foices quitinosas\". A foice no fim do braço corta com o braço inteiro atrás, Média (`regra-construcao.md` §7); quitina bloqueia como arma (D-100). Jogada: Destreza 5 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)",
-      "alcance": 0.72
+      "alcance": 1.52
     },
     {
       "nome": "Mordida",

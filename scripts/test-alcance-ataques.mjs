@@ -75,5 +75,15 @@ const dist = fichas.find((d) => (d.ataques || []).some((a) => a.classe === 'dist
 const distComCampo = structuredClone(dist); distComCampo.ataques.find((a) => a.classe === 'distancia').alcance = 10;
 ok(conferir(distComCampo).length === 1, `controle negativo: ataque de distância de ${dist.id} com alcance é acusado`);
 
+// D-559 (T181, pergunta 138): o natural cuja parte é arma soma a arma ao corpo, e a forma sem corpo próprio herda o da criatura.
+const campeao = fichas.find((d) => d.id === 'campeao'), duasMaos = campeao.ataques.find((a) => a.parte === 'espada-longa-duas-maos');
+ok(duasMaos.alcance === 1.56 && conferir(campeao).length === 0, 'o campeão: a Espada longa a duas mãos (ataque natural que é arma) = corpo 0,76 + espada 0,8 = 1,56 m');
+const volta = structuredClone(campeao); volta.ataques.find((a) => a.parte === 'espada-longa-duas-maos').alcance = 0.76;
+ok(conferir(volta).length === 1, 'controle negativo: o campeão com o 0,76 m de antes (só o corpo) é acusado');
+const lobisomem = fichas.find((d) => d.id === 'lobisomem'), humana = lobisomem.formas.find((f) => f.id === 'humana');
+ok(humana.ataques[0].alcance === 1.12 && conferir(lobisomem).length === 0, 'o lobisomem em forma humana herda o corpo bípede e a altura de 1,8 m: 0,72 + espada curta 0,4 = 1,12 m');
+const semForma = structuredClone(lobisomem); delete semForma.formas.find((f) => f.id === 'humana').ataques[0].alcance;
+ok(conferir(semForma).length === 1, 'controle negativo: a forma humana do lobisomem sem o campo é acusada');
+
 if (falhas.length) { console.log(`\n✘ alcance-ataques: ${falhas.length} falha(s)`); for (const f of falhas) console.log('  · ' + f); process.exit(1); }
 console.log('\n✓ alcance-ataques OK');

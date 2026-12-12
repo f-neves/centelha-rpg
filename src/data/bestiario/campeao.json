@@ -102,7 +102,7 @@
       "acerto": 1,
       "bloqueiaComoArma": 1,
       "justificativa": "Versátil: com as duas mãos soma Força × 2 (`armas-e-armaduras.md`). Jogada: Destreza 5 + Armas 5 + 2 × o menor entre Centelha 3 e Armas 5 (6)",
-      "alcance": 0.76
+      "alcance": 1.56
     }
   ],
   "habilidadesEspeciais": [
