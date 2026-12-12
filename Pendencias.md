@@ -56,11 +56,11 @@ está na seção 3.
 | G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 12 | 1 | 76 | 5 | 3 | 0 | 0 | 1 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 2 | 0 | 5 | 1 | 0 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
-| J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 11 | 0 | 12 | 1 | 5 | 1 | 1 | 2 | 1 |
+| J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 10 | 0 | 13 | 1 | 5 | 0 | 1 | 2 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 15 | 1 | 34 | 6 | 7 | 1 | 0 | 0 | 2 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **486** | **183** | **5** | **298** | **21** | **89** | **12** | **6** | **30** | **30** |
+| | **Total** | | **486** | **182** | **5** | **299** | **21** | **89** | **11** | **6** | **30** | **30** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -422,11 +422,10 @@ Fechados (4): I5, I7, I9, I13.
 | (sem sigla) | aberto |  | A linha de fechamento do `test-grid` é texto fixo · [DECIDIR] |
 | J13 | aberto, FRENTE RUST | FAZER | O bestiário recebe link automático só nas fichas montadas quando o índice chega. |
 | J18 | aberto | FAZER | O seed `supabase/migracao-42.sql` ainda grava a tag "projétil veloz" nas armas (RT-045, T13, 25/11/2026). |
-| J20 | aberto | AUTOR-REGRA | Os apelidos do glossário que ainda ligam ao verbete errado (T119, D-484, 04/12/2026). |
 | J21 | aberto | FAZER | Rodar a migração 43: o jogador deixa de escrever em peça alheia o que não precisa (segurança, 08/12/2026). |
 | J22 | aberto, FRENTE RUST |  | O que a parte 2 do lote do livro deixou de fora (D-551, D-553, 11/12/2026). |
 
-Fechados (12): J1, J9, J11, J12, J14, J15, J16, J17, J19, J10, J4, J5.
+Fechados (13): J1, J9, J11, J12, J14, J15, J16, J17, J19, J10, J4, J5, J20.
 
 ### K · Combate · a linha do tempo
 
