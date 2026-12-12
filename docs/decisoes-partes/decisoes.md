@@ -3072,6 +3072,14 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - Origem: triagem de 12/12/2026; `tmp/arquiteto/varredura-26-11/mestre.md`; verificação do Codex de 12/12/2026.
 - Estado: aplicada no ramo `texto-mestre-1212`. Nenhum número de regra muda.
 
+### D-566 · B32: as quatro fichas da T4 (trol, vampiro, planetar, solar) aplicam a D-377, pelo editor B3 [tags: bestiario, regeneracao, fraqueza, t4, d-377, b32, vampiro, trol, planetar, solar, b3]
+- Data: 2026-12-12
+- Decisão (Arquiteto, despacho de 12/12/2026, aplicando a T4 e a T4a do autor e a D-377; sem número novo): quando o mesmo tipo é fraqueza da Regeneração e Fraqueza das Artes, vale só a Regeneração: o tipo sai de `elementos.fraquezas`. `trol.json` fica com `elementos.fraquezas` vazio; `planetar.json` e `solar.json` perdem `profano`; `vampiro.json` perde fogo, prata e sol (ficam luz e sagrado) e a frase final de `fisiologia.tracos` ("O dano de sol, prata ou fogo ignora toda a Absorção do vampiro e é agravado") passa a "Feridas de luz do sol, prata ou fogo só fecham com Arte, Cura ou descanso", sem ponto final, como as 333 fichas. O texto da Regeneração das quatro já estava certo.
+- Como: arquivo de alterações v2 pelo `aplica-alteracoes.mjs` (dry-run e `--aplicar`), 5 alterações em 4 fichas, nenhuma de número (a lista à parte do dry-run veio vazia); `gen-bestiario`, `gen-monsters` e `validate` rodados pelo aplicador. `monsters.json` repetia a frase do vampiro e `monsters-mesa.json` (que o Grid lê) perde as fraquezas tiradas.
+- Prova no gerado (build `--force` e pagefind, 12/12/2026): `dist/dados/criatura/vampiro.json` traz "Feridas de luz do sol, prata ou fogo só fecham com Arte, Cura ou descanso" e nenhum arquivo do `dist` traz mais "ignora toda a Absorção do vampiro"; `validate`, `test-portoes`, `gen-pendencias --check` e `npm run smoke` verdes.
+- Origem: B32 (RT-113), `tmp/revisao-textos/bestiario/lista-bestiarista-t4-regeneracao.md`.
+- Estado: aplicada.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

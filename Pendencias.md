@@ -48,7 +48,7 @@ está na seção 3.
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 9 | 0 | 31 | 3 | 5 | 1 | 0 | 0 | 0 |
-| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 22 | 1 | 22 | 2 | 16 | 2 | 0 | 1 | 2 |
+| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 21 | 1 | 23 | 2 | 15 | 2 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 7 | 0 | 21 | 1 | 0 | 0 | 0 | 0 | 6 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 3 | 0 | 11 | 1 | 2 | 0 | 0 | 0 | 0 |
@@ -60,7 +60,7 @@ está na seção 3.
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 16 | 1 | 33 | 6 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **486** | **207** | **5** | **274** | **21** | **121** | **12** | **6** | **28** | **24** |
+| | **Total** | | **486** | **206** | **5** | **275** | **21** | **120** | **12** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -308,7 +308,6 @@ Fechados (31): A1, A2, A3, A4, A5, A37, A6, A9, A11, A12, A13, A24, A25, A15, A1
 | B29 | aberto, FRENTE RUST | FAZER | A Mesa e o Grid seguem com a imagem antiga do bestiário (resposta 067, 25/11/2026). |
 | B30 | aberto | DECIDIR | Os losangos de Ameaça têm contraste baixo sobre a aquarela (conjunto real das imagens do bestiário). |
 | B31 | aberto | FAZER | O fluxo "o Arquiteto propõe, o autor aprova" do editor antigo de criaturas não foi portado para o editor novo … |
-| B32 | aberto | FAZER | Fichas da T4 (D-377) não aplicadas: trol, vampiro, planetar, solar. |
 | B33 | parcial | AUTOR-REGRA | Sete imagens de elemental sem ficha. |
 | B35 | aberto | FAZER | `cao-de-guerra-nessiano` sem imagem; `ninfa_verde-mar_pantano.png` fora de 3:2. |
 | B37 | aberto | BESTIARIO | A lupa do visor pode ficar fora da tela depois do Esc, quando a página mudou de altura. |
@@ -319,7 +318,7 @@ Fechados (31): A1, A2, A3, A4, A5, A37, A6, A9, A11, A12, A13, A24, A25, A15, A1
 | B43 | aberto | FAZER | Os poderes "sem regra ainda" do íncubo e do sereiano (lotes 45 e 46, 09/12/2026). |
 | B44 | aberto | FAZER | Os valores de Voo das fichas do Bestiário agora que a Habilidade Voo existe (T171, Q9 e Q10, 09/12/2026). |
 
-Fechados (22): B12, B1, B1b, B5, B6, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B28, B34, B36, B39.
+Fechados (23): B12, B1, B1b, B5, B6, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B28, B32, B34, B36, B39.
 
 ### C · Trilhas de Feitiçaria
 
