@@ -3116,6 +3116,15 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - Origem: despacho `tmp/arquiteto/despacho-pendencias-1212.md`, ramo `economia-1212`.
 - Estado: aplicada (G53 parada).
 
+### D-573 · A Obra Fina sobe a peça um grau de qualidade, e o artesão paga o grau final com a Dificuldade do grau de baixo [tags: obra-fina, artesao, tecnica, qualidade, oficio, longa, g15, t183, pergunta-147]
+- Data: 2026-12-12
+- Decisão (autor, T183, pergunta 147, 12/12/2026): "recomendado" (a solução 1). A Técnica Obra Fina (`tecnicas.json`, ativa, nível 3, 3 Energia) sobe a peça um grau de qualidade (Comum vira Boa, Boa vira Ótima, Ótima vira Excelente; Excelente não passa disso); o artesão paga o resto do grau final (Requisito, Acúmulo e intervalo do grau final) menos o +3 de Dificuldade desse grau (a Dificuldade da peça é a do grau de baixo); o preço de venda é o do grau final; os 3 de Energia são pagos uma vez, ao começar a peça ou o lote; não abre a porta do Requisito. Muda o `texto` da Técnica e a seção "A qualidade move os cinco números de uma vez" de `acoes-oficio-e-mundo.md`, com a ressalva na frase "Uma espada Excelente não sai numa forja de vila". A Mestre Artesão (nível 4) não se tocou.
+- Contas, refeitas contra a tabela do livro (média da Longa: soma 10 dá 15, soma 12 dá 18; Acúmulo = Montagem + Peça): Boa, Dificuldade 7 em vez de 10, Ferreiro 4 média 15: 33 ÷ 8 = 4,1 dias contra 33 ÷ 5 = 6,6; Ótima, Dificuldade 10 em vez de 13, mestre média 18: 50 ÷ 8 = 6,3 semanas contra 50 ÷ 5 = 10; Excelente, Dificuldade 13 em vez de 16: 74 ÷ 5 = 14,8 semanas contra 74 ÷ 2 = 37, e em oficina de mestre (Dificuldade 12 menos 3, a 9) 74 ÷ 9 = 8,2 contra 74 ÷ 6 = 12,3. Todas conferem com a pergunta.
+- Renda: `renda.json` não tem qualidade, e o "Ganhar a vida com o ofício" paga por faixa (média menos a Dificuldade da faixa), sem olhar o grau da peça; a Obra Fina não muda o que a renda paga e `renda.json` não foi tocado. O efeito é só em quem vende peça: o tempo da Boa cai 38%, o da Ótima 37% e o da Excelente 60%, pelo mesmo preço fixo por grau (5×, 30×, 70×).
+- Prova: `dist/regras/acoes-oficio-e-mundo` traz a seção "Obra Fina" e as contas; o texto da Técnica entra pelos dados do Caminho do Artesão no build; validate, test-portoes, gen-pendencias --check e smoke verdes.
+- Origem: `tmp/decisoes/gitlab/lote-27/147-quanto-vale-a-obra-fina.md`, G15.
+- Estado: aplicada.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
