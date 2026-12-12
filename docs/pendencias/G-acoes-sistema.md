@@ -235,14 +235,16 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   2 espadas se for bruto, cerca de 3 se for líquido).
   Fechado em 26/11/2026 (varredura): B-010: "o teto limita o ganho, não a venda bruta". Livro `acoes-oficio-e-mundo.md:281` ("o valor do trabalho, já sem o material, e não o quanto se vende em bruto") e tabela `:262-267` (Aldeia 100, Vila 300, Cidade 1.000, Capital sem teto). G51 aplicado. O que segue aberto é o G80 (teto em Livre), outro item
 
-- [ ] **G25 · [FAZER] Peça de mais de um ofício.** Levantado em 24/09/2026, na revisão econômica.
+- [x] **~~G25 · [FAZER] Peça de mais de um ofício.~~ FECHADA em 12/12/2026 (D-568):** A frase entrou em `acoes-oficio-e-mundo.md`, junto da linha "Navio de guerra, catedral": a peça de dois ofícios vale a linha da tabela com o Acúmulo dela inteiro, cada ofício trabalha na sua parte, o Requisito é o de quem faz a parte, e o Mestre divide o Acúmulo pelo que cada parte pesa (D-391, D-087); exemplo do navio (Acúmulo 44) e da lança. O erro do item foi corrigido: "Arco longo, besta" é só Carpintaria, e só o navio e a catedral têm dois ofícios.
+  Histórico: Levantado em 24/09/2026, na revisão econômica.
   O §7 não tem regra para peça que exige dois ofícios (a arma de haste é cabeça de Ferraria e haste
   de Carpintaria ou Gerais): não diz se os Acúmulos das partes se somam, se cada ofício faz a sua
   parte, nem se há montagem final. As linhas da tabela com dois ofícios também não se explicam:
   "Arco longo, besta" com Arcos e Carpintaria (`Acoes_Sistema.md:1258`, `acoes-oficio-e-mundo.md:161`)
   e "Navio de guerra, catedral" com Naval e Alvenaria (`Acoes_Sistema.md:1281`,
   `acoes-oficio-e-mundo.md:184`). Basta um, os dois são exigidos, ou um por parte?
-- [ ] **G26 · [FAZER] O que é "arma marcial".** Levantado em 24/09/2026, na revisão econômica. A
+- [x] **~~G26 · [FAZER] O que é "arma marcial".~~ FECHADA em 12/12/2026 (D-568):** A frase entrou em `acoes-oficio-e-mundo.md`, abaixo da tabela de dias, junto da nota do machado (D-392, D-087): arma marcial é a arma de guerra de metal de classe média ou pesada (espada, machado, maça, martelo, picareta de guerra, a cabeça da alabarda); o que não couber, o Mestre põe na linha que mais se parece em Acúmulo. Conferido em `armas.json`: Espada Longa, Machado, Maça e Picareta de Guerra são médias; Montante e Martelo de Guerra, pesadas; a Alabarda é de haste, e por isso só a cabeça entra.
+  Histórico: Levantado em 24/09/2026, na revisão econômica. A
   linha "Espada, machado de guerra, arma marcial" (`Acoes_Sistema.md:1257`,
   `acoes-oficio-e-mundo.md:160`) usa uma categoria que o livro não define e que o `armas.json` não
   tem. Decidir quais armas entram nela, em particular maças, martelos, picareta e a cabeça da
@@ -284,7 +286,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   intervalo). O texto diz "em nenhuma oficina", o que só vale com material corrente
   (`acoes-oficio-e-mundo.md`, a regra de condução). Saídas: acrescentar "com material corrente"; o
   material não valer para quem não tem o ofício; ou aceitar.
-- [ ] **G31 · [FAZER] A cerca é obra?** Levantado em 24/09/2026, na rodada 106. A linha "Porta,
+- [x] **~~G31 · [FAZER] A cerca é obra?~~ FECHADA em 12/12/2026 (D-568):** A cerca entrou na lista de obras de `acoes-oficio-e-mundo.md` (Direção de obra), com a frase: a cerca de vinte metros é fixa no lugar e conta como obra, e a única diferença é o limite de dez ajudantes por supervisor, porque a linha dela já é de Dificuldade 4 (D-394, D-087). A linha dela fica na escala de dias. Nenhum número muda.
+  Histórico: Levantado em 24/09/2026, na rodada 106. A linha "Porta,
   banco, mesa tosca, cerca de 20 m" está na escala de dias (`acoes-oficio-e-mundo.md:154`), e pelo
   critério de obra da G29 (construção fixa no lugar) a cerca seria obra, e as outras três peças não.
 - [x] ~~**G32 · [DECIDIR] O curandeiro ainda apoia pelo modo antigo.**~~ Levantado em 24/09/2026, na
@@ -391,13 +394,15 @@ do documento, e a linha é a do cabeçalho da seção). Aprovadas pelo autor; na
 recusar saem desta lista quando ele disser quais. G47 a G60 são as marcadas **[DIVERGE]** no Resumo (mudam
 texto do livro, do JSON ou do `Acoes_Sistema.md`); G61 a G70 são as decisões novas.
 
-- [ ] **G47 · [FAZER] [DECIDIDO, APLICAR DEPOIS] A2 · Equipamento de aventura pela tabela de mercadorias.**
+- [x] **~~G47 · [FAZER] [DECIDIDO, APLICAR DEPOIS] A2 · Equipamento de aventura pela tabela de mercadorias.~~ FECHADA em 12/12/2026 (D-568):** Duas linhas novas na escala de dias de `acoes-oficio-e-mundo.md`: Sapato, bota de uso (Couraria ou Gerais, Requisito 1, Dificuldade 4, Montagem 2, Peça 4; oficial 1 dia) e Cadeado, grilhão, dobradiça grande (Ferreiro, Requisito 2, Dificuldade 7, Montagem 2, Peça 4; oficial 3 dias; "Serralheria" não é ofício da lista e ficou só o Ferreiro). O "Oficial" sai da regra do capítulo (Acúmulo ÷ (média 9 − Dificuldade), à meia unidade): 6 ÷ 5 = 1,2 e 6 ÷ 2 = 3. Os preços (sapatos 40 pc, cadeado simples 45 pc) já estavam em `custo-mercadorias.md`. A regra Misto é método de preço do lore e não entrou no livro (o livro não usa a palavra).
+  Histórico:
   Documento §A2 (`:71`). Todo item de equipamento de aventura passa ao preço da tabela de mercadorias,
   mantendo os ids do `precos.json`; entram duas linhas novas de fabricação (sapato; cadeado); a regra
   Misto se refina (a tabela de fabricação vale para armas, armaduras, escudos, munição e sela). Afeta
   `src/data/precos.json`, `custo-de-servico-e-itens.md:355` (Equipamento de Aventura) e a tabela de
   fabricação de `acoes-oficio-e-mundo.md`. **Rodada 110 (25/09/2026), em parte** (`3ee18df`): os pacotes somam os itens de `src/data/mercadorias.json` (`pacotes-equipamento.json`, seção gerada `src/content/chapters/custo-mercadorias.md:323-333`) e o `precos.json` foi apagado. **Falta:** as duas linhas novas de fabricação (sapato, cadeado) e o refinamento da regra Misto em `acoes-oficio-e-mundo.md`.
-- [ ] **G48 · [FAZER] [DECIDIDO, APLICAR DEPOIS] A4 · Moeda e metais.** Documento §A4 (`:113`). O pc é a menor
+- [x] **~~G48 · [FAZER] [DECIDIDO, APLICAR DEPOIS] A4 · Moeda e metais.~~ FECHADA em 12/12/2026 (D-568):** Novo "Metais, joias e câmbio" em `custo-de-servico-e-itens.md`, depois de Moedas & Conversão (§A4 da revisão econômica): o pc é a menor moeda; metais por 100 g (ferro 1,5 pc, cobre 3 pc, prata 3 pp, ouro 3 po, platina 3 pl); peso do dinheiro (100 moedas 3 kg, a renda semanal do braçal 1,8 kg, mil po 30 kg); joias e cristais vendem a 80% na cidade, 60% na vila, 40% na aldeia; barras de metal pelo peso com 10% de deságio fora da cidade; letras de câmbio 2% mais 1% por mês de prazo; moeda estrangeira 5%. Prata e ouro NÃO foram para `mercadorias.json` (é cópia da v2 do lore). O deságio de joia é número de jogo, sem fonte (o próprio §A4 diz).
+  Histórico: Documento §A4 (`:113`). O pc é a menor
   moeda; metais por 100 g: ferro 1,5 pc (hoje ¼), cobre 3 pc (hoje 2), prata 3 pp, ouro 3 po, platina
   3 pl (nova); joias e letras de câmbio com deságio e taxa. Afeta `custo-de-servico-e-itens.md:12`
   (Moedas & Conversão).
@@ -422,6 +427,7 @@ texto do livro, do JSON ou do `Acoes_Sistema.md`); G61 a G70 são as decisões n
 - [ ] **G53 · [FAZER] [DECIDIDO, APLICAR DEPOIS] B6 · Recursos por faixas.** Documento §B6 (`:282`). Mapa de
   faixas para Recursos 1 a 5; o Destreinado passa de ●● para ●. Afeta `custo-de-servico-e-itens.md:41-42`
   (a coluna de Recursos da tabela de Renda) e `antecedentes.md:92` (Recursos). **Rodada 110 (25/09/2026), em parte** (`3ee18df`): a coluna de Recursos da tabela de Renda sai de `renda.json` e o Destreinado está em ● (`src/content/chapters/custo-de-servico-e-itens.md:44`). **Falta:** o mapa de faixas no Recursos de `antecedentes.md` (o verbete gerado de `antecedentes.json`).
+  - **Triagem de 12/12/2026 (D-568), PARADA, à espera do Arquiteto:** o mapa decidido na §B6 põe Aristocrata **e** Nobreza no Recursos 5 e deixa o 6 "acima da tabela, o Mestre define"; mas `src/data/renda.json` tem a Nobreza com `recursos: 6` (a tabela de Renda mostra ●●●●●●), e a conta "Livre/Ano = Livre/Sem × (48 − 4 × Recursos)" do capítulo dá os 4.800 pc do Nobreza com o 6 (com o 5 seriam 5.600). Logo os ● da tabela NÃO batem para a Nobreza, e fazer o mapa muda um número ou um dado. Nada foi escrito em `antecedentes.json` para a G53.
 - [x] ~~**G54 · [DECIDIDO, APLICAR DEPOIS] B8 · A Placa completa sobe (~39%).**~~ **Aplicado em 25/09/2026, rodada 110** (`a58e6f4`): `src/data/armaduras.json:200-205`, `placa-completa` a 3.600 pc; o catálogo gerado mostra "Placa completa · Pesada · 36 po". Registro original: Documento §B8 (`:314`). A
   Dif 11 é feita pelo perito, que ganha mais que o H-×20 supunha: de 2.600 para ~3.600 pc. Afeta
   `src/data/armaduras.json` (`placa-completa`) e o catálogo gerado de `custo-de-servico-e-itens.md`
@@ -449,7 +455,8 @@ texto do livro, do JSON ou do `Acoes_Sistema.md`); G61 a G70 são as decisões n
   entre degraus (`Acoes_Sistema.md:216` × `relacoes-sociais.md:215`, a G46), a fórmula, os tetos, a
   Renda, a Qualidade e os Itens Gerais (`custo-de-servico-e-itens.md:319`). Ao aplicar, fecha a G46. **Rodada 110 (25/09/2026), em parte** (`3ee18df`, `f9709bc`): a Renda, a Qualidade e os Itens Gerais. **Falta:** o salto entre degraus (a G46) e a fórmula e os tetos de `src/content/chapters/acoes-oficio-e-mundo.md:206` (G49 a G51).
   Fechado em 26/11/2026 (varredura): As três faltas estão feitas: o salto (G46, B-011), a fórmula (`acoes-oficio-e-mundo.md:234-236`) e os tetos (`:262-267`, `:281`), mais Renda, Qualidade e Itens Gerais (já em G52, G58, G62)
-- [ ] **G61 · [FAZER] [DECIDIDO, APLICAR DEPOIS] A1 · Munição.** Documento §A1 (`:46`). Flechas de guerra e
+- [x] **~~G61 · [FAZER] [DECIDIDO, APLICAR DEPOIS] A1 · Munição.~~ FECHADA em 12/12/2026 (D-568):** `municao.json` ganhou "Flechas rústicas (10)" a 4 pc (arco curto, longo e composto; o Mestre pode tratá-las como qualidade Tosca contra armadura); flechas e virotes seguem a 10 pc o maço. A regra de recuperação entrou na seção Tags de `armas-e-armaduras.md`: depois do combate, se o grupo controla o campo e procura alguns minutos, recupera metade das flechas e virotes disparados, arredondando para baixo; rústicas, um terço; o arremesso Recuperável continua como está. O catálogo de `custo-qualidade-e-equipamento.md` foi regerado. O peso da rústica (0,3 kg) copia o das Flechas, porque a decisão não traz peso.
+  Histórico: Documento §A1 (`:46`). Flechas de guerra e
   virotes ficam 10 pc o maço de 10; entra Flechas rústicas (10) a 4 pc; regra de recuperação: metade.
   Afeta `src/data/municao.json`, o catálogo de `custo-de-servico-e-itens.md` e a regra da tag Munição em
   `armas-e-armaduras.md:51`.
@@ -460,14 +467,16 @@ texto do livro, do JSON ou do `Acoes_Sistema.md`); G61 a G70 são as decisões n
   (`:211`). Ganho por semana = renda de 6 jornadas do ofício; meia jornada = meio intervalo. Aplica junto
   com a jornada por ofício (G45). Afeta `acoes-oficio-e-mundo.md:206`. Ao aplicar, fecha a G22. **Rodada 110 (25/09/2026), em parte** (`3ee18df`): a semana de 6 dias e a renda proporcional aos dias trabalhados estão em `src/content/chapters/custo-de-servico-e-itens.md:63-66`. **Falta:** `src/content/chapters/acoes-oficio-e-mundo.md:206` e a jornada por ofício (G45).
   Fechado em 26/11/2026 (varredura): `acoes-oficio-e-mundo.md:232` "É uma Longa de intervalo semana, sem jogada, e o que ela produz é dinheiro", `:283` "6 jornadas em 8 dias ... renda proporcional aos dias trabalhados", `:155` (jornada por ofício, meia jornada = meio intervalo). A "Falta" do item apontava `:206`, hoje o exemplo da muralha. Fecha o G22 (itens-G1)
-- [ ] **G64 · [FAZER] [DECIDIDO, APLICAR DEPOIS] B7 · Status obrigatório.** Documento §B7 (`:298`). Regra nova
+- [x] **~~G64 · [FAZER] [DECIDIDO, APLICAR DEPOIS] B7 · Status obrigatório.~~ FECHADA em 12/12/2026 (D-568):** Um parágrafo "Viver abaixo do nível" em Custo de Vida (`custo-de-servico-e-itens.md`): viver um nível abaixo do da faixa poupa, pede uma jogada de Temperança por semana com a Dificuldade que o Mestre define (falhou, gasta no nível normal), e quanto se poupa é a diferença entre os dois níveis na tabela, por pessoa. Exemplo do Especialista conferido: nível Abastado (200 pc) contra Confortável (65 pc) são 135 pc por semana, 4,5 vezes o Livre dele (30 pc). Não entraram os níveis "dois abaixo" e o motivo declarado do §B7, que o despacho não pediu.
+  Histórico: Documento §B7 (`:298`). Regra nova
   de viver abaixo do nível, com Temperança, e dívida para manter o status. Afeta
   `custo-de-servico-e-itens.md:33` (Serviços & Renda) e o custo de vida (G65).
 - [x] ~~**G65 · [DECIDIDO, APLICAR DEPOIS] C4 · Custo de vida.**~~ **Aplicado em 25/09/2026, rodada 110** (`3ee18df`): `src/data/custo-de-vida.json`, com os níveis por pessoa (`src/content/chapters/custo-de-servico-e-itens.md:80-96`) e o pacote por família em cada faixa (`src/content/chapters/custo-de-servico-e-itens.md:102-120`). Registro original: Documento §C4 (`:326`). Quatro cestas
   por adulto-equivalente, cinco moradias, sete níveis de vida por pessoa e um pacote por família em cada
   faixa da B5, no arquivo novo `custo-de-vida.json` (G70). Afeta `custo-de-servico-e-itens.md:228`
   (Hospedagem & Comida).
-- [ ] **G66 · [FAZER] [DECIDIDO, APLICAR DEPOIS] C7 · Serviços contratados.** Documento §C7 (`:543`). Tarifa =
+- [x] **~~G66 · [FAZER] [DECIDIDO, APLICAR DEPOIS] C7 · Serviços contratados.~~ FECHADA em 12/12/2026 (D-568):** "O Séquito não custa dinheiro na mesa" entrou na descrição do Séquito em `src/data/antecedentes.json`, e `antecedentes.md` foi regerado. Não se escreveu "o XP pago garante gente leal" (nenhum Antecedente custa XP hoje) nem a regra de o Séquito encolher se o Recursos cair (fica ao Mestre). O Séquito está em `antecedentes.md:112`, e não `:139` como dizia o item.
+  Histórico: Documento §C7 (`:543`). Tarifa =
   renda do perfil ÷ 6 (contrato) ou × 1,5 (avulso); lista de 38 serviços no arquivo novo `servicos.json`
   (G70); o Séquito não custa dinheiro na mesa. O documento deixa aberta a regra do curandeiro contra a
   Cura (`:625`). Afeta `custo-de-servico-e-itens.md:33` e `antecedentes.md:139` (Séquito). **Rodada 110 (25/09/2026), em parte** (`3ee18df`, `f9709bc`): as tarifas e os 38 serviços de `src/data/servicos.json` (`src/content/chapters/custo-servicos.md:10-151`), o soldo por dia corrido (`src/content/chapters/custo-servicos.md:150`) e a Cura acelerada, 10% por nível (`src/content/chapters/vida-ferimentos-cura.md:90`). **Falta:** "o Séquito não custa dinheiro na mesa" em `antecedentes.md` (Séquito).
@@ -493,7 +502,8 @@ texto do livro, do JSON ou do `Acoes_Sistema.md`); G61 a G70 são as decisões n
     > Ofícios Gerais faz no campo; pesado 1/2 Montagem + 1/2 Peça, cerca de 1/3; arruinada com
     > material, trabalho inteiro, cerca de 2/3 mais material.
   Fechado em 26/11/2026 (varredura): Reparo feito: B-005 "leve ~1/10 do preço sem Montagem, pesado ~1/3 com meia Montagem, arruinada ~2/3" em `acoes-oficio-e-mundo.md:216-218`. O "desgaste opcional por marcas" foi superado pela decisão posterior do autor: D-330 (R51, 05/11) "O desgaste pelo uso comum (manutenção e conserto periódico) é regra extra, opcional, se o Mestre quiser"; `armas-e-armaduras.md:260` "Regra extra: desgaste pelo uso. Se o Mestre quiser ...". A versão por marcas (3 / 6 / 9, e a do Comerciante) ficou "sem decisão do autor" (B-016); se ele a quiser, é decisão nova
-- [ ] **G68 · [FAZER] [DECIDIDO, APLICAR DEPOIS] E3 · Empréstimo de XP, a regra completa (completa a G44).**
+- [x] **~~G68 · [FAZER] [DECIDIDO, APLICAR DEPOIS] E3 · Empréstimo de XP, a regra completa (completa a G44).~~ FECHADA em 12/12/2026 (D-568):** A frase "a regra do empréstimo de XP ainda não está neste livro" (Aulas, `custo-servicos.md`) foi trocada pela regra da dívida já decidida na G44: um ponto por vez, quitado antes do próximo; professor com pelo menos um ponto acima; o Mestre julga o limite; metade do XP ganho (por sessão ou pela Firula de nível 3) vai para a dívida; se o XP não vem, o Mestre decide. Uma linha igual em `criacao-de-personagem.md` (XP a crédito). NÃO entraram os pontos não aprovados da D-016/B-016: a dívida que some no fim da campanha e o mentor que ensina sem cobrar ficam ao Mestre (D-087), e a aula em grupo com ×1,5 é número novo e ficou de fora. A G44 já estava fechada pela G68.
+  Histórico:
   Documento §E3 (`:726`). Tempo, preço e dívida, sobre o que o autor já decidiu na G44. Afeta
   `criacao-de-personagem.md` (onde o XP se gasta). Ao aplicar, fecha a G44.
   - **Sugestão do Comerciante, não aprovada (registrada na rodada 114, texto dele sem alteração):** "Empréstimo de XP", desenho pronto, aguarda o autor.
@@ -512,7 +522,8 @@ texto do livro, do JSON ou do `Acoes_Sistema.md`); G61 a G70 são as decisões n
     "se o XP não vier"; o **mentor que ensina de graça e mantém a dívida**; e a **aula em grupo, até 4
     alunos, por 1,5×**. A G44 não fala de grupo nem de mentor: esses dois são proposta nova, e não
     decisão do autor. O documento §E3 que a G68 cita já trazia os mesmos pontos.
-- [ ] **G69 · [FAZER] [DECIDIDO, APLICAR DEPOIS] E5 · Pacote inicial pelo Recursos.** Documento §E5 (`:767`).
+- [x] **~~G69 · [FAZER] [DECIDIDO, APLICAR DEPOIS] E5 · Pacote inicial pelo Recursos.~~ FECHADA em 12/12/2026 (D-568):** Novo passo "Equipamento" em `criacao-de-personagem.md` (passo 10; Derivados passou a 11): um pacote de equipamento de graça (o Diplomata exige Recursos 3) mais a bolsa de 4 semanas de Livre da faixa do Recursos (Braçal 28 pc, Treinado 76 pc, Especialista 120 pc, pela tabela de Renda). A mesma frase foi para a descrição do Recursos em `antecedentes.json`, regerada. Os sete pacotes já estavam em `pacotes-equipamento.json` e `custo-mercadorias.md`. O Recursos está em `antecedentes.md:65`, e não `:92`.
+  Histórico: Documento §E5 (`:767`).
   Bolsa de 4 semanas de Livre na criação (regra do Jogador). Afeta `criacao-de-personagem.md` e
   `antecedentes.md:92` (Recursos).
 - [x] ~~**G70 · [DECIDIDO, APLICAR DEPOIS] E6 · Os arquivos do site.**~~ **Aplicado em 25 e 26/09/2026, rodadas 110 e 111** (`3ee18df` e o commit da F4 da 111): os sete arquivos próprios em `src/data` (`mercadorias.json`, `montarias-veiculos.json`, `servicos.json`, `pacotes-equipamento.json`, `renda.json`, `custo-de-vida.json`, `viagens.json`), o `precos.json` apagado, e a procedência em `lore/economia/mercadorias.procedencia.json` e `lore/economia/montarias.procedencia.json`, com a pasta versionada (`lore/economia/README.md`). O catálogo de mercadorias é gerado por `scripts/gen-cap-economia.mjs`, e não pelo `gen-cap-itens.mjs`. Registro original: Documento §E6 (`:771`).

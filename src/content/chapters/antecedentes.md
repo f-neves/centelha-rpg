@@ -64,7 +64,7 @@ Dito de outro jeito: um Antecedente **encurta o caminho até a relação**, não
 
 ### Recursos
 
-*Único.* Recursos cobre sua renda e o seu patrimônio. É o que você compra, veste, monta e mantém sem precisar rolar nem pedir favor. Cobre dinheiro vivo, propriedades, crédito e padrão de vida.
+*Único.* Recursos cobre sua renda e o seu patrimônio. É o que você compra, veste, monta e mantém sem precisar rolar nem pedir favor. Cobre dinheiro vivo, propriedades, crédito e padrão de vida. Na criação, o Recursos dá um pacote de equipamento de graça (o Diplomata exige Recursos 3) e uma bolsa de 4 semanas de Livre da faixa.
 
 | Nível | O que significa |
 |:---:|---|
@@ -111,7 +111,7 @@ Dito de outro jeito: um Antecedente **encurta o caminho até a relação**, não
 
 ### Séquito
 
-*Nomeado.* Gente comum que trabalha e luta **por salário, voto ou dever**: guardas, criados, capangas, marujos, uma tropa. Diferente de Aliados (poucos e leais) e de Contatos (informação), o Séquito é **mão de obra e músculo em número**. Cada grupo é nomeado.
+*Nomeado.* Gente comum que trabalha e luta **por salário, voto ou dever**: guardas, criados, capangas, marujos, uma tropa. Diferente de Aliados (poucos e leais) e de Contatos (informação), o Séquito é **mão de obra e músculo em número**. Cada grupo é nomeado. O Séquito não custa dinheiro na mesa.
 
 | Nível | O que significa |
 |:---:|---|
