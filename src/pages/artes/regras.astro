@@ -244,6 +244,7 @@ const EX_CONTA: [string, string, number][] = [
 
     <p class="formula">{MANI.estadoNoLado.formula}</p>
     <p class="muted">{MANI.estadoNoLado.nota}</p>
+    <p class="muted">{MANI.notaConsequencias}</p>
 
     <div class="callout regra"><span class="lbl">O que a manifestação não faz</span>
       <ul class="fraq">
@@ -462,6 +463,7 @@ const EX_CONTA: [string, string, number][] = [
       </table>
     </div>
     <p class="muted">{FONTE.notaAr}</p>
+    <p class="muted">{FONTE.notaForaDaTabela}</p>
     <p><strong>No Ritual.</strong> {FONTE.ritual.texto} {FONTE.ritual.contrapartida}</p>
     <p class="muted">{FONTE.zeraCusto} {FONTE.penalidade}</p>
     <h3>Focos das Artes que não têm elemento</h3>
@@ -522,6 +524,7 @@ const EX_CONTA: [string, string, number][] = [
     <h2 id="rituais">Rituais</h2>
     <p><strong>Ritual é a conjuração estendida</strong>, não uma categoria de magia à parte. Um efeito que dura a cena não é Ritual: é um feitiço com o parâmetro de duração alto. O que faz um Ritual é <em>o tempo que você gasta conjurando</em>, subindo esta escada:</p>
     <p class="formula">{RITUAL.escalaTempo.join(' · ')}</p>
+    <p class="muted">{RITUAL.notaCatalogo}</p>
     <p>Subir a escada compra uma de duas coisas, e você escolhe qual em cada conjuração.</p>
 
     <h3>Mais barato</h3>
@@ -586,7 +589,6 @@ const EX_CONTA: [string, string, number][] = [
         {MANI.emAvaliacao.map((p: string) => <li><strong>Manifestação:</strong> {p}</li>)}
         {TEMPO.aRevisar.map((p: string) => <li><strong>Tempo e área:</strong> {p}</li>)}
         <li><strong>Moldes:</strong> {MOLDES.aRevisar}</li>
-        <li>A <strong>Fonte do Elemento</strong> tem uma escada por elemental e nenhuma para <strong>Areia</strong>, <strong>Som</strong> e o que mais vier. Hoje um deserto cai perto do fundo da régua da Terra, que trata material solto como fraco.</li>
         <li>Uma <strong>régua de luz</strong> (escuro, penumbra, tocha, dia): o que cada degrau faz nas rolagens e o que cada raça enxerga. Dela depende o <strong>halo</strong> de Luz e Sombra, que vaza para fora do volume comprado e muda a luz do lugar sem causar o efeito.</li>
         <li>A Aura chama de <strong>Volume</strong> um parâmetro que é raio, e a escala própria da <strong>Neblina</strong> (125 m³ no topo) precisa ser reconciliada com o gás da tabela acima (64 m³).</li>
       </ul>

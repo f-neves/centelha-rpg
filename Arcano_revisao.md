@@ -849,6 +849,7 @@ toma o campo.
 4. **O que a matéria dentro da fatia faz em número.** A regra diz quanto elemento aparece e onde; não
    diz o que 62 m³ de chama fazem além do parâmetro de Dano, nem o que a espessura de uma fatia de
    Terra aguenta. Encosta na A9 e no capítulo de Vida & Ferimentos.
+   **RESOLVIDO em 12/12/2026 (A19, D-564):** o tamanho da fatia diz quanto elemento ocupa a cena, o dano direto segue o parâmetro Dano e os pulsos da Duração, e o Mestre julga as consequências da matéria na cena.
 5. **Crescer nas quatro direções foi escolhido**, e o preço está pago (a rampa, e o subsolo quando o
    pé da base não está no chão). A alternativa era crescer só para cima a partir do ápice, que nunca
    enterra nada e é mais simples. Fica registrada para não se reabrir por engano.
@@ -1379,6 +1380,8 @@ duração é só um parâmetro. Falta decidir duas coisas: se a regra antiga de 
 Ritual" morre de vez (a proposta atual já é mais generosa que ela) e se algum Efeito só existe
 no modo lento, como o círculo de invocação.
 
+**RESOLVIDO em 12/12/2026 (A4, D-564):** a regra da metade do Mana saiu do texto vigente, e o catálogo não traz nenhum Efeito com Ritual como requisito; o Mestre pode exigir tempo mínimo em Ritual para um caso da cena.
+
 **3b. Duas escalas de parâmetros no sistema.** RESOLVIDO: as escalas das Proezas e as do Arcano
 **são diferentes de propósito**. A Proeza é o corpo, o Arcano é o ambiente, e cada um tem o seu
 alcance natural. Nada a unificar.
@@ -1461,6 +1464,8 @@ ler o peso pelas tabelas de Força que já existiam, e a Arte entra no lugar do 
 quais Artes entram além das sete rascunhadas, e **como se mede a abundância de um foco** que não é
 elemento (um baralho de tarô não tem "volume" como um rio tem).
 
+**RESOLVIDO em 12/12/2026 (A2, D-564):** o foco rende o mesmo +1 da fonte, o Mestre julga se o foco da cena basta para o maior parâmetro investido, e a lista de sete é de exemplos.
+
 **10. O desconto da fonte pode passar de +1?** Hoje é fixo. Fica registrado que alguma condição
 especial (lugar sagrado do elemento, estação do ano, um pacto) poderia aumentá-lo.
 
@@ -1469,6 +1474,8 @@ sofre a Penalidade. Se um dia precisar de resistência, o lugar é aqui.
 
 **12. O campo `escalonavel`.** Órfão desde que os níveis dos Efeitos viraram fixos. Ou vira
 `sucede` (comprar a Fenda por cima do Terremoto pagando a diferença), ou some do schema.
+
+**RESOLVIDO em 12/12/2026 (A6, D-564):** a RT-066 revogou a compra pela diferença; `sucede` não vai adiante, e `escalonavel` fica inerte no esquema.
 
 **13. Efeitos elementais sem número.** Treze ainda estão só com parâmetros padrão, e Fogo, Raio e
 Luz não têm nada de nível 1. Frente de revisão do autor.
@@ -1491,6 +1498,8 @@ escadas, uma por elemental, e nenhuma para **Areia**, **Som** e o que mais vier.
 está descrito na seção 3: a escada da Terra desliza de solo solto para rocha viva conforme sobe, e
 por isso um deserto cai perto do fundo dela. Falta decidir quais materiais ganham escada própria, e
 se Som é escola de Ar ou outra coisa.
+
+**RESOLVIDO em 12/12/2026 (A16, D-564):** para uma fonte que a tabela não cobre, o Mestre escolhe o degrau pela cena, com a régua mais próxima como referência; uma Escola de Som seria decisão de regra própria.
 
 **20. A vizinhança, implementada em 2026-08-15.** Feito:
 

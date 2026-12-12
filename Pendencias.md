@@ -47,20 +47,20 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 14 | 0 | 26 | 7 | 5 | 2 | 0 | 0 | 0 |
-| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 25 | 1 | 19 | 4 | 16 | 3 | 0 | 1 | 2 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 9 | 0 | 31 | 3 | 5 | 1 | 0 | 0 | 0 |
+| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 22 | 1 | 22 | 2 | 16 | 2 | 0 | 1 | 2 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 7 | 0 | 21 | 1 | 0 | 0 | 0 | 0 | 6 |
-| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 4 | 0 | 10 | 2 | 2 | 0 | 0 | 0 | 0 |
+| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 3 | 0 | 11 | 1 | 2 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 28 | 2 | 59 | 7 | 18 | 1 | 0 | 0 | 4 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 26 | 1 | 62 | 5 | 18 | 0 | 0 | 0 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 14 | 0 | 9 | 1 | 9 | 1 | 1 | 1 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 16 | 1 | 33 | 6 | 9 | 1 | 0 | 0 | 1 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **486** | **218** | **6** | **262** | **30** | **121** | **15** | **6** | **28** | **24** |
+| | **Total** | | **486** | **207** | **5** | **274** | **21** | **121** | **12** | **6** | **28** | **24** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -279,30 +279,23 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
-| A2 | aberto | DECIDIR | Focos das Artes não elementais. |
 | A36 | aberto | DECIDIR | A ficha não tem a opção de fonte do elemento no cálculo do Mana. |
-| A4 | aberto | DECIDIR | Rituais. |
-| A6 | aberto | AUTOR-REGRA | O campo `escalonavel`. |
 | A7 | aberto | AUTOR | Treze Efeitos elementais ainda sem número |
 | A8 | aberto | FAZER | Revisar em mesa a primeira leva |
 | A10 | aberto | FAZER | Abertura do capítulo para iniciante. |
 | A14 | aberto | FAZER | Revisar os textos de Regras das Artes |
-| A19 | aberto | DECIDIR | O que a matéria dentro da fatia faz em número. |
-| A16 | aberto | DECIDIR | A Fonte do Elemento: os elementos que faltam. |
 | A30 | aberto | DECIDIR | Cura, Acerto Arcano e Energia Espiritual: comparar por pacote na etapa das Artes. |
 | A31 | aberto | DECIDIR | Energia/Mana fora da Reforma da Centelha, avaliar com as Artes. |
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
 
-Fechados (26): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A20, A28, A29, A32, A35, A38, A39.
+Fechados (31): A1, A2, A3, A4, A5, A37, A6, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A19, A20, A16, A28, A29, A32, A35, A38, A39.
 
 ### B · Bestiário
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
 | B4 | aberto | DECIDIR | Nada causa dano `sagrado` nem `profano`. |
-| B5 | aberto | DECIDIR | `prata` não é representável. |
-| B6 | aberto | DECIDIR | `sol` é ambiente, não ataque. |
 | B9 | aberto | FAZER | Onde a criatura editada mora. |
 | B14 | aberto | FAZER | Recalibrar nível de desafio e Centelha das criaturas, e revisar as fichas do bestiário. |
 | B16 | aberto | FAZER | Tipos de dano fora do vocabulário fechado (ácido, e possivelmente outros). |
@@ -312,7 +305,6 @@ Fechados (26): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22,
 | B22 | aberto, ADIADO | ESPERA: | Os planos: aguarda o lore (R42, D-321). |
 | B24 | aberto | FAZER | Catálogo de armas: as que as fichas usam por equivalência (itens 014, 016, 017, 019, 020 e 021; D-344). |
 | B26 | aberto, ADIADO | FAZER | Armas improvisadas: uma seção no livro que ensine o Mestre a calcular o dano de objetos que não são armas … |
-| B28 | aberto | AUTOR-REGRA | Carrossel de imagens do bestiário: o código está pronto; as imagens reais ainda não entraram no repositório … |
 | B29 | aberto, FRENTE RUST | FAZER | A Mesa e o Grid seguem com a imagem antiga do bestiário (resposta 067, 25/11/2026). |
 | B30 | aberto | DECIDIR | Os losangos de Ameaça têm contraste baixo sobre a aquarela (conjunto real das imagens do bestiário). |
 | B31 | aberto | FAZER | O fluxo "o Arquiteto propõe, o autor aprova" do editor antigo de criaturas não foi portado para o editor novo … |
@@ -327,7 +319,7 @@ Fechados (26): A1, A3, A5, A37, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22,
 | B43 | aberto | FAZER | Os poderes "sem regra ainda" do íncubo e do sereiano (lotes 45 e 46, 09/12/2026). |
 | B44 | aberto | FAZER | Os valores de Voo das fichas do Bestiário agora que a Habilidade Voo existe (T171, Q9 e Q10, 09/12/2026). |
 
-Fechados (19): B12, B1, B1b, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B34, B36, B39.
+Fechados (22): B12, B1, B1b, B5, B6, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B28, B34, B36, B39.
 
 ### C · Trilhas de Feitiçaria
 
@@ -359,9 +351,8 @@ Fechados (21): D1, D2, D4, D5, D7, D8, D9, D10, D11, D12, D13, D16, D17, D18, D2
 | E2 | aberto | FAZER | Portar `Ataques_Mentais.md` ao site. |
 | E4 | aberto | FAZER | A jornada "Neutro → +2 Apreço" do ritmo da régua não se reconstrói pela fórmula. |
 | E13 | aberto | DECIDIR | O nível de vida do alvo nas fichas de NPC (T111, D-470, 03/12/2026; prompt 235: ficou com o autor). |
-| E14 | aberto | DECIDIR | A nobreza fica cara de cortejar: 750 pc por intervalo no nível 3 (T111) (04/12/2026, prompt 235). |
 
-Fechados (10): E1, E3, E8, E5, E6, E7, E9, E10, E11, E12.
+Fechados (11): E1, E3, E8, E5, E6, E7, E9, E10, E11, E12, E14.
 
 ### F · Lore
 
@@ -385,7 +376,6 @@ Fechados (3): F3, F9, F10.
 | G11 | aberto | FAZER | `regras.json → acoes`. |
 | G15 | aberto | FAZER | Como o bônus fixo de Proeza entra na Longa. |
 | G16 | aberto | FAZER | Alcance da regra da maior e da menor. |
-| G21 | aberto | DECIDIR | Direção sem custo. |
 | G23 | aberto | FAZER | Duas espadas no mesmo documento. |
 | G25 | aberto | FAZER | Peça de mais de um ofício. |
 | G26 | aberto | FAZER | O que é "arma marcial". |
@@ -406,13 +396,11 @@ Fechados (3): F3, F9, F10.
 | G78 | aberto | FAZER | Catálogo de armas: o campo de estilo e as imagens por raça (I1, D-371). |
 | G86 | aberto, FRENTE RUST | FAZER | O catálogo de armas mostra o estilo e a ficha guarda o estilo escolhido (a parte de tela da G78). |
 | G87 | aberto, FRENTE RUST | DECIDIR | A ficha desenha o 🎲 só nos Atributos; o ouvinte aceita Habilidade (achado do Rust, 07/12/2026). |
-| G80 | parcial | AUTOR-REGRA | TETO em Livre (Veterana), a Forma 2 do modelo de economia e a tabela `custo_qualidade` do lore (Forma 1, … |
-| G81 | aberto | DECIDIR | A linha de ofício da Brigandina muda, agora que a peça é o conjunto sobre a malha? (03/12/2026, observação da … |
 | G82 | aberto | DECIDIR | A frase da arma leve (T101): "Acerto +2, +1 no Bloqueio" não vale para três armas (04/12/2026, prompt 235). |
 | G83 | aberto | DECIDIR | O Scutum chega a +5 contra flecha com −3, perto do Pavês (T107) (04/12/2026, prompt 235). |
 | G85 | parcial | DECIDIR | Venenos: as doses por caçada e o custo do basilisco são provisórios; a ficha do basilisco não tem hálito … |
 
-Fechados (59): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G17, G18, G19, G20, G22, G24, G27, G28, G29, G30, G32, G33, G34, G35, G36, G37, G38, G39, G41, G42, G43, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79, G84.
+Fechados (62): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G17, G18, G19, G20, G21, G22, G24, G27, G28, G29, G30, G32, G33, G34, G35, G36, G37, G38, G39, G41, G42, G43, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79, G80, G81, G84.
 
 ### H · Arremesso
 
