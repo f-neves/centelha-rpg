@@ -348,19 +348,34 @@ export function deslocamento(
   // `base` é uma constante da fórmula, e não um traço: o passo livre virou
   // "2 metros mais um quarto de (Destreza + Atletismo)" em 22/08, para o
   // deslocamento em combate ficar na faixa humana de 2 a 5 m/s.
-  const calc = (c: Record<string, number>) =>
-    Math.round(Object.entries(c).reduce(
-      (s, [k, v]) => s + (k === 'base' ? v : ((traits as Record<string, number>)[k] ?? 0) * v), 0) * frac);
+  // `casas` é o número de casas decimais do resultado: 0 (o inteiro de sempre) para tudo, 1 para o nado (D-124 e D-126:
+  // a pessoa comum nada a 0,8 m/s, e o inteiro apagaria a diferença entre 0,8 e 1,2).
+  // O 1e-9 só vale com casas decimais: o coeficiente 1/12 do nado não é exato em ponto flutuante, e três empates de meia
+  // casa (1,55; 1,45; 1,75) caíam para baixo; nos inteiros ele não entra, para a ficha de quem tem baixa estatura não mudar.
+  const calc = (c: Record<string, number>, casas = 0) => {
+    const f = 10 ** casas;
+    return Math.round(Object.entries(c).reduce(
+      (s, [k, v]) => s + (k === 'base' ? v : ((traits as Record<string, number>)[k] ?? 0) * v), 0) * frac * f + (casas ? 1e-9 : 0)) / f;
+  };
   // O salto correndo parte da Corrida JÁ calculada e arredondada, como a ficha mostra ("Vel. de Corrida +
   // Atletismo ÷ 2 + Centelha"); o JSON guarda só o que se soma a ela (RT-037, 15/11/2026).
   const corrida = calc(d.corrida);
   return {
     arranque: calc(d.arranque), corrida, normal: calc(d.normal),
-    natacao: calc(d.natacao),
+    natacao: calc(d.natacao, 1),
     saltoVertical: calc(d.saltoVertical),
     saltoHorizontalParado: calc(d.saltoHorizontalParado),
     saltoHorizontalCorrendo: corrida + calc(d.saltoHorizontalCorrendo),
   };
+}
+
+/** A Vel. de Natação depois da armadura: cada ponto de penalidade de movimento (`penMov`, a metade da penalidade da armadura
+ *  e do escudo, para baixo) tira 40% dela, com piso 0 (D-126: Penalidade 2 ou 3 tira 40%, 4 ou 5 tira 80%, 6 zera). Ela recebe o valor de UMA casa
+ *  que a ficha mostra (`deslocamento().natacao`) e devolve sem arredondar; quem mostra arredonda de novo, e a diferença de até 0,1 m/s
+ *  para a conta exata é a regra escrita (nenhuma D diz como arredondar com armadura). */
+export function natacaoComArmadura(vel: number, penMov: number) {
+  const por = ((regras.derivados.deslocamento as unknown as Record<string, Record<string, number>>).natacaoArmadura?.porPontoDePenMov) ?? 0.4;
+  return Math.max(0, vel * (1 - por * Math.max(0, penMov)));
 }
 
 // ----- XP -----

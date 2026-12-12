@@ -6,7 +6,7 @@ import { uidSeguro, escaparAtributo } from './uid-seguro';
 // (localStorage) quanto a /personagem (Supabase, com XP definido pelo mestre).
 import { conjuntoPersonagem, numerosPersonagem, massaDoJogador, itemDoJogador } from './motor';
 import { alcanceArremesso } from './forca-empurrao';
-import { custoPontos, custoTecnica, custoArte, custoEfeito, custoEspecialidade, pisoXp, pv, pvPorte, type Porte, comRequisitoDeForca, forcaFaltando, forcaNoArco, defesa, defesaMental, defesaSocial, centelhaNaJogada, energia, mana, iniciativa, deslocamento, ataqueCentelha, aparenciaMod, empilharArmaduras, soakNatural, MODO_NOME, MODO_ORDEM, SOAK_CATS, regras } from './motor';
+import { custoPontos, custoTecnica, custoArte, custoEfeito, custoEspecialidade, pisoXp, pv, pvPorte, type Porte, comRequisitoDeForca, forcaFaltando, forcaNoArco, defesa, defesaMental, defesaSocial, centelhaNaJogada, energia, mana, iniciativa, deslocamento, natacaoComArmadura, ataqueCentelha, aparenciaMod, empilharArmaduras, soakNatural, MODO_NOME, MODO_ORDEM, SOAK_CATS, regras } from './motor';
 import ATTRS_D from '../data/atributos.json';
 import HAB_D from '../data/habilidades.json';
 import SEC_D from '../data/habilidades-secundarias.json';
@@ -1550,10 +1550,11 @@ export function montarFicha(opts: FichaOpts) {
         const mp = (v: number) => Math.max(0, v - penMov);
         const cmp = (v: number) => Math.max(0, v - penMov * 10);
         const ps = penMov ? ` − ½ penalidade (${penMov})` : '';
+        const f1 = (n: number) => String(Math.round(n * 10) / 10).replace('.', ',');
         return r('Desloc. de Batalha', `${mp(dz.normal)} m/Tick`, `2 + (Destreza ${dex} + Atletismo ${SK('atletismo')}) ÷ 4${notaR}${ps} = ${mp(dz.normal)} m por Tick · o PRIMEIRO Tick é grátis durante outra ação (atacar, conjurar); daí em diante custa 1 Tick por Tick de movimento. Como o Tick é ~1 segundo, o número também é a sua velocidade em m/s: andar são 1,5 e correr passa de 5`, true) +
           r('Vel. de Arranque', `${mp(dz.arranque)} m/s`, `2 + Força ${A('forca')} ÷ 4 + Atletismo ${SK('atletismo')} ÷ 4 + Destreza ${dex} ÷ 2 · Ticks 1–3${notaR}${ps}`, true) +
           r('Vel. de Corrida', `${mp(dz.corrida)} m/s`, `4 + Destreza ${dex} × ¾ + Atletismo ${SK('atletismo')} ÷ 2 · Tick 4+${notaR}${ps}`, true) +
-          r('Vel. de Natação', `${dz.natacao} m/s`, `1 + Vigor ${vig} × ¾ + (Atletismo ${SK('atletismo')} + Natação ${natSk}) ÷ 2${notaR} · água calma, sem rolar; água brava continua teste (cap. Corpo e Movimento)`, true) +
+          r('Vel. de Natação', `${f1(natacaoComArmadura(dz.natacao, penMov))} m/s`, `0,5 + Vigor ${vig} × 0,15 + (Atletismo ${SK('atletismo')} + Natação ${natSk}) ÷ 12${notaR}${penMov ? ` − 40% por ponto de penalidade (${penMov})` : ''} · água calma, sem rolar; água brava continua teste (cap. Corpo e Movimento)`, true) +
           r('Salto Vertical', `${cmp(dz.saltoVertical)} cm`, `Força ${A('forca')}×20 + Atletismo ${SK('atletismo')}×10 + Destreza ${dex}×4 + Centelha ${C}×50${notaR}`, true) +
           r('Salto Horiz. Parado', `${mp(dz.saltoHorizontalParado)} m`, `(Força ${A('forca')} + Atletismo ${SK('atletismo')} + Centelha ${C}) ÷ 2${notaR}${ps}`, true) +
           r('Salto Horiz. Correndo', `${mp(dz.saltoHorizontalCorrendo)} m`, `Vel. de Corrida + Atletismo ${SK('atletismo')} ÷ 2 + Centelha ${C}${notaR}${ps}`, true); })();
@@ -1671,9 +1672,9 @@ export function montarFicha(opts: FichaOpts) {
     // maxKg do levantamento em vez de abrir uma segunda conta de peso máximo.
     const corteAgua = F.cargaCorteAgua as number;
     const velFracAgua = (w: number) => Math.max(0, 1 - Math.pow(w / maxKg / corteAgua, F.cargaExpoenteAgua));
-    const vBaseNatacao = Math.max(0, deslocamento({
+    const vBaseNatacao = natacaoComArmadura(deslocamento({
       vigor: A('vigor'), atletismo: atl, natacao: S.skills2['natacao'] || 0,
-    }, dzFrac).natacao);
+    }, dzFrac).natacao, penMov);
     const velNatacao = (w: number) => vBaseNatacao * velFracAgua(w);
     const cMin = maxKg / 8, cLeve = maxKg / 4, cMedia = maxKg / 2, cPesada = maxKg * corte;
     const bandas = [

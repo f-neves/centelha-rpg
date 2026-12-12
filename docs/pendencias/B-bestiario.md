@@ -335,6 +335,7 @@ limitações conhecidas, que são as três de baixo.
     l.1713-1721 (tabela de Deslocamento com carga; a armadura na água passa a tirar 40% por ponto de penMov, com piso
     0, em vez de subtrair em m/s); `scripts/test-kael.mjs`, se guardar a Vel. de Natação; no quadro de Regras de
     Criaturas, o PV por massa (D-125) e a frase da arrancada do bote (D-126).
+  - **Resíduo 1, o nado, feito em 12/12/2026 (D-569):** a Vel. de Natação humana passou a 0,5 + Vigor × 0,15 + (Atletismo + Natação) ÷ 12 (comum 0,8; teto 2,4), com uma casa decimal, em `regras.json` `derivados.deslocamento.natacao`, `motor.ts` `deslocamento()`, o rótulo e a tabela de Deslocamento com carga de `ficha-engine.ts` e o capítulo `acoes-corpo-e-movimento.md`; a armadura passou a tirar 40% por ponto de penMov, com piso 0 (`natacaoComArmadura`, `regras.json` `natacaoArmadura`). `calc.ts` já não existe (é o `motor.ts`) e a ficha não subtraía a armadura da natação em m/s: ela simplesmente não a aplicava. Ficam as anatomias de nado dos animais (nadador e réptil de corpo baixo 3,8; quadrúpede 1,5; o resto 1), que são das fichas de criatura, e o PV por massa, que a D-135 substituiu.
   - **Plano dos animais que faltam (11/10/2026):** as 84 fichas da categoria Animal, com os 16 gigantes da D-105, em
     `../tmp/arquiteto/bestiario/plano-proximos.md`: 62 por fazer, em 9 lotes.
   - **Antes dos lotes (D-130, D-131):** o esquema da ficha (`esquema-ficha.md`) e a fórmula do voo (`voo.md`).
