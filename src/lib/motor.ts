@@ -370,8 +370,9 @@ export function deslocamento(
 }
 
 /** A Vel. de Natação depois da armadura: cada ponto de penalidade de movimento (`penMov`, a metade da penalidade da armadura
- *  e do escudo, para baixo) tira 40% dela, com piso 0 (D-126: Penalidade 2 ou 3 tira 40%, 4 ou 5 tira 80%, 6 zera). Sem arredondar:
- *  quem mostra o número arredonda uma vez, no fim. */
+ *  e do escudo, para baixo) tira 40% dela, com piso 0 (D-126: Penalidade 2 ou 3 tira 40%, 4 ou 5 tira 80%, 6 zera). Ela recebe o valor de UMA casa
+ *  que a ficha mostra (`deslocamento().natacao`) e devolve sem arredondar; quem mostra arredonda de novo, e a diferença de até 0,1 m/s
+ *  para a conta exata é a regra escrita (nenhuma D diz como arredondar com armadura). */
 export function natacaoComArmadura(vel: number, penMov: number) {
   const por = ((regras.derivados.deslocamento as unknown as Record<string, Record<string, number>>).natacaoArmadura?.porPontoDePenMov) ?? 0.4;
   return Math.max(0, vel * (1 - por * Math.max(0, penMov)));
