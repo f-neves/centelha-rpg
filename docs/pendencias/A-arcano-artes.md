@@ -40,7 +40,8 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
 - [x] **A9 · [FAZER] O Efeito Especial no bestiário.** Na ficha ele já tem lugar; falta decidir
   como uma criatura carrega Efeitos no stat block.
   Fechado em 26/11/2026 (varredura): D-274: "Efeito similar à magia ... Funciona como a ação sobrenatural, com usos grátis"; `poderes-das-criaturas.md:12` "A base de um poder é um Efeito Especial de Arte num nível" e `:24`. D-196: "A ficha traz as Artes que a criatura tem e os efeitos especiais"; D-253 (linha `livro:` com `arte`). O site já remete: `regras.astro:570`
-- [ ] **A10 · [FAZER] Abertura do capítulo para iniciante.** As seções 2 a 4 do `Arcano_revisao.md`
+- [x] **~~A10 · [FAZER] Abertura do capítulo para iniciante.~~ FECHADA em 12/12/2026 (D-565):** A seção 2 do `Arcano_revisao.md` ("O que a feitiçaria é") virou a seção "O que a feitiçaria é" de `src/pages/arcano.astro`, antes de "Os muitos nomes": a Proeza vem de dentro e o Arcano de fora; a Centelha sozinha é ferramenta e o conhecimento faz o fogo; grimório é tesouro (o XP paga o treino, não o acesso); o mesmo efeito por caminhos diferentes. Sem lore, sem número. O item dizia "seções 2 a 4", e as seções 3 e 4 já estavam no site (`src/pages/artes/efeitos.astro`, `src/pages/artes/regras.astro` e `regras.json` `arcano.resistencia.armadura`).
+  Histórico: As seções 2 a 4 do `Arcano_revisao.md`
   (o que a feitiçaria é) ainda não viraram prosa no site.
 - [x] **A11 · [DECIDIR] Duas partes, dois estados** (achado na auditoria de memória de 08/09: fechar isto
   como um item só escondia uma condição futura dentro do "fechado", a forma que o `CATALOGO.md` da
@@ -70,7 +71,7 @@ Detalhe em `Arcano_revisao.md` §10. O que já está fechado está no site (`/ar
   25 cm · 50 cm · 1 m · 1,5 m · 2 m), a tabela de **estado da matéria** (sólido metade, granular
   normal, líquido normal, fenômeno dobro, gás oito vezes), o teste de que o Volume cabe embaixo da
   Área do mesmo grau, e o corte entre **corpo** (Volume) e **jurisdição** (Área).
-- [ ] **A14 · [FAZER] Revisar os textos de Regras das Artes** (`/artes/regras`, capítulo XV). O
+- [ ] **A14 · [ADIADO: a recalibração das Artes (A34) mexe nos mesmos blocos] Revisar os textos de Regras das Artes** **Triagem de 12/12/2026 (D-565):** A passada de edição de `/artes/regras` espera a recalibração das Artes, que reescreve os mesmos blocos. (`/artes/regras`, capítulo XV). O
   capítulo cresceu por acréscimo em várias conversas seguidas (grau 0, as três travas do improviso,
   Área ou Volume, estado da matéria) e precisa de uma passada de edição: ordem das seções, o que
   ficou repetido e o que ficou sem explicação de por quê.

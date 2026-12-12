@@ -30,7 +30,8 @@ está no ar, e `Arremesso_Regra.md` é a **proposta nova**, em três regimes. A 
   mesmo e o baralho chega a **22% do alcance**, não aos 50% que o ÷2 promete. Fica em ÷2 por
   simplicidade; se incomodar em mesa, o conserto é uma tecla.
   **Adiado na rodada 96 (23/09/2026), por proposta do humano:** refinamento que ninguém sentiu falta em mesa; o próprio item diz que o conserto é uma tecla, se incomodar.
-- [ ] **H5 · [FAZER] O Arco de Guerra não existe no catálogo.** Levantado em 24/09/2026, na
+- [x] **~~H5 · [FAZER] O Arco de Guerra não existe no catálogo.~~ FECHADA em 12/12/2026 (D-565):** O Arco de Guerra não existe no site: a D-075 fixou os três arcos (Curto, Longo e Composto) e `armas.json` não tem outro. A linha só sobrevive em `Arremesso.md` (tabela de Força e alcance dos arcos), documento de trabalho anterior à D-075, que não é livro e não foi editado.
+  Histórico: Levantado em 24/09/2026, na
   revisão econômica (achado do Comerciante). A tabela de Força e alcance dos arcos em
   `Arremesso.md:251-256` tem a linha "Arco de Guerra" (Força 6, livre 100 m), e o `armas.json` não
   tem essa arma. Decidir se ela entra no catálogo ou sai do texto.
