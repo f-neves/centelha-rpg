@@ -199,7 +199,9 @@ Contra a Vesna, só carisma natural, sem gesto nenhum, por intervalos:
 
 | jornada | cortesão | mediano | inepto | bruto |
 |---|---:|---:|---:|---:|
-| Neutro → +2 Apreço | 4 | 10 | 22 | 34 |
+| Neutro → +2 Apreço | 4 | 15 | 27 | 39 |
+
+(Corrigida em 12/12/2026, E4: a linha dizia 4 / 10 / 22 / 34, contada com o termo caindo 1 por passo dentro do Neutro. No capítulo o termo é por nível e vale zero no Neutro: os três primeiros passos saem com o termo em 0 e o quarto, já em +1, com o termo em −1. Mediano: 4 + 4 + 4 + 3 = 15; inepto: 7 + 7 + 7 + 6 = 27; bruto: 10 + 10 + 10 + 9 = 39; cortesão: 1 + 1 + 1 + 1 = 4. A linha "Nêmesis → Neutro" já estava certa.)
 | Nêmesis → Neutro | 27 | 45 | 63 | 81 |
 
 Com gestos +4 o bruto cai de 81 para 25 na reconquista, pagando 224 moedas contra 39 se usar só

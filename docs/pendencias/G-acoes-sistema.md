@@ -138,7 +138,7 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   venenos** com preço e legalidade, a **doença como enredo** de campanha em vez de jogada por
   personagem, e **frio e calor mágicos**, que é decidir se o gelo de uma Arte causa dano ou
   Severidade.
-- [ ] **G11 · [FAZER] `regras.json → acoes`.** O capítulo já está no site, mas as tabelas dele
+- [ ] **G11 · [FRENTE RUST: função nova de tela, D-518] `regras.json → acoes`.** **Triagem de 12/12/2026 (D-565):** Ler `regras.json` `acoes` no motor e na ficha é função nova de tela, não defeito; fica para a frente Rust. O capítulo já está no site, mas as tabelas dele
   são texto: nada disso é lido pelo motor nem aparece na ficha. Os melhores candidatos são a
   tabela de dano por queda, o Desgaste e os cinco números das peças do ofício, que destravariam
   o ajuste de peça na ficha deixar de ser um campo livre.
@@ -155,7 +155,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   - **Sugestão do Comerciante, não aprovada (registrada na rodada 114, texto dele sem alteração):**
     > Na renda de ofício, a segunda Habilidade entra como bônus fixo, só uma. Firula não conta.
     > Proeza conta como bônus na média. Número a definir junto com D8.
-- [ ] **G16 · [FAZER] Alcance da regra da maior e da menor.** Levantado em 24/09/2026.
+- [x] **~~G16 · [FAZER] Alcance da regra da maior e da menor.~~ FECHADA em 12/12/2026 (D-565):** Uma só regra nos três textos: a secundária só entra quando a ação a nomeia. `habilidades-secundarias.md` passa de "Quando as duas cabem na mesma ação" para "Quando a ação nomeia a secundária"; `acoes-e-sistema.md` já dizia "só vale para a secundária que a ação nomear". O `Acoes_Sistema.md` é rascunho e não foi editado.
+  Histórico: Levantado em 24/09/2026.
   `acoes-e-sistema.md:195` restringe à "secundária que a ação nomear"; `habilidades-secundarias.md:15`
   formula sem a trava ("Quando as duas cabem na mesma ação"). E o documento de regra diz "que a
   ficha nomear" (`Acoes_Sistema.md:590`). Decidir o alcance e alinhar os três textos.
@@ -220,7 +221,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   produzido em seis dias, resultado de uma Longa de intervalo semana, ou capacidade abstrata. Os
   casos de trabalho parcial (meia semana, trabalho entre aventuras, dias perdidos) dependem disso.
   Fechado em 26/11/2026 (varredura): `acoes-oficio-e-mundo.md:232` ("É uma Longa de intervalo semana, sem jogada, e o que ela produz é dinheiro"), `:273` (entra o Livre), `:283` (6 jornadas em 8 dias, renda proporcional aos dias); B-010; G63 (Falta de `:206` cumprida em `:232-283`); B-011 (jornada por ofício, `:155`)
-- [ ] **G23 · [FAZER] Duas espadas no mesmo documento.** Levantado em 24/09/2026. O exemplo da
+- [x] **~~G23 · [FAZER] Duas espadas no mesmo documento.~~ FECHADA em 12/12/2026 (D-565):** O livro já está alinhado ao §7: espada Comum, Dificuldade 7, Acúmulo 22, 11 dias para o oficial (`acoes-oficio-e-mundo.md`), e a escada de intervalos de `acoes-e-sistema.md` já não põe a espada na Semana (D-505). O resíduo (Acúmulo 10 e "3,5 por dado") está só no rascunho `Acoes_Sistema.md`, que não é livro e não foi editado. O exemplo "espada fina, Dificuldade 12, Acúmulo 30, semanal" de `coracao-do-sistema.md` é só ilustração da jogada Longa, de uma peça fina, e não a espada Comum do catálogo.
+  Histórico: Levantado em 24/09/2026. O exemplo da
   Longa no §3.3 (`Acoes_Sistema.md:160-163`) diz "Forjar uma espada: Dificuldade 7, Acúmulo 10,
   intervalo de uma semana". O §7 dá à espada Comum Acúmulo 22 (Montagem 12 + Peça 10) e intervalo
   dia (`Acoes_Sistema.md:1138-1144`, `:1257`; capítulo `acoes-oficio-e-mundo.md:93`, `:160`). A
@@ -335,7 +337,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   `src/data/armas.json`) e, pela proposta, da mesma linha de fabricação. A linha em que o machado
   cai ainda é a G27 ("Faca, machado, ponta de lança", `acoes-oficio-e-mundo.md:157`, ou "Espada,
   machado de guerra, arma marcial", `:160`).
-- [ ] **G40 · [FAZER] Preços provisórios de baixa confiança, sem linha de fabricação.** Levantado
+- [x] **~~G40 · [FAZER] Preços provisórios de baixa confiança, sem linha de fabricação.~~ FECHADA em 12/12/2026 (D-565):** A Funda (10 pc), o Bumerangue de retorno (30 pc) e a Rede (30 pc) ficam como preço de catálogo, sem linha de fabricação, pelo critério da D-413 (as bestas). A frase está no aviso "Provisório" de `custo-qualidade-e-equipamento.md`. Os Dardos já tinham saído (D-076) e a Plumbata ficou em 35 pc (D-085). Nenhum número muda.
+  Histórico: Levantado
   em 24/09/2026, na revisão econômica, proposta de preços das Fases 1 a 3. Dardos (5 pc cada, 5 vezes
   a flecha), Funda (1 pp, cerca de uma corda de 15 m), Bumerangue (3 pp, abaixo do Bastão) e Rede
   (3 pp, cerca de três cordas de 15 m, com a unidade de venda pendente) entraram com preço por

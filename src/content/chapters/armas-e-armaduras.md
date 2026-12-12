@@ -73,6 +73,9 @@ O que a arma vira além da Pesada (Velocidade, Preparo, Acerto) continua com o M
 - **Projétil rápido**: só Esquiva ou escudo hábil defendem (ver [Combate](/regras/combate), Projéteis rápidos).
 - **Bloqueável**: projétil rápido lançado à mão, que por isso também se bloqueia com a arma, além da Esquiva e do escudo hábil. Só a Plumbata.
 - **Prende**: um acerto deixa o alvo **Preso** até escapar. Preso, ele não se desloca, mas age (ver Manobras em [Combate](/regras/combate)). Para escapar, a jogada é Força + Atletismo contra o total do lançamento. Cada tentativa gasta a ação. A Rede não causa dano. A Boleadeira causa o dano pequeno da tabela.
+- **Distância**: a classe do tiro, a dos arcos e das bestas (ver a tabela de armas de Distância, com a Efetiva no lugar da Defesa).
+- **Recarga**: a arma que só se recarrega parada, como a Besta (ver "recarga parada" na tabela das armas de Distância).
+- **Caro**: preço alto, sem efeito de jogo. É só o Arco Composto.
 
 ## Armas de Exemplo
 

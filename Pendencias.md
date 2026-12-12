@@ -47,24 +47,24 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 9 | 0 | 31 | 3 | 5 | 1 | 0 | 0 | 0 |
-| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 22 | 1 | 22 | 2 | 16 | 2 | 0 | 1 | 2 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 8 | 0 | 32 | 3 | 3 | 1 | 0 | 0 | 1 |
+| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 21 | 1 | 23 | 2 | 11 | 2 | 0 | 1 | 6 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 7 | 0 | 21 | 1 | 0 | 0 | 0 | 0 | 6 |
-| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 3 | 0 | 11 | 1 | 2 | 0 | 0 | 0 | 0 |
+| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 1 | 0 | 13 | 1 | 0 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 26 | 1 | 62 | 5 | 18 | 0 | 0 | 0 | 4 |
-| H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 3 | 0 | 4 | 1 | 1 | 0 | 0 | 0 | 1 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 23 | 1 | 65 | 5 | 14 | 0 | 0 | 1 | 4 |
+| H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 2 | 0 | 5 | 1 | 0 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
-| J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 11 | 0 | 12 | 1 | 6 | 1 | 1 | 1 | 1 |
-| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 16 | 1 | 33 | 6 | 9 | 1 | 0 | 0 | 1 |
+| J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 11 | 0 | 12 | 1 | 5 | 1 | 1 | 2 | 1 |
+| K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 15 | 1 | 34 | 6 | 7 | 1 | 0 | 0 | 2 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **486** | **204** | **5** | **277** | **21** | **118** | **12** | **6** | **28** | **24** |
+| | **Total** | | **486** | **195** | **5** | **286** | **21** | **101** | **12** | **6** | **30** | **30** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
-**Frente Rust (T53, D-423):** 85 itens abertos ou parciais levam `[FRENTE RUST]` (B 2, G 2, H 1, I 11, J 2, K 6, L 16, N 45). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
+**Frente Rust (T53, D-423):** 87 itens abertos ou parciais levam `[FRENTE RUST]` (B 2, G 3, H 1, I 11, J 3, K 6, L 16, N 45). Seguem abertos e contados acima; saem da fila de trabalho do site atual.
 
 **O que a contagem esconde, e o gerador acusa sem consertar:**
 
@@ -282,35 +282,33 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A36 | aberto | DECIDIR | A ficha não tem a opção de fonte do elemento no cálculo do Mana. |
 | A7 | aberto | AUTOR | Treze Efeitos elementais ainda sem número |
 | A8 | aberto | FAZER | Revisar em mesa a primeira leva |
-| A10 | aberto | FAZER | Abertura do capítulo para iniciante. |
-| A14 | aberto | FAZER | Revisar os textos de Regras das Artes |
+| A14 | aberto, ADIADO |  | Revisar os textos de Regras das Artes |
 | A30 | aberto | DECIDIR | Cura, Acerto Arcano e Energia Espiritual: comparar por pacote na etapa das Artes. |
 | A31 | aberto | DECIDIR | Energia/Mana fora da Reforma da Centelha, avaliar com as Artes. |
 | A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
 
-Fechados (31): A1, A2, A3, A4, A5, A37, A6, A9, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A19, A20, A16, A28, A29, A32, A35, A38, A39.
+Fechados (32): A1, A2, A3, A4, A5, A37, A6, A9, A10, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A19, A20, A16, A28, A29, A32, A35, A38, A39.
 
 ### B · Bestiário
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
 | B4 | aberto | DECIDIR | Nada causa dano `sagrado` nem `profano`. |
-| B9 | aberto | FAZER | Onde a criatura editada mora. |
-| B14 | aberto | FAZER | Recalibrar nível de desafio e Centelha das criaturas, e revisar as fichas do bestiário. |
-| B16 | aberto | FAZER | Tipos de dano fora do vocabulário fechado (ácido, e possivelmente outros). |
-| B17 | aberto | FAZER | Descrições faltando (item 4 inteiro) + 38 criaturas com Arte ainda para reverter a poder natural, sem nota … |
-| B18 | aberto | FAZER | Fila da B14: medir o bando por N, com a Regra de Horda a partir de 8. |
+| B9 | aberto, ADIADO |  | `ehAdmin()` não é segurança. |
+| B14 | aberto, ADIADO |  | Recalibrar nível de desafio e Centelha das criaturas, e revisar as fichas do bestiário. |
+| B17 | aberto | FAZER | Poderes "sem regra ainda" nas fichas (a premissa antiga, 86 descrições e 38 Artes a reverter, ficou obsoleta). |
+| B18 | aberto, ADIADO |  | Fila da B14: medir o bando por N, com a Regra de Horda a partir de 8. |
 | B20 | aberto | FAZER | Bestiário novo: refazer as fichas pelas descrições da ficha humana, começando pelos animais. |
 | B22 | aberto, ADIADO | ESPERA: | Os planos: aguarda o lore (R42, D-321). |
-| B24 | aberto | FAZER | Catálogo de armas: as que as fichas usam por equivalência (itens 014, 016, 017, 019, 020 e 021; D-344). |
+| B24 | aberto, ADIADO |  | Catálogo de armas: as que as fichas usam por equivalência (itens 014, 016, 017, 019, 020 e 021; D-344). |
 | B26 | aberto, ADIADO | FAZER | Armas improvisadas: uma seção no livro que ensine o Mestre a calcular o dano de objetos que não são armas … |
 | B29 | aberto, FRENTE RUST | FAZER | A Mesa e o Grid seguem com a imagem antiga do bestiário (resposta 067, 25/11/2026). |
 | B30 | aberto | DECIDIR | Os losangos de Ameaça têm contraste baixo sobre a aquarela (conjunto real das imagens do bestiário). |
 | B31 | aberto | FAZER | O fluxo "o Arquiteto propõe, o autor aprova" do editor antigo de criaturas não foi portado para o editor novo … |
 | B32 | aberto | FAZER | Fichas da T4 (D-377) não aplicadas: trol, vampiro, planetar, solar. |
 | B33 | parcial | AUTOR-REGRA | Sete imagens de elemental sem ficha. |
-| B35 | aberto | FAZER | `cao-de-guerra-nessiano` sem imagem; `ninfa_verde-mar_pantano.png` fora de 3:2. |
+| B35 | aberto | FAZER | `cao-de-guerra-nessiano` sem imagem (é da Ilustradora); a ninfa já foi refeita. |
 | B37 | aberto | BESTIARIO | A lupa do visor pode ficar fora da tela depois do Esc, quando a página mudou de altura. |
 | B38 | aberto | FAZER | O Desafio das sete fichas que baixaram a Integridade (T115, D-480, 04/12/2026). |
 | B40 | aberto | FAZER | Os sete elementais interpolados: teste de ordem, Desafio, poderes ao tamanho, imagens e o Grande da Terra … |
@@ -319,7 +317,7 @@ Fechados (31): A1, A2, A3, A4, A5, A37, A6, A9, A11, A12, A13, A24, A25, A15, A1
 | B43 | aberto | FAZER | Os poderes "sem regra ainda" do íncubo e do sereiano (lotes 45 e 46, 09/12/2026). |
 | B44 | aberto | FAZER | Os valores de Voo das fichas do Bestiário agora que a Habilidade Voo existe (T171, Q9 e Q10, 09/12/2026). |
 
-Fechados (22): B12, B1, B1b, B5, B6, B2, B3, B7, B8, B10, B11, B13, B15, B19, B21, B23, B25, B27, B28, B34, B36, B39.
+Fechados (23): B12, B1, B1b, B5, B6, B2, B3, B7, B8, B10, B11, B13, B15, B16, B19, B21, B23, B25, B27, B28, B34, B36, B39.
 
 ### C · Trilhas de Feitiçaria
 
@@ -348,11 +346,9 @@ Fechados (21): D1, D2, D4, D5, D7, D8, D9, D10, D11, D12, D13, D16, D17, D18, D2
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
-| E2 | aberto | FAZER | Portar `Ataques_Mentais.md` ao site. |
-| E4 | aberto | FAZER | A jornada "Neutro → +2 Apreço" do ritmo da régua não se reconstrói pela fórmula. |
 | E13 | aberto | DECIDIR | O nível de vida do alvo nas fichas de NPC (T111, D-470, 03/12/2026; prompt 235: ficou com o autor). |
 
-Fechados (11): E1, E3, E8, E5, E6, E7, E9, E10, E11, E12, E14.
+Fechados (13): E1, E2, E3, E4, E8, E5, E6, E7, E9, E10, E11, E12, E14.
 
 ### F · Lore
 
@@ -373,14 +369,11 @@ Fechados (3): F3, F9, F10.
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
 | G2 | aberto, ADIADO | DECIDIR | Reequilibrar a Especialidade. |
-| G11 | aberto | FAZER | `regras.json → acoes`. |
+| G11 | aberto, FRENTE RUST |  | `regras.json → acoes`. |
 | G15 | aberto | FAZER | Como o bônus fixo de Proeza entra na Longa. |
-| G16 | aberto | FAZER | Alcance da regra da maior e da menor. |
-| G23 | aberto | FAZER | Duas espadas no mesmo documento. |
 | G25 | aberto | FAZER | Peça de mais de um ofício. |
 | G26 | aberto | FAZER | O que é "arma marcial". |
 | G31 | aberto | FAZER | A cerca é obra? |
-| G40 | aberto | FAZER | Preços provisórios de baixa confiança, sem linha de fabricação. |
 | G47 | aberto | FAZER | A2 · Equipamento de aventura pela tabela de mercadorias. |
 | G48 | aberto | FAZER | A4 · Moeda e metais. |
 | G53 | aberto | FAZER | B6 · Recursos por faixas. |
@@ -400,17 +393,16 @@ Fechados (3): F3, F9, F10.
 | G83 | aberto | DECIDIR | O Scutum chega a +5 contra flecha com −3, perto do Pavês (T107) (04/12/2026, prompt 235). |
 | G85 | parcial | DECIDIR | Venenos: as doses por caçada e o custo do basilisco são provisórios; a ficha do basilisco não tem hálito … |
 
-Fechados (62): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G17, G18, G19, G20, G21, G22, G24, G27, G28, G29, G30, G32, G33, G34, G35, G36, G37, G38, G39, G41, G42, G43, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79, G80, G81, G84.
+Fechados (65): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G16, G17, G18, G19, G20, G21, G22, G23, G24, G27, G28, G29, G30, G32, G33, G34, G35, G36, G37, G38, G39, G40, G41, G42, G43, G44, G45, G46, G49, G50, G51, G52, G54, G55, G56, G57, G58, G59, G60, G62, G63, G65, G67, G70, G72, G75, G77, G79, G80, G81, G84.
 
 ### H · Arremesso
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
 | H4 | aberto, ADIADO | DECIDIR | O degrau de baixo do fator de forma: ÷2 ou ÷3? |
-| H5 | aberto | FAZER | O Arco de Guerra não existe no catálogo. |
 | H7 | aberto, FRENTE RUST | DECIDIR | A bancada de calibração não modela alcance. |
 
-Fechados (4): H1, H2, H3, H6.
+Fechados (5): H1, H2, H3, H5, H6.
 
 ### I · Mesa virtual · tempo real
 
@@ -444,7 +436,7 @@ Fechados (4): I5, I7, I9, I13.
 | J18 | aberto | FAZER | O seed `supabase/migracao-42.sql` ainda grava a tag "projétil veloz" nas armas (RT-045, T13, 25/11/2026). |
 | J20 | aberto | AUTOR-REGRA | Os apelidos do glossário que ainda ligam ao verbete errado (T119, D-484, 04/12/2026). |
 | J21 | aberto | FAZER | Rodar a migração 43: o jogador deixa de escrever em peça alheia o que não precisa (segurança, 08/12/2026). |
-| J22 | aberto | FAZER | O que a parte 2 do lote do livro deixou de fora (D-551, D-553, 11/12/2026). |
+| J22 | aberto, FRENTE RUST |  | O que a parte 2 do lote do livro deixou de fora (D-551, D-553, 11/12/2026). |
 
 Fechados (12): J1, J9, J11, J12, J14, J15, J16, J17, J19, J10, J4, J5.
 
@@ -459,10 +451,9 @@ Fechados (12): J1, J9, J11, J12, J14, J15, J16, J17, J19, J10, J4, J5.
 | K30 | aberto, FRENTE RUST | FAZER | A CAIXA QUE ABRE NO TICK EM QUE A ARTE SAI |
 | K40 | aberto, FRENTE RUST | FAZER | Armas versáteis nos dados e no site em Rust (T47, 01/12/2026). |
 | K41 | aberto | AUTOR-REGRA | O custo da forma de duas mãos das armas versáteis (T47). |
-| K42 | aberto | FAZER | A espada longa: o livro diz duas mãos, a ficha e o catálogo dizem uma (T47). |
+| K42 | aberto, ADIADO | DIVERGÊNCIA CONHECIDA | A espada longa: o livro diz duas mãos, a ficha e o catálogo dizem uma (T47). |
 | K5 | parcial, FRENTE RUST | FAZER | A implementação: os DOIS sistemas. |
 | K31 | aberto, FRENTE RUST | FAZER | O Grid anda a Corrida só na primeira fase: a regra publicada tem duas, e o código aplica metade. |
-| K32 | aberto | FAZER | Tags de arma sem definição. |
 | K35 | aberto | DECIDIR | `lib-tempo.mjs` continua na régua antiga de Centelha |
 | K36 | aberto, FRENTE RUST | FAZER | Dano fenômeno (armadura não absorve, só Centelha) nas fichas de criatura: o campo existe, falta o Grid ler. |
 | K37 | aberto, FRENTE RUST | FAZER | `defesaPerdida` só soma o ataque RECEBIDO; `combate.md:405` cobra também o FEITO. |
@@ -470,7 +461,7 @@ Fechados (12): J1, J9, J11, J12, J14, J15, J16, J17, J19, J10, J4, J5.
 | K44 | aberto | DECIDIR | O Interpor sem teste e sem escudo é forte (T92) (04/12/2026, prompt 235). |
 | K46 | aberto | DECIDIR | O espelho somado ao teste do golpe no Preparo pesa contra conjurador cercado (T89 e T62) (04/12/2026, prompt … |
 
-Fechados (33): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K33, K34, K36, K43, K45, K47, K48, K49.
+Fechados (34): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18, K21, K22, K23, K26, K27, K28, K25, K12, K13, K14, K32, K33, K34, K36, K43, K45, K47, K48, K49.
 
 ### L · Simulação em massa e as oito regras novas do Simultâneo
 

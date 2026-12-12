@@ -68,7 +68,8 @@ limitações conhecidas, que são as três de baixo.
   três. Encosta em **A9** (como uma criatura carrega Efeito Especial no stat block): não vale
   desenhar a UI das artes antes de A9 dizer o formato.
   Duplicado de B9 (varredura de 26/11/2026): A dependência que ele cita (A9, o formato do Efeito Especial) está fechada (D-274, `poderes-das-criaturas.md:12`; ver `itens-A.md` A9). O resíduo é o modal em si: fica a B9
-- [ ] **B9 · [FAZER] Onde a criatura editada mora.** O site é estático: o modal guarda a edição no
+- [ ] **B9 · [ADIADO: banco, o ponto 2 só vale se a edição escrever no Supabase] `ehAdmin()` não é segurança.** **Triagem de 12/12/2026 (D-565):** O ponto 1 está resolvido: a fonte única das criaturas é `src/data/bestiario`, editada pelo editor B3, e `src/data/inimigos-custom.json` está vazio. Resta o ponto 2: o portão `ehAdmin()` é de interface, não de segurança; basta enquanto o dado é estático e deixa de bastar no dia em que a edição escrever no Supabase.
+  Histórico: O site é estático: o modal guarda a edição no
   `localStorage` do navegador e oferece o bloco pronto para colar no `inimigos-custom.json`, que é
   o único caminho que entra no build. Duas pontas soltas nisso. A primeira: **editar criatura do
   livro não tem para onde ir**, porque o `inimigos.json` é gerado, e a correção teria de voltar à
@@ -111,8 +112,8 @@ limitações conhecidas, que são as três de baixo.
   total rolado, outra somada de novo por `flatDeExpr`. Não corrigido ainda; a Executora contornou
   no teste novo usando um pool com dado de verdade (`3d6+21`) em vez de reproduzir o caso "0d6".
   **Fechado na revisão da rodada 94 (23/09/2026), com prova:** `888a196` (22/09/2026), "roladaManual dobrava o bonus fixo de qualquer golpe com o bolo em zero dado", com asserção em `scripts/test-rolada-manual.mjs`.
-- [ ] **B14 · [FAZER] Recalibrar nível de desafio e Centelha das criaturas, e revisar as fichas do
-  bestiário.** **Desde 10/10/2026, a revisão das fichas segue a B20 (o bestiário novo, D-095 a D-103).** Registrado em 26/09/2026, na rodada 115, a partir da proposta do autor, que segue
+- [ ] **B14 · [ADIADO: grande, da Bestiarista com a bancada, junto da B20] Recalibrar nível de desafio e Centelha das criaturas, e revisar as fichas do
+  bestiário.** **Triagem de 12/12/2026 (D-565):** A recalibração do desafio e da Centelha das criaturas é trabalho da Bestiarista com a bancada, em cima das fichas refeitas pela B20. **Desde 10/10/2026, a revisão das fichas segue a B20 (o bestiário novo, D-095 a D-103).** Registrado em 26/09/2026, na rodada 115, a partir da proposta do autor, que segue
   abaixo como ele escreveu. **Achado, e não decisão:** no dado vivo, o desafio é o campo `ameaca` de
   `src/data/inimigos.json`, de 1 a 6 nas 309 criaturas; a `centelha` vai de 0 a 10 (só a
   `mon-tarrasque` está em 10). O fator da recompensa de caça é `REC_FATOR` em
@@ -186,8 +187,9 @@ limitações conhecidas, que são as três de baixo.
   `bestia-editor.ts`) que usa a melhor perícia social presente (Oratória/Manha/Persuasão/
   Liderança/Política) em vez de zerar, então Defesa Social também não sai capada por omissão na
   maioria dos casos. Não há lacuna de dado a preencher aqui; fechado.
-- [ ] **B16 · [FAZER] [MESTRE: frase proposta em varredura-26-11/mestre.md; só a primeira, a da adamantina; a segunda, "imunidade a magia é a Resistência", vai proposta para corte] Tipos de dano fora do vocabulário fechado (ácido, e possivelmente
-  outros).** Registrado em 29/09/2026, B14 Fase 4, processando o Pudim Negro: a nota dos
+- [x] **~~B16 · [FAZER] [MESTRE: frase proposta em varredura-26-11/mestre.md; só a primeira, a da adamantina; a segunda, "imunidade a magia é a Resistência", vai proposta para corte] Tipos de dano fora do vocabulário fechado (ácido, e possivelmente
+  outros).~~ FECHADA em 12/12/2026 (D-565):** O que cabia está feito: o ácido entrou no vocabulário (`elementos-vocab.json`, D-191); a prata, o ferro frio e a arma abençoada passam pela Resistência que depende da arma (B5, D-564, `poderes-das-criaturas.md`); a "adamantina do golem" não existe em ficha nenhuma (só a Técnica `pele-adamantina`); a segunda frase proposta, imunidade a magia, foi cortada com razão, porque a imunidade a magia é a Resistência à magia do mesmo capítulo.
+  Histórico: Registrado em 29/09/2026, B14 Fase 4, processando o Pudim Negro: a nota dos
   graves diz "dano principal passa a ser ácido", e "ácido" não está no vocabulário de
   `fraquezas`/`resistencias`/`imunidades` (`elementos-vocab.json`) nem é um dos três tipos
   físicos (`corte`/`perfuracao`/`impacto`) que o `tipoDano` de um ataque aceita hoje. Não
@@ -204,8 +206,8 @@ limitações conhecidas, que são as três de baixo.
   casos) em vez de forçar uma palavra errada.
   - **Adiada pelo autor em 03/10/2026** (rodada de pendências de 03/10/2026, Bloco K): o vocabulário de resistências fica
     para depois.
-- [ ] **B17 · [FAZER] Descrições faltando (item 4 inteiro) + 38 criaturas com Arte
-  ainda para reverter a poder natural, sem nota dos graves.** Registrado em 29/09/2026,
+- [ ] **B17 · [FAZER] Poderes "sem regra ainda" nas fichas (a premissa antiga, 86 descrições e 38 Artes a reverter, ficou obsoleta).** **Triagem de 12/12/2026 (D-565):** As 38 criaturas citadas não têm `artes` gravada (só Cultista, Feiticeiro Menor e Mago de Batalha têm `arte`), e a ficha nova usa habilidades especiais, não descrição por poder. O que resta: 73 habilidades com `classe: "sem regra ainda"`, em 61 fichas de `src/data/bestiario` (não se limitam ao íncubo e ao sereiano da B43, que são 3 delas). Contagem de 12/12/2026 por leitura dos JSON.
+  Histórico: Registrado em 29/09/2026,
   B14 Fase 4, item 3/4/8; **unificado em 29/09/2026** por decisão do autor (as duas
   pendências eram separadas antes e viraram uma só). Cobre:
   - **86 poderes naturais sem `descricao`** (contagem em 29/09/2026, depois de fechar os
@@ -230,7 +232,7 @@ limitações conhecidas, que são as três de baixo.
   descrição de cada poder das 38 criaturas, e as descrições que faltam nas fichas já
   revertidas; a aplicação inteira vira uma rodada própria, fora desta Fase 4. A Fase 5
   não depende disso: lê os campos mecânicos, que já estão completos.
-- [ ] **B18 · [FAZER] Fila da B14: medir o bando por N, com a Regra de Horda a partir de 8.**
+- [ ] **B18 · [ADIADO: grande, da Bestiarista com a bancada, fila da B14] Fila da B14: medir o bando por N, com a Regra de Horda a partir de 8.** **Triagem de 12/12/2026 (D-565):** A medição do bando por N é fila da B14 e depende da bancada.
   Registrado em 01/10/2026, Adendo 3 do fechamento da economia
   (`docs/simulacao/caixa/fechamento-economia-reforma-despacho.md`, item 2c), só anotado: medir fica
   para a B14, sem decidir nada. A recompensa de caça usa hoje "+1/2 desafio a cada dobra dos
@@ -316,7 +318,7 @@ limitações conhecidas, que são as três de baixo.
     velocidade não muda; mexe em `src/content/chapters/racas.md` e em `src/lib/ficha-engine.ts`
     (`pesoMaximoErguido`). Não toca no Grid.
   - **Quadro de Regras de Criaturas (D-118), só a lista; o texto entra numa rodada futura:** o quadrúpede ergue com
-    a boca só uma fração da Força (Mestre), e o peso da ficha é a capacidade de carga; secundárias exclusivas por
+    a boca só uma fração da Força (Mestre), e a ficha traz dois números, a Carga e o Peso erguido (D-160); secundárias exclusivas por
     anatomia ou raça (Corrida, Musculatura, Voo depois); o agarrar pelo porte (anotado, sem regra); o piso de 1 m
     por Tick para bichos muito lentos (Mestre); o bônus de PV por criatura, com justificativa, numa linha à parte na
     ficha (D-135, que substituiu o PV por massa das D-125 e D-129); a arrancada curta do bote do crocodilo, do
@@ -434,6 +436,7 @@ limitações conhecidas, que são as três de baixo.
     feitas dentro desta frente quando ela chegar a essas criaturas.
   - **Leitura de apoio, fora do repositório:** `../tmp/arquiteto/bestiario/diagnostico.md`,
     `animais-centelha-0.md` e `inventario.md` (o esquema proposto e as descrições da ficha humana com linha).
+  - **Resíduo 2 feito em 12/12/2026 (D-565):** o quadro de Regras de Criaturas entrou em `src/content/chapters/poderes-das-criaturas.md`, na seção "O corpo da criatura": o quadrúpede ergue com a boca só uma fração da Força (o Mestre decide) e a ficha traz dois números, a Carga (o que leva andando) e o Peso erguido (o que arrasta, empurra ou vira), pela D-160, que substituiu em parte a D-118; as secundárias exclusivas por anatomia (Corrida dos quadrúpedes, Musculatura da espécie ou do tipo de corpo); o piso de 1 m por Tick para o bicho muito lento, ao Mestre; a arrancada do bote do crocodilo, ao Mestre. O PV por massa (D-125) foi substituído pela D-135 e não entra. Falta o resíduo 1, o nado (ramo `nado-1212`, D-569).
 
 - [x] ~~**B21 · [FAZER] Regeneração N: a regra sai da bancada (R46, D-325).**~~ Registrado em 05/11/2026. Diretriz do autor:
   a regeneração natural é muito lenta, a ponto de não pesar no combate rápido, salvo nos níveis muito altos; as propostas de
@@ -450,7 +453,8 @@ limitações conhecidas, que são as três de baixo.
   parar criaturas grandes. O autor confirmou que o fator é o mesmo nos dois lados (quem atropela e quem quer Parar).
   - **08/11/2026, decidido pelo autor (A1, D-370):** 2 × Centelha, nos dois lados, como exceção escrita à regra do Atributo puro. A bancada mediu com conta de dado exata (`../tmp/bancada/atropelar-prep.md` e `atropelar-tabelaB.md`): com a Centelha inteira, nem C12 passa de 38% para um Médio de Força 6 parar um elefante; com 2 × Centelha, C8 dá 69%. O texto do livro foi trocado em `combate.md` (*Atropelar e Pisoteio*).
 
-- [ ] **B24 · [FAZER] Catálogo de armas: as que as fichas usam por equivalência (itens 014, 016, 017, 019, 020 e 021; D-344).**
+- [ ] **B24 · [ADIADO: preço de Florete, Tridente e Forcado, na revisão econômica (D-360, Comerciante)] Catálogo de armas: as que as fichas usam por equivalência (itens 014, 016, 017, 019, 020 e 021; D-344).** **Triagem de 12/12/2026 (D-565):** O catálogo está feito: Tridente, Florete, Forcado, Besta Média, Glaive e a rocha arremessada entraram, e as fichas passaram a usá-los (lote `r-listas-07-11`). Falta só o preço de Florete, Tridente e Forcado, que a D-360 mandou para a revisão econômica.
+  Histórico:
   Registrado em 05/11/2026. Por ora as fichas usam a equivalência que já têm: tridente como Lança, florete como espada curta, forcado
   como bordão, besta pesada como Média, rocha como arremesso pesado, armas de gigante como variantes de tamanho. O catálogo vai à
   revisão de armas (Comerciante).
@@ -501,7 +505,8 @@ limitações conhecidas, que são as três de baixo.
 - [ ] **B32 · [FAZER] Fichas da T4 (D-377) não aplicadas: trol, vampiro, planetar, solar.** (Achado da varredura de 26/11/2026, que o chamou B-T4.) T4/T4a (D-377): "o tipo sai da linha `fraquezas:` do bloco Elementos e fica só na fraqueza da Regeneração" (`tmp\revisao-textos\bestiario\lista-bestiarista-t4-regeneracao.md`). Conferido de novo em 26/11 nos JSON: `trol.json` (fraquezas: fogo, ácido), `vampiro.json` (fogo, luz, sagrado, prata, sol), `planetar.json` e `solar.json` (profano). Lote da Bestiarista, no próximo lote do bestiário já combinado (098). **Verificação de 12/12/2026 (a do B6):** confirmou a parte do vampiro: `vampiro.json` diz que o dano de sol, prata ou fogo "ignora toda a Absorção do vampiro e é agravado", e o capítulo (`poderes-das-criaturas.md`) diz o contrário, com o registro do lado do capítulo (D-329, D-367, D-377). A correção da ficha é retirar `fogo`, `prata` e `sol` de `elementos.fraquezas` (preservando `luz` e `sagrado`), trocar a última frase de `fisiologia.tracos` por "Feridas de luz do sol, prata ou fogo só fecham com Arte, Cura ou descanso." e regenerar os derivados (a frase antiga também está em `monsters.json`). Não se aplicou no ramo da D-564.
 - [~] **B33 · [AUTOR-REGRA] Sete imagens de elemental sem ficha.** PARCIAL (T113, autor 06/12/2026; D-511): as sete fichas entraram por INTERPOLAÇÃO dos Pequenos, provisórias; o teste de ordem foi feito pela Bestiarista no lote 45 (09/12/2026, D-526) e os números mudaram; falta a medição na bancada (T23) e o vínculo das imagens, que está na B40. (Achado da varredura de 26/11/2026, que o chamou B-CUR1.) `_relatorio.json` da Curadora, `imagens_sem_ficha (ignoradas)`: `elemental-da-agua-grande`, `elemental-da-agua-medio`, `elemental-da-terra-medio`, `elemental-do-ar-grande`, `elemental-do-ar-medio`, `elemental-do-fogo-grande`, `elemental-do-fogo-medio`. Em `src/data/bestiario` só há `elemental-da-agua-pequeno`, `elemental-da-terra-pequeno`, `elemental-da-terra-grande`, `elemental-do-ar-pequeno` e `elemental-do-fogo-pequeno`. Ver AUTOR.
 - [x] **B34 · [FEITO] `iffrit` e `incubo`: imagem com nome sem ficha.** (Achado da varredura de 26/11/2026, que o chamou B-CUR2.) `_relatorio.json`: as duas estão em `imagens_sem_ficha`, mas as fichas existem com outro nome: `iffrit` é a ficha `efreeti` (`efreeti.json`) e `incubo` ganhou ficha própria em 02/12/2026 (`incubo.json`, derivada da súcubo, D-420; a súcubo voltou às 27 imagens dela). Regra do autor de 17/11: "humanoides que podem ser homem ou mulher ganham ao menos uma versão de cada". A Curadora casou o `iffrit` com a `efreeti`; o íncubo deixou de ser versão na ficha da súcubo.
-- [ ] **B35 · [FAZER] `cao-de-guerra-nessiano` sem imagem; `ninfa_verde-mar_pantano.png` fora de 3:2.** (Achado da varredura de 26/11/2026, que o chamou B-CUR3.) `_relatorio.json`: `fichas_sem_imagem` e `principal_ausente` = ["cao-de-guerra-nessiano"] (a ficha `cao-de-guerra-nessiano.json` existe, sem imagem); `fora_de_3x2_precisa_refazer` = ninfa, `ninfa_verde-mar_pantano.png`, 1024x1536 (refazer sem cortar). Do lado da Ilustradora; só registro. Os totais do relatório: 323 criaturas no índice, 576 imagens, 216 fichas com uma só imagem.
+- [ ] **B35 · [FAZER] `cao-de-guerra-nessiano` sem imagem (é da Ilustradora); a ninfa já foi refeita.** **Triagem de 12/12/2026 (D-565):** A ninfa foi refeita (`fora_de_3x2_precisa_refazer` vazio). Seguem sem imagem principal o `cao-de-guerra-nessiano`, a `lamia` (também em `fichas_sem_imagem`) e a `rakshasa` (`principal_ausente`), do lado da Ilustradora. Totais do relatório de 12/12/2026: 324 criaturas no índice, 582 imagens, 216 fichas com uma imagem só.
+  Histórico: (Achado da varredura de 26/11/2026, que o chamou B-CUR3.) `_relatorio.json`: `fichas_sem_imagem` e `principal_ausente` = ["cao-de-guerra-nessiano"] (a ficha `cao-de-guerra-nessiano.json` existe, sem imagem); `fora_de_3x2_precisa_refazer` = ninfa, `ninfa_verde-mar_pantano.png`, 1024x1536 (refazer sem cortar). Do lado da Ilustradora; só registro. Os totais do relatório: 323 criaturas no índice, 576 imagens, 216 fichas com uma só imagem.
 - [x] **~~B36 · [AUTOR-REGRA] Fichas provisórias do íncubo e do sereiano (D-420, 02/12/2026).~~ FECHADA em 09/12/2026 (T162, T163, D-526):** o íncubo foi refeito como criatura própria (lote 45) e o sereiano pelas 49 imagens (lote 46), com o tridente e a besta mantidos (T162) e como PdM do bestiário, capanga, Ameaça 1, Centelha 1 (T163). A raça jogável virou a B42 e os poderes "sem regra ainda" a B43. Texto de antes: As duas fichas novas (`incubo.json` e `sereiano.json`) nascem derivadas: o íncubo da súcubo (mesmos números, texto no masculino) e o sereiano do merfolk, com o corpo e o deslocamento em terra do camponês assustado (o corpo do merfolk tem cauda). O sereiano só tem do autor "humanoides anfíbios de pele azul e barbatana no lugar da orelha" (nome de trabalho); o comportamento dele está "a definir" e o lore é uma frase. Falta: o autor ou a Bestiarista ajustarem números, lore, comportamento, armas e nome, (o `esperado` das duas no fixture, `scripts/fixtures/criaturas-esperado.json`, foi conferido pela Revisora em 03/12/2026 sobre faaad460).
 - [ ] **B37 · [BESTIARIO] A lupa do visor pode ficar fora da tela depois do Esc, quando a página mudou de altura.** Sem trabalho agora: entra num próximo lote do bestiário. Depois do conserto do Esc no visor (merge 7069a666), na medição de geometria da Revisora no site publicado (computador, 1280; rolar ao topo com o visor aberto, Esc, ler a posição 400 ms depois), 2 a 3 de 20 ciclos terminaram com a lupa fora da tela; a posição da lupa na página tinha andado milhares de px enquanto o visor estava aberto (exemplo: 9305 para 14044). No fluxo do clique os mesmos cartões deram 80 de 80 a 250 ms. Não se sabe se existia antes do conserto. Hipótese a conferir: as imagens que carregam tarde (lazy) mudam a altura da página enquanto o visor está aberto. Prova da Revisora: `tmp/revisora/veredito-pub-7069a666.txt`. (Pedido das Regras, 158, 03/12/2026.)
 - [ ] **B38 · [FAZER] [ESPERA: a recalibração do bestiário] O Desafio das sete fichas que baixaram a Integridade (T115, D-480, 04/12/2026).** Diabo Chifrudo, Fênix, Ghaele Azata, Linnorm do Gelo, Linnorm dos Lagos, Unicórnio e Planetar tiveram a Integridade baixada ao teto (a Defesa Mental caiu 1, ou 2 no Linnorm dos Lagos). O Desafio (Ameaça) delas não foi remedido: fica para a recalibração do bestiário.
