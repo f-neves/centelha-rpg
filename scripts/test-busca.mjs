@@ -171,9 +171,42 @@ const jan = M.trechoDe(longa, [50], 50, 5, 5);
 ok(jan.startsWith('… ') && jan.endsWith(' …') && jan.includes('<mark>Kael</mark>') && jan.split(' ').length < 20, 'a janela recorta ao redor do achado, com reticências');
 ok(M.trechoDe(['só', 'isto'], [], 0, 5, 5) === 'só isto', 'sem marcação nem corte, o texto sai como está');
 
+// ------------------------------------------------- o índice do pagefind (J17, segunda metade)
+// A premissa de `filtrarCaixa` é que o `word_count` de cada página indexada é o número de palavras de `content.split(' ')`
+// (é por ela que os `locations` apontam para a palavra certa). Se uma versão nova do pagefind a quebrar, o Aa degrada
+// para neutro sem avisar. Aqui a premissa é conferida no ÍNDICE REAL, em cada fragmento de `dist/pagefind/fragment`,
+// e o `build` roda este arquivo de novo depois do `pagefind --site dist`. Sem `dist/pagefind` (o `validate`, antes do
+// build), só o controle negativo roda.
+import zlib from 'node:zlib';
+/** As URLs cujo `word_count` não é o número de palavras do `content` separado por espaço. */
+const foraDoLugar = (frags) => frags.filter((f) => f.word_count !== String(f.content).split(' ').length).map((f) => f.url);
+// o controle negativo: a mesma conferência acusa o fragmento adulterado, nas duas direções, e deixa passar o certo
+const sintetico = { url: '/x/', content: 'a b c d', word_count: 4 };
+ok(foraDoLugar([sintetico]).length === 0, 'indice: fragmento com word_count igual às palavras passa');
+ok(foraDoLugar([{ ...sintetico, word_count: 5 }]).join() === '/x/', 'indice (controle negativo): word_count MAIOR que as palavras é acusado');
+ok(foraDoLugar([{ ...sintetico, word_count: 3 }]).join() === '/x/', 'indice (controle negativo): word_count MENOR que as palavras é acusado');
+const FRAG = path.join(ROOT, 'dist', 'pagefind', 'fragment');
+let indiceLido = '';
+if (fs.existsSync(FRAG)) {
+  const frags = [];
+  for (const f of fs.readdirSync(FRAG).filter((x) => x.endsWith('.pf_fragment'))) {
+    try {
+      // o fragmento é gzip e, dentro, o prefixo `pagefind_dcd` (12 bytes) e o JSON da página
+      frags.push(JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(FRAG, f))).subarray(12).toString('utf8')));
+    } catch (e) { falhas.push(`indice: o fragmento ${f} não abre como gzip + prefixo de 12 bytes + JSON (o formato do pagefind mudou?): ${e.message}`); }
+  }
+  ok(frags.length > 0, 'indice: há fragmentos em dist/pagefind/fragment');
+  ok(frags.every((f) => typeof f.content === 'string' && Number.isInteger(f.word_count)), 'indice: todo fragmento traz content (texto) e word_count (inteiro)');
+  const ruins = foraDoLugar(frags);
+  ok(ruins.length === 0, `indice: word_count != content.split(' ').length em ${ruins.length} de ${frags.length} páginas: ${ruins.slice(0, 5).join(', ')}`);
+  // o mesmo índice real, com um fragmento adulterado, tem de ser acusado (o controle negativo sobre dado de verdade)
+  if (frags.length) ok(foraDoLugar([{ ...frags[0], word_count: frags[0].word_count + 1 }, ...frags.slice(1)]).length === 1, 'indice (controle negativo): um fragmento real adulterado é acusado');
+  indiceLido = ` · índice real conferido (${frags.length} páginas, word_count = content.split(' '))`;
+}
+
 if (falhas.length) {
   console.error(`✘ test-busca: ${falhas.length} falha(s)`);
   for (const f of falhas) console.error('  · ' + f);
   process.exit(1);
 }
-console.log('✓ test-busca · a regra da busca (palavras, frase exata, Aa por caixa sobre o que o pagefind casou, radical, acento, camelCase, termo vazio, só aspas, destaque)');
+console.log('✓ test-busca · a regra da busca (palavras, frase exata, Aa por caixa sobre o que o pagefind casou, radical, acento, camelCase, termo vazio, só aspas, destaque)' + indiceLido);

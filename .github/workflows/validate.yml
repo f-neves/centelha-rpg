@@ -116,6 +116,7 @@ jobs:
           - test-luas
           - test-galeria-bestiario
           - test-filtro-bestiario
+          - test-filtro-equipamentos
           - test-bestiario-mesa-botao
           - test-editor-fonte
     steps:
