@@ -3078,6 +3078,7 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - Como: arquivo de alterações v2 pelo `aplica-alteracoes.mjs` (dry-run e `--aplicar`), 5 alterações em 4 fichas, nenhuma de número (a lista à parte do dry-run veio vazia); `gen-bestiario`, `gen-monsters` e `validate` rodados pelo aplicador. `monsters.json` repetia a frase do vampiro e `monsters-mesa.json` (que o Grid lê) perde as fraquezas tiradas.
 - Prova no gerado (build `--force` e pagefind, 12/12/2026): `dist/dados/criatura/vampiro.json` traz "Feridas de luz do sol, prata ou fogo só fecham com Arte, Cura ou descanso" e nenhum arquivo do `dist` traz mais "ignora toda a Absorção do vampiro"; `validate`, `test-portoes`, `gen-pendencias --check` e `npm run smoke` verdes.
 - Origem: B32 (RT-113), `tmp/revisao-textos/bestiario/lista-bestiarista-t4-regeneracao.md`.
+- Exemplo trocado (Arquiteto, 12/12/2026): o parágrafo "Quando o mesmo tipo é também Fraqueza das Artes", em `poderes-das-criaturas.md`, citava o trol, o vampiro, o planetar e o solar como criaturas com o tipo nas duas listas; depois desta decisão nenhuma ficha cai nesse caso, e os exemplos foram tirados. A regra fica (a Regeneração tem a precedência, D-377), porque o Mestre ou uma ficha futura ainda pode juntar as duas coisas.
 - Estado: aplicada.
 
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]

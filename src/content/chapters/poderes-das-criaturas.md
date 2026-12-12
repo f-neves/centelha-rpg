@@ -100,7 +100,7 @@ O Mestre reconhece pela cena o material ou a origem da arma: a prata, o ferro fr
 
 **Fraqueza da criatura.** Algumas regenerações têm uma fraqueza nomeada na ficha (o fogo e o ácido do trol, a prata do lobisomem). A ficha diz qual das duas formas vale. Na primeira, o dano da fraqueza **interrompe toda a regeneração** por um tempo. Depois, tudo volta a fechar. Na segunda, o dano da fraqueza **não se regenera** e só fecha com outras curas (Artes, Cura, descanso). O resto se regenera normalmente. A fraqueza que só **atrasa** a regeneração é a primeira forma, com o tempo (curto) escrito na ficha.
 
-**Quando o mesmo tipo é também Fraqueza das Artes** da criatura (o fogo e o ácido do trol; o fogo, a prata e a luz do sol do vampiro; o maligno do planetar e do solar), vale a regeneração para esse tipo, na forma que a ficha der. O dano não ignora a Absorção nem é agravado ([Fraqueza e resistência](/artes/regras)).
+**Quando o mesmo tipo é também Fraqueza das Artes** da criatura, vale a regeneração para esse tipo, na forma que a ficha der. O dano não ignora a Absorção nem é agravado ([Fraqueza e resistência](/artes/regras)).
 
 As fraquezas da regeneração saem de uma lista fechada: **prata, ferro frio, arma abençoada, fogo, ácido, luz do sol, água e maligno**. O maligno cobre arma, efeito, artefato ou magia de origem maligna, e a ficha diz qual. O maligno é o mesmo tipo que o profano da [Fraqueza das Artes](/artes/regras). A arma abençoada é propriedade da arma, como a prata e o ferro frio. Seu golpe não é dano sagrado, salvo se a arma ou a Arte disser. O maligno cobre arma, efeito, artefato ou magia, e a arma abençoada é só arma. O Mestre pode acrescentar outras.
 
