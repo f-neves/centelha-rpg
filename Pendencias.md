@@ -53,14 +53,14 @@ está na seção 3.
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 7 | 0 | 21 | 1 | 0 | 0 | 0 | 0 | 6 |
 | E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 1 | 0 | 13 | 1 | 0 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 12 | 1 | 76 | 5 | 3 | 0 | 0 | 1 | 4 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 11 | 1 | 77 | 5 | 2 | 0 | 0 | 1 | 4 |
 | H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 2 | 0 | 5 | 1 | 0 | 0 | 0 | 0 | 1 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 10 | 0 | 13 | 1 | 5 | 0 | 1 | 2 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 15 | 1 | 34 | 6 | 7 | 1 | 0 | 0 | 2 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **486** | **181** | **5** | **300** | **21** | **88** | **11** | **6** | **30** | **30** |
+| | **Total** | | **486** | **180** | **5** | **301** | **21** | **87** | **11** | **6** | **30** | **30** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -368,7 +368,6 @@ Fechados (3): F3, F9, F10.
 |---|---|---|---|
 | G2 | aberto, ADIADO | DECIDIR | Reequilibrar a Especialidade. |
 | G11 | aberto, FRENTE RUST |  | `regras.json → acoes`. |
-| G15 | aberto | FAZER | Como o bônus fixo de Proeza entra na Longa. |
 | G71 | aberto, ADIADO | DECIDIR | Comércio e modificador regional. |
 | G73 | aberto, ADIADO | DECIDIR | Preços do sobre-humano: Centelha, Proezas e Magia. |
 | G74 | aberto, ADIADO | DECIDIR | Poções como estoque de emergência caro. |
@@ -380,7 +379,7 @@ Fechados (3): F3, F9, F10.
 | G83 | aberto | DECIDIR | O Scutum chega a +5 contra flecha com −3, perto do Pavês (T107) (04/12/2026, prompt 235). |
 | G85 | parcial | DECIDIR | Venenos: as doses por caçada e o custo do basilisco são provisórios; a ficha do basilisco não tem hálito … |
 
-Fechados (76): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G16, G17, G18, G19, G20, G21, G22, G23, G24, G25, G26, G27, G28, G29, G30, G31, G32, G33, G34, G35, G36, G37, G38, G39, G40, G41, G42, G43, G44, G45, G46, G47, G48, G49, G50, G51, G52, G53, G54, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G72, G75, G77, G79, G80, G81, G84.
+Fechados (77): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G15, G16, G17, G18, G19, G20, G21, G22, G23, G24, G25, G26, G27, G28, G29, G30, G31, G32, G33, G34, G35, G36, G37, G38, G39, G40, G41, G42, G43, G44, G45, G46, G47, G48, G49, G50, G51, G52, G53, G54, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G72, G75, G77, G79, G80, G81, G84.
 
 ### H · Arremesso
 

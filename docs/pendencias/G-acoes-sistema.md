@@ -148,7 +148,8 @@ pode vir a ser ocultado, então nenhuma ficha deve depender dele.
   O capítulo publicado tirou a Firula da lista (`acoes-e-sistema.md:109`), e nenhum texto em
   `src/` fala de Firula na Longa. Decidir se vale e alinhar os dois.
   Fechado em 26/11/2026 (varredura): `acoes-e-sistema.md:127` "A Firula não conta, porque é bônus de jogada"; `acoes-oficio-e-mundo.md:279` idem na renda; B-010 "Firula não conta"; texto da Veterana em `veterana-1d.md:616`. Resíduo só no rascunho: `Acoes_Sistema.md:168` e `:328-331`
-- [ ] **G15 · [FAZER] Como o bônus fixo de Proeza entra na Longa.** Levantado em 24/09/2026.
+- [x] **~~G15 · [FAZER] Como o bônus fixo de Proeza entra na Longa.~~ FECHADA em 12/12/2026 (D-573):** O autor respondeu "recomendado" à pergunta 147 (T183): a Obra Fina (`tecnicas.json`, Artesão, nível 3, 3 Energia) passa a ter texto com número, pela solução 1: sobe a peça um grau de qualidade; o artesão paga o resto do grau final (Requisito, Acúmulo e intervalo) menos o +3 de Dificuldade dele; o preço de venda é o do grau final; os 3 de Energia se pagam uma vez; não abre a porta do Requisito. A regra e a espada de exemplo entraram em `acoes-oficio-e-mundo.md` ("A qualidade move os cinco números de uma vez"), com as contas refeitas contra a tabela do livro (Boa 33 ÷ 8 = 4,1 dias contra 6,6; Ótima 50 ÷ 8 = 6,3 semanas contra 10; Excelente 74 ÷ 5 = 14,8 contra 37, e 74 ÷ 9 = 8,2 contra 12,3 em oficina de mestre). A Mestre Artesão (nível 4) não se tocou. O restante do item (o +3 de Mãos Hábeis na média) já estava resolvido pela regra da maior e da menor.
+  Histórico: Levantado em 24/09/2026.
   `acoes-e-sistema.md:107-109` diz que Proezas e Artes quebram a parede da Longa e levantam a
   média, mas não diz a forma. Um "+3 em Ofícios" (Mãos Hábeis) soma à média? Vale o mesmo para as
   Técnicas de estado do Artesão (Obra Fina, Reparo Veloz), que não trazem número.
