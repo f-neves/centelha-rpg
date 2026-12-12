@@ -3116,6 +3116,20 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - Origem: despacho `tmp/arquiteto/despacho-pendencias-1212.md`, ramo `economia-1212`.
 - Estado: aplicada (G53 parada).
 
+### D-570 · A peçonha da aranha gigante passa de 170 para 230 pc, pela conta que fecha [tags: veneno, peconha, aranha, preco, g85, t183, pergunta-144, acoes-resistir]
+- Data: 2026-12-12
+- Decisão (autor, T183, pergunta 144, 12/12/2026): "recomendado" (a solução 1: 230 pc). A conta: bolsa da caçada 1.080 pc, metade 540, ÷ 3 doses = 180, mais 9,5 de preparo, × 1,2 = 227,4, arredondado a 230. Muda `acoes-resistir.md` (a tabela de obtenção e a frase que dizia que a peçonha seguia nos 170 pc até a conta ser refeita) e `venenos.json` (`custoNaOrigem`). Os outros 170 do repositório (couro de vaca, baú de boa qualidade, Sabre, a linha do Arco Curto, 170 kg de massa) não são este preço e não mudaram. O Hálito de basilisco segue provisório (G73).
+- Prova: `dist/regras/acoes-resistir` traz 230 pc na linha da peçonha de aranha e a frase nova, e nenhum "170 pc" nela; validate, test-portoes, gen-pendencias --check e smoke verdes.
+- Origem: `tmp/decisoes/gitlab/lote-26/144-a-peconha-da-aranha-170-ou-230.md`, T183 em `DECISOES-AUTOR.md`.
+- Estado: aplicada. A G85 segue parcial (o resto dela é do hálito).
+
+### D-571 · Glossário: saem os apelidos "manobra" (Firula) e "poder" (Técnica) [tags: glossario, apelidos, firula, tecnica, j20, t183, pergunta-145]
+- Data: 2026-12-12
+- Decisão (autor, T183, pergunta 145, 12/12/2026): "recomendado" (a solução 1). Em `glossario.json` saem só "manobra" e "poder"; "velocidade" (Ticks), "passiva" (Valor Passivo), "manobra criativa" e "charm" ficam.
+- Prova: `dist/ref-index.json` depois do build `--force`: sem "manobra" nem "poder" e com os outros quatro; validate, test-portoes e smoke verdes.
+- Origem: `tmp/decisoes/gitlab/lote-26/145-os-apelidos-do-glossario-que-erram.md`, T183, D-484 (T119).
+- Estado: aplicada.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
