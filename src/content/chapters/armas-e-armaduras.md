@@ -34,10 +34,10 @@ Antes do catálogo, o que cada número de uma arma quer dizer, e onde ele entra 
 
 | Classe | Velocidade | Dano | Acerto | Def. | Mãos | Estilo |
 |---|:---:|:---:|:---:|:---:|:---:|---|
-| Leve | 5 | 1d6−2 | +2 | +1 | 1 | tempo, precisão e defesa; habilita Técnicas ágeis |
+| Leve | 5 | 1d6−2 | +2 | +1 | 1 | tempo, precisão e defesa; habilita Técnicas ágeis (Adaga, Espada Curta, Florete) |
 | Média | 6 | 1d6 | +1 | +1 | 1\* | equilíbrio sem fraquezas (versátil) |
 | Pesada | 7 | 2d6 | +0 | −2 | 2 | dano que vence armadura, mas lenta e te expõe, com guarda baixa |
-| Haste média | 6 | 1d6 | +1 | +2 | 2 | alcance: controla a distância e defende muito (Lança, Bordão, Cajado, Tridente, Arpão) |
+| Haste média | 6 | 1d6 | +1 | +2 | 2 | alcance: controla a distância e defende muito (Lança, Bordão, Cajado, Tridente, Forcado, Arpão) |
 | Haste de Guerra | 7 | 1d6+2 | +0 | +0 | 2 | alcance e peso: bate forte de longe, mas é lenta e não guarda (Foice Grande, Lança Longa, Alabarda, Glaive, Guisarme, Poleaxe) |
 | Arremesso leve | 4 | 1d6−4 | +1 | · | 1 | lançar com a mão o que cabe na palma, às dezenas: mira boa, dano pequeno. Efetiva de 8 a 10 m |
 | Arremesso médio | 5 | 1d6−2 | +0 a +1 | · | 1 | uma mão, projétil recuperável: o meio-termo. Efetiva de 10 a 20 m |
@@ -89,13 +89,16 @@ O que a arma vira além da Pesada (Velocidade, Preparo, Acerto) continua com o M
 | Punhos | Leve | ★I | 5 | 1d6−2 | +1 | +1 | 1 | Socos e agarrões (Briga), com as mãos vazias. Ver [Luta desarmada](#luta-desarmada) |
 | Adaga | Leve | ★P(N0) · C | 5 | 1d6−2 | +2 | +1 | 1 | Ágil, arremessável. Rápida e precisa; só fura pele (mira na fresta) |
 | Espada Curta | Leve | ★C · P(N1) | 5 | 1d6−2 | +2 | +1 | 1 | Veloz e defensiva |
+| Florete | Leve | ★P(N1) | 5 | 1d6−2 | +2 | +1 | 1 | Ágil. Lâmina fina de estocada |
 | Espada Longa | Média | ★C · P(N1) | 6 | 1d6 | +1 | +1 | 1 | Arma de duas mãos (a versão grande da espada). A coluna Mãos ainda mostra o catálogo, que a trata como versátil |
 | Machado | Média | ★C · I | 6 | 1d6 | +1 | 0 | 1 | Corta ou bate de chapa. Guarda menor que a espada, mas alterna pro Impacto |
 | Espada Serrilhada | Média | ★C · P(N1) | 6 | 1d6 | +0 | +1 | 1 | Sangramento (−Acerto): feridas que continuam drenando |
 | Maça | Média | ★I | 6 | 1d6 | +1 | +1 | 1 | Anti-placa: o Impacto quase não é absorvido |
 | Picareta de Guerra | Média | ★P(N2) · I | 6 | 1d6 | +1 | +1 | 1 | O bico vence placa de N2 pelo ponto |
 | Lança | Haste média | ★P(N1) | 6 | 1d6 | +1 | +2 | 2 | Alcance, arremessável. Estocada que controla a distância; resvala na placa |
+| Tridente | Haste média | ★P(N1) | 6 | 1d6 | +1 | +2 | 2 | Alcance, arremessável. Estocada de três pontas |
 | Bordão | Haste média | ★I | 6 | 1d6 | +1 | +2 | 2 | Alcance. Também chamado Cajado: haste de madeira, sem ponta nem fio, que controla a distância e defende muito |
+| Forcado | Haste média | ★P(N0) | 6 | 1d6 | +0 | +1 | 2 | Alcance. Ferramenta do campo com dentes finos |
 | Alabarda | Haste de Guerra | ★C · ★P(N1) · ★I | 7 | 1d6+2 | +0 | +0 | 2 | Alcance, pesada (lenta). Três modos principais num cabo; cobre tudo |
 | Montante | Pesada | ★C · P(N1) · I | 7 | 2d6 | +0 | −2 | 2 | Espadão; dano alto, guarda baixa, te expõe entre os golpes |
 | Martelo de Guerra | Pesada | ★I · P(N2) | 7 | 2d6 | +0 | −2 | 2 | Esmaga placas; o bico fura quando precisa. Pouca defesa |

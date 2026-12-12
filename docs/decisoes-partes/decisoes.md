@@ -3116,6 +3116,14 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - Origem: despacho `tmp/arquiteto/despacho-pendencias-1212.md`, ramo `economia-1212`.
 - Estado: aplicada (G53 parada).
 
+### D-574 · Preços Comuns do Florete (150 pc), do Tridente (50 pc) e do Forcado (25 pc) [tags: armas, precos, florete, tridente, forcado, catalogo, b24, t184, pergunta-148, d-344, d-360]
+- Data: 2026-12-12
+- Decisão (autor, T184, pergunta 148, 12/12/2026): "solução 1, recomendada": Florete 150 pc, Tridente 50 pc e Forcado 25 pc, de qualidade Comum. A razão é a comparação, que a D-360 já autorizava ("o preço vem depois, na revisão econômica") e o despacho da A-034 permite quando custo, peso e forma coincidem: o Florete (0,9 kg, lâmina de estocada) com a Espada Curta (150 pc); o Tridente (Haste média de 2 kg, mesmos números da Lança) com a Lança (50 pc, que já é a do Pilum); o Forcado (ferramenta do campo de 2 kg, que acerta e guarda menos que a Lança) com o Enxadão (25 pc). As estimativas avulsas do Codex (Florete 210, Tridente 90, Forcado 35 a 55) ficaram como a alternativa não escolhida.
+- Onde mudou: `src/data/armas.json` (`preco` entre `tipo` e `peso` nas três; conferidos os números de combate de cada arma contra as linhas novas: Florete 1d6−2, +2, +1, N1, 5; Tridente 1d6, +1, +2, N1, 6; Forcado 1d6, +0, +1, N0, 6); `armas-e-armaduras.md` (as três linhas de Armas de Exemplo e os exemplos Florete e Forcado nas Classes Leve e Haste média, sem reescrever o estilo); `custo-qualidade-e-equipamento.md` (a frase do aviso Provisório sai e a tabela gerada traz as três linhas, as únicas que mudaram); `combate-tempo-bench.html` (a cópia `ARMAS_JSON`, por `gen-bench-tempo.mjs`, só a linha do dado). As seis fichas de criatura que usam as armas referenciam o `id` e não guardam preço; `renda.json`, `mercadorias.json` e `/equipamentos` (que mostra combate, não preço) não trazem os três sem preço.
+- Prova no gerado (build `--force` e pagefind, 12/12/2026): `dist/regras/custo-qualidade-e-equipamento` traz `| Florete | 150 pc |`, `| Forcado | 25 pc |` e `| Tridente | 50 pc |` e não traz a frase de que estavam sem preço; `dist/regras/armas-e-armaduras` traz as três linhas; `validate`, `test-portoes`, `gen-pendencias --check` e `smoke` verdes.
+- Origem: `tmp/decisoes/gitlab/lote-28` (pergunta 148), relatório `precos-armas-20261212-133352.md`, B24.
+- Estado: aplicada.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."
