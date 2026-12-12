@@ -5169,7 +5169,7 @@
       "acerto": 1,
       "bloqueiaComoArma": 1,
       "justificativa": "Versátil: com as duas mãos soma Força × 2 (`armas-e-armaduras.md`). Jogada: Destreza 5 + Armas 5 + 2 × o menor entre Centelha 3 e Armas 5 (6)",
-      "alcance": 0.76
+      "alcance": 1.56
      }
     ]
    },
@@ -8736,7 +8736,7 @@
       "acerto": -1,
       "bloqueiaComoArma": null,
       "justificativa": "A glaive serrilhada do diabo: haste de guerra de duas mãos, Velocidade 7, 1d6 + 2, Acerto −1, alcance. Duas mãos: Força × 2. A serrilha dá o Sangramento e cobra o −1 de Acerto. Jogada: Força 4 + Briga 5 + 2 × o menor entre Centelha 4 e Briga 5 (8)",
-      "alcance": 0.84
+      "alcance": 3.34
      },
      {
       "nome": "Mordida",
@@ -14493,7 +14493,7 @@
       "acerto": 0,
       "bloqueiaComoArma": 1,
       "justificativa": "O site dava \"Garras e presas\" de 1 dado e 5 Ticks; o lore diz que \"as mãos terminam em foices quitinosas\". A foice no fim do braço corta com o braço inteiro atrás, Média (`regra-construcao.md` §7); quitina bloqueia como arma (D-100). Jogada: Destreza 5 + Briga 4 + 2 × o menor entre Centelha 2 e Briga 4 (4)",
-      "alcance": 0.72
+      "alcance": 1.52
      },
      {
       "nome": "Mordida",
@@ -21074,7 +21074,7 @@
       "acerto": 0,
       "bloqueiaComoArma": null,
       "justificativa": "O \"Golpe planar\" do site (1 dado, 5 Ticks, corte) e as \"correntes farpadas que atacam como extensões de si mesmo\": o chicote da corrente com o corpo atrás, Média (`regra-construcao.md` §7) . Até três por ação pela Rajada (Manobras). Jogada: Destreza 5 + Briga 5 + 2 × o menor entre Centelha 4 e Briga 5 (8)",
-      "alcance": 0.72
+      "alcance": 1.52
      }
     ],
     "perfilCouraca": "couro"
@@ -32531,7 +32531,7 @@
       "acerto": 1,
       "bloqueiaComoArma": 1,
       "justificativa": "Versátil: com as duas mãos soma Força × 2 (`armas-e-armaduras.md`)",
-      "alcance": 0.71
+      "alcance": 1.51
      },
      {
       "nome": "Punhos",

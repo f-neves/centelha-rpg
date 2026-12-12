@@ -17,6 +17,11 @@ export const arredondar2 = (v) => Math.round(v * 100) / 100;
  *  de cauda): o padrão da fórmula entra, e fica marcado "padrão da fórmula, a revisar pelo autor" (T167). */
 export const PARTES_DE_MEMBRO_LONGO = ['cauda', 'cauda-de-ferrao', 'ramo-ou-membro-natural', 'pseudopode', 'lingua', 'tentaculo'];
 
+/** As partes de um ataque natural que SÃO uma arma (T181, pergunta 138): a ficha as grava como ataque natural, mas o golpe é de espada,
+ *  glaive, foice ou corrente. Soma-se a arma ao corpo, como em qualquer ataque com arma, pela classe do próprio ataque (a Haste de
+ *  Guerra é a de Velocidade 7, a soma do `pgr`). */
+export const PARTES_QUE_SAO_ARMA = ['espada-longa-duas-maos', 'maos-em-foice-de-quitina', 'glaive', 'corrente-farpada'];
+
 export function alcanceDoCorpo(corpo, regras) {
   const F = regras.combate.alcance.corpoACorpo.corpo;
   const alt = corpo?.altura, comp = corpo?.comprimento;
@@ -42,10 +47,24 @@ export function alcanceDoAtaque({ ataque, corpo, armas, regras }) {
     }
   } else if (ataque.classe === 'distancia' || ataque.classe === 'arremesso') {
     return { valor: null, motivo: 'distancia' };
+  } else if (PARTES_QUE_SAO_ARMA.includes(ataque.parte)) {
+    const velocidade = (ataque.pgr || []).reduce((a, b) => a + b, 0);
+    const chave = ataque.classe === 'haste' ? (velocidade === 7 ? 'hasteGuerra' : 'haste') : ataque.classe;
+    const base = A.passaDaMao[chave];
+    if (typeof base !== 'number') return { valor: null, motivo: 'arma-desconhecida' };
+    arma = base * Math.pow(A.porCategoriaAcimaDeMedio, ordem.indexOf(ataque.tamanho || 'medio') - ordem.indexOf('medio'));
   }
   const c = alcanceDoCorpo(corpo, regras);
   if (c === null) return { valor: null, motivo: 'sem-medida' };
   return { valor: arredondar2(c + arma) };
+}
+
+/** O corpo que vale numa forma: o dela, e o que ela não diz (a forma humana de quem muda de corpo, por exemplo) herda da criatura (T181, pergunta 138). */
+export function corpoDaForma(d, fo) {
+  if (!fo.corpo) return d.corpo;
+  if (fo.corpo.apoio) return fo.corpo;
+  const proprio = Object.fromEntries(Object.entries(fo.corpo).filter(([, v]) => v !== null && v !== undefined));
+  return { ...d.corpo, ...proprio };
 }
 
 /** Todo ataque da criatura e das formas dela, com o caminho no JSON e o corpo que vale (o da forma, se ela tem). */
@@ -53,6 +72,6 @@ export function ataquesDaCriatura(d) {
   const lista = [];
   (d.ataques || []).forEach((ataque, i) => lista.push({ ataque, caminho: ['ataques', i], corpo: d.corpo }));
   (d.formas || []).forEach((fo, fi) => (fo.ataques || []).forEach((ataque, j) =>
-    lista.push({ ataque, caminho: ['formas', fi, 'ataques', j], corpo: fo.corpo || d.corpo })));
+    lista.push({ ataque, caminho: ['formas', fi, 'ataques', j], corpo: corpoDaForma(d, fo) })));
   return lista;
 }

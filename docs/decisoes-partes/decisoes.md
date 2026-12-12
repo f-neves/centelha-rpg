@@ -2970,6 +2970,25 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - Origem: revisão de texto 023 do Codex, 11/12/2026.
 - Estado: aplicada no ramo `texto-023-1112`. Nenhuma regra muda.
 
+### D-559 · Os 5 naturais cuja parte é arma e as 2 formas sem medida passam a ter o alcance da fórmula; os 30 de membro longo seguem marcados [tags: bestiario, alcance, ataques, formas, t181, t167, t176, d-554, b3]
+- Data: 2026-12-11
+- Decisão (autor, T181, pergunta 138 do GitLab, lote 23, commit 9bcb2db), entre aceitar o padrão e corrigir caso a caso, revisar os 30 agora e um número por tipo de membro: **"recomendado"**, a solução 1: "aceitar o padrão da fórmula para os 30 ataques de membro longo, que ficam marcados 'a revisar pelo autor' e se corrigem caso a caso quando a criatura entrar numa mesa; os 5 naturais cuja parte é arma (campeão, soldado-veterano, ettercap, diabo-barbado, kyton) e as 2 formas sem medida (homem-rato e lobisomem em forma humana) se corrigem pela própria fórmula (soma a arma; herda o corpo), sem número novo do autor."
+- **A conta (a mesma fórmula da T176 e da D-554):** em `scripts/lib-alcance-ataque.mjs`, o ataque natural cuja `parte` é espada, glaive, foice ou corrente (`PARTES_QUE_SAO_ARMA`) soma ao corpo o que a ponta da arma passa da mão, pela classe do próprio ataque (leve 0,4; média 0,8; pesada 1,1; haste 1,6; haste de Guerra 2,5 m, e a haste de Velocidade 7, a soma do `pgr`, é a de Guerra), × 1,26 por categoria de Tamanho acima de Médio (aqui, Médio). E `corpoDaForma`: a forma que não diz o apoio herda o corpo da criatura, com a altura própria se a tiver.
+- **Aplicação:** pelo editor B3, `aplica-alteracoes.mjs`, 7 criaturas, 7 alterações, todas só `alcance` (dry-run e depois `--aplicar`). **Lista à parte de toda mudança de número (alcance antigo, novo, conta):**
+  - campeao · Espada longa a duas mãos (`ataques.1`): 0,76 m para 1,56 m (corpo 0,4 × 1,9 = 0,76 + espada longa, classe média, 0,8).
+  - soldado-veterano · Espada longa a duas mãos (`ataques.1`): 0,71 m para 1,51 m (0,4 × 1,78 = 0,71 + 0,8).
+  - ettercap · Foices (`ataques.0`): 0,72 m para 1,52 m (0,4 × 1,8 = 0,72 + 0,8, classe média).
+  - diabo-barbado · Glaive serrilhada (`ataques.0`): 0,84 m para 3,34 m (0,4 × 2,1 = 0,84 + 2,5, haste de Velocidade 3 + 1 + 3 = 7).
+  - kyton · Correntes (`ataques.0`): 0,72 m para 1,52 m (0,4 × 1,8 = 0,72 + 0,8, classe média, Velocidade 2 + 1 + 3 = 6). **Para a Revisora e o autor:** a `corrente-farpada` de `armas.json` é haste de Velocidade 7 (2,5 m, daria 3,22 m), mas o ataque da ficha do kyton é de classe média e Velocidade 6; usei a classe do próprio ataque, como nos outros quatro.
+  - homem-rato-forma-humana · Espada curta (`formas.0.ataques.0`): sem o campo para 1,08 m (a forma não diz o corpo e herda o da criatura, bípede de 1,7 m: 0,68 + espada curta, leve, 0,4).
+  - lobisomem · Espada curta (`formas.0.ataques.0`): sem o campo para 1,12 m (a forma humana diz a altura, 1,8 m, e herda o apoio bípede: 0,72 + 0,4).
+- Nenhum número de dano, de Defesa ou de ficha muda; só o quanto cada um desses ataques alcança.
+- **Os 30 de membro longo NÃO mudam** (cauda, cauda-de-ferrão, ramo-ou-membro, pseudópode, língua, tentáculo): ficam com o padrão e marcados "a revisar pelo autor" (a exceção do teste da D-554 segue). Não se mexeu nos textos "três vezes o alcance normal do corpo a corpo" (froghemoth, rã-gigante) nem em "1 m, o aliado ao lado" (hobgoblin, guarda-da-cidade).
+- **Fixture do motor:** a `entrada` de `scripts/fixtures/criaturas-esperado.json` acompanhou o site (só as chaves `alcance` das 7 criaturas); o `esperado` **não mudou** (conferido: igual em toda criatura), porque o motor não calcula alcance. Nada a conferir ali.
+- **Portão:** `scripts/test-alcance-ataques.mjs` ganhou quatro asserções, com controle negativo: o campeão com a espada de duas mãos em 1,56 m (e o 0,76 m de antes acusado), e o lobisomem em forma humana com 1,12 m (e a forma sem o campo acusada). Cobre agora 496 ataques com medida (eram 494); 48 ficam sem o campo (distância, arremesso, ou corpo sem altura nem comprimento).
+- Origem: DECISOES-AUTOR.md, T181; `tmp/decisoes/gitlab/lote-23/138-*.md`.
+- Estado: aplicada no ramo `alcance-138-1112`.
+
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04
 - Decisão: dúvida 5, A: "As fichas ficam sem a Técnica (Kael 1045, Sora 1303, Veil 1844). Se aplicar isso nas fichas agora conflitar com a D-053 (fichas de exemplo só no fim da revisão), registre a regra e me pergunte antes de mexer nas fichas." Dúvida 12, B: "Esperar o fim da revisão (D-053)."

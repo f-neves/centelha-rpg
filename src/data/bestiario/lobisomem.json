@@ -303,7 +303,8 @@
       "ataques": [
         {
           "nome": "Espada curta",
-          "arma": "espada-curta"
+          "arma": "espada-curta",
+          "alcance": 1.12
         }
       ]
     },
