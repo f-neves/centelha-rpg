@@ -318,7 +318,7 @@ limitações conhecidas, que são as três de baixo.
     velocidade não muda; mexe em `src/content/chapters/racas.md` e em `src/lib/ficha-engine.ts`
     (`pesoMaximoErguido`). Não toca no Grid.
   - **Quadro de Regras de Criaturas (D-118), só a lista; o texto entra numa rodada futura:** o quadrúpede ergue com
-    a boca só uma fração da Força (Mestre), e o peso da ficha é a capacidade de carga; secundárias exclusivas por
+    a boca só uma fração da Força (Mestre), e a ficha traz dois números, a Carga e o Peso erguido (D-160); secundárias exclusivas por
     anatomia ou raça (Corrida, Musculatura, Voo depois); o agarrar pelo porte (anotado, sem regra); o piso de 1 m
     por Tick para bichos muito lentos (Mestre); o bônus de PV por criatura, com justificativa, numa linha à parte na
     ficha (D-135, que substituiu o PV por massa das D-125 e D-129); a arrancada curta do bote do crocodilo, do
@@ -436,7 +436,7 @@ limitações conhecidas, que são as três de baixo.
     feitas dentro desta frente quando ela chegar a essas criaturas.
   - **Leitura de apoio, fora do repositório:** `../tmp/arquiteto/bestiario/diagnostico.md`,
     `animais-centelha-0.md` e `inventario.md` (o esquema proposto e as descrições da ficha humana com linha).
-  - **Resíduo 2 feito em 12/12/2026 (D-565):** o quadro de Regras de Criaturas entrou em `src/content/chapters/poderes-das-criaturas.md`, na seção "O corpo da criatura": o quadrúpede ergue com a boca só uma fração da Força (o Mestre decide) e o peso da ficha é a capacidade de carga; as secundárias exclusivas por anatomia (Corrida dos quadrúpedes, Musculatura da espécie ou do tipo de corpo); o piso de 1 m por Tick para o bicho muito lento, ao Mestre; a arrancada do bote do crocodilo, ao Mestre. O PV por massa (D-125) foi substituído pela D-135 e não entra. Falta o resíduo 1, o nado (ramo `nado-1212`, D-569).
+  - **Resíduo 2 feito em 12/12/2026 (D-565):** o quadro de Regras de Criaturas entrou em `src/content/chapters/poderes-das-criaturas.md`, na seção "O corpo da criatura": o quadrúpede ergue com a boca só uma fração da Força (o Mestre decide) e a ficha traz dois números, a Carga (o que leva andando) e o Peso erguido (o que arrasta, empurra ou vira), pela D-160, que substituiu em parte a D-118; as secundárias exclusivas por anatomia (Corrida dos quadrúpedes, Musculatura da espécie ou do tipo de corpo); o piso de 1 m por Tick para o bicho muito lento, ao Mestre; a arrancada do bote do crocodilo, ao Mestre. O PV por massa (D-125) foi substituído pela D-135 e não entra. Falta o resíduo 1, o nado (ramo `nado-1212`, D-569).
 
 - [x] ~~**B21 · [FAZER] Regeneração N: a regra sai da bancada (R46, D-325).**~~ Registrado em 05/11/2026. Diretriz do autor:
   a regeneração natural é muito lenta, a ponto de não pesar no combate rápido, salvo nos níveis muito altos; as propostas de

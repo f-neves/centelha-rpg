@@ -3080,6 +3080,7 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - **Marcadas:** J22 (só o item b, a classe da Haste de Guerra, FRENTE RUST), K42 (ADIADO, é a K40), A14, B14, B18 (ADIADO), G11 (FRENTE RUST).
 - Prova no gerado (build `--force` e pagefind, 12/12/2026): `dist/arcano` traz "O que a feitiçaria é" e "Grimório é tesouro"; `dist/regras/poderes-das-criaturas` traz "O corpo da criatura" e "A arrancada curta do bote do crocodilo fica com o Mestre"; `dist/regras/armas-e-armaduras` traz as tags Distância, Recarga e Caro; `dist/regras/habilidades-secundarias` traz "Quando a ação nomeia a secundária"; `dist/regras/custo-qualidade-e-equipamento` traz o Bumerangue de retorno a 30 pc como preço de catálogo. `npm run validate`, `test-portoes`, `gen-pendencias --check` e `npm run smoke` verdes.
 - Origem: despacho do Arquiteto de 12/12/2026 (`tmp/arquiteto/despacho-pendencias-1212.md`), ramo `texto-livro-1212`.
+- Correção (Revisora, 12/12/2026): a frase do quadrúpede na seção "O corpo da criatura" dizia que o peso da ficha é a capacidade de carga e não o peso erguido; a D-160 substituiu em parte a D-118, e a ficha traz dois números, a Carga (o que leva andando) e o Peso erguido (o que arrasta, empurra ou vira). A frase e o item B20 foram corrigidos em commit novo.
 - Estado: aplicada.
 
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]

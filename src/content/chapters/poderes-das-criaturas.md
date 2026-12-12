@@ -110,7 +110,7 @@ O Mestre julga pela cena quando a luz do sol alcança a criatura, como quando um
 
 Quatro regras de corpo que só a criatura tem, ou que nela pedem uma palavra a mais.
 
-**Erguer com a boca.** O quadrúpede ergue com a boca só uma fração da Força, e o Mestre decide quanta. O peso da ficha dele é a capacidade de carga, o que leva andando, e não o peso erguido do chão.
+**Erguer com a boca.** O quadrúpede ergue com a boca só uma fração da Força, e o Mestre decide quanta. A ficha dele traz dois números: a Carga, o que leva andando, e o Peso erguido, o que arrasta, empurra ou vira.
 
 **Secundárias de anatomia.** Algumas Habilidades secundárias pertencem a um tipo de corpo e não se compram. A Corrida é dos quadrúpedes. A Musculatura é de uma espécie ou de um tipo de corpo, e o valor vem escrito na ficha.
 
