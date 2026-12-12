@@ -155,6 +155,7 @@ O machado custa de metade a três quartos do preço da espada do mesmo tamanho, 
 | Plumbata | 35 pc |
 | Rede | 30 pc |
 | Flechas (10) | 10 pc |
+| Flechas rústicas (10) | 4 pc |
 | Virotes (10) | 10 pc |
 
 </div>
