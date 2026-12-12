@@ -47,7 +47,7 @@ está na seção 3.
 
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 8 | 0 | 32 | 3 | 3 | 1 | 0 | 0 | 1 |
+| A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 7 | 0 | 33 | 3 | 2 | 1 | 0 | 0 | 1 |
 | B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 20 | 1 | 24 | 2 | 10 | 2 | 0 | 1 | 6 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 7 | 0 | 21 | 1 | 0 | 0 | 0 | 0 | 6 |
@@ -60,7 +60,7 @@ está na seção 3.
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 15 | 1 | 34 | 6 | 7 | 1 | 0 | 0 | 2 |
 | L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **486** | **182** | **5** | **299** | **21** | **89** | **11** | **6** | **30** | **30** |
+| | **Total** | | **486** | **181** | **5** | **300** | **21** | **88** | **11** | **6** | **30** | **30** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -285,10 +285,9 @@ Os itens abertos e parciais de cada tema, com a marca e o título; os fechados v
 | A14 | aberto, ADIADO |  | Revisar os textos de Regras das Artes |
 | A30 | aberto | DECIDIR | Cura, Acerto Arcano e Energia Espiritual: comparar por pacote na etapa das Artes. |
 | A31 | aberto | DECIDIR | Energia/Mana fora da Reforma da Centelha, avaliar com as Artes. |
-| A33 | aberto | FAZER | O campo `custo.mana` dos níveis do catálogo das Artes. |
 | A34 | aberto | FAZER | Recalibração das Artes: ART-34, ART-5, ART-38 e ART-40 (D-061). |
 
-Fechados (32): A1, A2, A3, A4, A5, A37, A6, A9, A10, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A19, A20, A16, A28, A29, A32, A35, A38, A39.
+Fechados (33): A1, A2, A3, A4, A5, A37, A6, A9, A10, A11, A12, A13, A24, A25, A15, A17, A18, A22, A23, A27, A21, A22, A26, A19, A20, A16, A28, A29, A32, A33, A35, A38, A39.
 
 ### B · Bestiário
 
