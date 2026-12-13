@@ -107040,7 +107040,7 @@
      "formas": "todas",
      "classe": "regra da ficha",
      "categoria": "sobrenatural",
-     "efeito": "Passa pela fresta como fumaça, para entrar ou sair do quarto. Em combate, a travessia faz parte da ação normal de movimento.",
+     "efeito": "Passa pela fresta como fumaça, para entrar ou sair do quarto.",
      "ativacao": "à noite, ao alcançar uma fresta real na porta ou na janela de um quarto",
      "duracao": "durante a travessia",
      "alcance": "a fresta que ele consegue alcançar",
@@ -107436,9 +107436,9 @@
    },
    {
     "nome": "Entra pela fresta",
-    "descricao": "Passa pela fresta como fumaça, para entrar ou sair do quarto. Em combate, a travessia faz parte da ação normal de movimento. Ativação: à noite, ao alcançar uma fresta real na porta ou na janela de um quarto. Duração: durante a travessia. Alcance: a fresta que ele consegue alcançar. Área: o íncubo. Dano: nenhum. Resistência: nenhuma. Limite de uso: 1 uso grátis por dia, contado de um anoitecer ao próximo. Cada uso extra custa 1 de Energia. Cada travessia conta como um uso",
+    "descricao": "Passa pela fresta como fumaça, para entrar ou sair do quarto. Ativação: à noite, ao alcançar uma fresta real na porta ou na janela de um quarto. Duração: durante a travessia. Alcance: a fresta que ele consegue alcançar. Área: o íncubo. Dano: nenhum. Resistência: nenhuma. Limite de uso: 1 uso grátis por dia, contado de um anoitecer ao próximo. Cada uso extra custa 1 de Energia. Cada travessia conta como um uso",
     "classe": "regra da ficha",
-    "texto": "Passa pela fresta como fumaça, para entrar ou sair do quarto. Em combate, a travessia faz parte da ação normal de movimento",
+    "texto": "Passa pela fresta como fumaça, para entrar ou sair do quarto",
     "campos": [
      {
       "rotulo": "Ativação",

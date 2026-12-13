@@ -160,7 +160,7 @@
       "formas": "todas",
       "classe": "regra da ficha",
       "categoria": "sobrenatural",
-      "efeito": "Passa pela fresta como fumaça, para entrar ou sair do quarto. Em combate, a travessia faz parte da ação normal de movimento.",
+      "efeito": "Passa pela fresta como fumaça, para entrar ou sair do quarto.",
       "ativacao": "à noite, ao alcançar uma fresta real na porta ou na janela de um quarto",
       "duracao": "durante a travessia",
       "alcance": "a fresta que ele consegue alcançar",
