@@ -15,12 +15,12 @@ Antes do catálogo, o que cada número de uma arma quer dizer, e onde ele entra 
 
 - **Velocidade**: quantos **Ticks** (a unidade de tempo da luta) o ataque custa na linha do tempo. Leve custa 5, média custa 6, haste custa 6 ou 7 e pesada custa 7. A leve age mais vezes. A pesada bate mais forte, mas te expõe entre os golpes.
 - **Dano**: o **dado de dano** do golpe (com um bônus fixo por classe), ao qual se somam a **Força** (o dobro nas de duas mãos) e cada Margem (+1d6; a Margem está no [Combate](/regras/combate)). A régua por peso: leve **1d6−2**, média **1d6**, pesada **2d6**, haste média **1d6**, haste de Guerra **1d6+2**, arremesso **1d6−4 a 1d6**.
-- **Arcos e bestas**: os **arcos** somam a **Força no arco** (a menor entre a sua Força e a Força máxima do arco: o Curto tem Força máxima 3, o Longo e o Composto não têm, e o Composto soma ×2); **bestas** não usam Força e já vêm com o bônus embutido (**1d6+2 / +4 / +8**).
+- **Arcos e bestas**: os **arcos** somam a **Força no arco** (a menor entre a sua Força e a Força máxima do arco: o Curto tem Força máxima 3, o Longo e o Composto não têm. O Composto soma o dobro da Força e o +2 no dano com Força 4 ou mais. Abaixo de 4, seu dano é o do Longo); **bestas** não usam Força e já vêm com o bônus embutido (**1d6+2 / +4 / +8**).
 - **Acerto**: um bônus que **soma no seu pool de ataque** (a leve mira melhor; a pesada, pior).
 - **Def. (Defesa da Arma)**: quanto a arma acrescenta ao seu **Bloqueio**.
 - **Mãos**: uma ou duas; algumas são *Versáteis* e servem nas duas formas.
 - **Modos**: os **modos de ataque** da arma (Impacto, Cortante, Perfurante). A maioria das armas tem **mais de um**, e você escolhe por golpe conforme o alvo. Um deles é o **principal** (sem custo); os **secundários** saem com **−2 ao acerto e −1d6 no dano**. O modo **Perfurante** carrega um **Nível de Perfuração**, escrito **(N0)–(N2)**. Ver *Os três modos de dano* em [Combate](/regras/combate). Não confunda com a **Penetração**, a trilha de Absorção ignorada de [Centelha](/regras/centelha): ela diz quanto da Absorção do alvo é ignorada, e o Nível de Perfuração diz se a ponta vence a armadura.
-- **Quase-Acerto**: errar por pouco ainda raspa. O valor é **fixo pela classe** (peso) da arma e da armadura; veja o capítulo [Quase-Acerto](/regras/quase-acerto).
+- **Quase-Acerto**: errar por pouco ainda raspa. O raspão tem valores fixos por classe. A classe da arma vem do dano médio base. Para a armadura, vale a classe da peça. Veja [Quase-Acerto](/regras/quase-acerto).
 
 <div class="callout exemplo"><span class="lbl">Lendo uma arma</span>O <strong>Machado</strong> é <em>Média · Versátil</em>: <strong>Velocidade 6</strong> (ataque médio), <strong>1d6</strong> de dado de dano + Força, <strong>+1</strong> no pool de ataque e nenhum bônus no Bloqueio. Como é <em>Versátil</em>, empunhado a duas mãos ele soma <strong>Força×2</strong> no dano (em vez de Força×1), o mesmo machado em dois estilos.</div>
 
@@ -44,7 +44,7 @@ Antes do catálogo, o que cada número de uma arma quer dizer, e onde ele entra 
 | Arremesso pesado | 6 | 1d6 | +0 a +1 | · | 1 | golpe forte e curto, mas lento. Efetiva de 4 a 16 m |
 | Funda | 6 | 1d6 | +1 | · | 1 | pedra lançada pela corda: Efetiva de 26 m e Máxima dobrada |
 | Arco Curto | 6 | 1d6−2 (+Força até 3) | +2 | · | 2 | domina antes do contato; depende de munição. Efetiva de 30 m |
-| Arco Longo e Composto | 7 | 1d6 e 1d6+2 (+Força) | +0 | · | 2 | alcance e dano maiores, e a Máxima vem da Força. Efetiva de 50 e de 70 m |
+| Arco Longo e Composto | 7 | 1d6 e 1d6+2 (+Força) | +0 | · | 2 | alcance e dano maiores, e a Máxima vem da Força. Efetiva de 50 e de 70 m. O +2 e o dobro da Força do Composto valem com Força 4 ou mais |
 | Besta | 9, 12 e 15 | 1d6+2, +4 e +8 | +1 | · | 2 | o dano vem embutido, sem Força; recarga parada. Efetiva de 40, 60 e 80 m, Máxima fixa |
 
 </div>
@@ -109,7 +109,7 @@ O que a arma vira além da Pesada (Velocidade, Preparo, Acerto) continua com o M
 
 <p class="muted">Aqui a <strong>Defesa</strong> dá lugar à <strong>Efetiva</strong>: a distância, em metros, até a qual você mira com tudo o que tem sem a distância atrapalhar. É um número da arma, para um alvo Médio, o mesmo para qualquer personagem (o treino entra no seu pool, e não na Efetiva). Além dela, cada <em>meia Efetiva</em> a mais custa <strong>−3</strong> no acerto, sem teto.</p>
 
-<p class="muted">Com a Efetiva E e o alvo a uma distância d, são n = ⌈(d − E) ÷ (E ÷ 2)⌉ passos, e a penalidade é −3 × n. A Adaga de Arremesso (Efetiva 10 m) contra um alvo a 25 m dá n = 3 e −9; o Arco Longo (50 m) contra um alvo a 150 m dá n = 4 e −12. Alvo longe e em movimento é quase impossível de acertar sem magia, Proeza ou muitos dados, e é assim mesmo. Arma de projétil não guarda, então não acrescenta nada ao Bloqueio.</p>
+<p class="muted">Além da Efetiva, com Efetiva E e o alvo a uma distância d, são n = ⌈(d − E) ÷ (E ÷ 2)⌉ passos. Cada passo custa −3 no acerto e acrescenta 1 Tick de voo, conforme <a href="/centelha-rpg/regras/combate#distância-e-tempo-de-voo">Distância e tempo de voo</a>. A Adaga de Arremesso (Efetiva 10 m) contra um alvo a 25 m dá n = 3 e −9; o Arco Longo (50 m) contra um alvo a 150 m dá n = 4 e −12. Alvo longe e em movimento é quase impossível de acertar sem magia, Proeza ou muitos dados, e é assim mesmo. Arma de projétil não guarda, então não acrescenta nada ao Bloqueio.</p>
 
 <p class="muted">A <strong>Máxima</strong> é outra conta, o <em>tiro extremo</em>: nos arcos vem da <strong>Força no arco</strong> (tabela abaixo), nas bestas é fixa, e no <strong>Arremesso</strong> vem do seu <strong>FAA</strong> e do peso (a tabela de Arremessar, em Corpo e Movimento, e o bloco <em>Peso, Arremesso e Corrida</em> da ficha fazem essa conta). A Efetiva pode passar da Máxima de um arremessador fraco: ele joga sempre sem penalidade. Passada a Máxima, o projétil cai antes de chegar e não há jogada, no arco e na besta como no Arremesso.</p>
 
@@ -173,15 +173,15 @@ A **Máxima** de um arco sai da **Força no arco**: o **menor valor entre a sua 
 
 <p class="muted">Força 1 é uma criança ou um pré-adolescente (um arco juvenil); Força 2, um adulto comum; Força 3, um adulto forte; Força 6, o máximo humano. As Forças 7 e 8 dão margem a personagens e criaturas muito fortes, com ganho pequeno, porque acima do humano o limite é o arco e a flecha. Força acima de 8 conta como 8, no alcance (esta tabela) e no dano. A Máxima maior do Composto, em qualquer Força, é intencional.</p>
 
-- **Força máxima do arco.** Só o **Arco Curto** tem uma por padrão: **3**. Existem Curtos reforçados, com Força máxima maior e mais caros. O Longo e o Composto **não têm** Força máxima por padrão: neles a Força no arco é a sua Força.
-- **Força mínima.** É a Força máxima do arco **menos 3**, e **só vale nos arcos que têm Força máxima definida** (os reforçados e os de criatura): quem não a alcança não consegue armar o arco.
+- **Força máxima do arco.** Só o **Arco Curto** tem uma por padrão: **3**. Existem Curtos reforçados, com Força máxima maior e mais caros. Na linha do Curto, as colunas de 4 a 8 servem a esses arcos. O Longo e o Composto **não têm** Força máxima por padrão: neles a Força no arco é a sua Força.
+- **Força mínima.** Nos arcos reforçados e nos de criatura com Força máxima definida, a Força mínima é a Força máxima do arco **menos 3**. Quem não alcança esse mínimo não consegue armar o arco.
 - **Dano.** A mesma Força no arco limita o bônus de Força no dano.
 - **O Arco Composto e a Força.** O Composto só rende o dobro da Força, e o `+2`, com Força 4 ou mais; com menos, rende como um Arco Longo. Isso não é a Força mínima dos arcos reforçados, que é uma regra à parte.
 - **Preço.** O preço de um arco varia com o que ele entrega: uma Efetiva maior, uma Máxima maior e uma Força máxima maior. Os valores de cada tipo de arco vêm do modelo de economia.
 
-<p class="muted"><strong>Modos:</strong> <strong>I</strong> = Impacto · <strong>C</strong> = Cortante · <strong>P</strong> = Perfurante (estocada ou projétil, sem distinção). <strong>★</strong> = modo principal (sem custo); os secundários saem com <strong>−2 ao acerto e −1d6 no dano</strong>. O <strong>(N0)–(N2)</strong> após o P é o <strong>Nível de Perfuração</strong>. <strong>Velocidade</strong> = Ticks da ação · <strong>Defesa</strong> = bônus de Bloqueio da arma · <strong>Efetiva</strong> = distância sem penalidade de mira, para alvo Médio · <strong>Peso</strong> = o peso do objeto lançado, que entra na Máxima do arremesso · <strong>Mãos</strong> = empunhadura (a <em>Versátil</em> soma Força×2 quando usada com as duas mãos). O <strong>Quase-Acerto</strong> é fixo pela classe (peso) da arma; ver o <a href="/centelha-rpg/regras/quase-acerto">capítulo próprio</a>.</p>
+<p class="muted"><strong>Modos:</strong> <strong>I</strong> = Impacto · <strong>C</strong> = Cortante · <strong>P</strong> = Perfurante (estocada ou projétil, sem distinção). <strong>★</strong> = modo principal (sem custo); os secundários saem com <strong>−2 ao acerto e −1d6 no dano</strong>. O <strong>(N0)–(N2)</strong> após o P é o <strong>Nível de Perfuração</strong>. <strong>Velocidade</strong> = Ticks da ação · <strong>Defesa</strong> = bônus de Bloqueio da arma · <strong>Efetiva</strong> = distância sem penalidade de mira, para alvo Médio · <strong>Peso</strong> = o peso do objeto lançado, que entra na Máxima do arremesso · <strong>Mãos</strong> = empunhadura (a <em>Versátil</em> soma Força×2 quando usada com as duas mãos). No <strong>Quase-Acerto</strong>, a classe da arma vem do dano médio base. Veja o <a href="/centelha-rpg/regras/quase-acerto">capítulo próprio</a>.</p>
 
-<div class="callout regra"><span class="lbl">Besta: o preço da manivela</span>A besta não usa Força e fura melhor que qualquer arco, e paga por isso em tempo: <strong>Velocidade 9, 12 e 15</strong>, contra 6 e 7 dos arcos. E paga de outro jeito também: <strong>recarregar exige estar parado</strong>. O Preparo da besta é o único do jogo que não admite deslocamento nenhum, nem o primeiro Tick de Deslocamento de Batalha que toda outra ação ganha de graça. É o espelho exato da <a href="/centelha-rpg/regras/combate#investida">Investida</a>, que gasta o Preparo correndo: a besta gasta o dela plantada. Quem atira de arbalesta (a Besta Grande, de Velocidade 15) fica <strong>doze Ticks</strong> em Preparo antes de o virote sair, e mais dois de Recuperação depois do Golpe (<a href="/centelha-rpg/regras/combate#preparo-golpe-e-recuperação">Preparo, Golpe e Recuperação</a>), com a escada de Defesa aberta em cima o tempo todo, e é por isso que o pavês existe.</div>
+<div class="callout regra"><span class="lbl">Besta: o preço da manivela</span>A besta tira seu dano do mecanismo. A Besta Grande tem Nível de Perfuração 2. Os três arcos e as outras duas bestas têm Nível 1. O preço da manivela está no tempo: <strong>Velocidade 9, 12 e 15</strong>, contra 6 e 7 dos arcos. E paga de outro jeito também: <strong>recarregar exige estar parado</strong>. O Preparo da besta é o único do jogo que não admite deslocamento nenhum, nem o primeiro Tick de Deslocamento de Batalha que toda outra ação ganha de graça. É o espelho exato da <a href="/centelha-rpg/regras/combate#investida">Investida</a>, que gasta o Preparo correndo: a besta gasta o dela plantada. Quem atira de arbalesta (a Besta Grande, de Velocidade 15) fica <strong>doze Ticks</strong> em Preparo antes de o virote sair, e mais dois de Recuperação depois do Golpe (<a href="/centelha-rpg/regras/combate#preparo-golpe-e-recuperação">Preparo, Golpe e Recuperação</a>), com a escada de Defesa aberta em cima o tempo todo, e é por isso que o pavês existe.</div>
 
 ## Luta desarmada
 
@@ -193,7 +193,7 @@ No Bloqueio, você usa o que tem nas mãos: as armas e os escudos que estiver em
 
 Das partes do corpo, só os dois punhos somam entre si: +1 cada, +2 com as duas mãos livres. As pernas não somam com eles: defender com as pernas (−1) é para quem não pode usar as mãos, como quem está amarrado. A ficha mostra o Bloqueio com a melhor combinação que você tem; quem muda a escolha é a situação, e o Mestre ajusta.
 
-A mão nua bloqueia **qualquer ataque armado**, cortante, perfurante ou contundente. Este é o caso que foge da regra geral, em que o Bloqueio que supera o acerto faz o golpe errar: mesmo quando o Bloqueio com as mãos supera o acerto, o golpe **acerta**, o ataque **perde os dados de Margem** e você **toma o dano da arma normalmente** (a armadura funciona como sempre contra o dano que passa).
+A mão nua pode bloquear um ataque armado, cortante, perfurante ou contundente, quando a regra de [Combate](/regras/combate) permite o Bloqueio com as mãos. Este é o caso que foge da regra geral, em que o Bloqueio que supera o acerto faz o golpe errar: mesmo quando o Bloqueio com as mãos supera o acerto, o golpe **acerta**, o ataque **perde os dados de Margem** e você **toma o dano da arma normalmente** (a armadura funciona como sempre contra o dano que passa).
 
 A Esquiva não muda: você ainda pode sair da frente, pela regra da melhor das duas ([Combate](/regras/combate), Esquivar ou Bloquear).
 
@@ -267,11 +267,11 @@ Contra projéteis rápidos, os escudos grandes formam uma escada: o Heater não 
 
 ## Integridade do equipamento
 
-**Integridade do equipamento.** Armas, armaduras e escudos têm três graus: **inteira**, **avariada** e **quebrada**. Avariada, a peça perde 1 ou 2 num número: a arma no acerto ou no dano, o escudo no Bloqueio, a armadura na Absorção ou na penalidade. Quebrada, perde de 2 a 4 em um ou mais números, e ainda serve, mal. O valor exato dentro da faixa fica com a peça ou com o Mestre. Cada conserto (Ferreiro; Carpintaria, se for de madeira) repõe um grau.
+<strong class="no-gloss">Integridade do equipamento.</strong> Armas, armaduras e escudos têm três graus: **inteira**, **avariada** e **quebrada**. Avariada, a peça perde 1 ou 2 num número: a arma no acerto ou no dano, o escudo no Bloqueio, a armadura na Absorção ou na penalidade. Quebrada, perde de 2 a 4 em um ou mais números, e ainda serve, mal. O valor exato dentro da faixa fica com a peça ou com o Mestre. Cada conserto (Ferreiro; Carpintaria, se for de madeira) repõe um grau.
 
-O que uma criatura ou uma Arte estraga de propósito (a ferrugem, a corrosão, o ácido) tira um grau sempre que vencer a resistência da peça.
+O que uma criatura ou uma Arte estraga de propósito (a ferrugem, a corrosão, o ácido) tira um grau sempre que vencer a resistência da peça. Quando a Arte ou o poder não disser como a peça resiste, o Mestre julga pelo material e pelo estado dela, como no caso de uma lâmina de ferro exposta à ferrugem.
 
-**Consertar equipamento.** A Integridade e o Reparar são réguas diferentes: o Reparar é para objetos em geral; a Integridade, para armas, armaduras e escudos. Quem julga se uma peça ainda tem conserto é o Mestre.
+**Consertar equipamento.** O Reparar vale para objetos em geral. Para armas, armaduras e escudos, valem os graus acima. Quem julga se uma peça ainda tem conserto é o Mestre.
 
 **Nível exigido.** Cada grau a recuperar pede um nível mínimo no ofício da peça (Ferreiro para o metal, Carpintaria para a madeira, e assim por diante). De avariada para inteira, exige **ofício 1**. De quebrada para avariada, exige **ofício 2**. Peças de qualidade superior pedem 1 nível a mais.
 
