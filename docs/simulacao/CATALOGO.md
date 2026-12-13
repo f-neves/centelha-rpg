@@ -357,8 +357,8 @@ continuasse resvalando, o par seria robusto ao insumo comum; como os dois
 colapsaram para "sempre abre", o par não estava vivo pelo mecanismo, estava
 vivo pelo acidente de o insumo estar certo NAQUELE dia. **A distinção que
 fecha:** um par bem desenhado prova que duas coisas diferentes CONTINUAM
-diferentes. Para provar que a diferença vem do canal certo,
-o par precisa ser desafiado quebrando o insumo comum de propósito, e
+diferentes; não prova, sozinho, que a diferença vem do canal certo. Para
+isso, o par precisa ser desafiado quebrando o insumo comum de propósito, e
 não só lido depois de passar.
 
 **UM TERCEIRO CASO, DE 07/09/2026, E É VARIANTE DO "TRANSPORTE QUE DESCARTA",

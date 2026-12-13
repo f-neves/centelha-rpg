@@ -1039,10 +1039,10 @@ relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`
   varrido por engano. Rodou ela mesma os três `--check` novos e `npm run validate` (exit 0), e
   conferiu as quatro exclusões estruturais linha a linha em cada gerador-fonte.
 
-- [x] **L30 · [FAZER] OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE** · *o mapa está em
+- [~] **L30 · [FAZER] OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE** · *o mapa está em
   `scripts/mapa-cobertura.mjs`, e ele se refaz sozinho: `node scripts/mapa-cobertura.mjs`.*
 
-  Fechado (`c3a2585b`). `scripts/mapa-cobertura.mjs` recalcula as três listas de cobertura. Os dez módulos eram o retrato de setembro.
+  **PARCIAL (D-577, 13/12/2026).** Feita a parte "o mapa existe e roda" (`c3a2585b`): `scripts/mapa-cobertura.mjs` recalcula as três listas de cobertura. Ele estava quebrado desde 28/10 (listava `calc`, que o motor absorveu em `93188c68`) e foi consertado em 13/12/2026. **Não feita** a parte "a lista não cresce sem ninguém notar": dos 60 módulos de `src/lib`, 34 estão dentro de algum pacote de teste, 8 só no smoke do navegador (`comando-barra`, `comando-voz`, `mesa-condicoes`, `mesa-escrita`, `mesa-mapas`, `mesa-tempo-real`, `mesa-tempo-ui`, `reconciliar`) e **18 fora de tudo e alcançáveis em produção** (`arma-svg`, `artes-fmt`, `bestia-editor`, `bestiario-galeria`, `bestiario-imagens`, `config-site`, `cores-site`, `data`, `ficha-card`, `ficha-engine`, `ficha-migra`, `ficha-pgr`, `galeria-criatura`, `grupo-visivel`, `imagens-item`, `mesa-revelacao`, `recompensa`, `uid-seguro`). Os dez de setembro eram o retrato de 04/09; a lista cresceu de 10 para 18. O que fazer com ela (testes novos, ou aceitar) é decisão de depois.
 
   **De onde veio.** Em 04/09 um conserto foi commitado desligado e o `validate` ficou verde. A
   causa não era falta de teste, era o teste empacotar o arquivo errado: `test-artes-grid.mjs`
@@ -3242,7 +3242,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
 - [x] **L91 · [FAZER] [MEDIDO pelo Arquiteto em 12/09/2026, depois do CORRIGE da rodada 50] Sobram 59
   travessões de prosa em SEIS documentos que nunca foram varridos, e o `L79` não mentiu sobre isso.**
 
-  Fechado na D-577. Revisadas as 51 ocorrências nos cinco documentos de trabalho; a busca nos seis arquivos do levantamento deu zero.
+  Fechado na D-577. As 50 ocorrências saíram dos quatro documentos de trabalho que as tinham (`CATALOGO.md` 34, `Dominio.md` 8, `Regua_Relacao.md` 7, `Migracao_Dominio.md` 1); a busca deu zero nesses quatro e no `CONTEXTO.md`, que já estava limpo. O `CLAUDE.md` mantém 1 U+2014 de propósito: a regra de escrita precisa nomear o caractere que proíbe.
 
   **A medida, com o escopo colado:** fora de crase, `docs/simulacao/CATALOGO.md` 34,
   `Dominio.md` 8, `Regua_Relacao.md` 7, `docs/simulacao/CONTEXTO.md` 6, `CLAUDE.md` 3,

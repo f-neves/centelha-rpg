@@ -1,7 +1,7 @@
 // test-galeria-bestiario.mjs · prova no navegador (Edge headless, sem banco) do carrossel de imagens do bestiário (prompt 056-imagens).
 //
 //   node scripts/test-galeria-bestiario.mjs
-//   node scripts/test-galeria-bestiario.mjs --b37  (20 cartões do catálogo, Esc após rolar ao topo)
+//   node scripts/test-galeria-bestiario.mjs --b37  (um cartão a cada 5 do catálogo inteiro, até o fim da lista; Esc após rolar ao topo)
 //
 // Copia a fixture (scripts/fixtures/bestiario-galeria: aasimar com 3 imagens, ninfa com 10) pelo próprio
 // sync-bestiario-imagens.mjs para uma pasta e um índice DE TESTE (`public/bestiario-galeria-teste/` e um arquivo em
@@ -33,11 +33,13 @@ async function testarRetornoDaLupa() {
     await p.setViewport({ width: 1280, height: 900 });
     await p.setCacheEnabled(false);
     await p.goto(dev.url + '/bestiario', { waitUntil: 'networkidle2', timeout: 90000 });
-    await p.waitForFunction(() => document.querySelectorAll('.besta .arte-lupa').length >= 25);
+    // espera a lista inteira: os cartões do fim entram depois dos primeiros (`template.besta-adiada`)
+    await p.waitForFunction(() => !document.querySelector('template.besta-adiada') && document.querySelectorAll('.besta .arte-lupa').length >= 25, { timeout: 120000 });
     const alvos = await p.evaluate(() => [...document.querySelectorAll('.besta')]
-      .filter((c) => c.querySelector('.arte img[data-galeria]')).slice(5, 25)
+      .filter((c) => c.querySelector('.arte img[data-galeria]')).filter((_, i) => i % 5 === 4)
       .map((c) => ({ id: c.id, nome: c.dataset.nome })));
-    if (alvos.length !== 20) throw new Error('B37 precisa de 20 cartões com galeria no catálogo.');
+    // um a cada 5 até o fim da lista: o defeito original apareceu em posições fundas da página
+    if (alvos.length < 20) throw new Error('B37 precisa de pelo menos 20 cartões com galeria no catálogo.');
 
     const medirLupa = (id) => {
       const lupa = document.getElementById(id).querySelector('.arte-lupa');
@@ -88,9 +90,9 @@ async function testarRetornoDaLupa() {
       }
       if (reabriu !== null || depois.visorAberto) await p.keyboard.press('Escape');
     }
-    console.log('B37: ' + abriram + '/20 lupas visíveis, clicáveis e reabrindo a criatura correta; '
-      + focos + '/20 receberam foco.');
-    return abriram === 20 && focos === 20 ? 0 : 1;
+    console.log('B37: ' + abriram + '/' + alvos.length + ' lupas visíveis, clicáveis e reabrindo a criatura correta; '
+      + focos + '/' + alvos.length + ' receberam foco.');
+    return abriram === alvos.length && focos === alvos.length ? 0 : 1;
   } finally {
     try { await br?.close(); } finally { await dev?.parar?.(); }
   }

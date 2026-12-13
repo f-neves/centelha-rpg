@@ -59,7 +59,7 @@ const PACOTES = [
   ['test-seta', ['seta']],
   ['test-busca', ['busca']],
   ['sim/lib-ponte', ['combate-tempo', 'hex', 'alcance', 'lance', 'quase-acerto',
-    'combate-resumo', 'mesa-core', 'calc', 'acaso', 'rolagem', 'bandeiras']],
+    'combate-resumo', 'mesa-core', 'acaso', 'rolagem', 'bandeiras']],
 ];
 
 /**

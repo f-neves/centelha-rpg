@@ -58,9 +58,9 @@ está na seção 3.
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 9 | 0 | 14 | 1 | 5 | 0 | 1 | 2 | 0 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 15 | 1 | 34 | 6 | 7 | 1 | 0 | 0 | 2 |
-| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 34 | 0 | 73 | 0 | 3 | 0 | 0 | 26 | 5 |
+| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 34 | 1 | 72 | 0 | 4 | 0 | 0 | 26 | 5 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 44 | 1 | 9 | 0 | 40 | 0 | 5 | 0 | 0 |
-| | **Total** | | **486** | **163** | **6** | **317** | **19** | **78** | **11** | **6** | **29** | **26** |
+| | **Total** | | **486** | **163** | **7** | **316** | **19** | **79** | **11** | **6** | **29** | **26** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -447,6 +447,7 @@ Fechados (34): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 |---|---|---|---|
 | L10 | aberto | ANTES DE LER O RESULTADO | Duas coisas que não bloqueiam o começo e bloqueiam a leitura. |
 | L25 | aberto, FRENTE RUST | DÍVIDA DE PRODUTO, NÃO DE INSTRUMENTO | O item 1.0 da Etapa 1 foi dado como feito e não está feito. |
+| L30 | parcial | FAZER | OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE |
 | L29 | aberto, FRENTE RUST | A FILA DO GRID | Sete consertos, e o `ESTADO.md` é a fonte. |
 | L24 | aberto, FRENTE RUST | DEPOIS | O ⏭ é um terço do trabalho do mestre, e nenhuma regra o toca. |
 | L23 | aberto | DEPOIS | A fração de gestos com JOGADOR na mesa. |
@@ -480,7 +481,7 @@ Fechados (34): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 | L105 | aberto, FRENTE RUST | ANOTADO | A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0". |
 | L106 | aberto | ANOTADO | "No máximo 60 KB de HTML por movimento (foram 67,1 KB)". |
 
-Fechados (73): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L30, L27, L28, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L54, L56, L57, L59, L60, L61, L63, L64, L101, L98, L94, L93, L91, L90, L89, L67, L71, L72, L73, L75, L77, L76, L78, L79, L80, L81, L70, L83, L88, L85, L84, L68, L66.
+Fechados (72): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L28, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L54, L56, L57, L59, L60, L61, L63, L64, L101, L98, L94, L93, L91, L90, L89, L67, L71, L72, L73, L75, L77, L76, L78, L79, L80, L81, L70, L83, L88, L85, L84, L68, L66.
 
 ### N · Grid e mesa · o que o livro diz e o tabuleiro ainda não faz
 
