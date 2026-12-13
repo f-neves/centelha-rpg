@@ -70,7 +70,7 @@
     {
       "id": "terreno-alto", "nome": "Terreno alto", "icone": "⛰", "grupo": "posicao", "cor": "bom",
       "ataque": 2,
-      "nota": "No livro, o alvo abaixo sofre −2 na Defesa contra esse ataque, com piso 0. O Mestre julga a posição. O lembrete soma +2 ao Acerto no rastreador. Para seguir o livro, faça apenas o ajuste manual na Defesa do alvo.",
+      "nota": "No livro, o alvo abaixo sofre −2 na Defesa contra esse ataque, com piso 0. O Mestre julga a posição. O lembrete soma +2 ao Acerto no rastreador. No livro, o ajuste na Defesa do alvo é manual.",
       "fonte": "combateTatico"
     },
     {

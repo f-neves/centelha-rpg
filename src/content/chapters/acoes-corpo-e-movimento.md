@@ -365,7 +365,7 @@ A **Funda** e o **atlatl** dobram a Máxima final. Calcula-se a Máxima normal p
 
 **Lançar com as duas o que sairia de uma** vai à metade da Máxima. Quem lança com as duas não segura escudo nem arma naquele golpe.
 
-**A Máxima não é a Efetiva.** A **Efetiva** é um número da arma (coluna Efetiva em [Armas & Armaduras](/regras/armas-e-armaduras)): Ela é medida para um alvo Médio e vale para qualquer arremessador. Até ela, a distância não atrapalha a mira. Além dela, cada meia Efetiva custa −3 no acerto e acrescenta 1 Tick de voo (ver [Distância e tempo de voo](/regras/combate#distância-e-tempo-de-voo)).
+**A Máxima não é a Efetiva.** A **Efetiva** é um número da arma (coluna Efetiva em [Armas & Armaduras](/regras/armas-e-armaduras)): ela é medida para um alvo Médio e vale para qualquer arremessador. Até ela, a distância não atrapalha a mira. Além dela, cada meia Efetiva custa −3 no acerto e acrescenta 1 Tick de voo (ver [Distância e tempo de voo](/regras/combate#distância-e-tempo-de-voo)).
 
 A Efetiva pode passar da Máxima: com FAA 2 e um pilum de 2 kg a Máxima é de uns 8,6 m, contra 12 m de Efetiva, e quem arremessa joga sempre sem penalidade. Já a Máxima é o teto de verdade: passou dela, o objeto cai antes e não há jogada a fazer.
 
