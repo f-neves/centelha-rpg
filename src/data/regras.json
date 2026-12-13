@@ -1061,7 +1061,7 @@
         "nome": "Flanco ou pelas costas",
         "valor": -2,
         "alvo": "defesa",
-        "nota": "não pode usar a melhor defesa contra você; vale em todo ataque com jogada, e o Mestre aprova a posição"
+        "nota": "O alvo usa a melhor Defesa disponível para o golpe, com −2. Vale em todo ataque com jogada, quando o Mestre aprova a posição."
       },
       {
         "nome": "Postura agressiva",
@@ -1239,7 +1239,7 @@
         "elite": 15
       }
     },
-    "baixas": "O dano que você causa acumula no PV do esquadrão; cada vez que o total passa o PV-de-horda de um capanga, cai 1 membro (um golpe pesado derruba vários de uma vez). Conforme os membros caem, a Magnitude desce em degraus. Ataques em ÁREA batem direto no PV do esquadrão.",
+    "baixas": "O dano que você causa acumula no PV do esquadrão. Cada vez que o dano acumulado completa mais um PV-de-horda, cai 1 membro (um golpe pesado derruba vários de uma vez). Conforme os membros caem, a Magnitude desce em degraus. Ataques em ÁREA batem direto no PV do esquadrão.",
     "fim": "Em Magnitude 0 (1 membro) o último capanga volta a ser um NPC comum.",
     "referencia": "Um lutador resistente abre caminho por ~20 Comuns, ~8 Treinados ou ~5 Elites antes de correr risco real; uma maré de 30–40 afoga até ele. Sem armadura, aguenta bem menos."
   },
