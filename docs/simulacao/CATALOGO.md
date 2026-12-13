@@ -68,10 +68,10 @@ segunda tinha ficado verde por cegueira.
 | **a asserção esvaziada por mudança de contrato** | laço com teto cujo número de iterações muda | esta asserção ainda mede o que o rótulo diz, ou ficou verde por o laço nunca mais bater no caso raro? |
 | **a asserção que imprime ORDINAL ou CONTAGEM cujo denominador é contrato** | ordinal de laço, `i + 1`, `.length` de um array que cresce com a implementação | se um clique passar a valer dez, este número ainda mede alguma coisa? |
 | **a constante de conversão com duas candidatas plausíveis** | converter uma TAXA (por Tick, por segundo, por linha) numa unidade TOTAL, ou vice-versa | esta constante é a MÉDIA da grandeza que multiplica (duração, tamanho), ou é outra estatística da mesma tabela que também "parece" servir? |
-| **a cópia segurada por um detector, e não por disciplina** | duas implementações da mesma conta (não o mesmo corpo — a mesma MATEMÁTICA, escrita duas vezes), com uma fixture de regressão no meio | o detector cobre TODOS os ramos que mudaram, ou só o estado em que a fixture foi gravada? |
+| **a cópia segurada por um detector, e não por disciplina** | duas implementações da mesma conta (a mesma MATEMÁTICA, escrita em dois corpos de código), com uma fixture de regressão no meio | o detector cobre TODOS os ramos que mudaram, ou só o estado em que a fixture foi gravada? |
 | **a conferência que cobre só a parte viva do registro** (L72) | portão que filtra por estado ("os itens abertos", "só o que está ativo", `status = 'open'`) | o que saiu do escopo continua sendo conferido por alguém, ou "verde" quer dizer "verde no que eu olho"? |
 | **a costura de teste que RECALCULA em vez de OBSERVAR** (L74) | `window.__ALGO = () => mesmaFuncao(...)`, seam exposta atrás de bandeira de teste, helper chamado dos dois lados | isto LÊ o que o código de produção escreveu, ou refaz a conta por fora? Reverta o defeito e rode: se ficar verde, não cobre |
-| **o segundo ponto de decisão, dentro da MESMA função** | consertar uma conta e não perguntar onde MAIS ela se decide | o que a função que APLICA o efeito (`aplicarDano`, `baixarVida`, o `update` de verdade) lê — é o valor que acabei de consertar, ou outro calculado em paralelo? |
+| **o segundo ponto de decisão, dentro da MESMA função** | consertar uma conta e não perguntar onde MAIS ela se decide | o que a função que APLICA o efeito (`aplicarDano`, `baixarVida`, o `update` de verdade) lê? É o valor que acabei de consertar, ou outro calculado em paralelo? |
 | **as duas metades de um par movendo-se juntas** | um teste com um caso "liga" e um caso "desliga" que passam OU falham juntos | os dois medem o mecanismo, ou os dois dependem do mesmo insumo, e um insumo quebrado move os dois na mesma direção? |
 | **o teste novo que nasce já fora do portão** | um `.mjs` novo em `scripts/`, entrada nova em `scripts.smoke` | ele entrou em TODA lista que precisa dele, ou só na primeira em que alguém lembrou? |
 | **o número que sobrevive ao dado que o produziu** | uma bateria/corpus ad hoc, apagado ou gitignorado, citado num documento depois de rodar | quem ler isto amanhã consegue reproduzir o dado, ou só herda o número? |
@@ -105,8 +105,8 @@ segunda tinha ficado verde por cegueira.
 | **o cabeçalho que generaliza o que o corpo restringe** | *por gesto:* titular uma seção de decisão, ou resumir numa linha uma regra que vale só para um caso | o título repete a RESTRIÇÃO, ou só o efeito? Título é o que viaja: quem cita uma decisão de duas páginas cita a linha de cima. Em 15/09/2026 uma seção intitulada "o Impacto não atravessa o zero", cujo corpo dizia "para quem TEM A TÉCNICA", foi citada pelo cabeçalho e a rodada seguinte publicou a leitura geral em **dois arquivos de dado comprável** · o que revogaria a regra que a mesa tinha acabado de fixar e faria a Técnica de nível 4 comprar nada. E o agravante que a Revisora nomeou: a regra de precedência da casa (o JSON vence, o capítulo se corrige) aplicada sobre o dado errado **executa o erro com autoridade**. |
 | **a frase certa no canal errado** | pedir que um achado apareça num documento, por ele ser importante | quem LÊ este documento é a audiência desta frase? Aviso é para quem revisa (mecanismo e números); "o que muda para quem abre a mesa amanhã" é para a mensagem de commit e para o humano. Conteúdo certo no canal errado se parece com esquecimento e não é. |
 
-**DUAS NOVAS, DE 06/09/2026, ACHADAS NA REVISÃO DO AVANÇO UNIFICADO:** a primeira é o gatilho —
-fica verde, o rótulo continua descrevendo o que deveria medir, e nada acusa a mudança por baixo. A
+**DUAS NOVAS, DE 06/09/2026, ACHADAS NA REVISÃO DO AVANÇO UNIFICADO:** a primeira é o gatilho.
+Fica verde, o rótulo continua descrevendo o que deveria medir, e nada acusa a mudança por baixo. A
 segunda é a régua para não recair nela: quando a contagem É a medição, afirme a contagem; quando
 não é, o laço é espera, e espera não reporta ordinal como se fosse achado.
 
@@ -158,7 +158,7 @@ inicial):** a entrada anterior desta lista registrava `scripts/sim/agregar.mjs:4
 `x.fracaoSemGolpe || 0` como um risco "que não dispara hoje". Uma segunda conferência mediu o
 corpus em disco (19 diretórios, 288.900 batalhas) em vez de confiar na leitura do código, e achou
 que DISPARAVA, todo dia, em 57,1% das batalhas: a fase de fuga tem `ticks = 0` sempre que ninguém
-foge, e `frac` (a origem, `log.mjs:291`) devolvia **zero**, não ausência, para "não há amostra" —
+foge, e `frac` (a origem, `log.mjs:291`) devolvia **zero**, não ausência, para "não há amostra":
 "0% dos Ticks ficaram sem golpe" quando não houve Tick nenhum. O efeito era mensurável: na bateria
 publicada, a coluna "s/golpe" da fase de fuga saía a 0,18 na célula `coprimo-encostado-1v1`
 contando o zero falso, e a 0,71 sem ele. **A lição, sobre a lição:** "não dispara hoje" era uma
@@ -179,7 +179,7 @@ mesa (`usa()`, no mesmo arquivo) numa rodada anterior, e a correção de lá nã
 **O que torna este caso diferente dos outros da lista:** nos outros, o portão nasceu depois do
 defeito, para vigiá-lo, e o furo apareceu DENTRO do portão novo. Aqui o furo apareceu duas vezes
 **dentro do MESMO instrumento**, uma vez em cada metade dele (a metade que lê a mesa, a metade que
-lê o harness) — o portão feito para achar a divergência entre os dois lados tinha, ele mesmo, os
+lê o harness). O portão feito para achar a divergência entre os dois lados tinha, ele mesmo, os
 dois lados assimétricos na mesma classe de erro. Corrigido com a mesma alternativa (`\.\.\.`) nos
 dois detectores, e com autoteste que planta um `...L.nome(...)` sintético para os dois lados não
 regredirem em silêncio.
@@ -190,7 +190,7 @@ gesto por batalha), e as duas pareciam plausíveis de cabeça: a TAXA média
 (gestos/Tick, `3,72`) e a DURAÇÃO média (Ticks/batalha, `50,495`). Só a segunda
 fecha dimensionalmente (`gesto/Tick × Tick/batalha = gesto/batalha`); a primeira
 não fecha (`gesto/Tick × gesto/Tick` não é `gesto/batalha`), mas o número que ela
-produz (`Δ_total/taxa`) tem a aparência certa — sai um número da ordem certa de
+produz (`Δ_total/taxa`) tem a aparência certa: sai um número da ordem certa de
 grandeza, só que errado. **O que torna este caso caro são DOIS números, e não um
 só** (a revisora pegou os dois sendo tratados como o mesmo, CORRIGE 1 da rodada 13):
 
@@ -227,15 +227,15 @@ a divergência aparecia em Tick e duração; aqui ela aparece no **dano aplicado
 na mesa em que se joga.
 
 **O tamanho, medido e não estimado:** dos 1.315 lances gravados, **1.315 têm
-`entrada.perfil` gravado** (as quinze chaves, todas `false` — a fixture é de
+`entrada.perfil` gravado** (as quinze chaves, todas `false`, pois a fixture é de
 antes de qualquer bandeira existir), e **zero têm alguma bandeira `true`**. O
 detector cobre 100% do estado "todas desligadas" e 0% de qualquer outro. Pior:
 **nenhum teste automatizado deste repositório, fixture ou navegador, cria um
 combatente `tipo: 'criatura'`** (conferido: zero ocorrências de `monstro_id` em
-`scripts/test-*.mjs`) — as cenas do `test-espelho` e do `test-grid` são só PC ×
+`scripts/test-*.mjs`). As cenas do `test-espelho` e do `test-grid` são só PC ×
 PC, sempre porte Médio dos dois lados. Isso significa que a bandeira `porte`
 inteira (a normalização do rótulo, o sinal, a busca em `MON[...]`) rodou **sem
-nenhum teste automatizado a exercitar com um delta diferente de zero** — só a
+nenhum teste automatizado a exercitar com um delta diferente de zero**. Só a
 função pura `modificadorPorte` foi conferida isolada (`test-bandeiras.mjs`), e o
 `npm run smoke` ficou verde por não tocar no caminho que mudou. **Cada bandeira
 nova que entrar do mesmo jeito (a próxima é `gate`) soma à mesma superfície
@@ -252,35 +252,35 @@ não existe, e não diz nada sobre o mundo novo.
 arquivo diferente, é FUNÇÃO IGUAL.** Ligar o gate exigia zerar o dano quando o
 golpe resvala, e o conserto entrou em `contaDoLance` (a função de dentro de
 `folhaDaAcao` que alimenta o oráculo e a tela) e parou aí. `contaDoLance` não é
-o que desce a Vida: quem chama `aplicarDano` — a função que de fato subtrai da
-Vida do alvo — é `fim()`, um closure DIFERENTE, na MESMA `folhaDaAcao`, que
+o que desce a Vida: quem chama `aplicarDano`, a função que de fato subtrai da
+Vida do alvo, é `fim()`, um closure DIFERENTE, na MESMA `folhaDaAcao`, que
 recalcula o dano do zero a partir do campo digitado (`rdDanoFim`), sem passar
 pela conta que acabara de ser consertada. Sem o segundo conserto, o gate teria
-zerado o REGISTRO e deixado a Vida cair inteira — exatamente o inverso do que
+zerado o REGISTRO e deixado a Vida cair inteira, exatamente o inverso do que
 "ligar o gate" deveria fazer, e do jeito mais perigoso de errar: o log diria
 uma coisa, a mesa jogaria outra.
 
 **A diferença para "a cópia segurada por um detector" (acima):** lá são dois
 ARQUIVOS (a mesa e o harness), duas implementações completas, e o que os
 prende é uma fixture externa. Aqui é uma função só, dois PONTOS internos que
-decidem a mesma coisa por caminhos de código diferentes — não há duplicação de
+decidem a mesma coisa por caminhos de código diferentes. Não há duplicação de
 arquivo para grep, e `contaDoLance` PARECE o lugar certo, porque é ele que a
 tela e o oráculo leem. O gatilho que teria achado sozinho: depois de consertar
 uma conta, perguntar "o que a função que APLICA o efeito de verdade
-(`aplicarDano`, `baixarVida`, o `update` que grava no banco) lê?" — e não "onde
+(`aplicarDano`, `baixarVida`, o `update` que grava no banco) lê?", em vez de "onde
 está a conta que acabei de mexer?". As duas perguntas têm respostas diferentes
 sempre que a leitura e a aplicação vivem em lugares distintos do mesmo fluxo.
 
 **Havia um TERCEIRO ponto, achado procurando os outros dois: `pintarDano`,**
 a prévia que mostra ao mestre "se você aplicar isto, acontece aquilo" antes de
 qualquer clique. Ela lê `contaDoLance()` para a Absorção, mas computava o
-"passa N" sozinha a partir do campo digitado, sem checar o gate — com ele
+"passa N" sozinha a partir do campo digitado, sem checar o gate. Com ele
 ligado, a prévia diria "passa 5" e o resultado de verdade, depois do clique,
 sairia zero. Não afeta a Vida (é só texto), mas é o mesmo defeito de espécie:
 uma terceira leitura que não sabia da regra nova. Consertado junto.
 
 **A busca não achou um quarto.** `soakDe(` (a função que resolve Absorção por
-modo) tem exatamente dois chamadores em `grid.astro` — os dois já corrigidos —
+modo) tem exatamente dois chamadores em `grid.astro` (os dois já corrigidos),
 e nenhum outro trecho recomputa `bruto`/`liquido`/veredito de golpe fora de
 `folhaDaAcao`. Registrado aqui para o dia em que uma bandeira nova (`margem`,
 `bloqueio`, `teto6`) entrar: os MESMOS três pontos (`contaDoLance`, `fim`,
@@ -289,7 +289,7 @@ e nenhum outro trecho recomputa `bruto`/`liquido`/veredito de golpe fora de
 **E O CASO IRMÃO, achado respondendo por que a trava de duas listas
 (`CAMPOS_MESA`/`FORA_DA_MESA`, `gen-monsters.mjs`) não pegou o mesmo
 `perfArma` sumindo uma segunda vez:** a trava audita só as chaves de TOPO do
-registro da criatura (`Object.keys(m)`), e `combate` é uma chave de topo só —
+registro da criatura (`Object.keys(m)`), e `combate` é uma chave de topo só:
 ela passa inteira, sem re-auditar o que tem dentro. O transporte que descartou
 `perfArma` mora um nível mais fundo, num `.map()` manual que monta
 `combate.ataques[]` linha a linha (a mesma forma da linha "o transporte que
@@ -301,18 +301,18 @@ fronteira de mais alto nível que tem um nome e uma trava.
 
 **NÃO É UM SÓ, E ISSO MUDA A RESPOSTA (contado em 07/09/2026, dentro da
 mesma função que construiu `ataques[]`):** `gen-monsters.mjs` tem **sete**
-`.map()` de campo a campo na mesma peça de código, todos do mesmo risco —
+`.map()` de campo a campo na mesma peça de código, todos do mesmo risco:
 `habilidades` e `lore` aparecem **duas vezes cada**, uma convertendo PARA o
 satélite (`x.nome → n`) e outra convertendo DE VOLTA (`x.n → nome`), dois
-saltos e dois jeitos de perder um campo — mais `poderes` e `artes`. Fora
+saltos e dois jeitos de perder um campo, além de `poderes` e `artes`. Fora
 desta função, `gen-bestiario.mjs` tem mais três, de risco menor (catálogos
-de referência — `{id, nome}` — e não dado de combate por criatura).
+de referência (`{id, nome}`) e não dado de combate por criatura).
 
 **Com sete no mesmo lugar, a trava genérica vale mais que sete travas
 escritas à mão.** `CAMPOS_MESA`/`FORA_DA_MESA` já resolveu isto uma vez para
-as chaves de TOPO (`Object.keys(m)` contra as duas listas); a mesma forma —
+as chaves de TOPO (`Object.keys(m)` contra as duas listas). A mesma forma,
 um par de listas e uma asserção que soma as duas contra `Object.keys` do
-que existe — serve para qualquer `.map()` de campo a campo, aplicada no
+que existe, serve para qualquer `.map()` de campo a campo, aplicada no
 ponto onde ele roda, com a lista de campos que ELE conhece (não a de topo).
 Não construído nesta rodada: é registro de tamanho, para quem decidir se
 vale a pena escrever a versão genérica ou consertar os sete à mão.
@@ -320,29 +320,29 @@ vale a pena escrever a versão genérica ou consertar os sete à mão.
 **UM CASO NOVO, DE 07/09/2026, E É O MELHOR EXEMPLO QUE ESTA FRENTE JÁ
 PRODUZIU DE "a asserção sem ocasião":** a primeira versão de
 `test-bandeiras-mesa.mjs` usava `mon-aboleth` (Absorção de Perfuração 13)
-para provar que o gate resvala. A Adaga (`1d6+1`) nunca fura 13 sozinha —
-**com o gate LIGADO ou DESLIGADO, o resultado era o mesmo: a Vida não
+para provar que o gate resvala. A Adaga (`1d6+1`) nunca fura 13 sozinha.
+**Com o gate LIGADO ou DESLIGADO, o resultado era o mesmo: a Vida não
 descia.** A asserção "a Vida não desceu" ficava verde nos dois estados, e só
 o ensaio dos três sentidos (rodar com a bandeira desligada e checar que o
 teste vira vermelho) expôs que ela não tinha ocasião nenhuma: a cena nunca
 dava ao gate a chance de fazer diferença, porque a Absorção sozinha já
 zerava o dano antes de qualquer resvalar. Trocado por `guarda-da-cidade`
 (Absorção de Perfuração 2), onde o gate LIGADO e DESLIGADO dão respostas
-DIFERENTES — só aí a asserção mede o gate, e não a Absorção do alvo.
+DIFERENTES. Só aí a asserção mede o gate, e não a Absorção do alvo.
 
 **E O SEGUNDO, QUE É FORMA NOVA E NÃO REPETIÇÃO DO PRIMEIRO:** a mesma cena,
 já com o alvo certo, ainda passava com o gate quebrado, porque a ficha do
 atacante (o `numeros` de `mesa-mock.mjs`) esquecia `perfArma`/`resistPerf`
-no override — sem eles, `ra.perfArma` caía em `null` e o gate nunca
+no override. Sem eles, `ra.perfArma` caía em `null` e o gate nunca
 disparava, então o par "b0 abre" e "b2 resvala" **passavam ou falhavam
 juntos**, sempre pelo mesmo motivo errado (o insumo comum quebrado), nunca
 porque o mecanismo funcionasse. **O par existe para proteger contra as DUAS
 METADES medirem a mesma coisa por acidente** (o controle negativo da
 "asserção sem ocasião"); ele não protege contra as duas dependerem do MESMO
-insumo quebrado, porque aí a correlação entre elas continua perfeita — só
+insumo quebrado, porque aí a correlação entre elas continua perfeita, só
 que pela razão errada. **O gatilho:** quando as duas metades de um par se
 movem JUNTAS (as duas passam, ou as duas falham, na mesma rodada em que algo
-mudou), desconfie de insumo comum antes de comemorar a consistência — a
+mudou), desconfie de insumo comum antes de comemorar a consistência. A
 pergunta não é "elas concordam?", é "elas concordam **pelo mecanismo que eu
 quero medir**, ou por um dado que as duas leem igual e que pode estar
 errado?".
@@ -352,13 +352,13 @@ torna o gatilho de cima uma coisa que se FAZ, e não só uma coisa que se
 desconfia:** *se eu quebrar de propósito o dado que deveria separar os dois
 casos, os dois ainda dão resultados diferentes, ou colapsam para o mesmo?*
 No caso do gate: zerar `perfArma` do atacante à mão (o mesmo insumo que
-faltou) e rodar o par de novo — se `b0` continuasse abrindo e `b2`
+faltou) e rodar o par de novo. Se `b0` continuasse abrindo e `b2`
 continuasse resvalando, o par seria robusto ao insumo comum; como os dois
 colapsaram para "sempre abre", o par não estava vivo pelo mecanismo, estava
 vivo pelo acidente de o insumo estar certo NAQUELE dia. **A distinção que
 fecha:** um par bem desenhado prova que duas coisas diferentes CONTINUAM
-diferentes; não prova, sozinho, que a diferença vem do canal certo — para
-isso, o par precisa ser desafiado quebrando o insumo comum de propósito, e
+diferentes. Para provar que a diferença vem do canal certo,
+o par precisa ser desafiado quebrando o insumo comum de propósito, e
 não só lido depois de passar.
 
 **UM TERCEIRO CASO, DE 07/09/2026, E É VARIANTE DO "TRANSPORTE QUE DESCARTA",
@@ -392,7 +392,7 @@ rodando de novo (semente e commit anotados). **A diferença para o
 "instrumento de bancada citado como prova" (tabela acima):** ali o defeito é
 citar um ambiente de teste como se fosse produção; aqui o dado é real e a
 medição é correta, só que **efêmera por escolha de quem mediu**, e a prosa
-não herda essa marca de validade sozinha — precisa dizer, na mesma frase, que
+não herda essa marca de validade sozinha. Precisa dizer, na mesma frase, que
 o dado se foi. **O gatilho:** todo número medido numa bateria/corpus que não
 é o publicado desta frente (não tem `--gravar`, não vira `docs/simulacao/
 resultados/*.txt`) carrega a pergunta ANTES de ser escrito num documento:
@@ -405,7 +405,7 @@ aviso, uma mensagem descartada como redundante, a Revisora parando no meio de um
 a Executora em "running" indefinido). **Esta é sinal que VEIO, e ninguém leu.** Um teste de
 bancada (a barra de comando, item 1 do `VOZ.md`) tinha terminado com `exit 1` antes de o
 Arquiteto perguntar pelo estado da Executora, e ela relatou "testando ao vivo, aguardando o
-resultado" — a frase continuou circulando 42 minutos depois de deixar de ser verdade. Quem
+resultado". A frase continuou circulando 42 minutos depois de deixar de ser verdade. Quem
 disparou o comando relatou o DISPARO, não o resultado, e a frase não foi atualizada quando o
 resultado chegou. A mesma causa que `ARQUITETO.md §7` já cataloga ("descrever o pedido como se
 fosse o resultado"), agora do lado de quem executa um comando, não só do lado de quem relata o
@@ -428,7 +428,7 @@ vivas (README, `PASSAGEM.md §9`, `MAPA.md`) reapontadas para `REVISORA.md`.
 **O que torna esta forma diferente da "garantia correta sobre o eixo errado":** lá a
 afirmação é sobre o comportamento do código e envelhece quando o código muda. Aqui a
 afirmação é sobre **outro arquivo**, era falsa no instante em que foi escrita, e ninguém
-reconfere afirmação sobre conteúdo alheio — ela só é verificável por um comando que ninguém
+reconfere afirmação sobre conteúdo alheio. Ela só é verificável por um comando que ninguém
 tem motivo para rodar (`diff`), porque o texto que a contém soa como procedência, e
 procedência é justamente o que se lê para não precisar conferir. **A régua que sai disto
 está no `ARQUITETO.md §5.5`:** documento aponta para outro (nome, caminho, para que serve),

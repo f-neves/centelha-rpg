@@ -1,111 +1,121 @@
 # MAPA · o que existe na raiz do repositório
 
-A raiz tem quase oitenta entradas soltas, e nada nela distingue régua viva de rascunho. Isso já
-fez alguém tratar documento histórico como instrução (mesmo defeito que `docs/simulacao/
-README.md` resolve para aquela pasta). Este mapa é o equivalente para a raiz do repositório
-inteiro.
+Os arquivos de regra ficam em `src/data/` e os capítulos que os descrevem em
+`src/content/chapters/`. Na raiz, o mapa identifica o material de trabalho e o
+material histórico que o projeto guarda.
 
-Três categorias, e nada mais:
+- **RÉGUA + TRABALHO** · regras, capítulos, motor e páginas dentro de `src/`.
+- **TRABALHO** · instrução, código, bancada ou documento mantido para uso.
+- **RESTO** · rascunho, relatório ou bancada histórica. Confira as citações
+  e o motivo da classificação antes de propor arquivamento.
 
-- **RÉGUA** · o que define regra de jogo. Na prática isso não mora solto na raiz: mora dentro de
-  `src/data/*.json` (a fonte única, por `README.md` raiz) e `src/content/chapters/` (os
-  capítulos, que descrevem e não definem). Nenhum arquivo solto da raiz é a régua; alguns
-  alimentam ou discutem a régua sem ser ela.
-- **TRABALHO** · em uso hoje: citado por outro documento vivo, por um script, por código, ou
-  deliberadamente mantido com propósito escrito (mesmo sem citação).
-- **RESTO** · rascunho, relatório antigo, bancada que ninguém abre há semanas. Para cada um,
-  a linha diz se há CONSUMIDOR (algo que cita o arquivo por nome): se houver, o arquivo não sai,
-  mesmo sendo resto. Se não houver nenhum, marco como **candidato a arquivar** — decisão sua.
+## Entradas versionadas
 
-Levantado em 08/09/2026 por citação: `grep` do nome de cada arquivo contra o repositório inteiro
-(exceto `node_modules/`, `dist/`, `.astro/`, `.git/`), mais leitura do cabeçalho de quem ficou
-ambíguo. Um arquivo pode não ter citação e ainda ser TRABALHO, se ele mesmo declara por que
-existe (ex. `marca/`, `provas/`) — citação é evidência de uso, não é a única prova.
+A tabela usa `git ls-files` para listar os arquivos e as pastas da raiz. A
+coluna de consumidores conta arquivos versionados que citam o nome
+literalmente e mostra até três exemplos. Para pastas, a busca inclui a
+barra final. O próprio mapa, o arquivo procurado e os arquivos internos à
+pasta procurada ficam fora da busca.
 
-**Isto é RETRATO por citação de 08/09/2026, não autoridade.** O teste é mecânico (um `grep`), e um
-arquivo pode ganhar ou perder citação a qualquer commit sem que este mapa saiba. A forma final é
-script, não prosa: `scripts/mapa.mjs` está registrado como pendência (`Pendencias.md`), não escrito
-ainda. Até existir, quem precisar do estado atual roda o `grep` de novo em vez de confiar nesta
-tabela por mais que algumas semanas.
+Para classificar uma entrada nova, acrescente sua linha entre as marcas
+`mapa:inicio` e `mapa:fim`, com caminho, categoria, motivo e `0` na última
+coluna. Rode `node scripts/mapa.mjs` para preencher a coluna e ordenar a
+tabela. `node scripts/mapa.mjs --check` confere a classificação e o gerado.
+Em ambientes que fornecem o Git pela linha de comando, use
+`git ls-files -z | node scripts/mapa.mjs --stdin` e acrescente `--check`
+para conferir.
 
-## Arquivos da raiz
+<!-- mapa:inicio -->
+| caminho | categoria | por quê | consumidores |
+|---|---|---|---|
+| `src/` | RÉGUA + TRABALHO | a régua mora dentro (`data/*.json`, `content/chapters/`); o motor e as páginas também (`lib/`, `pages/`, `components/`) | 587 (`.claude/commands/arquiteto.md`, `.claude/skills/run-centelha-rpg/SKILL.md`, `Acoes_Sistema.md`) |
+| `.claude/` | TRABALHO | Configuração de sessões, comandos e ganchos do projeto. | 35 (`Auditoria_Memoria/RELATORIO.md`, `Auditoria_Tecnica.md`, `CLAUDE.md`) |
+| `.env.example` | TRABALHO | Modelo das variáveis de ambiente. | 2 (`src/lib/supabase.ts`, `supabase/README.md`) |
+| `.gitattributes` | TRABALHO | Atributos do Git, incluindo o fim de linha LF. | 5 (`CLAUDE.md`, `docs/simulacao/CLAUDE-detalhe.md`, `docs/simulacao/caixa/06-revisora.md`) |
+| `.github/` | TRABALHO | Fluxos de validação e publicação. | 28 (`Auditoria_Tecnica.md`, `Migracao_Dominio.md`, `README.md`) |
+| `.gitignore` | TRABALHO | Arquivos e saídas locais que ficam fora do inventário versionado. | 49 (`.github/workflows/validate.yml`, `_shots/README.md`, `docs/decisoes-partes/decisoes.md`) |
+| `.vscode/` | TRABALHO | configuração do editor | 1 (`docs/simulacao/caixa/levantamento-pastas.md`) |
+| `Acoes_Catalogo.md` | TRABALHO | Catálogo de trabalho das ações fora do combate. | 8 (`Acoes_Sistema.md`, `Acoes_Texto.md`, `Combate_Referencias.md`) |
+| `Acoes_Sistema.md` | TRABALHO | Documento de trabalho da mecânica das ações fora do combate. | 36 (`Acoes_Catalogo.md`, `Acoes_Texto.md`, `Combate_Referencias.md`) |
+| `Acoes_Texto.md` | TRABALHO | Documento de texto e referência das ações fora do combate. | 4 (`Acoes_Catalogo.md`, `Acoes_Sistema.md`, `docs/calibracao/discussao/inventario-limites.md`) |
+| `Antecedentes.md` | TRABALHO | Documento de trabalho dos 14 Antecedentes, sem custo de XP. | 11 (`Acoes_Catalogo.md`, `Acoes_Sistema.md`, `Reescala.md`) |
+| `Arcano_revisao.md` | TRABALHO | Revisão do Arcano usada como referência para dados e código. | 11 (`Acoes_Sistema.md`, `Combate_Tempo.md`, `Trilhas_Feiticaria.md`) |
+| `Arremesso.md` | TRABALHO | Proposta que serviu à regra de arremesso. | 17 (`Acoes_Sistema.md`, `Combate_Tempo.md`, `Grid_Automacao.md`) |
+| `Arremesso_Fatos.md` | TRABALHO | Referência factual que acompanha `Arremesso.md`. | 3 (`Arremesso_Regra.md`, `arremesso-bench.html`, `docs/pendencias/H-arremesso.md`) |
+| `Arremesso_Regra.md` | TRABALHO | Rascunho da regra de arremesso, usado na bancada. | 3 (`arremesso-bench.html`, `docs/pendencias/H-arremesso.md`, `docs/simulacao/caixa/lista-unica-decisoes.md`) |
+| `Ataques_Mentais.md` | TRABALHO | Documento de trabalho dos ataques mentais. | 6 (`Acoes_Catalogo.md`, `Acoes_Sistema.md`, `Arcano_revisao.md`) |
+| `Auditoria_Tecnica.md` | TRABALHO | Registro da auditoria técnica e referência da migração 26. | 36 (`Auditoria_Memoria/RELATORIO.md`, `Migracao_Astro7.md`, `docs/pendencias/J-infraestrutura.md`) |
+| `Bestiario_Centelha.md` | TRABALHO | Documento de trabalho do Bestiário, usado na reescala. | 4 (`Reescala.md`, `docs/pendencias/B-bestiario.md`, `docs/simulacao/caixa/b14-executora.md`) |
+| `CLAUDE.md` | TRABALHO | as regras de convívio do repositório; instrução ativa | 92 (`.claude/commands/arquiteto.md`, `.claude/commands/cartografo.md`, `.claude/commands/comerciante.md`) |
+| `Combate_Referencias.md` | TRABALHO | Levantamento de 28/08/2026 que acompanha `Grid_melhorias.md` e `Grid_Automacao.md`. | 1 (`docs/simulacao/00-diagnostico.md`) |
+| `Combate_Simultaneo.md` | TRABALHO | Proposta de combate simultâneo. Para o desenho da simulação, prevalece `docs/simulacao/02-projeto-harness.md`. | 9 (`Combate_Referencias.md`, `docs/pendencias/L-simulacao-simultaneo.md`, `docs/simulacao/00-diagnostico.md`) |
+| `Combate_Social.md` | TRABALHO | Documento de trabalho do combate social. | 10 (`Acoes_Catalogo.md`, `Acoes_Sistema.md`, `Qual_Sistema.md`) |
+| `Combate_Tempo.md` | TRABALHO | Documento de trabalho da linha do tempo do combate. | 24 (`Combate_Referencias.md`, `Combate_Simultaneo.md`, `Golpe_Tardio.md`) |
+| `Dominio.md` | TRABALHO | Pesquisa e registro da escolha do domínio próprio. | 17 (`Grid_Mobile.md`, `Migracao_Astro7.md`, `Migracao_Dominio.md`) |
+| `FRENESI.md` | TRABALHO | Registro do teste de Virtude e dos dois traços de fúria, Frenesi e Frenesi Contido. | 25 (`Pendencias.md`, `docs/decisoes-partes/A.md`, `docs/decisoes-partes/decisoes.md`) |
+| `Golpe_Tardio.md` | TRABALHO | Documento de trabalho sobre o golpe tardio e o deslocamento. | 8 (`Combate_Referencias.md`, `Combate_Simultaneo.md`, `Combate_Tempo.md`) |
+| `Grid_Automacao.md` | TRABALHO | Documento de trabalho da automação do Grid. | 8 (`Combate_Referencias.md`, `Combate_Tempo.md`, `Golpe_Tardio.md`) |
+| `Grid_Mobile.md` | TRABALHO | Registro das sete fases do Grid em tela pequena. | 25 (`Grid_melhorias.md`, `docs/pendencias/I-mesa-tempo-real.md`, `docs/pendencias/L-simulacao-simultaneo.md`) |
+| `Grid_melhorias.md` | TRABALHO | Registro da frente de comandos por voz. | 10 (`Combate_Referencias.md`, `Grid_Automacao.md`, `docs/pendencias/I-mesa-tempo-real.md`) |
+| `Migracao_Astro7.md` | TRABALHO | Planejamento da migração do Astro. | 4 (`Dominio.md`, `Migracao_Dominio.md`, `astro.config.mjs`) |
+| `Migracao_Dominio.md` | TRABALHO | Fases da migração para o domínio próprio. | 16 (`Dominio.md`, `Migracao_Astro7.md`, `docs/decisoes-partes/decisoes.md`) |
+| `Pendencias.md` | TRABALHO | Índice das pendências do projeto. | 203 (`.claude/commands/arquiteto.md`, `Arcano_revisao.md`, `Auditoria_Memoria/RELATORIO.md`) |
+| `Proezas_revisao.md` | TRABALHO | Referência da revisão das Proezas nos nove Atributos. | 10 (`docs/calibracao/09-inventario-calculos.md`, `docs/calibracao/discussao/centelha-dossie.md`, `docs/calibracao/discussao/proezas-completas.md`) |
+| `Qual_Sistema.md` | TRABALHO | Fluxograma para localizar o subsistema de uma ação. | 0 |
+| `README.md` | TRABALHO | como rodar, o fluxo dos dados, o que é `legacy/` | 48 (`.claude/commands/comerciante.md`, `.gitignore`, `Auditoria_Tecnica.md`) |
+| `Reescala.md` | TRABALHO | Documento de trabalho da reescala. | 8 (`Bestiario_Centelha.md`, `Qual_Sistema.md`, `docs/decisoes-partes/decisoes.md`) |
+| `Regua_Relacao.md` | TRABALHO | Régua de trabalho das Relações Sociais. | 20 (`Acoes_Catalogo.md`, `Acoes_Sistema.md`, `Combate_Social.md`) |
+| `Relacoes.md` | TRABALHO | Documento de trabalho das Relações Sociais. | 4 (`Acoes_Catalogo.md`, `Acoes_Sistema.md`, `docs/decisoes-partes/decisoes.md`) |
+| `Relatorio.md` | TRABALHO | Análise externa de 14 pontos de desenho do jogo, com recomendações ainda não absorvidas. | 3 (`docs/calibracao/14-levantamento-pesos.md`, `docs/pendencias/L-simulacao-simultaneo.md`, `docs/simulacao/caixa/110-revisora.md`) |
+| `Trilhas_Feiticaria.md` | TRABALHO | Mapa de trabalho das Trilhas de Feitiçaria. | 10 (`Acoes_Catalogo.md`, `Acoes_Sistema.md`, `REVISAR.md`) |
+| `_shots/` | TRABALHO | Instruções para regenerar as capturas de tela. | 20 (`.claude/skills/run-centelha-rpg/SKILL.md`, `.claude/skills/run-centelha-rpg/driver.mjs`, `.gitignore`) |
+| `arremesso-bench.html` | TRABALHO | Bancada do arremesso. | 1 (`docs/pendencias/H-arremesso.md`) |
+| `astro.bancada.mjs` | TRABALHO | Configuração do Astro para a bancada. | 38 (`.gitignore`, `Grid_Mobile.md`, `Migracao_Dominio.md`) |
+| `astro.config.mjs` | TRABALHO | Configuração do site em Astro. | 19 (`Auditoria_Tecnica.md`, `Dominio.md`, `Migracao_Astro7.md`) |
+| `combate-tempo-bench.html` | TRABALHO | Bancada gerada da linha do tempo do combate. | 32 (`Combate_Tempo.md`, `docs/decisoes-partes/decisoes.md`, `docs/decisoes-partes/plano-reescrita-armas-distancia.md`) |
+| `conversao-monstros.html` | TRABALHO | Bancada histórica da conversão de monstros. A fonte atual está em `src/data/bestiario`. | 20 (`Bestiario_Centelha.md`, `REVISAR.md`, `Reescala.md`) |
+| `docs/` | TRABALHO | Documentação de trabalho, registro de decisões e pendências. | 86 (`.claude/commands/arquiteto.md`, `.claude/commands/cartografo.md`, `.claude/commands/comerciante.md`) |
+| `lore/` | TRABALHO | Documentos de mundo, criaturas e mapas. | 121 (`.claude/commands/cartografo.md`, `.claude/commands/comerciante.md`, `.claude/skills/mapa-mundo/SKILL.md`) |
+| `luas-bench.html` | TRABALHO | Bancada das luas de Uldun. | 2 (`lore/Lore_Centelha.md`, `scripts/test-luas.mjs`) |
+| `marca/` | TRABALHO | Material da marca para apresentações e redes. | 4 (`docs/simulacao/REVISORA.md`, `docs/simulacao/caixa/52-executora.md`, `docs/simulacao/caixa/levantamento-pastas.md`) |
+| `package-lock.json` | TRABALHO | Versões fixadas das dependências do projeto. | 7 (`docs/simulacao/00-diagnostico.md`, `docs/simulacao/caixa/62-revisora.md`, `docs/simulacao/caixa/78-aviso.md`) |
+| `package.json` | TRABALHO | Dependências e comandos do projeto. | 81 (`.github/workflows/validate.yml`, `Auditoria_Tecnica.md`, `docs/calibracao/discussao/decisoes-entendimento.md`) |
+| `provas/` | TRABALHO | Bancadas de prova visual. | 3 (`Auditoria_Tecnica.md`, `_shots/README.md`, `docs/simulacao/caixa/levantamento-pastas.md`) |
+| `public/` | TRABALHO | Arquivos estáticos servidos pelo site. | 36 (`Migracao_Astro7.md`, `Migracao_Dominio.md`, `REVISAR.md`) |
+| `scripts/` | TRABALHO | Geradores, testes e bancadas do projeto. | 471 (`.claude/commands/cartografo.md`, `.claude/skills/run-centelha-rpg/SKILL.md`, `.claude/skills/run-centelha-rpg/driver.mjs`) |
+| `supabase/` | TRABALHO | Migrações numeradas do Supabase. | 78 (`Auditoria_Tecnica.md`, `Migracao_Dominio.md`, `Pendencias.md`) |
+| `tsconfig.json` | TRABALHO | Configuração do TypeScript. | 8 (`.github/workflows/validate.yml`, `docs/simulacao/caixa/61-revisora.md`, `docs/simulacao/caixa/62-revisora.md`) |
+| `volume-bench.html` | TRABALHO | Bancada do volume das Artes. | 4 (`Arcano_revisao.md`, `docs/decisoes-partes/decisoes.md`, `docs/pendencias/A-arcano-artes.md`) |
+| `voz-bench-README.md` | TRABALHO | Instruções da bancada de reconhecimento de voz. | 5 (`docs/simulacao/CONTEXTO.md`, `docs/simulacao/caixa/28-executora.md`, `docs/simulacao/caixa/37-executora.md`) |
+| `voz-bench-lib/` | TRABALHO | Biblioteca do Vosk usada pela bancada de voz. | 7 (`docs/simulacao/CONTEXTO.md`, `docs/simulacao/caixa/28-executora.md`, `docs/simulacao/caixa/62-revisora.md`) |
+| `voz-bench.html` | TRABALHO | Bancada de medição do reconhecimento de voz pelo Vosk. | 11 (`.gitignore`, `docs/simulacao/CONTEXTO.md`, `docs/simulacao/caixa/28-executora.md`) |
+| `Auditoria_Memoria/` | RESTO | Relatório histórico da auditoria de memória. | 4 (`docs/pendencias/L-simulacao-simultaneo.md`, `docs/simulacao/CLAUDE-detalhe.md`, `docs/simulacao/caixa/27-executora.md`) |
+| `Defesas_revisao.md` | RESTO | Revisão anterior à implementação das Defesas no Bestiário e na ficha. | 4 (`Acoes_Sistema.md`, `docs/decisoes-partes/decisoes.md`, `docs/pendencias/L-simulacao-simultaneo.md`) |
+| `REVISAR.md` | RESTO | Registro histórico da migração de regras para JSON. | 9 (`Arcano_revisao.md`, `Pendencias.md`, `README.md`) |
+| `XP_revisao.md` | RESTO | Rascunho da revisão de XP, companheiro da bancada `ficha-xp-2.html`. | 2 (`docs/calibracao/14-levantamento-pesos.md`, `docs/pendencias/L-simulacao-simultaneo.md`) |
+| `ficha-xp-2.html` | RESTO | Bancada de custo de XP, companheira de `XP_revisao.md`. | 2 (`XP_revisao.md`, `docs/pendencias/L-simulacao-simultaneo.md`) |
+| `ficha-xp.html` | RESTO | Primeira bancada de custo de XP, registrada em `REVISAR.md`. | 2 (`REVISAR.md`, `docs/pendencias/L-simulacao-simultaneo.md`) |
+| `legacy/` | RESTO | Arquivo do material-fonte histórico, mantido de propósito. | 17 (`.gitignore`, `README.md`, `docs/calibracao/14-levantamento-pesos.md`) |
+| `simulador-batalha.html` | RESTO | Bancada da frente de simulação encerrada. | 2 (`docs/pendencias/L-simulacao-simultaneo.md`, `docs/simulacao/00-diagnostico.md`) |
+| `virtude-jogada.md` | RESTO | Proposta original do teste de Virtude e do Frenesi, retomada em `FRENESI.md`. | 5 (`FRENESI.md`, `docs/pendencias/M-virtude-somada.md`, `docs/simulacao/caixa/110-despacho.md`) |
+<!-- mapa:fim -->
 
-| arquivo | categoria | por quê |
+## Arquivados e removidos
+
+| caminho anterior | estado | motivo registrado |
 |---|---|---|
-| `CLAUDE.md` | TRABALHO | as regras de convívio do repositório; instrução ativa |
-| `Pendencias.md` | TRABALHO | o índice único dos itens abertos, numerados por `L`; citado em quase tudo |
-| `README.md` | TRABALHO | como rodar, o fluxo dos dados, o que é `legacy/` |
-| `Acoes_Catalogo.md` | TRABALHO | um dos três docs da frente "ações fora do combate" (lista); citado por `Acoes_Sistema.md`, `Acoes_Texto.md`, `Combate_Referencias.md`, `Pendencias.md` |
-| `Acoes_Sistema.md` | TRABALHO | o mesmo trio (mecânica); mesma teia de citação |
-| `Acoes_Texto.md` | TRABALHO | o mesmo trio (texto/referência); citado pelos outros dois |
-| `Antecedentes.md` | TRABALHO | 14 antecedentes, sem custo de XP; citado em `Reescala.md`, `Acoes_Sistema.md`, `Acoes_Catalogo.md` |
-| `Arcano_revisao.md` | TRABALHO | citado por `scripts/gen-elementos.mjs`, `scripts/test-artes-grid.mjs`, `src/lib/artes-3d.ts` (código real) |
-| `Arremesso.md` | TRABALHO | citado por `src/lib/alcance.ts`, `src/data/regras.json` (código real); a régua de arremesso já foi adotada, mas a proposta que este doc registra ainda tem H3/H4 abertos no `Pendencias` |
-| `Arremesso_Fatos.md` | TRABALHO | companheiro do `Arremesso.md`; citado por `arremesso-bench.html` |
-| `Arremesso_Regra.md` | TRABALHO | citado por `src/lib/combate-resumo.ts` (código real) e `arremesso-bench.html` |
-| `Ataques_Mentais.md` | TRABALHO | citado por `Acoes_Sistema.md`, `Arcano_revisao.md`, `Acoes_Catalogo.md`, `Trilhas_Feiticaria.md` |
-| `Auditoria_Tecnica.md` | TRABALHO | citado por `supabase/migracao-26.sql` (código); mexido HOJE (commit `77a543d`) |
-| `Bestiario_Centelha.md` | TRABALHO | citado por `Reescala.md` |
 | `Combate_Prolongado.md` | **ARQUIVADO** em 08/09/2026 → `legacy/raiz/Combate_Prolongado.md` | zero citação; motivo em `legacy/raiz/README.md` |
-| `Combate_Referencias.md` | TRABALHO | levantamento aberto em 28/08/2026, "nada aqui é decisão", companheiro declarado de `Grid_melhorias.md`/`Grid_Automacao.md` (os dois vivos). Citado só por `docs/simulacao/00-diagnostico.md` de volta, mas alimenta decisão pendente, não é peça morta |
-| `Combate_Simultaneo.md` | TRABALHO | citado por `src/pages/mesa/grid.astro`, `src/lib/combate-tempo.ts`, `src/data/regras.json`, `scripts/test-simultaneo.mjs` (código real). `Pendencias.md` já registra que, discordando de `docs/simulacao/02-projeto-harness.md`, vale o `02` |
-| `Combate_Social.md` | TRABALHO | citado por `Acoes_Sistema.md`, `Acoes_Catalogo.md`, `Regua_Relacao.md`, `Qual_Sistema.md` |
-| `Combate_Tempo.md` | TRABALHO | o mais citado de todos (17 arquivos), incluindo `grid.astro`, `combate.astro`, `combate-tempo.ts`, `regras.json`, `ficha-engine.ts`, `supabase/migracao-27.sql` |
 | `Defesas.md` | **ARQUIVADO** em 08/09/2026 → `legacy/raiz/Defesas.md` | zero citação; motivo em `legacy/raiz/README.md` |
-| `Defesas_revisao.md` | RESTO, mas citado | só `Acoes_Sistema.md` cita. A revisão já foi implementada no bestiário e na ficha (registro de memória); fica por causa da citação, mas é candidato fraco |
-| `Dominio.md` | TRABALHO | citado por `astro.config.mjs` (código), `Migracao_Astro7.md`, `Migracao_Dominio.md`, `Pendencias.md`. Domínio próprio já decidido (`centelha.rec.br`), migração em andamento |
-| `Golpe_Tardio.md` | TRABALHO | citado por `scripts/gen-deslocamento.mjs`, `src/data/regras.json`, `Combate_Tempo.md`, `Combate_Simultaneo.md` |
-| `Grid_Automacao.md` | TRABALHO | citado por `src/pages/mesa/grid.astro`, `Combate_Tempo.md`, `Grid_Mobile.md`, `CLAUDE.md` (indiretamente via `Grid_melhorias.md`) |
-| `Grid_Mobile.md` | TRABALHO | citado por `grid.astro`, `scripts/test-grid.mjs`, `Grid_melhorias.md`. As 7 fases já fecharam, mas o doc segue como referência do que o mobile faz hoje |
-| `Grid_melhorias.md` | TRABALHO | citado por `CLAUDE.md` e `docs/simulacao/CONTEXTO.md` diretamente — é o registro da frente "comandos por voz" |
-| `Migracao_Astro7.md` | TRABALHO | citado por `astro.config.mjs` (código), `Dominio.md`. Migração ainda pendente (sair do GitHub Pages antes) |
-| `Migracao_Dominio.md` | TRABALHO | citado por `Migracao_Astro7.md`, `Dominio.md`, `Pendencias.md` |
 | `Miniaturas_3D.md` | **ARQUIVADO** em 08/09/2026 → `legacy/raiz/Miniaturas_3D.md` | zero citação; motivo em `legacy/raiz/README.md` |
 | `Paleta_Centelha.html` | **ARQUIVADO** em 08/09/2026 → `legacy/raiz/Paleta_Centelha.html` | zero citação; motivo em `legacy/raiz/README.md` |
-| `Proezas_revisao.md` | TRABALHO, fica | conferido por inteiro em 08/09/2026 (pedido do humano): é o documento de trabalho da revisão das Proezas nos 9 atributos (48 subcaminhos); só Força fechou. `D2` (uma linha sobre Furtividade da Técnica) fechou hoje, mas `D1` (matar o campo `banda` do schema) e `D3` (densidade dos funis) continuam abertos no `docs/pendencias/D-proezas-tecnicas.md`, na mesma seção "D. Proezas e Técnicas · detalhe em Proezas_revisao.md" — o documento não foi absorvido, é a referência viva desses dois itens |
-| `Qual_Sistema.md` | TRABALHO | fluxograma de roteamento entre subsistemas da régua. Zero citação formal, mas é ferramenta de navegação declarada, não rascunho |
-| `REVISAR.md` | RESTO, deliberado | auto-declarado "registro histórico" desde o próprio cabeçalho ("gerado por `migrate-to-json.mjs`... itens já resolvidos ficam ✅"). Citado por `README.md` raiz. Não é candidato a arquivar: já está no lugar certo, fazendo o papel de histórico |
-| `Reescala.md` | TRABALHO | citado por `Bestiario_Centelha.md`, `Qual_Sistema.md`, `Antecedentes.md`, `Pendencias.md`. Bestiário/Kael da Fase 6 ainda pendentes |
-| `Regua_Relacao.md` | TRABALHO | citado por `Acoes_Sistema.md`, `Acoes_Catalogo.md`, `Combate_Social.md` |
-| `Relacoes.md` | TRABALHO | citado por `Acoes_Sistema.md`, `Acoes_Catalogo.md` |
-| `Relatorio.md` | TRABALHO, fica | lido por inteiro em 08/09/2026 (pedido do humano): análise externa de game design, 14 recomendações priorizadas. Parte virou trabalho concreto (a seção 9, "Backgrounds", é a origem direta dos 14 antecedentes de `Antecedentes.md`; as seções 5 e 8, sobre a escala da Defesa Mental e o roteamento de Proezas de controle para ela, viraram `Defesas_revisao.md`/`Ataques_Mentais.md`; a recomendação de um "glossário de qual sistema uso quando" é `Qual_Sistema.md`). Mas metade do relatório segue sem eco em lugar nenhum (taxa de acerto documentada errada, payoff da arma leve, bookkeeping do Quase-Acerto, trilha de aprendizado, as quatro reservas) — não é "conteúdo absorvido", é fonte parcialmente usada, e fica |
-| `Trilhas_Feiticaria.md` | TRABALHO | citado por `Arcano_revisao.md`, `Ataques_Mentais.md`, `Acoes_Sistema.md`, `Acoes_Catalogo.md`, `REVISAR.md`. Frente "a criar" ainda aberta |
-| `XP_revisao.md` | **RESTO, candidato a arquivar** | zero citação, exceto a própria bancada (`ficha-xp-2.html`, que também é candidata) |
 | `armaduras_escudos_centelha.txt` | **ARQUIVADO** em 08/09/2026 → `legacy/raiz/armaduras_escudos_centelha.txt` | zero citação; motivo em `legacy/raiz/README.md` |
-| `arremesso-bench.html` | TRABALHO | citado por `Pendencias.md`; bancada do arremesso, régua já aplicada |
-| `combate-tempo-bench.html` | TRABALHO | citado por `scripts/test-bench-tempo.mjs`, `scripts/gen-bench-tempo.mjs`, `scripts/lib-tempo.mjs` (código real) |
-| `conversao-monstros.html` | TRABALHO | citado por `scripts/shot-conv.mjs` (código real); desde o B14 não é mais fonte do bestiário (o `scripts/migrar-bestiario.mjs` o lê no git, no commit da migração) |
-| `ficha-xp-2.html` | RESTO, mas citado | só `XP_revisao.md` cita (que é ele mesmo candidato a arquivar). Os dois têm o mesmo destino |
-| `ficha-xp.html` | RESTO, mas citado | só `REVISAR.md` cita, que já é histórico por natureza. Consumidor fraco: não é código nem doc vivo |
-| `luas-bench.html` | TRABALHO | citado por `scripts/test-luas.mjs` (código real) |
 | `resumo-regras.txt` | **APAGADO** em 26/09/2026 | desatualizado em mais de uma regra (achado na auditoria `docs/pendencias/M-virtude-somada.md`); tirado também de `scripts/replace-floor.mjs` |
-| `simulador-batalha.html` | RESTO, mas citado | só `docs/simulacao/00-diagnostico.md` cita, e é histórico da frente encerrada. Consumidor fraco |
-| `volume-bench.html` | TRABALHO | citado por `src/lib/artes-3d.ts` (código real), `Arcano_revisao.md` |
 | `bash.exe.stackdump` | **APAGADO** em 08/09/2026 | debris de um crash do bash, listado no `.gitignore`, nunca versionado. Removido direto, sem passar por `legacy/` |
-| `.env` (não versionado) | TRABALHO | segredo do Supabase. Conferido em 08/09/2026: nunca esteve no histórico do git (`git log --all -- .env` vazio, `git ls-files` não o acha) e está listado em `.gitignore:9`. Sem vazamento — a classificação anterior deste mapa não dizia "não versionado" como diz para `node_modules`/`dist`, e isso ficou corrigido aqui |
-| `.env.example` | TRABALHO | molde do `.env`, versionado de propósito (sem segredo dentro) |
-| `.gitattributes` / `.gitignore` | TRABALHO | fim de linha (LF) e o que não versiona |
-| `astro.config.mjs` / `astro.bancada.mjs` | TRABALHO | configuração do Astro (site e bancada) |
-| `package.json` / `package-lock.json` / `tsconfig.json` | TRABALHO | dependências e build |
 
-## Pastas da raiz
+## Entradas locais
 
-| pasta | categoria | por quê |
+| caminho | categoria | por quê |
 |---|---|---|
-| `src/` | RÉGUA + TRABALHO | a régua mora dentro (`data/*.json`, `content/chapters/`); o motor e as páginas também (`lib/`, `pages/`, `components/`) |
-| `scripts/` | TRABALHO | geradores, testes, bancadas — a ferramentação inteira |
-| `supabase/` | TRABALHO | as migrações, numeradas; `docs/pendencias/L-simulacao-simultaneo.md` `L42`/`L45` diz o que cada uma muda |
-| `public/` | TRABALHO | o que o site serve direto (favicon, ícones) — distinto de `marca/`, que é só uso fora do site |
-| `docs/` | TRABALHO | hoje só contém `simulacao/` (mapeada em `docs/simulacao/README.md`) e este `MAPA.md` |
-| `.github/` | TRABALHO | os workflows (`deploy.yml`, `validate.yml`) |
-| `.claude/` | TRABALHO | configuração da sessão Claude Code neste repositório (hooks, settings locais) |
-| `.vscode/` | TRABALHO | configuração do editor |
-| `marca/` | TRABALHO, deliberado | assets de marca fora do site (apresentação, redes); README próprio explica; gerado por `scripts/gera-marca-gif.mjs` |
-| `provas/` | TRABALHO, deliberado | bancadas de prova visual que já se perderam uma vez (README próprio conta a história) |
-| `lore/` | TRABALHO | worldbuilding (`Lore_Centelha.md`, `creatures/`, `mapas/`); citado por `scripts/test-luas.mjs` |
-| `legacy/` | RESTO, deliberado | "guarda apenas o material-fonte histórico" (README raiz, textual). O site lê só de `src/data/`. Arquivo de propósito, não candidato a arquivar de novo — já é o arquivo |
-| `D&D/` | TRABALHO (não versionado) | material de referência (PDFs/artes D&D/Pathfinder), gitignorado por ser pesado. Conferido em 08/09/2026: só dois dos quatro geradores dependem de conteúdo PRÉ-EXISTENTE ali (`gen-arte-equip.mjs`, `gen-creditos-equip.mjs`); os outros dois (`gen-lista-equip.mjs`, `gen-prompts-folhas.mjs`) só usam a pasta como destino de escrita e a criam sozinhos. Risco real, já registrado como `L50` (`docs/pendencias/L-simulacao-simultaneo.md`, `[FAZER]`): `gen-arte-equip.mjs`, num clone sem `D&D/`, roda com `exit 0` e sobrescreve o `src/styles/arte-equip.css` versionado por um quase-vazio, sem erro nenhum — falha CALADA. `gen-creditos-equip.mjs` falha ALTO (`process.exit(1)` com mensagem) quando falta o relatório do baixador |
-| `_shots/` | TRABALHO, deliberado | limpa em 08/09/2026 (449 arquivos descartados); `_shots/README.md` (exceção ao `.gitignore`) lista os oito scripts que a regeneram e o que cada um fotografa |
 | `node_modules/` | TRABALHO (não versionado) | dependências instaladas |
 | `dist/` | TRABALHO (não versionado) | saída do build |
 | `.astro/` | TRABALHO (não versionado) | cache do compilador Astro |
@@ -113,8 +123,18 @@ tabela por mais que algumas semanas.
 | `.portoes/` | TRABALHO (não versionado) | cache/saída dos portões de validação |
 | `.sim/` | TRABALHO (não versionado) | saída das baterias de simulação; "cada uma tem o seu manifesto e é refeita" (`.gitignore`) |
 | `.git/` | infraestrutura | o repositório em si |
+| `.env` | TRABALHO (não versionado) | configuração local do Supabase, excluída pelo `.gitignore` |
+| `D&D/` | TRABALHO (não versionado) | material de referência para os geradores de arte de equipamento. O risco de saída incompleta em clones sem o material está registrado em L50 |
 
-## Pastas fora do repositório
+## Histórico do mapa
+
+O primeiro levantamento foi feito em 08/09/2026, por citação e leitura dos
+documentos. Nessa rodada, os cinco candidatos sem citação foram movidos para
+`legacy/raiz/`, o `bash.exe.stackdump` local foi removido e `_shots/` ganhou um
+README. `Relatorio.md` e `Proezas_revisao.md` ficaram na raiz porque ainda eram
+referência de partes do trabalho.
+
+### Pastas fora do repositório na fotografia de 08/09/2026
 
 Em `C:/Users/Neves/ClaudeCode/`, só as que têm relação com este projeto (o diretório tem outras
 dezenas de projetos sem nenhuma ligação com o Centelha, fora do escopo deste mapa):
@@ -134,11 +154,3 @@ dezenas de projetos sem nenhuma ligação com o Centelha, fora do escopo deste m
   conteúdo tem endereço novo. (A cópia foi feita duas vezes, e a segunda,
   `CONTRATO-REVISORA-ORIGINAL.md`, foi apagada em 10/09/2026: era o mesmo texto, e o cabeçalho
   dela afirmava o contrário. Ver `CATALOGO.md`.)
-
-**Atualização de 08/09/2026, segunda passada:** os cinco candidatos com zero citação (`Combate_
-Prolongado.md`, `Defesas.md`, `Miniaturas_3D.md`, `Paleta_Centelha.html`,
-`armaduras_escudos_centelha.txt`) foram movidos para `legacy/raiz/` com `git mv`, histórico
-preservado; `bash.exe.stackdump` foi apagado (nunca versionado); `_shots/` foi esvaziada e ganhou
-README. `Relatorio.md` e `Proezas_revisao.md` foram lidos por inteiro e ficam: conteúdo não
-absorvido por completo em nenhum dos dois. Nada mais foi movido, apagado nem arquivado — o resto
-segue para você decidir.

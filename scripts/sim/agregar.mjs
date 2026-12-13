@@ -959,24 +959,11 @@ for (const x of manifesto.inventado) console.log(`  ⚑ ${x}`);
 // nunca tinham acendido em volta nenhuma: cada um deles imprimia o mesmo ✓ para
 // "não houve problema" e para "o predicado está errado". O teste já achou um
 // furo assim (o `reprojetar` acendia numa grade sem célula de distância).
-const veredito = conferirSinais({ boas, invalidas, porCelula, infoDe });
-for (const v of veredito) if (v.aceso) alarme(v.texto);
-const doSinal = (nome) => veredito.find((v) => v.nome === nome) || {};
-// E4 TEM DE MORDER MAIS QUE A ÂNCORA. O eixo existe para produzir o alvo que
-// não se alcança, e o alvo que não se alcança aparece como RE-PROJEÇÃO. Se a
-// célula de passo 2× não re-projeta mais que a âncora dela, o eixo é inerte e
-// a linha dele no relatório não diz nada.
-for (const c of CEL.filter((x) => x.passoMult > 1)) {
-  const alvo = porCelula.get(c.id) || [];
-  const anc = porCelula.get(`${c.ciclo}-media-3x3-${c.nivelLimiar}`) || [];
-  if (!alvo.length || !anc.length) continue;
-  const rp = (ls) => med(ls.map((l) => l.paradasSub?.reprojetar || 0));
-  if (rp(alvo) <= rp(anc)) {
-    alarme(`E4 INERTE em ${rotuloCheio(c.id)}: re-projeta ${num(rp(alvo), 1)} contra`
-      + ` ${num(rp(anc), 1)} da âncora. O robô não corre do alvo, ele avança para ele:`
-      + ' a assimetria de passo só morde na fuga, e a fuga é curta');
-  }
+const veredito = conferirSinais({ boas, invalidas, porCelula, infoDe, celulas: CEL });
+for (const v of veredito.filter((sinal) => sinal.aceso)) {
+  for (const texto of v.textos ?? [v.texto]) alarme(texto);
 }
+const doSinal = (nome) => veredito.find((v) => v.nome === nome) || {};
 
 // A VARIÂNCIA e O TETO imprimem número além do veredito, e por isso reaparecem
 // aqui: o predicado devolve o `extra` que eles precisam.

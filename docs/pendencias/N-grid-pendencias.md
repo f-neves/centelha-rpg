@@ -76,10 +76,7 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
     Atletismo contra a Dificuldade do Efeito.
   - O Grid faz (`scripts/gen-grid-artes.mjs:248`): a Prisão (com Engolir, Paralisia e Círculo) dá a
     condição `imobilizado`.
-- [ ] **N14 · [FAZER] A escala de 0 a 6 do Escapismo.**
-  - O livro tem a secundária Escapismo (`habilidades-secundarias.json`, rodada 5), sem a escala de níveis
-    que as outras secundárias têm (`niveis`).
-  - A mesa e a ficha não têm nada a ler para ela.
+- [x] **N14 · A escala de 0 a 6 do Escapismo.** Fechado na D-577. `habilidades-secundarias.json` traz os sete degraus descritivos em `escapismo.niveis`, com os rótulos de `regras.json`.
 - [x] **N15 · [FAZER] O Desarmado novo (D-057), a preencher depois da aplicação.**
   - A D-057 trocava a linha Desarmado por Punhos e Chutes. A D-067 tirou os Chutes do equipamento: o chute
     virou só regra de texto, e nunca esteve na mesa nem no Grid (o antigo N16 saiu).
@@ -342,10 +339,10 @@ Nada desta lista se conserta antes da passada do Grid. Quem achar uma divergênc
 - [ ] **N53 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O empurrado em linha por Arte no Grid (K45, D-507, 06/12/2026).**
   - O livro diz: quando um Efeito de Arte que empurra atira um corpo contra outro, quem resiste testa Força + Briga contra 10 × (massa de quem voa ÷ massa de quem resiste) + 2 por metro que faltava; empate falha; passou, o alvo segura e quem voa para ali; falhou, o alvo é empurrado junto e a distância que faltava continua para os dois; razão acima de 4, ninguém segura.
   - O Grid de hoje: o corpo atirado bate e cai uma casa antes (o interino da D-456), sem teste. Nada foi mexido no Grid (T21). O livro manda (T49).
-- [ ] **N54 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Três campos de dado da Arte que o livro não usa mais e o Grid ainda lê (Leitora, 06/12/2026, D-509).**
+- [~] **N54 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] Três campos de dado da Arte que o livro não usa mais e o Grid ainda lê (Leitora, 06/12/2026, D-509).**
   - **Ticks do Efeito:** `regras.json` `arcano.efeitos.ticks` diz "4 + nível do Efeito + 1 por grau que qualquer parâmetro passe do nível dele" (um Efeito de nível 6 daria 10 Ticks), e `src/lib/artes-grid.ts` (por volta da linha 386) lê isso; a página `/artes/regras` e `poderes-das-criaturas.md` dizem 5, 6 ou 7 Ticks pelo maior grau.
   - **Mana fixa por nível:** `artes.json` trazia `custo: {mana: N}` por nível de Arte (Faísca 1, Cataclismo 6), campo que era igual ao número do nível e foi apagado em 12/12/2026 (D-572, A33); o Grid não o lê (`artes-grid-mesa.ts` cobra o `plano.custo.mana` calculado); o livro paga os pontos investidos menos a Centelha, não um custo fixo do nível.
-  - **Atributo de conjuração:** `artes.json` traz `atributo_conjuracao` por Arte (`artes-grid.ts`, `ref-index.json.ts`), e o livro diz que não existe rolagem geral de conjuração.
+  - **Atributo de conjuração:** na D-577, `ref-index.json.ts` passou a mostrar categoria e níveis, conforme as Regras das Artes. `artes-grid.ts` ainda lê `atributo_conjuracao` por Arte; o saldo desse dado é do Grid no Rust (D-509 e D-518).
   - Nada foi mexido no Grid (T21). O livro manda (T49).
 - [ ] **N55 · [FAZER] [GRID-CÓDIGO] [FRENTE RUST: código do Grid ou da mesa, T53 e D-423] O Interpor de quem está livre (K43, D-512, 06/12/2026).**
   - O livro diz: quem não está no Preparo nem na Recuperação também se interpõe, sem teste, pagando em Ticks a distância até o aliado (1 por metro, no mínimo 2) e ficando livre depois; se os Ticks que sobram antes de o golpe cair não bastam, o Interpor não acontece e o golpe cai no alvo original.

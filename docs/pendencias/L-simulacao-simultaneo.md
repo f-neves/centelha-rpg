@@ -1039,8 +1039,10 @@ relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`
   varrido por engano. Rodou ela mesma os três `--check` novos e `npm run validate` (exit 0), e
   conferiu as quatro exclusões estruturais linha a linha em cada gerador-fonte.
 
-- [ ] **L30 · [FAZER] OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE** · *o mapa está em
+- [x] **L30 · [FAZER] OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE** · *o mapa está em
   `scripts/mapa-cobertura.mjs`, e ele se refaz sozinho: `node scripts/mapa-cobertura.mjs`.*
+
+  Fechado (`c3a2585b`). `scripts/mapa-cobertura.mjs` recalcula as três listas de cobertura. Os dez módulos eram o retrato de setembro.
 
   **De onde veio.** Em 04/09 um conserto foi commitado desligado e o `validate` ficou verde. A
   causa não era falta de teste, era o teste empacotar o arquivo errado: `test-artes-grid.mjs`
@@ -1146,14 +1148,16 @@ relatório cita. Quando o `Combate_Simultaneo.md` discordar do `02`, vale o `02`
   e não em branch própria. Enquanto isso a linha do `.gitignore` fica, porque é ela que mantém o
   `npm run rodada` funcionando (ele recusa abrir rodada com a árvore suja).
 
-- [ ] **L28 · [FAZER] [PEQUENO] O alarme do E4 inerte é o único sem teste.** Os onze sinais de bateria
+- [x] **L28 · [FAZER] [PEQUENO] O alarme do E4 inerte é o único sem teste.** Os onze sinais de bateria
   ineficaz moram em `scripts/sim/sinais.mjs` e cada um tem, em `test-sinais.mjs`, o caso que o
   acende e o que o cala. O décimo segundo, "E4 INERTE" (a célula de passo 2× re-projeta menos que
   a âncora dela), ficou dentro de `agregar.mjs` quando os outros saíram, e portanto é o único que
   volta a ter o zero de duas caras: "não houve problema" e "o predicado está errado" imprimem o
   mesmo silêncio. Ele já acendeu uma vez de verdade (a sanidade da primeira volta, D31), o que
-  prova o predicado daquela versão e não o de hoje. Mover para `sinais.mjs` com os dois casos.
+  prova o predicado daquela versão. A proposta era mover o alarme para `sinais.mjs` e testar os dois casos.
   Anotado em 03/09, na rodada 02 da caixa.
+
+  Fechado na D-577. `sinais.mjs` compara as médias de re-projeção do par E4 e âncora. `test-sinais.mjs` passou com 12 sinais e cobre abaixo, empate, acima e par incompleto.
 
 - [x] **L26 · [PRIMEIRO, E NÃO É CÓDIGO] Por que as mesas rolam o dado na mão?** Medido em 03/09
   (`09` §2.5): recontando os mesmos 9.600 combates com o custo do modo `site`, a classe iii cai de
@@ -2655,13 +2659,16 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   regenerar. `D&D/` (gitignorada, consumida por dois dos quatro geradores de equipamento) já
   tinha o risco sério registrado como `L50`, acima, não duplicado aqui. → detalhe arquivo por
   arquivo: `docs/MAPA.md`, que é retrato por citação daquele dia, não autoridade permanente.
-- [ ] **L54 · [FAZER] `scripts/mapa.mjs`, a forma final do `docs/MAPA.md`.** O mapa de hoje é
+- [x] **L54 · [FAZER] `scripts/mapa.mjs`, a forma final do `docs/MAPA.md`.** O mapa de hoje é
   prosa escrita à mão a partir de um `grep` de uma tarde (`L53`), e por isso envelhece: um
   arquivo pode ganhar ou perder citação a qualquer commit sem que a tabela saiba. A forma que
   não envelhece é script: roda o mesmo `grep` por nome contra o repositório inteiro, imprime
   a tabela categoria por categoria, e falha ou avisa quando encontra um arquivo/pasta na raiz
   que não está em nenhuma linha conhecida (a mesma forma de proteção que `test-portoes.mjs`
-  já usa para script novo fora do CI). Não escrito ainda; registrado para não ser esquecido.
+  já usa para script novo fora do CI).
+
+  Fechado na D-577. `scripts/mapa.mjs` refaz a tabela de `docs/MAPA.md` pelo Git.
+  `--check` acusa linhas desatualizadas ou entradas sem classificação.
 
 - [ ] **L55 · [BLOQUEADO pela medição, não decisão do Arquiteto pendente] [ESPERA: a medição nos três pontos (soma 6, 8 e 12, com e sem arma); quem move: a Calculista, com o Arquiteto] O `~42%` de
   `regras.json:910` está errado; o número certo para o lugar dele ainda não existe.**
@@ -2817,7 +2824,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
      da gramática. O tamanho do tabuleiro na mensagem sai do perfil da arena, não é texto fixo.
      `npm run validate` verde nas duas pontas. → o silêncio que sobra virou `L66`.
 
-- [ ] **L63 · [FAZER] [ANOTADO, achado de passagem em 10/09/2026, não corrigido] Os três termos do
+- [x] **L63 · [FAZER] [ANOTADO, achado de passagem em 10/09/2026, não corrigido] Os três termos do
   trabalho do mestre aparecem com dois arredondamentos diferentes.** `CONTEXTO.md:32` e
   `ESTADO.md:1148` dizem **51% aritmética · 32% relógio · 17% julgamento**, com os gestos
   absolutos ao lado (597.714 / 375.005 / 199.238 de 1.171.957, que conferem: 51,0% / 32,0% /
@@ -2825,6 +2832,8 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   histórico e citado por arquivo e linha em vários lugares, então a correção não é editá-lo por
   fora: é decidir se a linha dele ganha a nota de que o número preciso mora no `ESTADO.md`.
   Achado conferindo outra coisa, registrado e parado aqui.
+
+  Fechado na D-577. `02-projeto-harness.md` ganhou uma nota que aponta os 51%, 32% e 17% da contagem consolidada de `ESTADO.md`.
 
 - [x] **L64 · [FECHADO em 12/09/2026, rodada 57, veredito PROCEDE em `88a5cfe`, código `972d11b`.
   A separação está feita e a marca `naoAge` existe; o `teto6` continua desligado de propósito e é
@@ -3037,9 +3046,11 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   Arquiteto decidiu em 16/09/2026 não abrir rodada: escolher agora seria calibrar uma trava contra
   um atacante que não existe. → a medição completa em `docs/simulacao/caixa/progresso-79.md`.
 
-- [ ] **L98 · [FAZER] [ESCALA da Revisora na rodada 77, 15/09/2026] O gancho passou a escrever `.astro/` a
-  cada commit de código, e o `.astro/` é compartilhado por quem divide a árvore.** O `CLAUDE.md`
-  declara que `dist/` e `.astro/` são compartilhados e que uso simultâneo produz saída corrompida e
+- [x] **L98 · [FAZER] [ESCALA da Revisora na rodada 77, 15/09/2026] O gancho passou a escrever `.astro/` a
+  cada commit de código, e o `.astro/` é compartilhado por quem divide a árvore.**
+  Fechado em `19250298`. O gancho roda `astro sync` e `tsc` no diretório temporário `PASTA_VALIDACAO`.
+
+  Na medição original, o `CLAUDE.md` indicava que `dist/` e `.astro/` eram compartilhados e que uso simultâneo produz saída corrompida e
   erros fantasma de "Duplicate id"; o `astro sync` que entrou no `pre-commit` em 15/09/2026 escreve
   ali toda vez que o commit toca `src/` ou `scripts/`. **A Revisora mediu o que dava para medir de
   onde ela estava** (há duas árvores, e o `.astro/` de `rpg-system` existe) e escreveu que NÃO
@@ -3228,8 +3239,10 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   As duas são baratas; escolher exige medir quantos dublês existem. → `L87` (onde nasceu),
   → `CATALOGO` (o portão que não cobre o que parece cobrir).
 
-- [ ] **L91 · [FAZER] [MEDIDO pelo Arquiteto em 12/09/2026, depois do CORRIGE da rodada 50] Sobram 59
+- [x] **L91 · [FAZER] [MEDIDO pelo Arquiteto em 12/09/2026, depois do CORRIGE da rodada 50] Sobram 59
   travessões de prosa em SEIS documentos que nunca foram varridos, e o `L79` não mentiu sobre isso.**
+
+  Fechado na D-577. Revisadas as 51 ocorrências nos cinco documentos de trabalho; a busca nos seis arquivos do levantamento deu zero.
 
   **A medida, com o escopo colado:** fora de crase, `docs/simulacao/CATALOGO.md` 34,
   `Dominio.md` 8, `Regua_Relacao.md` 7, `docs/simulacao/CONTEXTO.md` 6, `CLAUDE.md` 3,
@@ -3986,9 +3999,11 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   **Travar para sempre é a pior degradação que existe**, porque não diz nada e não se recupera · o
   mestre no meio de uma mesa não tem como saber se espera ou desiste. → `VOZ.md` §8 item 3.
 
-- [ ] **L77 · [FAZER] [ACHADO pelo Arquiteto em 11/09/2026, conferindo a varredura da Executora na rodada
+- [x] **L77 · [FAZER] [ACHADO pelo Arquiteto em 11/09/2026, conferindo a varredura da Executora na rodada
   40 · DECISÃO DO HUMANO, não de implementação] O `L67` foi construído só de um lado: o raio do
   ALVO entra na régua, o do próprio ATACANTE não entra em lugar nenhum.**
+
+  Fechado pela D-551. `combate.md` publica a medida de borda a borda; a fórmula está em `regras.json`, `combate.alcance.corpoACorpo`.
 
   **A regra que o humano decidiu em 10/09 diz "de BORDA A BORDA".** Borda a borda corta os DOIS
   raios, não um. O que está no código corta um: as cinco chamadas de `raioExtraHex`
@@ -4112,8 +4127,10 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   metade do atacante, que é a mesma pergunta de fundo).
   Duplicado de L77 (varredura de 26/11/2026): do L77: o item diz "RESOLVIDO PELA FÓRMULA DO L77 em 11/09/2026 ... Isto deixou de ser decisão de regra e virou consequência", e `alcance.ts` e `grid.astro` já passam os dois raios. Fica o L77 (a frase do livro)
 
-- [ ] **L78 · [ADIADO: o autor, na mesma conversa: revisar os alcances depois do L77] [PEDIDO pelo humano em 11/09/2026, junto da decisão do `L77`] Falta um campo de
+- [x] **L78 · [ADIADO: o autor, na mesma conversa: revisar os alcances depois do L77] [PEDIDO pelo humano em 11/09/2026, junto da decisão do `L77`] Falta um campo de
   ALCANCE por criatura: o braço derivado do porte trata corpos diferentes como iguais.**
+
+  Fechado pelas D-554 e D-559. O alcance está no próprio ataque em `ataques[].alcance`. Os membros longos usam o padrão da fórmula até revisão caso a caso em mesa.
 
   **O que ele pediu, com o exemplo dele:** o braço derivado do tamanho (`L77`) dá o mesmo alcance a
   toda criatura do mesmo porte, e isso é falso na ficção. Um **Aboleth** tem tentáculos e deve
@@ -4380,9 +4397,11 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   comentário, e no segundo caso a varredura do código vem antes, medida de novo. Dizer isto aqui é
   a diferença entre um número e um número com o escopo do lado.
 
-- [ ] **L80 · [FAZER] [MEDIDO pelo Arquiteto em 11/09/2026, na rodada 43, depois de o reapontador
+- [x] **L80 · [FAZER] [MEDIDO pelo Arquiteto em 11/09/2026, na rodada 43, depois de o reapontador
   reescrever citações num documento que portão nenhum lê] O portão da procedência confere DOIS
   documentos, e há dez outros com citação de código viva.**
+
+  Fechado em `3c5201d8`. O portão ampliou `ALVOS` e passou a distinguir citações históricas. `test-procedencia.mjs` conferiu 302 citações em 15 documentos.
 
   **O escopo real do portão, dito com o número do lado:** o bloco "a citação de código que
   envelheceu" tem `ALVOS = [ESTADO.md, Pendencias.md]`, e mais nada. Ele imprime "148 citações

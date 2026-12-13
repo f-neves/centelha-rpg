@@ -104,8 +104,8 @@ de passos, respeitando o teto ±6 e a baseline do par (seção 6/7):
 | Favor pequeno, presente, cortesia | **+1** | Ofensa leve, desfeita, quebra de etiqueta | **−1** |
 | Serviço grande, ajuda com custo real, defender em público | **+2** | Ofensa grave, insulto público, prejuízo material | **−2** |
 | Salvar a vida, sacrifício pesado por ele | **+3** | Traição (quebra de confiança) | **−3** |
-| — | — | Traição grave (dano sério, perda relevante) | **−4** |
-| — | — | O imperdoável (morte de um ente querido, ruína) | **−5** |
+| · | · | Traição grave (dano sério, perda relevante) | **−4** |
+| · | · | O imperdoável (morte de um ente querido, ruína) | **−5** |
 
 **Anti-abuso:** feitos triviais repetidos **valem cada vez menos**. Presentinhos rotineiros
 já "pagos" rendem meio passo ou nada, a critério do Mestre; não dá para farmar Favor com um
@@ -258,7 +258,7 @@ futura) atuarão sobre as **rolagens** que movem a régua, não sobre o valor de
 
 ## 10. Exemplos jogados
 
-### Exemplo A — Anão e Elfo (feito rompe a baseline, decaimento a devolve)
+### Exemplo A. Anão e Elfo (feito rompe a baseline, decaimento a devolve)
 
 **Dwalin** (anão) e **Faelar** (elfo) partem da baseline **−2 (Desafeto)**: evitam-se, falam
 mal um do outro. Num desmoronamento, Faelar arrisca-se e **salva a vida** de Dwalin (feito
@@ -266,7 +266,7 @@ mal um do outro. Num desmoronamento, Faelar arrisca-se e **salva a vida** de Dwa
 a Faelar. Passa uma estação sem se verem: a régua **decai rumo à baseline −2**, 1 passo por
 estação: +1 → 0 → −1 → −2. O ato pesou de verdade, mas o repouso do par é a velha desconfiança.
 
-### Exemplo B — Romper o Neutro de um estranho
+### Exemplo B. Romper o Neutro de um estranho
 
 O cortesão **Lírio** quer que a **Dama Vesna** (ambos humanos, baseline 0) o apresente ao
 Duque, um favor de nível **+2 (Apreço)**. Ela é uma desconhecida: régua no **centro** (Neutro).
@@ -279,7 +279,7 @@ Duque, um favor de nível **+2 (Apreço)**. Ela é uma desconhecida: régua no *
 
 Lição: uma conversa só não tira ninguém do Neutro; **atos** fazem o vínculo, a conversa afina.
 
-### Exemplo C — Cobrar um favor grande gasta o crédito
+### Exemplo C. Cobrar um favor grande gasta o crédito
 
 Um jogador está em **+3 (Aliança)** com a mercadora **Ysolde** e pede um **empréstimo alto**
 (pedido de nível +3, no teto do que a Aliança dá). Concedido **sem rolagem** (está no nível),

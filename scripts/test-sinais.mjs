@@ -14,8 +14,7 @@
 // dado, as sete comparações de E5 que não podiam morder, e as quinze bandeiras
 // que ninguém lê. Aqui ela é fechada por construção.
 //
-// CADA SINAL LEVA DOIS CASOS: o mínimo que TEM de acendê-lo, e o mínimo que NÃO
-// pode. Sem o segundo, um predicado que devolvesse `true` sempre passaria.
+// Os casos cobrem quando cada sinal acende e quando deve ficar apagado.
 //
 //   node scripts/test-sinais.mjs
 import { SINAIS, conferirSinais } from './sim/sinais.mjs';
@@ -41,13 +40,13 @@ const batalha = (o = {}) => ({
 });
 
 /** O contexto que `conferirSinais` recebe, montado de uma lista de batalhas. */
-function ctxDe(boas, { invalidas = [], dist = 18 } = {}) {
+function ctxDe(boas, { invalidas = [], dist = 18, celulas = [] } = {}) {
   const porCelula = new Map();
   for (const l of boas) {
     if (!porCelula.has(l.celula)) porCelula.set(l.celula, []);
     porCelula.get(l.celula).push(l);
   }
-  return { boas, invalidas, porCelula, infoDe: () => ({ dist }) };
+  return { boas, invalidas, porCelula, infoDe: () => ({ dist }), celulas };
 }
 
 /** Confere um sinal pelo nome, num contexto. */
@@ -154,6 +153,23 @@ ok(acendeu('fuga-consumada', ctxDe(SAO().map((l) => ({ ...l, fim: 'fuga-consumad
   // 50% não é acima de 90%: a fronteira precisa valer.
   const meio = SAO().map((l, i) => ({ ...l, fim: i % 2 ? 'fuga-consumada' : 'morte' }));
   ok(!acendeu('fuga-consumada', ctxDe(meio)), 'e não acende com metade das voltas');
+}
+
+// 12 · E4 inerte
+{
+  const ancoraId = 'aberto-media-3x3-l25';
+  const e4Id = 'aberto-e4-3x3-l25';
+  const celulas = [{ id: e4Id, passoMult: 2, ciclo: 'aberto', nivelLimiar: 'l25' }];
+  const ancora = batalha({ celula: ancoraId, paradasSub: { reprojetar: 2 } });
+  const voltasE4 = (...valores) => valores.map((reprojetar) => batalha({ celula: e4Id, paradasSub: { reprojetar } }));
+  const confereE4 = (boas) => conferirSinais(ctxDe(boas, { celulas })).find((v) => v.nome === 'E4 inerte');
+
+  const empate = confereE4([ancora, ...voltasE4(1, 3)]);
+  ok(empate.aceso && empate.textos[0]?.includes('re-projeta 2.0 contra 2.0 da âncora'),
+    'E4 inerte: acende no empate e informa as médias do par');
+  ok(confereE4([ancora, ...voltasE4(1)]).aceso, 'acende quando a média do E4 é menor');
+  ok(!confereE4([ancora, ...voltasE4(0, 0, 9)]).aceso, 'cala quando a média do E4 supera a âncora');
+  ok(!confereE4(voltasE4(0)).aceso && !confereE4([ancora]).aceso, 'cala se falta qualquer célula do par');
 }
 
 console.log(falhas.length

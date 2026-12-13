@@ -1,6 +1,7 @@
 // test-galeria-bestiario.mjs · prova no navegador (Edge headless, sem banco) do carrossel de imagens do bestiário (prompt 056-imagens).
 //
 //   node scripts/test-galeria-bestiario.mjs
+//   node scripts/test-galeria-bestiario.mjs --b37  (20 cartões do catálogo, Esc após rolar ao topo)
 //
 // Copia a fixture (scripts/fixtures/bestiario-galeria: aasimar com 3 imagens, ninfa com 10) pelo próprio
 // sync-bestiario-imagens.mjs para uma pasta e um índice DE TESTE (`public/bestiario-galeria-teste/` e um arquivo em
@@ -20,6 +21,85 @@ import { navegadorOuSair, abrirNavegador } from './navegador.mjs';
 const RAIZ = path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 // Acha o navegador pela política de `scripts/navegador.mjs`: sem navegador, pula com código 0 (no CI, `SMOKE_EXIGE_NAVEGADOR=1` o torna falha).
 const EDGE = navegadorOuSair('carrossel de imagens do bestiário');
+const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// B37 usa o catálogo real. A fixture do teste de galeria tem só dois cartões com visor.
+async function testarRetornoDaLupa() {
+  let dev, br;
+  try {
+    dev = await subirDev();
+    br = await abrirNavegador(puppeteer, { executablePath: EDGE, headless: 'new', args: ['--no-sandbox'] });
+    const p = await br.newPage();
+    await p.setViewport({ width: 1280, height: 900 });
+    await p.setCacheEnabled(false);
+    await p.goto(dev.url + '/bestiario', { waitUntil: 'networkidle2', timeout: 90000 });
+    await p.waitForFunction(() => document.querySelectorAll('.besta .arte-lupa').length >= 25);
+    const alvos = await p.evaluate(() => [...document.querySelectorAll('.besta')]
+      .filter((c) => c.querySelector('.arte img[data-galeria]')).slice(5, 25)
+      .map((c) => ({ id: c.id, nome: c.dataset.nome })));
+    if (alvos.length !== 20) throw new Error('B37 precisa de 20 cartões com galeria no catálogo.');
+
+    const medirLupa = (id) => {
+      const lupa = document.getElementById(id).querySelector('.arte-lupa');
+      const r = lupa.getBoundingClientRect();
+      const x = r.left + r.width / 2;
+      const y = r.top + r.height / 2;
+      return {
+        x, y, topo: r.top, base: r.bottom, posicaoNaPagina: r.top + window.scrollY,
+        alturaPagina: document.documentElement.scrollHeight, alturaJanela: window.innerHeight,
+        visivel: r.width > 0 && r.height > 0 && r.top >= 0 && r.bottom <= window.innerHeight
+          && r.left >= 0 && r.right <= window.innerWidth,
+        clicavel: lupa.contains(document.elementFromPoint(x, y)),
+        foco: document.activeElement === lupa,
+        visorAberto: !document.getElementById('galeria').hidden,
+      };
+    };
+
+    let abriram = 0;
+    let focos = 0;
+    for (const { id, nome } of alvos) {
+      await p.evaluate((id) => {
+        const lupa = document.getElementById(id).querySelector('.arte-lupa');
+        lupa.scrollIntoView({ behavior: 'instant', block: 'center' });
+      }, id);
+      await esperar(250);
+      await p.evaluate((id) => document.getElementById(id).querySelector('.arte-lupa').click(), id);
+      await p.waitForFunction(() => !document.getElementById('galeria').hidden);
+      const antes = await p.evaluate(medirLupa, id);
+
+      await p.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+      await esperar(250);
+      const rolagemAoEsc = await p.evaluate(() => window.scrollY);
+      await p.keyboard.press('Escape');
+      await esperar(400);
+      const depois = await p.evaluate(medirLupa, id);
+
+      let reabriu = null;
+      if (rolagemAoEsc === 0 && !depois.visorAberto && depois.visivel && depois.clicavel) {
+        await p.mouse.click(depois.x, depois.y);
+        reabriu = await p.evaluate(() => document.getElementById('galeria').hidden
+          ? null
+          : document.getElementById('gal-nome').textContent);
+      }
+      if (reabriu === nome) abriram++;
+      if (depois.foco) focos++;
+      if (reabriu !== nome || !depois.foco) {
+        console.log('  ! B37 ' + id + ' ' + JSON.stringify({ antes, rolagemAoEsc, depois, reabriu }));
+      }
+      if (reabriu !== null || depois.visorAberto) await p.keyboard.press('Escape');
+    }
+    console.log('B37: ' + abriram + '/20 lupas visíveis, clicáveis e reabrindo a criatura correta; '
+      + focos + '/20 receberam foco.');
+    return abriram === 20 && focos === 20 ? 0 : 1;
+  } finally {
+    try { await br?.close(); } finally { await dev?.parar?.(); }
+  }
+}
+
+if (process.argv.includes('--b37')) {
+  process.exit(await testarRetornoDaLupa());
+}
+
 const SHOTS = path.join(RAIZ, '_shots');
 const NOME_TESTE = 'bestiario-galeria-teste';
 const DEST_WEBP = path.join(RAIZ, 'public', NOME_TESTE);
@@ -34,7 +114,6 @@ if (fs.existsSync(DEST_WEBP)) {
 fs.mkdirSync(SHOTS, { recursive: true });
 const fail = [];
 const check = (cond, msg) => { console.log((cond ? '  ✓ ' : '  ✘ ') + msg); if (!cond) fail.push(msg); };
-const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 let dev = null, br = null;
 
 function limpar() {

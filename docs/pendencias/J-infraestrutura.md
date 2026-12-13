@@ -1,7 +1,6 @@
 # J. Infraestrutura · endereço, hospedagem e versão
 
-- [ ] **J0 · [ADIADO] 41 travessões sobreviveram dentro de `src/data/*.json`**, que é texto publicado e nenhum portão cobre: `regras.json` 21, `tecnicas.json` 15, `efeitos.json` 5 (o 22º do `regras.json` saiu na rodada 73, junto com a M-31, porque a M-31 mexia naquele bloco). O `test-travessao-capitulos.mjs` só varre `src/content/**`, por decisão do humano, e o dado ficou de fora. Achado na rodada 65 ao converter "turno" em Tick: um deles está na MESMA linha que eu editei, e consertá-lo sozinho seria arbitrário. É varredura de uma passada, e a pergunta que vem junto é se o portão passa a cobrir `src/data` depois dela.
-  **Adiado na rodada 96 (23/09/2026), por proposta do humano:** travessão em dado publicado não destrava nada; vira lote único, junto com o J10, para o dia em que outra coisa já for mexer nesses arquivos.
+- [x] **J0 · Pontuação de prosa em `regras.json`, `tecnicas.json` e `efeitos.json`.** Fechado com `acfb6272` e `148a47fd`. A busca por U+2014 deu zero na prosa dos três arquivos. Os seis valores de `escalasProeza.trilhas.estado.valores` em `regras.json` marcam as células da tabela de Estado.
 
 - [x] **J1 · [DECIDIDO 15/08/2026] O endereço será `centelha.rec.br`.** R$ 40/ano no
   Registro.br, categoria de recreação e jogos, portátil, preço fixo em real, e **4,6× mais

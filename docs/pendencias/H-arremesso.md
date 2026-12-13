@@ -25,10 +25,7 @@ está no ar, e `Arremesso_Regra.md` é a **proposta nova**, em três regimes. A 
   - **Nota de 10/10/2026: a D-074 responde a parte da Funda e das ferramentas que estendem o braço** (Funda
     ×2 na Máxima final; atlatl como item extra só com a azagaia, ×2 na Máxima, +1× Força no dano, +2 no
     Preparo). A energia que chega, o limite de pegada e as duas mãos seguem como estão aqui.
-- [ ] **H4 · [ADIADO] [DECIDIR] O degrau de baixo do fator de forma: ÷2 ou ÷3?** Ressalva já medida na §3 da
-  proposta. Pela densidade seccional, um baralho de cartas e uma bola de beisebol pesam quase o
-  mesmo e o baralho chega a **22% do alcance**, não aos 50% que o ÷2 promete. Fica em ÷2 por
-  simplicidade; se incomodar em mesa, o conserto é uma tecla.
+- [x] **H4 · O degrau de baixo do fator de forma: ÷2 ou ÷3?** Fechado pelas D-074 e D-478. A Máxima publicada segue FAA e peso (`regras.json`, `acoes-corpo-e-movimento.md`), e o formato orienta a empunhadura. A tabela de divisores ficou no rascunho `Arremesso_Regra.md`.
   **Adiado na rodada 96 (23/09/2026), por proposta do humano:** refinamento que ninguém sentiu falta em mesa; o próprio item diz que o conserto é uma tecla, se incomodar.
 - [x] **~~H5 · [FAZER] O Arco de Guerra não existe no catálogo.~~ FECHADA em 12/12/2026 (D-565):** O Arco de Guerra não existe no site: a D-075 fixou os três arcos (Curto, Longo e Composto) e `armas.json` não tem outro. A linha só sobrevive em `Arremesso.md` (tabela de Força e alcance dos arcos), documento de trabalho anterior à D-075, que não é livro e não foi editado.
   Histórico: Levantado em 24/09/2026, na

@@ -31,7 +31,7 @@ misturá-las foi o que deixou passar sete rodadas o buraco da Etapa 1 (a caixa �
 **A de carga não espera pela outra.** Ela é a que responde à pergunta original desta frente (a
 carga do mestre no Grid), ela já rodou, e nada nela depende de bandeira: a conclusão dos três
 termos (50% aritmética · 33% relógio · 17% julgamento), os 11,4% do Tick morto e o resultado do
-limiar de fuga são todos dela.
+limiar de fuga são todos dela. A contagem consolidada está em [ESTADO.md](ESTADO.md): 51% aritmética, 32% relógio e 17% julgamento.
 
 **A de comparação de regras é a SEGUNDA bateria, e a primeira coisa dela não é rodar, é ligar o
 motor.** O **L25** (as quinze bandeiras lidas por caminho de produção, cada uma com o contador de
