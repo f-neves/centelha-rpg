@@ -19,7 +19,7 @@ const attr = d.A[cam.atributo.id];
 const titulo = caminhoComArtigo(cam.nome);
 ---
 <Base title={titulo} largura="wide" descricao={cam.descricao}>
-  <p class="muted"><a href={url('caminhos')}>← As Proezas</a></p>
+  <p class="muted"><a href={url('caminhos')}>← As Proezas</a> · Use ☆ para guardar uma Técnica em <a href={url('marcadores')}>Meus Marcadores</a>.</p>
   <p class="muted cinzel" style="letter-spacing:.2em;text-transform:uppercase;font-size: var(--fs-micro);margin:0">
     Trilha {cam.trilha} · {attr.nome}{cam.habilidade_ancora ? ` · âncora ${cam.habilidade_ancora}` : ''}
   </p>

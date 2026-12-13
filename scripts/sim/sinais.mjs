@@ -13,13 +13,14 @@
 //
 // Aqui eles são funções sobre um objeto pequeno, e `scripts/test-sinais.mjs`
 // alimenta cada um com o mínimo que TEM de acendê-lo e com o mínimo que NÃO
-// pode. Onze predicados, vinte e dois casos.
+// pode.
 //
 // O CONTEXTO que eles recebem:
 //   boas       · as batalhas válidas (linhas do .jsonl)
 //   invalidas  · as que violaram invariante
 //   porCelula  · Map<id da célula, linhas>
 //   infoDe     · (id) => a célula do manifesto (dist, ciclo, nivelLimiar...)
+//   celulas    · as células do manifesto, na ordem da bateria
 
 const soma = (a) => a.reduce((x, y) => x + y, 0);
 const med = (a) => (a.length ? soma(a) / a.length : null);
@@ -36,11 +37,10 @@ const rotuloCheio = (id) => id.replace(/-l\d+$/, '');
 const comDistancia = (ctx) => (l) => (ctx.infoDe(l.celula).dist || 1) > 1;
 
 /**
- * OS ONZE SINAIS.
- *
  * Cada um devolve `{ aceso, texto, nota }`: `texto` é o que sai quando ele
  * acende, `nota` é o que sai quando ele não acende. Os dois saem sempre, porque
  * silêncio e conferência-que-não-rodou não podem ser a mesma coisa na tela.
+ * Quando há um alarme por célula, `textos` traz os diagnósticos para o relatório.
  */
 export const SINAIS = [
   // ------------------------------------------------------- 1 · invariantes
@@ -219,9 +219,39 @@ export const SINAIS = [
       };
     },
   },
+
+  // --------------------------------------------------- 12 · E4 inerte
+  {
+    nome: 'E4 inerte',
+    confere: (ctx) => {
+      const textos = [];
+      let pares = 0;
+      const mediaReprojecoes = (linhas) => med(linhas.map((l) => l.paradasSub?.reprojetar || 0));
+      for (const c of (ctx.celulas ?? []).filter((x) => x.passoMult > 1)) {
+        const alvo = ctx.porCelula.get(c.id);
+        const ancora = ctx.porCelula.get(`${c.ciclo}-media-3x3-${c.nivelLimiar}`);
+        if (!alvo?.length || !ancora?.length) continue;
+
+        pares++;
+        const mediaAlvo = mediaReprojecoes(alvo);
+        const mediaAncora = mediaReprojecoes(ancora);
+        if (mediaAlvo <= mediaAncora) {
+          textos.push(`E4 INERTE em ${rotuloCheio(c.id)}: re-projeta ${num(mediaAlvo, 1)} contra`
+            + ` ${num(mediaAncora, 1)} da âncora. O robô não corre do alvo, ele avança para ele:`
+            + ' a assimetria de passo só morde na fuga, e a fuga é curta');
+        }
+      }
+      return {
+        aceso: textos.length > 0,
+        texto: `E4 INERTE em ${textos.length} de ${pares} pares com âncora`,
+        nota: pares ? `E4 re-projeta mais em todos os ${pares} pares com âncora` : 'nenhum par E4 com âncora nesta grade',
+        textos,
+      };
+    },
+  },
 ];
 
-/** Confere os onze e devolve o veredito de cada um, aceso ou apagado. */
+/** Confere os sinais e devolve o veredito de cada um, aceso ou apagado. */
 export function conferirSinais(ctx) {
   return SINAIS.map((s) => ({ nome: s.nome, ...s.confere(ctx) }));
 }

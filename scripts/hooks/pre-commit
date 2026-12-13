@@ -176,6 +176,15 @@ fi
 # repositório de verdade, só não visível de uma pasta sem `.git` nenhum.
 export GIT_DIR="$(pwd)/.git"
 export GIT_WORK_TREE="$PASTA_VALIDACAO"
+# Durante `git commit` o git entrega GIT_INDEX_FILE RELATIVO (`.git/index`); da
+# pasta de validação ele não existe, e `git ls-files` (mapa.mjs --check) volta
+# vazio. Absoluto, o mesmo índice vale de qualquer pasta.
+if [ -n "${GIT_INDEX_FILE:-}" ]; then
+  case "$GIT_INDEX_FILE" in
+    /*|[A-Za-z]:*) ;;
+    *) export GIT_INDEX_FILE="$(pwd)/$GIT_INDEX_FILE" ;;
+  esac
+fi
 
 echo "· pre-commit: npm run validate (isolado do índice, em $PASTA_VALIDACAO)"
 if ! (cd "$PASTA_VALIDACAO" && npm run --silent validate); then

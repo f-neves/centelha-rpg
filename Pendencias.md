@@ -48,19 +48,19 @@ está na seção 3.
 | Letra | Tema | Arquivo | Itens | Abertos | Parciais | Fechados | DECIDIR | FAZER | AUTOR | CONSERTAR | Outra marca | Adiados |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A | Arcano · As Artes | [`A-arcano-artes.md`](docs/pendencias/A-arcano-artes.md) | 40 | 7 | 0 | 33 | 3 | 2 | 1 | 0 | 0 | 1 |
-| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 19 | 1 | 25 | 2 | 10 | 2 | 0 | 1 | 5 |
+| B | Bestiário | [`B-bestiario.md`](docs/pendencias/B-bestiario.md) | 45 | 18 | 1 | 26 | 2 | 10 | 2 | 0 | 0 | 5 |
 | C | Trilhas de Feitiçaria | [`C-trilhas-feiticaria.md`](docs/pendencias/C-trilhas-feiticaria.md) | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | D | Proezas e Técnicas | [`D-proezas-tecnicas.md`](docs/pendencias/D-proezas-tecnicas.md) | 28 | 7 | 0 | 21 | 1 | 0 | 0 | 0 | 0 | 6 |
-| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 1 | 0 | 13 | 1 | 0 | 0 | 0 | 0 | 0 |
+| E | Social, Mental e Antecedentes | [`E-social-mental-antecedentes.md`](docs/pendencias/E-social-mental-antecedentes.md) | 14 | 0 | 0 | 14 | 0 | 0 | 0 | 0 | 0 | 0 |
 | F | Lore | [`F-lore.md`](docs/pendencias/F-lore.md) | 10 | 7 | 0 | 3 | 0 | 0 | 7 | 0 | 0 | 0 |
-| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 11 | 1 | 77 | 5 | 2 | 0 | 0 | 1 | 4 |
-| H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 2 | 0 | 5 | 1 | 0 | 0 | 0 | 0 | 1 |
+| G | Ações & Sistema | [`G-acoes-sistema.md`](docs/pendencias/G-acoes-sistema.md) | 89 | 10 | 1 | 78 | 4 | 2 | 0 | 0 | 1 | 4 |
+| H | Arremesso | [`H-arremesso.md`](docs/pendencias/H-arremesso.md) | 7 | 1 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | 0 |
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
-| J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 10 | 0 | 13 | 1 | 5 | 0 | 1 | 2 | 1 |
+| J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 9 | 0 | 14 | 1 | 5 | 0 | 1 | 2 | 0 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 15 | 1 | 34 | 6 | 7 | 1 | 0 | 0 | 2 |
-| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 42 | 0 | 65 | 0 | 10 | 0 | 0 | 26 | 6 |
-| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **486** | **178** | **5** | **303** | **21** | **86** | **11** | **6** | **30** | **29** |
+| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 33 | 1 | 73 | 0 | 3 | 0 | 0 | 26 | 5 |
+| N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 44 | 1 | 9 | 0 | 40 | 0 | 5 | 0 | 0 |
+| | **Total** | | **486** | **162** | **7** | **317** | **19** | **78** | **11** | **6** | **29** | **26** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -307,7 +307,6 @@ Fechados (33): A1, A2, A3, A4, A5, A37, A6, A9, A10, A11, A12, A13, A24, A25, A1
 | B31 | aberto | FAZER | O fluxo "o Arquiteto propõe, o autor aprova" do editor antigo de criaturas não foi portado para o editor novo … |
 | B33 | parcial | AUTOR-REGRA | Sete imagens de elemental sem ficha. |
 | B35 | aberto | FAZER | `cao-de-guerra-nessiano` sem imagem (é da Ilustradora); a ninfa já foi refeita. |
-| B37 | aberto | BESTIARIO | A lupa do visor pode ficar fora da tela depois do Esc, quando a página mudou de altura. |
 | B38 | aberto | FAZER | O Desafio das sete fichas que baixaram a Integridade (T115, D-480, 04/12/2026). |
 | B40 | aberto | FAZER | Os sete elementais interpolados: teste de ordem, Desafio, poderes ao tamanho, imagens e o Grande da Terra … |
 | B41 | aberto, FRENTE RUST | FAZER | Mostrar o campo `desafio` como número no `/bestiario`, com a Centelha ao lado (B14, item 7). |
@@ -315,7 +314,7 @@ Fechados (33): A1, A2, A3, A4, A5, A37, A6, A9, A10, A11, A12, A13, A24, A25, A1
 | B43 | aberto | FAZER | Os poderes "sem regra ainda" do íncubo e do sereiano (lotes 45 e 46, 09/12/2026). |
 | B44 | aberto | FAZER | Os valores de Voo das fichas do Bestiário agora que a Habilidade Voo existe (T171, Q9 e Q10, 09/12/2026). |
 
-Fechados (25): B12, B1, B1b, B5, B6, B2, B3, B7, B8, B10, B11, B13, B15, B16, B19, B21, B23, B24, B25, B27, B28, B32, B34, B36, B39.
+Fechados (26): B12, B1, B1b, B5, B6, B2, B3, B7, B8, B10, B11, B13, B15, B16, B19, B21, B23, B24, B25, B27, B28, B32, B34, B36, B37, B39.
 
 ### C · Trilhas de Feitiçaria
 
@@ -342,11 +341,9 @@ Fechados (21): D1, D2, D4, D5, D7, D8, D9, D10, D11, D12, D13, D16, D17, D18, D2
 
 ### E · Social, Mental e Antecedentes
 
-| Sigla | Estado | Marcação | Título |
-|---|---|---|---|
-| E13 | aberto | DECIDIR | O nível de vida do alvo nas fichas de NPC (T111, D-470, 03/12/2026; prompt 235: ficou com o autor). |
+Nenhum aberto.
 
-Fechados (13): E1, E2, E3, E4, E8, E5, E6, E7, E9, E10, E11, E12, E14.
+Fechados (14): E1, E2, E3, E4, E8, E5, E6, E7, E9, E10, E11, E12, E13, E14.
 
 ### F · Lore
 
@@ -375,20 +372,18 @@ Fechados (3): F3, F9, F10.
 | G78 | aberto | FAZER | Catálogo de armas: o campo de estilo e as imagens por raça (I1, D-371). |
 | G86 | aberto, FRENTE RUST | FAZER | O catálogo de armas mostra o estilo e a ficha guarda o estilo escolhido (a parte de tela da G78). |
 | G87 | aberto, FRENTE RUST | DECIDIR | A ficha desenha o 🎲 só nos Atributos; o ouvinte aceita Habilidade (achado do Rust, 07/12/2026). |
-| G82 | aberto | DECIDIR | A frase da arma leve (T101): "Acerto +2, +1 no Bloqueio" não vale para três armas (04/12/2026, prompt 235). |
 | G83 | aberto | DECIDIR | O Scutum chega a +5 contra flecha com −3, perto do Pavês (T107) (04/12/2026, prompt 235). |
 | G85 | parcial | DECIDIR | Venenos: as doses por caçada e o custo do basilisco são provisórios; a ficha do basilisco não tem hálito … |
 
-Fechados (77): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G15, G16, G17, G18, G19, G20, G21, G22, G23, G24, G25, G26, G27, G28, G29, G30, G31, G32, G33, G34, G35, G36, G37, G38, G39, G40, G41, G42, G43, G44, G45, G46, G47, G48, G49, G50, G51, G52, G53, G54, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G72, G75, G77, G79, G80, G81, G84.
+Fechados (78): G1, G3, G4, "As cinco físicas de toda sessão.", G5, G5b, G6, G7, G8, G9, G10, G12, G13, G14, G15, G16, G17, G18, G19, G20, G21, G22, G23, G24, G25, G26, G27, G28, G29, G30, G31, G32, G33, G34, G35, G36, G37, G38, G39, G40, G41, G42, G43, G44, G45, G46, G47, G48, G49, G50, G51, G52, G53, G54, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G72, G75, G77, G79, G80, G81, G82, G84.
 
 ### H · Arremesso
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
-| H4 | aberto, ADIADO | DECIDIR | O degrau de baixo do fator de forma: ÷2 ou ÷3? |
 | H7 | aberto, FRENTE RUST | DECIDIR | A bancada de calibração não modela alcance. |
 
-Fechados (5): H1, H2, H3, H5, H6.
+Fechados (6): H1, H2, H3, H4, H5, H6.
 
 ### I · Mesa virtual · tempo real
 
@@ -412,7 +407,6 @@ Fechados (4): I5, I7, I9, I13.
 
 | Sigla | Estado | Marcação | Título |
 |---|---|---|---|
-| J0 | aberto, ADIADO |  | 41 travessões sobreviveram dentro de `src/data/*.json` |
 | J1b | aberto | FAZER | SMTP próprio no Supabase. |
 | J2 | aberto | DECIDIR | Qual hospedeiro. |
 | J3 | aberto | FAZER | Sair do GitHub Pages, e só então subir para o Astro 7. |
@@ -423,7 +417,7 @@ Fechados (4): I5, I7, I9, I13.
 | J21 | aberto | FAZER | Rodar a migração 43: o jogador deixa de escrever em peça alheia o que não precisa (segurança, 08/12/2026). |
 | J22 | aberto, FRENTE RUST |  | O que a parte 2 do lote do livro deixou de fora (D-551, D-553, 11/12/2026). |
 
-Fechados (13): J1, J9, J11, J12, J14, J15, J16, J17, J19, J10, J4, J5, J20.
+Fechados (14): J0, J1, J9, J11, J12, J14, J15, J16, J17, J19, J10, J4, J5, J20.
 
 ### K · Combate · a linha do tempo
 
@@ -454,9 +448,8 @@ Fechados (34): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 |---|---|---|---|
 | L10 | aberto | ANTES DE LER O RESULTADO | Duas coisas que não bloqueiam o começo e bloqueiam a leitura. |
 | L25 | aberto, FRENTE RUST | DÍVIDA DE PRODUTO, NÃO DE INSTRUMENTO | O item 1.0 da Etapa 1 foi dado como feito e não está feito. |
-| L30 | aberto | FAZER | OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE |
+| L30 | parcial | FAZER | OS DEZ MÓDULOS FORA DE TODO PACOTE DE TESTE |
 | L29 | aberto, FRENTE RUST | A FILA DO GRID | Sete consertos, e o `ESTADO.md` é a fonte. |
-| L28 | aberto | FAZER | O alarme do E4 inerte é o único sem teste. |
 | L24 | aberto, FRENTE RUST | DEPOIS | O ⏭ é um terço do trabalho do mestre, e nenhuma regra o toca. |
 | L23 | aberto | DEPOIS | A fração de gestos com JOGADOR na mesa. |
 | L20 | aberto | DEPOIS | Uma política que recua |
@@ -468,24 +461,17 @@ Fechados (34): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 | L48 | aberto | ABERTO | O harness chamava 20 funções da lib, e a mesa 41. |
 | L51 | aberto | FAZER | Só 1 das 4 views do lado do jogador tem prova automática contra o SQL real. |
 | L52 | aberto, ADIADO | PARCIAL | Duas contagens que nunca existiram. |
-| L54 | aberto | FAZER | `scripts/mapa.mjs`, a forma final do `docs/MAPA.md`. |
 | L55 | aberto | BLOQUEADO | O `~42%` de `regras.json:910` está errado; o número certo para o lugar dele ainda não existe. |
 | L58 | aberto, ADIADO | ANOTADO | Trilha de aprendizado para quem chega agora. |
 | L62 | aberto, ADIADO |  |  |
-| L63 | aberto | FAZER | Os três termos do trabalho do mestre aparecem com dois arredondamentos diferentes. |
 | L100 | aberto | FAZER | O foco da caixa de diálogo cai no botão errado por ordem do DOM, e a intenção escrita é a oposta. |
 | L99 | aberto, FRENTE RUST | GRID-CÓDIGO | A trava da cura não existe no SERVIDOR, e as quatro saídas têm preço. |
-| L98 | aberto | FAZER | O gancho passou a escrever `.astro/` a cada commit de código, e o `.astro/` é compartilhado por quem divide a … |
 | L97 | aberto, FRENTE RUST | ACHADO | O `test-grid` do smoke falha de forma INTERMITENTE, e a taxa medida subiu: 3 falhas em 7 execuções … |
 | L96 | aberto, FRENTE RUST | ESCALA 1 | Duas varreduras de dano contínuo escrevem a Vida por motores diferentes, e só uma tem piso. |
 | L95 | aberto, FRENTE RUST | GRID-CÓDIGO | O peso de quem é empurrado nunca vem do bestiário: o campo lido não existe, e a estimativa por porte responde … |
 | L92 | aberto, FRENTE RUST | ACHADO | O tipo não protege os dublês: campo novo obrigatório numa interface passa pelo compilador e quebra em tempo … |
-| L91 | aberto | FAZER | Sobram 59 travessões de prosa em SEIS documentos que nunca foram varridos, e o `L79` não mentiu sobre isso. |
 | L65 | aberto | ANOTADO | Dez citações de linha em `grid.astro` foram reapontadas TRÊS vezes num só dia, e vão envelhecer de novo no … |
 | L74 | aberto, ADIADO |  | O teste do status da voz fica verde com o defeito de volta: a costura RECALCULA o texto em vez de OBSERVAR o … |
-| L77 | aberto | FAZER | O `L67` foi construído só de um lado: o raio do ALVO entra na régua, o do próprio ATACANTE não entra em lugar … |
-| L78 | aberto, ADIADO | PEDIDO | Falta um campo de ALCANCE por criatura: o braço derivado do porte trata corpos diferentes como iguais. |
-| L80 | aberto | FAZER | O portão da procedência confere DOIS documentos, e há dez outros com citação de código viva. |
 | L82 | aberto, ADIADO | SEPARADO | A dívida de travessão no CÓDIGO: 702 ocorrências em 116 arquivos, e 55 delas não são pontuação. |
 | L86 | aberto, FRENTE RUST | GRID-CÓDIGO | Sete Artes marcadas como cura não curam nada no tabuleiro, e o caminho não está escrito. |
 | L87 | aberto, FRENTE RUST | ACHADO | Duas escritas de condição gravam no banco sem repintar a coluna de iniciativa, e uma delas não avisa a mesa. |
@@ -495,7 +481,7 @@ Fechados (34): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 | L105 | aberto, FRENTE RUST | ANOTADO | A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0". |
 | L106 | aberto | ANOTADO | "No máximo 60 KB de HTML por movimento (foram 67,1 KB)". |
 
-Fechados (65): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L56, L57, L59, L60, L61, L64, L101, L94, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L83, L88, L85, L84, L68, L66, L102.
+Fechados (73): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L28, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L54, L56, L57, L59, L60, L61, L63, L64, L101, L98, L94, L93, L91, L90, L89, L67, L71, L72, L73, L75, L77, L76, L78, L79, L80, L81, L70, L83, L88, L85, L84, L68, L66, L102.
 
 ### N · Grid e mesa · o que o livro diz e o tabuleiro ainda não faz
 
@@ -511,7 +497,6 @@ Fechados (65): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, 
 | N8 | aberto, FRENTE RUST | FAZER | Chamar à Mão com Dificuldade (D-060, ART-23). |
 | N10 | aberto, FRENTE RUST | FAZER | O estado Preso não existe na mesa (D-064). |
 | N13 | aberto, FRENTE RUST | FAZER | A Prisão deixa Preso, e não Imobilizado (D-064). |
-| N14 | aberto | FAZER | A escala de 0 a 6 do Escapismo. |
 | N17 | aberto, FRENTE RUST | FAZER | Os dois punhos somam no Bloqueio (D-065). |
 | N18 | aberto, FRENTE RUST | FAZER | Lâmina contra o corpo (D-057, D-065). |
 | N19 | aberto, FRENTE RUST | FAZER | A escolha da melhor combinação de defesa (D-065). |
@@ -545,9 +530,9 @@ Fechados (65): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, 
 | N51 | aberto, FRENTE RUST | FAZER | O estado Em pânico no painel e no Grid (T116, D-481, 04/12/2026). |
 | N52 | aberto, FRENTE RUST | FAZER | O Grid novo lê o teto da Explosão e as regiões que o livro moveu (T125, T126, T127, 04/12/2026). |
 | N53 | aberto, FRENTE RUST | FAZER | O empurrado em linha por Arte no Grid (K45, D-507, 06/12/2026). |
-| N54 | aberto, FRENTE RUST | FAZER | Três campos de dado da Arte que o livro não usa mais e o Grid ainda lê (Leitora, 06/12/2026, D-509). |
+| N54 | parcial, FRENTE RUST | FAZER | Três campos de dado da Arte que o livro não usa mais e o Grid ainda lê (Leitora, 06/12/2026, D-509). |
 | N55 | aberto, FRENTE RUST | FAZER | O Interpor de quem está livre (K43, D-512, 06/12/2026). |
 
-Fechados (8): N9, N11, N12, N15, N26, N33, N34, N44.
+Fechados (9): N9, N11, N12, N14, N15, N26, N33, N34, N44.
 
 <!-- /gen:pendencias-itens -->

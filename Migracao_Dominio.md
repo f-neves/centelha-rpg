@@ -271,7 +271,7 @@ A ordem das fases foi montada para que cada uma volte sozinha:
 | fase B | `git revert` do commit e refazer o deploy pelo Actions | minutos |
 | fase C | repor a Site URL antiga (o endereço velho nunca saiu da lista) | minutos |
 | fase D | desligar o SMTP próprio; volta ao embutido, com o teto de 2/h | minutos |
-| fase E | não há o que voltar: é acréscimo | — |
+| fase E | não há o que voltar: é acréscimo | · |
 
 **O ponto sem volta é o primeiro leitor que salvar ficha no endereço novo.** Depois
 disso, voltar atrás custa a mesma conta da fase E, ao contrário.

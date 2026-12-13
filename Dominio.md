@@ -100,10 +100,10 @@ Resultado (arquivo de 16.409 linhas; a seção privada começa na 11.277):
 | `netlify.app` | 14.808 | sim |
 | `vercel.app` | 16.172 | sim |
 | `is-a.dev` | 16.272 | sim |
-| `is-a.software` | — | **não** |
-| `moe.page` | — | **não** |
-| `runs-on.tech` | — | **não** |
-| `jsid.dev` | — | **não** |
+| `is-a.software` | · | **não** |
+| `moe.page` | · | **não** |
+| `runs-on.tech` | · | **não** |
+| `jsid.dev` | · | **não** |
 
 Os quatro de baixo aparecem em toda lista de "alternativas ao is-a.dev" e **estão fora
 da PSL**. Isso os elimina antes de qualquer discussão de gosto.
@@ -151,10 +151,10 @@ Consultados via RDAP e via a API do Registro.br (`status: 0` = livre, `2` = regi
 | `centelharpg.com.br` | livre | R$ 40 |
 | `centelha-rpg.com.br` | livre | R$ 40 |
 | `centelha.dev` | livre | ~US$ 12 |
-| `centelha.com.br` | registrado, vence em 19/04/2028 | — |
-| `centelha.net.br` | registrado, vence em 07/01/2029 | — |
-| `centelha.com` · `centelha.org` | registrados | — |
-| `centelha.rpg.br` | **não existe**: a categoria `rpg.br` é inválida | — |
+| `centelha.com.br` | registrado, vence em 19/04/2028 | · |
+| `centelha.net.br` | registrado, vence em 07/01/2029 | · |
+| `centelha.com` · `centelha.org` | registrados | · |
+| `centelha.rpg.br` | **não existe**: a categoria `rpg.br` é inválida | · |
 
 O Registro.br cobra R$ 40 por ano para qualquer categoria, no registro e na renovação,
 com CPF, e aceita pagamento de até 10 anos de uma vez. (Eu tinha suposto que existia um
