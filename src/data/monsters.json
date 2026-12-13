@@ -14153,9 +14153,16 @@
     {
      "nome": "reflexo traidor",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "o espelho ou a superfície que reflete vira o olhar contra ele mesmo"
+     "efeito": "Quando uma superfície, como um espelho, devolve o olhar ao basilisco, o Mestre decide o que acontece.",
+     "ativacao": "quando o Olhar petrificante volta por uma superfície refletora",
+     "duracao": "a critério do Mestre, conforme o que acontecer ao devolver o olhar",
+     "alcance": "até onde a superfície devolve o olhar",
+     "area": "o basilisco",
+     "dano": "nenhum",
+     "resistencia": "pela Petrificação, se o Mestre aplicar essa condição",
+     "limiteDeUso": "o do Olhar petrificante"
     },
     {
      "nome": "Glândula de hálito",
@@ -14395,8 +14402,39 @@
    },
    {
     "nome": "reflexo traidor",
-    "descricao": "o espelho ou a superfície que reflete vira o olhar contra ele mesmo",
-    "classe": "sem regra ainda"
+    "descricao": "Quando uma superfície, como um espelho, devolve o olhar ao basilisco, o Mestre decide o que acontece. Ativação: quando o Olhar petrificante volta por uma superfície refletora. Duração: a critério do Mestre, conforme o que acontecer ao devolver o olhar. Alcance: até onde a superfície devolve o olhar. Área: o basilisco. Dano: nenhum. Resistência: pela Petrificação, se o Mestre aplicar essa condição. Limite de uso: o do Olhar petrificante",
+    "classe": "regra da ficha",
+    "texto": "Quando uma superfície, como um espelho, devolve o olhar ao basilisco, o Mestre decide o que acontece",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "quando o Olhar petrificante volta por uma superfície refletora"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "a critério do Mestre, conforme o que acontecer ao devolver o olhar"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "até onde a superfície devolve o olhar"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "o basilisco"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "pela Petrificação, se o Mestre aplicar essa condição"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "o do Olhar petrificante"
+     }
+    ]
    },
    {
     "nome": "Glândula de hálito",
@@ -18308,9 +18346,16 @@
     {
      "nome": "odiado pela vida",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "plantas e bichos perto dele reagem com pavor, e isso denuncia que ele chegou"
+     "efeito": "Plantas e bichos reagem com pavor à chegada do bodak. O Mestre julga quem nota a reação, como quando os animais se afastam antes que alguém o veja.",
+     "ativacao": "quando o bodak chega",
+     "duracao": "enquanto os bichos e as plantas reagem",
+     "alcance": "nas imediações da criatura",
+     "area": "as plantas e os bichos próximos",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "contínuo, sem custo"
     }
    ],
    "comoLuta": [
@@ -18598,8 +18643,39 @@
    },
    {
     "nome": "odiado pela vida",
-    "descricao": "plantas e bichos perto dele reagem com pavor, e isso denuncia que ele chegou",
-    "classe": "sem regra ainda"
+    "descricao": "Plantas e bichos reagem com pavor à chegada do bodak. O Mestre julga quem nota a reação, como quando os animais se afastam antes que alguém o veja. Ativação: quando o bodak chega. Duração: enquanto os bichos e as plantas reagem. Alcance: nas imediações da criatura. Área: as plantas e os bichos próximos. Dano: nenhum. Resistência: nenhuma. Limite de uso: contínuo, sem custo",
+    "classe": "regra da ficha",
+    "texto": "Plantas e bichos reagem com pavor à chegada do bodak. O Mestre julga quem nota a reação, como quando os animais se afastam antes que alguém o veja",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "quando o bodak chega"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "enquanto os bichos e as plantas reagem"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "nas imediações da criatura"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "as plantas e os bichos próximos"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "contínuo, sem custo"
+     }
+    ]
    }
   ],
   "comoLuta": [
@@ -30943,9 +31019,16 @@
     {
      "nome": "presença aterradora",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "do tamanho de um urso, a simples aproximação dele assusta presas e rivais"
+     "efeito": "Do tamanho de um urso, o carcaju atroz assusta presas e rivais pela aproximação. Se a cena pedir um teste de medo, como numa aproximação súbita, use Bravura.",
+     "ativacao": "quando o carcaju se aproxima",
+     "duracao": "pela regra do medo da cena, quando couber",
+     "alcance": "até onde sua aproximação é percebida",
+     "area": "as presas e os rivais que o percebem",
+     "dano": "nenhum",
+     "resistencia": "Bravura, quando a cena pedir teste",
+     "limiteDeUso": "contínuo, sem custo"
     }
    ],
    "comoLuta": [
@@ -31175,8 +31258,39 @@
    },
    {
     "nome": "presença aterradora",
-    "descricao": "do tamanho de um urso, a simples aproximação dele assusta presas e rivais",
-    "classe": "sem regra ainda"
+    "descricao": "Do tamanho de um urso, o carcaju atroz assusta presas e rivais pela aproximação. Se a cena pedir um teste de medo, como numa aproximação súbita, use Bravura. Ativação: quando o carcaju se aproxima. Duração: pela regra do medo da cena, quando couber. Alcance: até onde sua aproximação é percebida. Área: as presas e os rivais que o percebem. Dano: nenhum. Resistência: Bravura, quando a cena pedir teste. Limite de uso: contínuo, sem custo",
+    "classe": "regra da ficha",
+    "texto": "Do tamanho de um urso, o carcaju atroz assusta presas e rivais pela aproximação. Se a cena pedir um teste de medo, como numa aproximação súbita, use Bravura",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "quando o carcaju se aproxima"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "pela regra do medo da cena, quando couber"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "até onde sua aproximação é percebida"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "as presas e os rivais que o percebem"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "Bravura, quando a cena pedir teste"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "contínuo, sem custo"
+     }
+    ]
    }
   ],
   "comoLuta": [
@@ -58422,9 +58536,16 @@
     {
      "nome": "telepatia",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "fala com a mente de qualquer criatura a até 30 m, sem língua em comum"
+     "efeito": "Fala pela mente com quem aceita ouvi-lo, mesmo sem uma língua em comum.",
+     "ativacao": "durante a conversa",
+     "duracao": "enquanto durar a conversa",
+     "alcance": "30 m",
+     "area": "qualquer criatura ao alcance que aceite o contato",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "sem custo"
     },
     {
      "nome": "imune a veneno",
@@ -58755,8 +58876,39 @@
    },
    {
     "nome": "telepatia",
-    "descricao": "fala com a mente de qualquer criatura a até 30 m, sem língua em comum",
-    "classe": "sem regra ainda"
+    "descricao": "Fala pela mente com quem aceita ouvi-lo, mesmo sem uma língua em comum. Ativação: durante a conversa. Duração: enquanto durar a conversa. Alcance: 30 m. Área: qualquer criatura ao alcance que aceite o contato. Dano: nenhum. Resistência: nenhuma. Limite de uso: sem custo",
+    "classe": "regra da ficha",
+    "texto": "Fala pela mente com quem aceita ouvi-lo, mesmo sem uma língua em comum",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "durante a conversa"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "enquanto durar a conversa"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "30 m"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "qualquer criatura ao alcance que aceite o contato"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "sem custo"
+     }
+    ]
    },
    {
     "nome": "imune a veneno",
@@ -74461,9 +74613,16 @@
     {
      "nome": "laços com outras esfinges",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "troca saber com esfinges distantes pela mente"
+     "efeito": "Troca saber pela mente com outras esfinges, mesmo distantes. O Mestre julga se consegue falar com uma delas, como uma esfinge conhecida em outra região.",
+     "ativacao": "durante a conversa",
+     "duracao": "enquanto durar a conversa",
+     "alcance": "a critério do Mestre",
+     "area": "as esfinges que participam da conversa",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "sem custo"
     }
    ],
    "comoLuta": [
@@ -74838,8 +74997,39 @@
    },
    {
     "nome": "laços com outras esfinges",
-    "descricao": "troca saber com esfinges distantes pela mente",
-    "classe": "sem regra ainda"
+    "descricao": "Troca saber pela mente com outras esfinges, mesmo distantes. O Mestre julga se consegue falar com uma delas, como uma esfinge conhecida em outra região. Ativação: durante a conversa. Duração: enquanto durar a conversa. Alcance: a critério do Mestre. Área: as esfinges que participam da conversa. Dano: nenhum. Resistência: nenhuma. Limite de uso: sem custo",
+    "classe": "regra da ficha",
+    "texto": "Troca saber pela mente com outras esfinges, mesmo distantes. O Mestre julga se consegue falar com uma delas, como uma esfinge conhecida em outra região",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "durante a conversa"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "enquanto durar a conversa"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "a critério do Mestre"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "as esfinges que participam da conversa"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "sem custo"
+     }
+    ]
    }
   ],
   "comoLuta": [
@@ -76470,9 +76660,16 @@
     {
      "nome": "sem medo",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "nunca fica Abalado por medo"
+     "efeito": "Nunca fica Abalado por medo.",
+     "ativacao": "contínua",
+     "duracao": "permanente",
+     "alcance": "o próprio corpo",
+     "area": "a criatura",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "contínuo, sem custo"
     }
    ],
    "comoLuta": [
@@ -76700,8 +76897,39 @@
   "habilidadesEspeciais": [
    {
     "nome": "sem medo",
-    "descricao": "nunca fica Abalado por medo",
-    "classe": "sem regra ainda"
+    "descricao": "Nunca fica Abalado por medo. Ativação: contínua. Duração: permanente. Alcance: o próprio corpo. Área: a criatura. Dano: nenhum. Resistência: nenhuma. Limite de uso: contínuo, sem custo",
+    "classe": "regra da ficha",
+    "texto": "Nunca fica Abalado por medo",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "contínua"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "permanente"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "o próprio corpo"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "a criatura"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "contínuo, sem custo"
+     }
+    ]
    }
   ],
   "comoLuta": [
@@ -92272,9 +92500,16 @@
     {
      "nome": "telepatia",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "fala com a mente de qualquer criatura a até 30 m, sem língua em comum"
+     "efeito": "Fala pela mente com quem aceita ouvi-lo, mesmo sem uma língua em comum.",
+     "ativacao": "durante a conversa",
+     "duracao": "enquanto durar a conversa",
+     "alcance": "30 m",
+     "area": "qualquer criatura ao alcance que aceite o contato",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "sem custo"
     },
     {
      "nome": "imune a veneno",
@@ -92771,8 +93006,39 @@
    },
    {
     "nome": "telepatia",
-    "descricao": "fala com a mente de qualquer criatura a até 30 m, sem língua em comum",
-    "classe": "sem regra ainda"
+    "descricao": "Fala pela mente com quem aceita ouvi-lo, mesmo sem uma língua em comum. Ativação: durante a conversa. Duração: enquanto durar a conversa. Alcance: 30 m. Área: qualquer criatura ao alcance que aceite o contato. Dano: nenhum. Resistência: nenhuma. Limite de uso: sem custo",
+    "classe": "regra da ficha",
+    "texto": "Fala pela mente com quem aceita ouvi-lo, mesmo sem uma língua em comum",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "durante a conversa"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "enquanto durar a conversa"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "30 m"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "qualquer criatura ao alcance que aceite o contato"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "sem custo"
+     }
+    ]
    },
    {
     "nome": "imune a veneno",
@@ -98037,9 +98303,16 @@
     {
      "nome": "Vontade de wyrm",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "efeito de medo comum não o deixa Abalado; só uma presença divina o afeta"
+     "efeito": "O medo comum não o deixa Abalado. Uma presença divina pode afetá-lo. O Mestre julga se a presença é divina.",
+     "ativacao": "contínua",
+     "duracao": "permanente",
+     "alcance": "o próprio corpo",
+     "area": "a criatura",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "contínuo, sem custo"
     },
     {
      "nome": "paralisia da presença",
@@ -98553,8 +98826,39 @@
    },
    {
     "nome": "Vontade de wyrm",
-    "descricao": "efeito de medo comum não o deixa Abalado; só uma presença divina o afeta",
-    "classe": "sem regra ainda"
+    "descricao": "O medo comum não o deixa Abalado. Uma presença divina pode afetá-lo. O Mestre julga se a presença é divina. Ativação: contínua. Duração: permanente. Alcance: o próprio corpo. Área: a criatura. Dano: nenhum. Resistência: nenhuma. Limite de uso: contínuo, sem custo",
+    "classe": "regra da ficha",
+    "texto": "O medo comum não o deixa Abalado. Uma presença divina pode afetá-lo. O Mestre julga se a presença é divina",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "contínua"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "permanente"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "o próprio corpo"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "a criatura"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "contínuo, sem custo"
+     }
+    ]
    },
    {
     "nome": "paralisia da presença",
@@ -115458,9 +115762,16 @@
     {
      "nome": "Conversar com animais e plantas",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "faz-se entender por animais e vegetação"
+     "efeito": "Animais e plantas entendem o que a lillend lhes diz. O Mestre julga como reagem.",
+     "ativacao": "durante a conversa",
+     "duracao": "enquanto durar a conversa",
+     "alcance": "na conversa",
+     "area": "os animais e as plantas a que ela se dirige",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "sem custo"
     },
     {
      "nome": "Imunidade a veneno e petrificação",
@@ -115785,8 +116096,39 @@
    },
    {
     "nome": "Conversar com animais e plantas",
-    "descricao": "faz-se entender por animais e vegetação",
-    "classe": "sem regra ainda"
+    "descricao": "Animais e plantas entendem o que a lillend lhes diz. O Mestre julga como reagem. Ativação: durante a conversa. Duração: enquanto durar a conversa. Alcance: na conversa. Área: os animais e as plantas a que ela se dirige. Dano: nenhum. Resistência: nenhuma. Limite de uso: sem custo",
+    "classe": "regra da ficha",
+    "texto": "Animais e plantas entendem o que a lillend lhes diz. O Mestre julga como reagem",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "durante a conversa"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "enquanto durar a conversa"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "na conversa"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "os animais e as plantas a que ela se dirige"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "sem custo"
+     }
+    ]
    },
    {
     "nome": "Imunidade a veneno e petrificação",
@@ -117500,7 +117842,7 @@
     },
     {
      "titulo": "Veneno e doença",
-     "texto": "Veneno no jogo: Peçonha de linnorm dos lagos · Potência 16 · 1 Tick (sangue) · a cada 1 minuto · pool 4 (Vigor) · Desgaste 1 · pela Mordida. Os números do \"Ferrão de gigante\" dos moldes, com o Vigor do site; o ácido que queima por dentro fica descrito, sem número (sem regra ainda)."
+     "texto": "Veneno no jogo: Peçonha de linnorm dos lagos · Potência 16 · 1 Tick (sangue) · a cada 1 minuto · pool 4 (Vigor) · Desgaste 1 · pela Mordida. Os números do \"Ferrão de gigante\" dos moldes, com o Vigor do site. A peçonha queima por dentro como ácido. Em jogo, vale o pool de Vigor."
     }
    ],
    "imagens": [
@@ -118061,7 +118403,7 @@
    },
    {
     "titulo": "Veneno e doença",
-    "texto": "Veneno no jogo: Peçonha de linnorm dos lagos · Potência 16 · 1 Tick (sangue) · a cada 1 minuto · pool 4 (Vigor) · Desgaste 1 · pela Mordida. Os números do \"Ferrão de gigante\" dos moldes, com o Vigor do site; o ácido que queima por dentro fica descrito, sem número (sem regra ainda)."
+    "texto": "Veneno no jogo: Peçonha de linnorm dos lagos · Potência 16 · 1 Tick (sangue) · a cada 1 minuto · pool 4 (Vigor) · Desgaste 1 · pela Mordida. Os números do \"Ferrão de gigante\" dos moldes, com o Vigor do site. A peçonha queima por dentro como ácido. Em jogo, vale o pool de Vigor."
    }
   ]
  },
@@ -118408,7 +118750,7 @@
     },
     {
      "titulo": "Veneno e doença",
-     "texto": "Veneno no jogo: Peçonha de linnorm dos penhascos · Potência 16 · 1 Tick (sangue) · a cada 1 minuto · pool 4 (Vigor) · Desgaste 1 · pela Mordida. Os números do \"Ferrão de gigante\" dos moldes, com o Vigor do site; o fogo que arde por dentro fica descrito, sem número (sem regra ainda)."
+     "texto": "Veneno no jogo: Peçonha de linnorm dos penhascos · Potência 16 · 1 Tick (sangue) · a cada 1 minuto · pool 4 (Vigor) · Desgaste 1 · pela Mordida. Os números do \"Ferrão de gigante\" dos moldes, com o Vigor do site. A peçonha arde por dentro como fogo. Em jogo, vale o pool de Vigor."
     }
    ],
    "imagens": [
@@ -118914,7 +119256,7 @@
    },
    {
     "titulo": "Veneno e doença",
-    "texto": "Veneno no jogo: Peçonha de linnorm dos penhascos · Potência 16 · 1 Tick (sangue) · a cada 1 minuto · pool 4 (Vigor) · Desgaste 1 · pela Mordida. Os números do \"Ferrão de gigante\" dos moldes, com o Vigor do site; o fogo que arde por dentro fica descrito, sem número (sem regra ainda)."
+    "texto": "Veneno no jogo: Peçonha de linnorm dos penhascos · Potência 16 · 1 Tick (sangue) · a cada 1 minuto · pool 4 (Vigor) · Desgaste 1 · pela Mordida. Os números do \"Ferrão de gigante\" dos moldes, com o Vigor do site. A peçonha arde por dentro como fogo. Em jogo, vale o pool de Vigor."
    }
   ]
  },
@@ -135260,9 +135602,16 @@
     {
      "nome": "ataduras",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "as camadas de pano e resina seguram parte do corte e da estocada"
+     "efeito": "As ataduras endurecidas são a Couraça da múmia. Aplique a Absorção da ficha e a resistência a Perfuração quando o golpe for desse tipo.",
+     "ativacao": "contínua",
+     "duracao": "permanente",
+     "alcance": "o próprio corpo",
+     "area": "a criatura",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "contínuo, sem custo"
     }
    ],
    "comoLuta": [
@@ -135561,8 +135910,39 @@
    },
    {
     "nome": "ataduras",
-    "descricao": "as camadas de pano e resina seguram parte do corte e da estocada",
-    "classe": "sem regra ainda"
+    "descricao": "As ataduras endurecidas são a Couraça da múmia. Aplique a Absorção da ficha e a resistência a Perfuração quando o golpe for desse tipo. Ativação: contínua. Duração: permanente. Alcance: o próprio corpo. Área: a criatura. Dano: nenhum. Resistência: nenhuma. Limite de uso: contínuo, sem custo",
+    "classe": "regra da ficha",
+    "texto": "As ataduras endurecidas são a Couraça da múmia. Aplique a Absorção da ficha e a resistência a Perfuração quando o golpe for desse tipo",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "contínua"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "permanente"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "o próprio corpo"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "a criatura"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "contínuo, sem custo"
+     }
+    ]
    }
   ],
   "comoLuta": [
@@ -148155,7 +148535,7 @@
      "formas": "todas"
     },
     {
-     "nome": "visão verdadeira · sem regra ainda",
+     "nome": "visão verdadeira",
      "descricao": "Até 18 m, distingue disfarce, ilusão e invisibilidade. Paredes e Furtividade comum limitam a percepção. Sem custo",
      "formas": "todas"
     }
@@ -148610,7 +148990,7 @@
     "descricao": "enxerga no escuro e sob luz fraca"
    },
    {
-    "nome": "visão verdadeira · sem regra ainda",
+    "nome": "visão verdadeira",
     "descricao": "Até 18 m, distingue disfarce, ilusão e invisibilidade. Paredes e Furtividade comum limitam a percepção. Sem custo"
    }
   ],
@@ -157068,9 +157448,16 @@
     {
      "nome": "fuga pelas frestas",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "foge por buraco e esgoto onde quase nada o segue; o tamanho do bônus fica com o Mestre"
+     "efeito": "O rato foge por buracos e esgotos estreitos. O Mestre julga quem cabe na passagem e se a anatomia do rato favorece a fuga, pela regra do Corpo nas jogadas que não são de ataque.",
+     "ativacao": "quando foge por uma passagem estreita",
+     "duracao": "durante a travessia",
+     "alcance": "a passagem que o rato atravessa",
+     "area": "o rato e quem o persegue",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "sem custo"
     }
    ],
    "comoLuta": [
@@ -157279,8 +157666,39 @@
   "habilidadesEspeciais": [
    {
     "nome": "fuga pelas frestas",
-    "descricao": "foge por buraco e esgoto onde quase nada o segue; o tamanho do bônus fica com o Mestre",
-    "classe": "sem regra ainda"
+    "descricao": "O rato foge por buracos e esgotos estreitos. O Mestre julga quem cabe na passagem e se a anatomia do rato favorece a fuga, pela regra do Corpo nas jogadas que não são de ataque. Ativação: quando foge por uma passagem estreita. Duração: durante a travessia. Alcance: a passagem que o rato atravessa. Área: o rato e quem o persegue. Dano: nenhum. Resistência: nenhuma. Limite de uso: sem custo",
+    "classe": "regra da ficha",
+    "texto": "O rato foge por buracos e esgotos estreitos. O Mestre julga quem cabe na passagem e se a anatomia do rato favorece a fuga, pela regra do Corpo nas jogadas que não são de ataque",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "quando foge por uma passagem estreita"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "durante a travessia"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "a passagem que o rato atravessa"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "o rato e quem o persegue"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "sem custo"
+     }
+    ]
    }
   ],
   "comoLuta": [
@@ -157452,9 +157870,16 @@
     {
      "nome": "arma que derrete",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "a arma que fica muito tempo em contato com ela começa a derreter"
+     "efeito": "O Mestre julga quando o contato prolongado com o calor começa a derreter uma arma, como uma lâmina presa no dorso. Se a arma se avariar, aplique a Integridade do equipamento.",
+     "ativacao": "contato prolongado com o Calor abrasador",
+     "duracao": "até o conserto, se houver avaria",
+     "alcance": "contato",
+     "area": "a arma exposta",
+     "dano": "pela Integridade do equipamento",
+     "resistencia": "o Mestre julga pela arma e pela exposição",
+     "limiteDeUso": "enquanto houver contato, sem custo"
     },
     {
      "nome": "agarrar",
@@ -157724,8 +158149,39 @@
    },
    {
     "nome": "arma que derrete",
-    "descricao": "a arma que fica muito tempo em contato com ela começa a derreter",
-    "classe": "sem regra ainda"
+    "descricao": "O Mestre julga quando o contato prolongado com o calor começa a derreter uma arma, como uma lâmina presa no dorso. Se a arma se avariar, aplique a Integridade do equipamento. Ativação: contato prolongado com o Calor abrasador. Duração: até o conserto, se houver avaria. Alcance: contato. Área: a arma exposta. Dano: pela Integridade do equipamento. Resistência: o Mestre julga pela arma e pela exposição. Limite de uso: enquanto houver contato, sem custo",
+    "classe": "regra da ficha",
+    "texto": "O Mestre julga quando o contato prolongado com o calor começa a derreter uma arma, como uma lâmina presa no dorso. Se a arma se avariar, aplique a Integridade do equipamento",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "contato prolongado com o Calor abrasador"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "até o conserto, se houver avaria"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "contato"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "a arma exposta"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "pela Integridade do equipamento"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "o Mestre julga pela arma e pela exposição"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "enquanto houver contato, sem custo"
+     }
+    ]
    },
    {
     "nome": "agarrar",
@@ -161745,9 +162201,16 @@
     {
      "nome": "elusiva no mar",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "nada sem deixar rastro, e é muito difícil de rastrear ou cercar"
+     "efeito": "A serpente-marinha nada sem deixar rastro na água. O Mestre julga se sobra outra pista, como um barco avariado, e quem consegue acompanhá-la.",
+     "ativacao": "enquanto nada",
+     "duracao": "durante o nado",
+     "alcance": "o trajeto pelo mar",
+     "area": "a serpente e quem a procura",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "contínuo, sem custo"
     }
    ],
    "comoLuta": [
@@ -162031,8 +162494,39 @@
    },
    {
     "nome": "elusiva no mar",
-    "descricao": "nada sem deixar rastro, e é muito difícil de rastrear ou cercar",
-    "classe": "sem regra ainda"
+    "descricao": "A serpente-marinha nada sem deixar rastro na água. O Mestre julga se sobra outra pista, como um barco avariado, e quem consegue acompanhá-la. Ativação: enquanto nada. Duração: durante o nado. Alcance: o trajeto pelo mar. Área: a serpente e quem a procura. Dano: nenhum. Resistência: nenhuma. Limite de uso: contínuo, sem custo",
+    "classe": "regra da ficha",
+    "texto": "A serpente-marinha nada sem deixar rastro na água. O Mestre julga se sobra outra pista, como um barco avariado, e quem consegue acompanhá-la",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "enquanto nada"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "durante o nado"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "o trajeto pelo mar"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "a serpente e quem a procura"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "contínuo, sem custo"
+     }
+    ]
    }
   ],
   "comoLuta": [
@@ -162775,9 +163269,16 @@
     {
      "nome": "Visão total",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "os olhos distribuídos pelo corpo dificultam surpreendê-lo"
+     "efeito": "Os olhos espalhados pelo corpo dificultam pegá-lo de surpresa. O Mestre julga o que ele percebe, como alguém que se aproxima por trás sem cobertura.",
+     "ativacao": "contínua",
+     "duracao": "permanente",
+     "alcance": "até onde seus olhos alcançam",
+     "area": "o que estiver ao redor e à vista",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "contínuo, sem custo"
     },
     {
      "nome": "Regeneração 10",
@@ -163117,8 +163618,39 @@
    },
    {
     "nome": "Visão total",
-    "descricao": "os olhos distribuídos pelo corpo dificultam surpreendê-lo",
-    "classe": "sem regra ainda"
+    "descricao": "Os olhos espalhados pelo corpo dificultam pegá-lo de surpresa. O Mestre julga o que ele percebe, como alguém que se aproxima por trás sem cobertura. Ativação: contínua. Duração: permanente. Alcance: até onde seus olhos alcançam. Área: o que estiver ao redor e à vista. Dano: nenhum. Resistência: nenhuma. Limite de uso: contínuo, sem custo",
+    "classe": "regra da ficha",
+    "texto": "Os olhos espalhados pelo corpo dificultam pegá-lo de surpresa. O Mestre julga o que ele percebe, como alguém que se aproxima por trás sem cobertura",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "contínua"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "permanente"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "até onde seus olhos alcançam"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "o que estiver ao redor e à vista"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "contínuo, sem custo"
+     }
+    ]
    },
    {
     "nome": "Regeneração 10",
@@ -163990,7 +164522,7 @@
      "formas": "todas"
     },
     {
-     "nome": "visão verdadeira · sem regra ainda",
+     "nome": "visão verdadeira",
      "descricao": "Até 18 m, distingue disfarce, ilusão e invisibilidade. Paredes e Furtividade comum limitam a percepção. Sem custo",
      "formas": "todas"
     }
@@ -164513,7 +165045,7 @@
     "descricao": "enxerga no escuro e sob luz fraca"
    },
    {
-    "nome": "visão verdadeira · sem regra ainda",
+    "nome": "visão verdadeira",
     "descricao": "Até 18 m, distingue disfarce, ilusão e invisibilidade. Paredes e Furtividade comum limitam a percepção. Sem custo"
    }
   ],
@@ -170621,16 +171153,30 @@
     {
      "nome": "Casca reforçada",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "a casca protege contra golpes; sua proteção adicional depende de como o golpe atravessa a madeira"
+     "efeito": "A casca é a Couraça rígida do treant. A proteção contra cada tipo de golpe é a da ficha.",
+     "ativacao": "contínua",
+     "duracao": "permanente",
+     "alcance": "o próprio corpo",
+     "area": "a criatura",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "contínuo, sem custo"
     },
     {
      "nome": "Guardião da floresta",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "conversa com plantas e compreende o estado da mata"
+     "efeito": "O treant conversa com as plantas e entende como a mata está. O Mestre julga o que uma planta pode contar sobre o lugar.",
+     "ativacao": "durante a conversa",
+     "duracao": "enquanto durar a conversa",
+     "alcance": "na conversa",
+     "area": "as plantas com que ele conversa",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "sem custo"
     }
    ],
    "comoLuta": [
@@ -170881,13 +171427,75 @@
    },
    {
     "nome": "Casca reforçada",
-    "descricao": "a casca protege contra golpes; sua proteção adicional depende de como o golpe atravessa a madeira",
-    "classe": "sem regra ainda"
+    "descricao": "A casca é a Couraça rígida do treant. A proteção contra cada tipo de golpe é a da ficha. Ativação: contínua. Duração: permanente. Alcance: o próprio corpo. Área: a criatura. Dano: nenhum. Resistência: nenhuma. Limite de uso: contínuo, sem custo",
+    "classe": "regra da ficha",
+    "texto": "A casca é a Couraça rígida do treant. A proteção contra cada tipo de golpe é a da ficha",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "contínua"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "permanente"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "o próprio corpo"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "a criatura"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "contínuo, sem custo"
+     }
+    ]
    },
    {
     "nome": "Guardião da floresta",
-    "descricao": "conversa com plantas e compreende o estado da mata",
-    "classe": "sem regra ainda"
+    "descricao": "O treant conversa com as plantas e entende como a mata está. O Mestre julga o que uma planta pode contar sobre o lugar. Ativação: durante a conversa. Duração: enquanto durar a conversa. Alcance: na conversa. Área: as plantas com que ele conversa. Dano: nenhum. Resistência: nenhuma. Limite de uso: sem custo",
+    "classe": "regra da ficha",
+    "texto": "O treant conversa com as plantas e entende como a mata está. O Mestre julga o que uma planta pode contar sobre o lugar",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "durante a conversa"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "enquanto durar a conversa"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "na conversa"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "as plantas com que ele conversa"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "sem custo"
+     }
+    ]
    }
   ],
   "comoLuta": [
@@ -177573,9 +178181,16 @@
     {
      "nome": "Casca resistente",
      "formas": "todas",
-     "classe": "sem regra ainda",
+     "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "a pele fibrosa amortece cortes e impactos"
+     "efeito": "A pele fibrosa é a Couraça de couro do vegepygmy. Contra cortes e impactos, use a Absorção da ficha.",
+     "ativacao": "contínua",
+     "duracao": "permanente",
+     "alcance": "o próprio corpo",
+     "area": "a criatura",
+     "dano": "nenhum",
+     "resistencia": "nenhuma",
+     "limiteDeUso": "contínuo, sem custo"
     }
    ],
    "comoLuta": [
@@ -177806,8 +178421,39 @@
    },
    {
     "nome": "Casca resistente",
-    "descricao": "a pele fibrosa amortece cortes e impactos",
-    "classe": "sem regra ainda"
+    "descricao": "A pele fibrosa é a Couraça de couro do vegepygmy. Contra cortes e impactos, use a Absorção da ficha. Ativação: contínua. Duração: permanente. Alcance: o próprio corpo. Área: a criatura. Dano: nenhum. Resistência: nenhuma. Limite de uso: contínuo, sem custo",
+    "classe": "regra da ficha",
+    "texto": "A pele fibrosa é a Couraça de couro do vegepygmy. Contra cortes e impactos, use a Absorção da ficha",
+    "campos": [
+     {
+      "rotulo": "Ativação",
+      "valor": "contínua"
+     },
+     {
+      "rotulo": "Duração",
+      "valor": "permanente"
+     },
+     {
+      "rotulo": "Alcance",
+      "valor": "o próprio corpo"
+     },
+     {
+      "rotulo": "Área",
+      "valor": "a criatura"
+     },
+     {
+      "rotulo": "Dano",
+      "valor": "nenhum"
+     },
+     {
+      "rotulo": "Resistência",
+      "valor": "nenhuma"
+     },
+     {
+      "rotulo": "Limite de uso",
+      "valor": "contínuo, sem custo"
+     }
+    ]
    }
   ],
   "comoLuta": [

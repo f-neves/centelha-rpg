@@ -291,9 +291,16 @@
     {
       "nome": "Vontade de wyrm",
       "formas": "todas",
-      "classe": "sem regra ainda",
+      "classe": "regra da ficha",
       "categoria": "inato",
-      "efeito": "efeito de medo comum não o deixa Abalado; só uma presença divina o afeta"
+      "efeito": "O medo comum não o deixa Abalado. Uma presença divina pode afetá-lo. O Mestre julga se a presença é divina.",
+      "ativacao": "contínua",
+      "duracao": "permanente",
+      "alcance": "o próprio corpo",
+      "area": "a criatura",
+      "dano": "nenhum",
+      "resistencia": "nenhuma",
+      "limiteDeUso": "contínuo, sem custo"
     },
     {
       "nome": "paralisia da presença",
