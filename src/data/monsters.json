@@ -24760,11 +24760,11 @@
      "formas": "todas",
      "classe": "regra da ficha",
      "categoria": "inato",
-     "efeito": "A bulette se lança sobre quem já está Machucado, Grave ou Crítico.",
-     "ativacao": "no primeiro golpe da ação que fere um alvo que já está ferido",
+     "efeito": "A bulette se lança sobre quem já está ferido (Machucado, Grave ou Crítico) ou Caído.",
+     "ativacao": "no primeiro golpe da ação que fere um alvo que já está ferido ou Caído",
      "duracao": "o golpe que dispara a fúria",
      "alcance": "o do golpe",
-     "area": "um alvo já ferido",
+     "area": "um alvo já ferido ou Caído",
      "dano": "+1d6 no primeiro golpe da ação que ferir um alvo assim",
      "resistencia": "a Defesa normal do golpe",
      "limiteDeUso": "uma vez por ação. Sem custo"
@@ -25015,13 +25015,13 @@
    },
    {
     "nome": "fúria voraz",
-    "descricao": "A bulette se lança sobre quem já está Machucado, Grave ou Crítico. Ativação: no primeiro golpe da ação que fere um alvo que já está ferido. Duração: o golpe que dispara a fúria. Alcance: o do golpe. Área: um alvo já ferido. Dano: +1d6 no primeiro golpe da ação que ferir um alvo assim. Resistência: a Defesa normal do golpe. Limite de uso: uma vez por ação. Sem custo",
+    "descricao": "A bulette se lança sobre quem já está ferido (Machucado, Grave ou Crítico) ou Caído. Ativação: no primeiro golpe da ação que fere um alvo que já está ferido ou Caído. Duração: o golpe que dispara a fúria. Alcance: o do golpe. Área: um alvo já ferido ou Caído. Dano: +1d6 no primeiro golpe da ação que ferir um alvo assim. Resistência: a Defesa normal do golpe. Limite de uso: uma vez por ação. Sem custo",
     "classe": "regra da ficha",
-    "texto": "A bulette se lança sobre quem já está Machucado, Grave ou Crítico",
+    "texto": "A bulette se lança sobre quem já está ferido (Machucado, Grave ou Crítico) ou Caído",
     "campos": [
      {
       "rotulo": "Ativação",
-      "valor": "no primeiro golpe da ação que fere um alvo que já está ferido"
+      "valor": "no primeiro golpe da ação que fere um alvo que já está ferido ou Caído"
      },
      {
       "rotulo": "Duração",
@@ -25033,7 +25033,7 @@
      },
      {
       "rotulo": "Área",
-      "valor": "um alvo já ferido"
+      "valor": "um alvo já ferido ou Caído"
      },
      {
       "rotulo": "Dano",
