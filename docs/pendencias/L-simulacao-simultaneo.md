@@ -6052,8 +6052,7 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   deixar como está, e a escolha muda os dois chamadores de hoje.
   Fechado em 26/11/2026 (varredura): a decisão do L70 ("a conferência passa a morar na GRAVAÇÃO", "devolve por que recusou") cobre este item (o L70 diz que é "a resposta aos três itens de uma vez (L70, L66, L62)"); `grid.astro` mostra que `porNoMapa` agora recebe o motivo em `error` e chama `uiErro('Não deu para mover: ' + error.message)`
 
-- [ ] **L102 · [FAZER] M-18, Canalizar Virtude: teto ou contrapartida. Regra nova de verdade, não
-  conserto pontual.**
+- [x] **L102 · [FECHADO em 12/12/2026 (D-578)] M-18, Canalizar Virtude com uma carga por Virtude.**
 
   Decidido em 16/09/2026 (`docs/simulacao/caixa/jogador-novo-decisoes.md`, seção "As 19 do
   dossiê"): cada Virtude guarda uma **carga binária** de Canalizar (carregada ou gasta),
@@ -6061,12 +6060,12 @@ o eixo E2 da bateria vai medir mais. Medido em 02/09, `02` §0.8.6.
   nunca diminui, só a carga fica marcada como gasta. Recarregar exige agir de acordo com aquela
   Virtude um número de vezes igual ao nível dela, a critério do Mestre.
 
-  **Deixado de fora do lote de execução de 17/09/2026** por decisão explícita do Arquiteto: é
-  maior que os outros itens da lista, vale abrir como item de fase própria. `regras.json` precisa
-  de um bloco de Canalizar com o estado de carga por Virtude (provavelmente por personagem, não
-  global); a ficha precisa de indicador visual carregada/gasta por Virtude; e
-  `aparencia-virtudes-vontade.md:69` perde o parêntese "sem risco nem contrapartida" e ganha a
-  descrição do ciclo de carga/recarga.
+  **Aplicação em 12/12/2026 (T185, pergunta 151, D-578).** O quadro de Canalizar em
+  `aparencia-virtudes-vontade.md` e `virtudeSomaRegra.excecao` em `regras.json` descrevem a carga
+  e a recarga, com o exemplo de Compaixão 3.
+
+  **[FRENTE RUST]** O indicador de carga é função nova de tela (D-518). A ficha deve mostrar se
+  a carga de cada Virtude está carregada ou gasta e refletir o gasto e a recarga.
 
 
 - [ ] **L103 · [ANOTADO, alcance registrado pela Revisora na rodada 97, 24/09/2026, sem conserto] [ESPERA: uma cena do espelho de motor ganhar condição ou diferença de porte; quem move: a Calculista ou o Arquiteto] O laço do

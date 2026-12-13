@@ -223,7 +223,7 @@ Esta ação tem **duas faces**, e confundi-las é o erro comum.
 
 Um humano com Força 6, Atletismo 6 e Centelha 0 rola **6d6**. Sem outros bônus, ele supera a **Dificuldade 20** em cerca de 55% das vezes.
 
-De 25 para cima é território de Proeza, Arte ou aríete. Acima de 30, só a Centelha chega lá, e a Proeza Quebra-Muralhas existe para esse território.
+De 25 para cima, Proezas, Artes e máquinas de cerco podem fazer o que a força de uma pessoa costuma deixar de pé. O Mestre julga o que o aríete pode romper pelo equipamento e pelo obstáculo. A Técnica Derrubar Torres, de [Quebra-Muralhas](/caminhos/quebra-muralhas), dá +15 em Romper contra muralha ou torre.
 
 **A Margem compra** · silêncio e inteireza. Sem Margem, a coisa cede com estrondo e em pedaços. Com uma Margem, cede limpa, e a porta ainda fecha depois. Com duas, cede em silêncio. Numa fuga, essa diferença é a fuga inteira.
 

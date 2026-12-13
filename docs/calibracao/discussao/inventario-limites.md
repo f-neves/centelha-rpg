@@ -42,7 +42,7 @@ por exemplo), está marcado abaixo.
 | Força de Vontade (uso/limite) | aparencia-virtudes-vontade.md | regras.json:331-335 (`gastoVontade`) | +1d6 numa jogada ativa ou +4 numa Defesa passiva, por ponto; teto de 1 ponto por ação, não empilha | Não |
 | Força de Vontade (recuperação) | aparencia-virtudes-vontade.md | regras.json:320-329 (`recuperacaoVontade`) | 1/noite de sono; Firula nível 2 devolve 1, nível 3 devolve 3; regra moral devolve 1; sem teto por cena | Não |
 | Virtudes | aparencia-virtudes-vontade.md | regras.json:336-339 (`virtudeSomaRegra`) | Virtude nunca soma na mesma parada de Atributo+Habilidade; rola sozinha (teste de Virtude/Frenesi) | Não |
-| Canalizar Virtude | aparencia-virtudes-vontade.md | regras.json:338 (`virtudeSomaRegra.excecao`) | Única exceção: bônus voluntário, uma vez por cena por Virtude, valor cheio; teto/contrapartida ainda em aberto (pendência M-18) | Não |
+| Canalizar Virtude | aparencia-virtudes-vontade.md | regras.json:338 (`virtudeSomaRegra.excecao`) | Única exceção: bônus voluntário, valor cheio, por uma carga por Virtude que se recarrega agindo de acordo com ela (D-578); sem limite por cena | Não |
 
 ## c. Ficha e progressão
 

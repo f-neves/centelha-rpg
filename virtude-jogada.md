@@ -115,9 +115,9 @@ A leitura de **intensidade de personalidade** por grau (usada pra calibrar os n�
 
 Virtude tem três usos mecânicos hoje:
 
-1. **Canalizar** (já fechado, sem risco): uma vez por cena, por Virtude, numa ação coerente com
-   ela, soma o valor cheio da Virtude na rolagem normal (`Atributo+Habilidade+Virtude`). É puro
-   bônus, sem teste, sem custo.
+1. **Canalizar** (D-578). Numa ação coerente com a Virtude, gaste a carga dela para somar seu
+   valor à rolagem (Atributo + Habilidade + Virtude). Para recarregar, aja de acordo com a Virtude
+   um número de vezes igual ao nível dela, a critério do Mestre.
 2. **Conduta**: agir fiel à própria régua moral, num momento que custa caro, pode devolver Força
    de Vontade (a critério do Mestre).
 3. **Resistir**, e é aqui que mora o problema que motivou este documento.
