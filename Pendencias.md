@@ -58,9 +58,9 @@ está na seção 3.
 | I | Mesa virtual · tempo real | [`I-mesa-tempo-real.md`](docs/pendencias/I-mesa-tempo-real.md) | 15 | 9 | 2 | 4 | 1 | 9 | 0 | 0 | 0 | 1 |
 | J | Infraestrutura · endereço, hospedagem e versão | [`J-infraestrutura.md`](docs/pendencias/J-infraestrutura.md) | 23 | 10 | 0 | 13 | 1 | 5 | 0 | 1 | 2 | 1 |
 | K | Combate · a linha do tempo | [`K-combate-linha-do-tempo.md`](docs/pendencias/K-combate-linha-do-tempo.md) | 50 | 15 | 1 | 34 | 6 | 7 | 1 | 0 | 0 | 2 |
-| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 43 | 0 | 64 | 0 | 11 | 0 | 0 | 26 | 6 |
+| L | Simulação em massa e as oito regras novas do Simultâneo | [`L-simulacao-simultaneo.md`](docs/pendencias/L-simulacao-simultaneo.md) | 107 | 42 | 0 | 65 | 0 | 10 | 0 | 0 | 26 | 6 |
 | N | Grid e mesa · o que o livro diz e o tabuleiro ainda não faz | [`N-grid-pendencias.md`](docs/pendencias/N-grid-pendencias.md) | 54 | 46 | 0 | 8 | 0 | 41 | 0 | 5 | 0 | 0 |
-| | **Total** | | **486** | **179** | **5** | **302** | **21** | **87** | **11** | **6** | **30** | **29** |
+| | **Total** | | **486** | **178** | **5** | **303** | **21** | **86** | **11** | **6** | **30** | **29** |
 
 *Contado pelas caixas de cada arquivo de tema: `- [ ]` aberto, `- [~]` parcial, `- [x]` fechado. As colunas de tipo contam os abertos e parciais que NÃO estão adiados, pela primeira palavra da casa na marcação (`FAZER/DECIDIR` conta como FAZER); "Outra marca" é o resto, quase todo do tema L, onde a etiqueta é texto livre. Adiados são os que têm `[ADIADO]` depois da sigla. Gerado por `scripts/gen-pendencias.mjs`; não edite à mão.*
 
@@ -98,7 +98,7 @@ está na seção 3.
 |---|---|---|---|
 | **Bestiário e a bancada de criaturas** | A fonte única das fichas é `src/data/bestiario` (B3). A bancada (B14) tem o laço corrigido (multiataque e dupla só pela ficha, regeneração ligada) e o piloto das oito criaturas rodado, com o desafio de 7 a 12 pela C-044. Faltam o refator do bando, o campo `desafio` (0 a 12, meio degrau) e as fichas da T4. | Execução; o autor, para o campo `desafio` | tema B (B14, B32 a B35); `docs/bestiario/` |
 | **Frenesi e teste de Virtude** | Decidido e no livro. A §17 está feita (`vida-ferimentos-cura.md:52`, `aparencia-virtudes-vontade.md:49` e `:123`, `FRENESI.md:116-117`). O teste de Frenesi não existe no motor, e nenhuma tela o rola. | Nada a executar | `FRENESI.md`; `leitura-de-novato-decisoes.md` §16 e §17 |
-| **Jogador novo** | As perguntas `M` (M-01 a M-46, mais a M-08b) e os consertos `C` (C-1 a C-104). M-05, M-07, M-15, M-24, M-27, M-33, M-41 e M-42 estão feitas ou superadas; ficam M-01 e o L102 (M-18) a executar, M-22 adiada, M-43 e M-46 do autor; dos consertos, C-12, C-47, C-85, C-72 e C-87 (seção 2). | Execução, para M-01 e L102; o autor, para as abertas | `jogador-novo-decisoes.md`, `jogador-novo-consertos.md`, `jogador-novo-consertos-2.md`, `jogador-novo-bestiario.md`, em `docs/simulacao/caixa/` |
+| **Jogador novo** | As perguntas `M` (M-01 a M-46, mais a M-08b) e os consertos `C` (C-1 a C-104). M-05, M-07, M-15, M-24, M-27, M-33, M-41 e M-42 estão feitas ou superadas; L102 (M-18) fechada pela D-578. Ficam M-01 a executar, M-22 adiada, M-43 e M-46 do autor; dos consertos, C-12, C-47, C-85, C-72 e C-87 (seção 2). | Execução para M-01. O autor decide as abertas | `jogador-novo-decisoes.md`, `jogador-novo-consertos.md`, `jogador-novo-consertos-2.md`, `jogador-novo-bestiario.md`, em `docs/simulacao/caixa/` |
 | **Relações Sociais** | Rodadas 85 a 89 fechadas, e o item 9 (`acoes.longevidadeFirula`) feito (`6509801`). A fronteira entre o dia a dia e o Combate Social está escrita (`relacoes-sociais.md:11` e `:141`). Ficam os itens E3 a E8 do tema E. | O autor (E3); execução (E4, E7) | tema E; `ritmo-da-regua.md` |
 | **O Grid** | Simulação encerrada (06/09). Fases 2 e 2.5 fechadas; fase 3 congelada; fase 4 bloqueada por uma batalha de verdade. É a última frente, e o que o toca está parado (T21; N33 e N34 no tema N). | O autor, no fim | `PLANO.md` §8 e §9; `ESTADO.md`; temas K, L e N |
 | **Voz** | Barra de comando, desfazer e captura de áudio fechados (rodadas 30 a 33). O L71 está decidido (D-389: o prazo fica, a troca do Worker não se faz); o L62 e o L74 estão `[ADIADO]` até o autor usar a barra numa batalha. | O autor (a batalha); depois execução | `VOZ.md` §8; L62, L71, L74 |
@@ -128,7 +128,8 @@ fazer:
 | Decisão | O que falta | Onde mora |
 |---|---|---|
 | **M-01** · a ficha avisa os limites da criação, sem travar | `limitesCriacao` existe em `regras.json` e nada em `src` o lê | `jogador-novo-decisoes.md`, seção M-01 |
-| **M-18** · Canalizar Virtude com carga binária | decidida em 16/09, com texto antigo no livro; o registro de autoria é o **L102** | tema L (L102) |
+
+A **M-18** foi aplicada no livro e nos dados pela D-578 (L102).
 
 **[FRENTE RUST] M-01 (D-518, 07/12/2026):** o que é: a ficha avisar, sem travar, quando um limite de criação do capítulo XVIII é passado; por que fica para o Rust: é função nova de tela (o dado `limitesCriacao` já existe em `regras.json`, e falta a ficha lê-lo); como saber que ficou certo: a ficha mostra o aviso ao passar do limite e deixa salvar.
 
@@ -489,13 +490,12 @@ Fechados (34): K29, K1, K2, K3, K10, K7, K8, K4, K9, K6, K39, K15, K16, K20, K18
 | L86 | aberto, FRENTE RUST | GRID-CÓDIGO | Sete Artes marcadas como cura não curam nada no tabuleiro, e o caminho não está escrito. |
 | L87 | aberto, FRENTE RUST | ACHADO | Duas escritas de condição gravam no banco sem repintar a coluna de iniciativa, e uma delas não avisa a mesa. |
 | L69 | aberto, FRENTE RUST | ANOTADO | Nem toda criatura chega pelo caminho de borda. |
-| L102 | aberto | FAZER | M-18, Canalizar Virtude: teto ou contrapartida. Regra nova de verdade, não conserto pontual. |
 | L103 | aberto | ANOTADO | O laço do harness não soma ao ataque as condições nem o porte que a mesa soma. |
 | L104 | aberto, FRENTE RUST | ESCALA | Uma asserção do `test-grid` cai às vezes: 3 falhas em 60 runs do CI, sempre na "Criatura 17". |
 | L105 | aberto, FRENTE RUST | ANOTADO | A caixa que o mestre lê ao rolar a iniciativa no Grid ainda diz "Tick 0". |
 | L106 | aberto | ANOTADO | "No máximo 60 KB de HTML por movimento (foram 67,1 KB)". |
 
-Fechados (64): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L56, L57, L59, L60, L61, L64, L101, L94, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L83, L88, L85, L84, L68, L66.
+Fechados (65): L1, L2, L3, L4, L5, L6, L6, L9, L9, L11, L12, L8, L13, L14, L15, L16, L17, L18, L19, L21, L22, L34, L35, L33, L32, L31, L27, L26, L37, L39, L42, L43, L44, L45, L46, L49, L50, L53, L56, L57, L59, L60, L61, L64, L101, L94, L93, L90, L89, L67, L71, L72, L73, L75, L76, L79, L81, L70, L83, L88, L85, L84, L68, L66, L102.
 
 ### N · Grid e mesa · o que o livro diz e o tabuleiro ainda não faz
 

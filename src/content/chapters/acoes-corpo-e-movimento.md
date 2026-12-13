@@ -223,7 +223,7 @@ Esta ação tem **duas faces**, e confundi-las é o erro comum.
 
 Como o teto mortal de Atributo + Habilidade é 12, **Dificuldade 20 é o limite do que um homem excepcional arromba** com meia chance.
 
-De 25 para cima é território de Proeza, Arte ou aríete. Acima de 30, só a Centelha chega lá, e a Proeza Quebra-Muralhas existe para esse território.
+De 25 para cima, Proezas, Artes e máquinas de cerco podem fazer o que a força de uma pessoa costuma deixar de pé. O Mestre julga o que o aríete pode romper pelo equipamento e pelo obstáculo. A Técnica Derrubar Torres, de [Quebra-Muralhas](/caminhos/quebra-muralhas), dá +15 em Romper contra muralha ou torre.
 
 **A Margem compra** · silêncio e inteireza. Sem Margem, a coisa cede com estrondo e em pedaços. Com uma Margem, cede limpa, e a porta ainda fecha depois. Com duas, cede em silêncio. Numa fuga, essa diferença é a fuga inteira.
 

@@ -592,7 +592,7 @@ uma decisao registrada, pare e pergunte ao autor.
 - Data: 2026-09-26
 - Decisão: "nenhum teste tem Virtude na parada ao lado de Atributo ou Habilidade; a Virtude se rola sozinha (teste de Virtude, Frenesi) ou entra como bônus pelo Canalizar Virtude, que continua valendo (M-18 segue aberto só quanto ao teto)". Escrever no capítulo de Virtudes e no regras.json.
 - Origem: docs/simulacao/caixa/m-virtude-somada-despacho.md:8-12, commit 9596cd5d
-- Estado: no ar (aparencia-virtudes-vontade.md:88)
+- Estado: no ar. A D-578 fecha o teto em aberto da M-18 e registra a carga de Canalizar.
 
 ### B-025 · "Vigor + Convicção" vira "Vigor + Resistência" [tags: resistir, vigor, virtude, convicção, artes]
 - Data: 2026-09-26
@@ -3147,6 +3147,22 @@ Ataques com o campo novo: 494 (427 naturais de corpo a corpo, 67 com arma de cor
 - Prova no gerado (build `--force` e pagefind, 12/12/2026): `dist/regras/custo-qualidade-e-equipamento` traz `| Florete | 150 pc |`, `| Forcado | 25 pc |` e `| Tridente | 50 pc |` e não traz a frase de que estavam sem preço; `dist/regras/armas-e-armaduras` traz as três linhas; `validate`, `test-portoes`, `gen-pendencias --check` e `smoke` verdes.
 - Origem: `tmp/decisoes/gitlab/lote-28` (pergunta 148), relatório `precos-armas-20261212-133352.md`, B24.
 - Estado: aplicada.
+
+### D-578 · Aríete, Esquiva de área e carga de Canalizar Virtude [tags: ariete, romper, esquiva, area, virtude, l102, t185, d-556, d-561]
+- Data: 2026-12-12
+- Decisão (autor, T185, perguntas 149 a 151, 12/12/2026): na 149, "Mestre julga". Para as demais, "vamos com todos os recomendados".
+  - **149 (D-556, pergunta 9).** Em `acoes-corpo-e-movimento.md`, o Mestre julga o que o aríete pode romper pelo equipamento e pelo obstáculo. O parágrafo remete ao Caminho Quebra-Muralhas e cita o +15 da Técnica Derrubar Torres em Romper contra muralha ou torre (D-030, D-087 e D-491). A tabela de Romper fica como estava.
+  - **150 (D-561, pergunta 2).** Em `poderes-das-criaturas.md`, a Dificuldade própria da ficha é a de sofrer metade do dano. Superar o dobro evita o dano, salvo quando a ficha indica outra regra de saída (D-345, L4).
+  - **151 (L102, M-18).** O quadro em `aparencia-virtudes-vontade.md` e `virtudeSomaRegra.excecao` em `regras.json` descrevem a carga por Virtude e a recarga por ações coerentes, em número igual ao nível, com o exemplo de Compaixão 3. A carga toma o lugar do limite por cena e fecha a ressalva da B-024. A explicação em `virtude-jogada.md` acompanha a D-578.
+- Origem: `tmp/decisoes/gitlab/lote-28` (perguntas 149 a 151), T185 em `DECISOES-AUTOR.md`.
+- Prova no gerado (build `--force` e pagefind, 12/12/2026): `dist/regras/acoes-corpo-e-movimento` traz "O Mestre julga o que o aríete pode romper" e "dá +15 em Romper contra muralha ou torre"; `dist/regras/poderes-das-criaturas` traz "Superar o dobro evita o dano"; `dist/regras/aparencia-virtudes-vontade` traz o quadro da carga com "Com Compaixão 3, some 3" e não traz "Uma vez por cena, por Virtude"; `validate`, `test-portoes`, `gen-cap-peso-erguido --check` e `gen-pendencias --check` verdes. Nenhum código de ficha aplica "uma vez por cena" ao Canalizar (busca em `src/` e `scripts/`); só a linha da tabela de `docs/calibracao/discussao/inventario-limites.md` e o resumo de `virtude-jogada.md` repetiam o limite, e foram acertados.
+- Estado: aplicada no ramo `respostas-1212`. L102 fechada em `docs/pendencias/L-simulacao-simultaneo.md`. O indicador de carga na ficha fica na frente Rust (D-518).
+
+### D-580 · Critérios de medição do Desafio na B14 e na B18 [tags: desafio, bancada, bestiario, b14, b18, t185]
+- Data: 2026-12-12
+- Decisão (autor, T185, perguntas 160 a 162, 12/12/2026): solução 1 nas três. A tolerância entre o Desafio de referência e o medido é de até meio degrau. Publica-se o Desafio medido quando a ficha cumpre a descrição. O menor bando que força o grupo de Centelha 0 a pagar um custo conta como Desafio 0.
+- Origem: `tmp/decisoes/gitlab/lote-28` (perguntas 160 a 162), T185 em `DECISOES-AUTOR.md` e relatório `b14-2-20261212-135237.md`.
+- Estado: critérios e plano de lotes anotados em `docs/pendencias/B-bestiario.md`. B14 e B18 seguem abertas e adiadas, a cargo da Bestiarista com a bancada. Nenhum número de criatura foi alterado.
 
 ### D-059 · Dúvidas 5 e 12 (A e B): as fichas ficam sem a Técnica; a aplicação espera o fim da revisão [tags: criacao, exemplos, tecnicas, d-047, kael, sora, veil, bram]
 - Data: 2026-10-04

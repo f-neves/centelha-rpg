@@ -118,6 +118,36 @@ limitações conhecidas, que são as três de baixo.
   `src/data/inimigos.json`, de 1 a 6 nas 309 criaturas; a `centelha` vai de 0 a 10 (só a
   `mon-tarrasque` está em 10). O fator da recompensa de caça é `REC_FATOR` em
   `lore/economia/v2/modelo.py:447`.
+  - **Critérios de medição (T185, D-580, perguntas 160 a 162).** Aceitar até meio degrau de
+    diferença entre o Desafio de referência e o medido. Se a referência já é uma faixa, vale a
+    faixa registrada. Publicar o Desafio medido quando a ficha cumpre a descrição e a medição é
+    conclusiva. Se a diferença passar da tolerância, conferir a ficha e a medição. Se o valor
+    conflitar com uma referência expressa do autor, levar a curva e o dado que explica a diferença.
+    Para o Desafio 0 de bando, vale o menor N que força o grupo de Centelha 0 a pagar um custo,
+    conforme a B18.
+  - **Plano em lotes (relatório `b14-2-20261212-135237.md`).** Conferir fonte, fixture, motor e
+    derivados em cada lote com `test-fonte-criaturas.mjs`, `test-bancada-carga.mjs`,
+    `gen-bestiario.mjs --check` e `gen-monsters.mjs --check`.
+    1. Calibração inicial. Reproduzir as oito fichas do piloto com a mesma semente e política de
+       ataque. Registrar a Tarrasca como fora do alcance desse piloto.
+    2. Famílias com mais de 12 fichas com ataque, em lotes de até 12. Animais em nove lotes,
+       humanoides em quatro, corruptores e bestas mágicas em três cada. Aberrações, elementais,
+       dragões e mortos-vivos em dois lotes cada.
+    3. Um lote por família de até 12 fichas com ataque. Humanoides monstruosos, gigantes,
+       construtos, celestiais, plantas, outsiders, limos e fadas.
+    4. Sem ataque cadastrado. Conferir a integridade da Rã-dourada-venenosa e do Sapo-cururu.
+       A medição aguarda uma ação decisiva que o laço possa executar.
+    5. Acima de C6. Usar a C-044 para o Dragão Vermelho Adulto e a Tarrasca, com Marilith como
+       controle. Registrar a dispersão e conferir se o grupo consegue ferir a criatura. A
+       publicação exige que a curva cruze o limiar de 80% e que o limite ofensivo das personas
+       permita medir o Desafio.
+
+    Nos lotes por família, medir C0 a C6, comparar as fichas da família com as referências e
+    conferir se os poderes decisivos estão cobertos. Rodar 200 lutas por ponto, repetir os da
+    fronteira com 2.000 e usar a nova amostra nesses pontos. Se o intervalo do ponto decisivo ainda incluir
+    80%, a medida fica inconclusiva. Além do grupo misto, medir os perfis sem armadura e todo
+    de malha (C-045) e registrar PV perdidos e recursos gastos. A publicação depende da
+    conferência da ficha pela B20.
   - **Proposta do autor (DECIDIR):**
     > Escalas desejadas pelo autor: nível de desafio de 1 a 12 (hoje 1 a 6, os losangos, campo
     > `ameaca`) e Centelha da criatura de 0 a 12 (hoje 0 a 10, campo `centelha`).
@@ -265,6 +295,27 @@ limitações conhecidas, que são as três de baixo.
     **Decidido em 03/10/2026 (P-05):** o exemplo da recompensa passa a tratar a matilha de 4 worgs
     como **desafio 1** (380 pc em `custo-servicos.md`, `test-recompensa.mjs`). A medição continua
     na fila, e não mexe no exemplo.
+  - **Critérios de medição (T185, D-580, perguntas 160 a 162).** Aceitar até meio degrau entre o
+    Desafio de referência e o medido, respeitando as referências em faixa. Publicar o Desafio
+    medido quando a ficha cumpre a descrição e a medição é conclusiva. O Desafio 0 é o menor bando
+    para o qual o grupo de Centelha 0 vence pelo menos 80% das lutas e, na maioria das vitórias,
+    sofre ferimento ou gasta recurso para defesa ou cura.
+  - **Plano em lotes (relatório `b14-2-20261212-135237.md`).** Primeiro, refatorar o laço de
+    bando para usar indivíduos até N = 7 e Horda a partir de N = 8. Conferir N = 1 com o piloto, a
+    passagem de 7 para 8 e a perda de Magnitude quando cai um membro de uma Horda de 8. Depois,
+    medir nestes lotes.
+    1. Lobo e worg de N = 1 a 32. Para worgs em N = 2 e 4, repetir com as mesmas sementes,
+       suprimindo apenas a pressão que os ataques do bando impõem à Guarda do grupo para medir
+       seu efeito.
+    2. Gato e cão de N = 1 a 32. Localizar os menores bandos que atingem os Desafios 0, 1 e 2.
+    3. Rato Gigante de N = 1 a 32. A nota de rato comum depende de uma ficha individual aprovada.
+    4. Controle de Desafio 2 em N = 1, 2, 4, 8, 16 e 32. Confirmar antes o Desafio individual do
+       Elemental do Ar (Grande), candidato do piloto, ou escolher o controle no lote da B14.
+    5. Notas da T23 para javali, goblin e bandido de estrada nos mesmos seis tamanhos. Completar
+       os tamanhos intermediários se a nota precisar deles.
+
+    Registrar custo para o grupo, intervalo da medida, poderes decisivos ausentes e saltos na
+    curva. Comparar a curva com a referência provisória de meio degrau por dobra do bando.
 - [x] **B19 · [SEM AÇÃO] Dragões (Filhote, Jovem, Adulto) ficam como estão.** Registrado em
   03/10/2026 (rodada de pendências de 03/10/2026, Bloco K, P-08). Decisão do autor: "deixar do jeito que estão, sem mexer".
   Nenhuma alteração de ficha.
